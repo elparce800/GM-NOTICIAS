@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29T13:44-05:00",
+ "actualizado": "2026-11-30T18:27-05:00",
  "modo": "titulares",
- "total_titulares": 298,
+ "total_titulares": 301,
  "medios": [
   "Andina",
   "BBC Mundo",
@@ -15,222 +15,233 @@
   "Infobae América",
   "Infobae Perú",
   "La República",
-  "Ojo Público",
   "Perú21",
   "RPP"
  ],
  "noticias": [
   {
-   "titulo": "A qué hora juega Universitario vs Sport Huancayo HOY: partido por semifinal ida de la Liga 1 2026",
-   "resumen": "El primer encuentro de la serie tendrá lugar en el IPD de Huancayo, donde solo estará habilitada una tribuna para los hinchas del ‘rojo matador’. Ambos clubes buscarán sacar ventaja de cara al choque de vuelta. Revisa la programación y todos los detalles del duelo",
+   "titulo": "Pocho Prieto, vocalista del Grupo Río, atraviesa delicado estado de salud: ¿qué se sabe?",
+   "resumen": "Pocho Prieto, vocalista y fundador de Grupo Río, atraviesa un delicado estado de salud. Este lunes 30 de noviembre, Lucio ‘Cucho’ Galarza,… The post Pocho Prieto, vocalista del Grupo Río, atraviesa delicado estado de salud: ¿qué se sabe? appeared first on Caretas .",
    "seccion": "Perú",
    "importancia": 5,
    "enlaces": [
     {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/sport-huancayo-vs-universitario-en-vivo-hoy-horarios-canales-tv-y-donde-ver-semifinal-ida-de-la-liga-1-lbposting-noticia/"
-    },
-    {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-sport-huancayo-en-vivo-a-que-hora-juegan-y-donde-ver-canal-tv-semifinal-ida-liga1-2026-via-l1-max-partidos-de-hoy-noticia-1720104"
+     "url": "https://rpp.pe/famosos/farandula/pocho-prieto-vocalista-de-grupo-rio-atraviesa-delicado-estado-de-salud-noticia-1720581"
     },
     {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/deportes/2026/11/29/universitario-vs-sport-huancayo-en-vivo-hoy-minuto-a-minuto-partido-semifinal-ida-liga-1-2026-goles-resumen-resultado/"
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/espectaculos/grupo-rio-anuncia-que-su-vocalista-pocho-prieto-enfrenta-un-problema-de-salud-pedimos-que-lo-tengan-en-sus-oraciones-noticia/"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/ellosellas/pocho-prieto-vocalista-del-grupo-rio-atraviesa-delicado-estado-de-salud-que-se-sabe/"
     }
    ]
   },
   {
-   "titulo": "Partidos de hoy, domingo 29 de noviembre de 2026: programación, canales TV y resultados en vivo",
-   "resumen": "La jornada reúne definiciones en el fútbol peruano, partidos de LaLiga y la Premier League, además de posibles apariciones de jugadores nacionales en clubes del extranjero",
-   "seccion": "Perú",
+   "titulo": "España: Pedro Sánchez da un paso al costado y deja el liderazgo del PSOE",
+   "resumen": "🇪🇸 Pedro Sánchez anunció su salida como líder del #PSOE tras la derrota electoral que dio la victoria al Partido Popular y consolidó el avance de Vox. Con este cambio, España inicia una nueva etapa política después de ocho años de gobiernos socialistas.",
+   "seccion": "Mundo",
    "importancia": 5,
    "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-domingo-29-de-noviembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-gratis-noticia/"
-    },
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjQ2cG1jb19iOVhHOVNFMTdyVmpuWERZTlhwOWxKMlNQUGZSUFF1LTZWRy15UVNEeWotUWREek9oS3ZMZ2ZqSzdZcnhNdWc0b3hmVkNHbmcyanpDSHZBQWl2Zm9RZEdLMXpvM053RHlzZU1ZNEdRR0h4YmZDLW5TcFdiX2xWZnVXSkNFUkc1TUlGeVdpUl8zMS1iSWNtbVJzTFl4UUZyYlkzNGFxZlhlZmpCQlZPVnNkVlkxZjJMOHFBdE1qVzNkcDU0ZG7SAdIBQVVfeXFMT0dObFZQcm9Hc2h0YkRYRlcycG5wYmFZdjZUc2FTZ2FJT3NKbXlJMmdKOUNhN0RXU296LVlMSGtKTGktWFNYRkk1cUZ1czRIN1RUQU8xM29ZR3FJVG4yZS1DOUNTc1lNdGZBMk9ORm5YRUtGbmZyZHZEVXhWdFFCT3pEa1BlLUdYT09YZFlIREJOQS14ZkRmN3NXTEM1QlBYd1RCUnRlZFQ2TnBFdmV0SW04RUxvNEd2ZkY2dlZKZUZWVXVIWm9tMUdCaTR1cjFLdFdR?oc=5"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/deportes/2026/11/29/partidos-de-hoy-domingo-29-de-noviembre-de-2026-programacion-canales-tv-y-resultados-en-vivo/"
-    }
-   ]
-  },
-  {
-   "titulo": "SENAMHI: Pronóstico del clima hoy domingo 29 de noviembre 2026",
-   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
-   "seccion": "Perú",
-   "importancia": 5,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmdUMFJ5Vk94bk5nMGQ5SF9LTE1ZT0hBUEF0VGNWOE81YnlsdHdDdnJZcEl3QUFQQXdVdW9KeEFKMmZUX1VCTW1RaEtKTzRXZHc3S0gzQVZhQURHMlZyVWtFZGRETXlzNEUyc0JfQWE3NXE0RzhlbjRqeW5FWVhsV3VIcGM0NnpyRWhPTklfWFF0eHJrZnZBT3QxNTA1MkItUXVPdkY4LWVfX1NxNVE?oc=5"
-    },
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-29-de-noviembre-2026-noticia-1720362"
-    },
     {
      "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZU1FTEJxVURfNG1tU2Z3Wkxad1dpVnNHQVJQMDhrVnhwZzUwWlRwbWdZTUoxRXNMZllMVURybW4yUHlEYnBud0k2VFVUREh4VXMtaE5LZjRkd25uRkJYaFNGd243ZkZvUFRDT3JDb0xhQWZFSVNJOThfZ0ZHT1JVOWdaQlBsbkt0NHVlVHBHdTNtbHM?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Palmeiras supera a Estudiantes y se queda con la Copa Libertadores",
-   "resumen": "Un gol del paraguayo Ramón Sosa a los 52 minutos llevó al Palmeiras a conquistar por cuarta vez la Copa Libertadores. El conjunto brasileño se alzó con el título al vencer por 1-0 a Estudiantes de La Plata en el Estadio Centenario de Montevideo.",
-   "seccion": "Mundo",
-   "importancia": 5,
-   "enlaces": [
-    {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/deportes/palmeiras-vs-estudiantes-hora-donde-ver-final-copa-libertadores/"
-    },
-    {
-     "medio": "DW Español",
-     "url": "https://www.dw.com/es/palmeiras-vence-a-estudiantes-y-conquista-su-cuarta-copa-libertadores/a-80088539?maca=spa-rss-sp-all-1122-rdf"
-    },
-    {
-     "medio": "France 24",
-     "url": "https://www.france24.com/es/deportes/20261128-palmeiras-supera-a-estudiantes-y-se-queda-con-la-copa-libertadores"
-    }
-   ]
-  },
-  {
-   "titulo": "Tribunal del Mar rechaza suspender el proyecto petrolero Sea Lion y Milei insiste en Malvinas",
-   "resumen": "En una audiencia extraordinaria celebrada en Hamburgo, el Tribunal Internacional del Derecho del Mar (TIDM) rechazó la solicitud de Argentina de suspender Sea Lion, un proyecto petrolero angloisraelí en aguas cercanas a las islas Malvinas, bajo control británico desde 1833. Los jueces consideraron q",
-   "seccion": "Mundo",
-   "importancia": 5,
-   "enlaces": [
-    {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/mundo/malvinas-tribunal-del-mar-rechaza-reclamo-petrolero-argentino/"
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFNUYVZGNGJXRWswQ3o5eVJzRnIzTHRIdWpjZ2tSRENscXU5S2J1bzVDSWdhbUItRE1aZ1NLdDlNMURyS01XN3pBWjV6aV9jTzZwXzRTcVh1aEFXZlJYc2xvdzFRa0VPZmZmVkxDWVVlcGt4QmZ4bFJxUURpdHVvaFhkaGF4ZXU0WmdvYlNHWWRLM3loV0o5dDFXUTI2Z3ZnR1BYXzRoTXBVSE9jWUtNcUd1My1iWDFZ?oc=5"
     },
     {
      "medio": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss"
     },
     {
      "medio": "France 24",
-     "url": "https://www.france24.com/es/video/20261129-tribunal-del-mar-rechaza-suspender-el-proyecto-petrolero-sea-lion-y-milei-insiste-en-malvinas"
+     "url": "https://www.france24.com/es/video/20261130-espa%C3%B1a-pedro-s%C3%A1nchez-da-un-paso-al-costado-y-deja-el-liderazgo-del-psoe"
     }
    ]
   },
   {
-   "titulo": "⭕​ Resultados de las elecciones del 29N EN DIRECTO — consulta quién va ganando las elecciones en España online",
-   "resumen": "Consulta quién ha finalizado como ganador de las Elecciones del 29N EN DIRECTO y cómo quedaron las elecciones en España este fin de semana.",
+   "titulo": "“Gracias por todo”: Sporting Cristal anunció la salida de Cristian Benavente",
+   "resumen": "El ‘Chaval’ se despide del club rimense tras un año y medio, y poca continuidad en el primer equipo.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/respuestas/es/resultados-de-las-elecciones-del-29n-en-directo-consulta-quien-va-ganando-las-elecciones-en-espana-en-vivo-hoy-pedro-sanchez-vs-alberto-nunez-feijoo-nnda-nnrt-noticia/"
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/gracias-por-todo-sporting-cristal-anuncio-la-salida-de-cristian-benavente-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/sporting-cristal-anuncio-la-no-continuidad-de-cristian-benavente-liga-1-noticia-1720583"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor HOY en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 30 de noviembre de 2026",
+   "resumen": "Los especialistas del instituto advierten que los movimientos leves y moderados diarios no disipan la deformación, por lo que recomiendan preparación constante ante la eventualidad de un terremoto superior a 8,5",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-sgc-servicio-geologico-colombiano-choco-lbposting-noticia/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/11/30/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-30-de-noviembre-de-2026/"
+    }
+   ]
+  },
+  {
+   "titulo": "Keiko Fujimori: inversión de US$72 millones permitirá generar energía para 230.000 hogares en Ica",
+   "resumen": "Keiko Fujimori, presidenta del Perú, puso en marcha el primer complejo híbrido de energía eólica y solar a gran escala del Perú, ubicado en el distrito de Marcona, provincia de Nasca, que contribuirá a fortalecer la seguridad energética del país y diversificar la matriz eléctrica nacional mediante e",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/keiko-fujimori-pone-en-marcha-el-primer-complejo-de-energia-eolica-y-solar-a-gran-escala-del-peru-l-ultimas-noticia/"
     },
     {
      "medio": "Gestión",
-     "url": "https://gestion.pe/mix/respuestas/quien-va-ganando-las-elecciones-generales-29n-en-espana-2026-en-vivo-hoy-resultados-en-directo-pedro-sanchez-vs-alberto-nunez-feijoo-como-van-nnda-nnrt-noticia/"
+     "url": "https://gestion.pe/peru/keiko-fujimori-inversion-de-us72-millones-en-parque-solar-beneficiara-a-230000-familias-noticia/"
     }
    ]
   },
   {
-   "titulo": "Beto Ortiz se graduó en comunicaciones a los 58 años: “No importa cuándo ni en qué orden hagas las cosas”",
-   "resumen": "El periodista culminó sus estudios universitarios y participó de la ceremonia de graduación acompañado de su gran amiga, Carla García",
+   "titulo": "Metropolitano instala ductos de ventilación en buses para reducir el calor [video]",
+   "resumen": "Los buses del Metropolitano contarán con ductos de ventilación en los techos, con el fin de reducir el impacto de las altas temperaturas y mejorar las condiciones de viaje, informó la Autoridad de Transporte Urbano para Lima y Callao (ATU).",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tvmas/farandula/beto-ortiz-se-graduo-de-la-universidad-no-importa-cuando-ni-en-que-orden-hagas-las-cosas-ultimas-noticia/"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/11/29/beto-ortiz-se-graduo-en-comunicaciones-a-los-58-anos-no-importa-cuando-ni-en-que-orden-hagas-las-cosas/"
-    }
-   ]
-  },
-  {
-   "titulo": "Premier League: Arsenal y Manchester City igualaron 2 a 2",
-   "resumen": "Arsenal vs Manchester City se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-mundial/donde-ver-arsenal-vs-manchester-city-en-vivo-online-con-erling-haaland-a-que-hora-juegan-y-que-canales-transmiten-partido-de-hoy-por-premier-league-noticia/"
-    },
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-arsenal-enfrenta-a-manchester-city-buscando-seguir-en-la-cima-de-la-tabla-noticia-1720244"
+     "url": "https://rpp.pe/lima/actualidad/mtc-atu-instala-ductos-de-ventilacion-en-techos-de-buses-del-metropolitano-para-mitigar-calor-noticia-1720560"
+    },
+    {
+     "medio": "Andina",
+     "url": "https://andina.pe/agencia/noticia-metropolitano-instala-ductos-ventilacion-buses-para-reducir-calor-video-1102025.aspx"
     }
    ]
   },
   {
-   "titulo": "El Alavés asalta el Bernabéu y frena al Real Madrid",
-   "resumen": "Terminó la racha de diez victorias seguidas para el equipo que dirige José Mourinho. Esta vez no hubo remontada merengue en el Santiago Bernabéu y el cuadro de Chamartín pagó caro sus errores en defensa. Además, el inglés Jude Bellingham se marchó expulsado. El Atlético de Madrid no desaprovechó la ",
-   "seccion": "Mundo",
+   "titulo": "¿España será el gran aliado de Venezuela? La reacción de María Corina Machado tras las elecciones",
+   "resumen": "La líder venezolana expresó su orgullo hacia los españoles por la participación en las elecciones del domingo y aseguró que el próximo Gobierno de coalición será \"el gran aliado\" de su país.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/actualidad/espana-sera-el-gran-aliado-de-venezuela-la-reaccion-de-maria-corina-machado-tras-las-elecciones-noticia-1720557"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/maria-corina-machado-dice-que-proximo-gobierno-espanol-sera-el-gran-aliado-de-venezuela-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Renovación Popular amenaza con boicotear entrega de credenciales si el JNE resuelve apelación sin audiencia",
+   "resumen": "La agrupación de Rafael López Aliaga cuestionó que el organismo electoral pueda pronunciarse sin escuchar sus argumentos y exigió garantías para ejercer su derecho de defensa",
+   "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVm9MSTlIcUxJRlVuNDFtNGp4eDFId2JyMFYwTWg4X2lxVWVvRV92dGNHeWxxTGNMSl9DU2J1NDB0RlZ4Sy1XUmFlMzNxWE51T3BVYTZ3M3NlamNZS1NkM0IwSHNMRllJVGtFUTY3QXhlcW92THg3MTN6dmNaSDFOdThvZHJlblE5REhxT0JjVVBCell5SzNOTjJVSGtsVUZWNXN3eA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM1Bhb0V4RVJXYTMtQnZ4X2RnV3NVR3k0SHFJbUZsako4ZXBUZGtIZzlPdV9ZbnVoWkNmelpmc2p5djN6LTFTMjRrZDlBeGtlUWZPbWVTMHBwOGRVR0JiTHhvRFkxTG1qdmpZaHVDQmRjcF9UNHM2cDdDTkgyUzFnVHNtSUExeDhzRkozREdZTnJ5V04xam1rRkF3WXRLSFU1SkFSV0lSdmRBcGhBTjAtVEtPWkRoX3FRZ0thME5ScHEyLWo3S3dJTEV3eVZLbndheVBYbkdFQ2I?oc=5"
     },
     {
-     "medio": "France 24",
-     "url": "https://www.france24.com/es/deportes/20261129-el-alav%C3%A9s-asalta-bernab%C3%A9u-frena-real-madrid"
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/11/30/renovacion-popular-amenaza-con-boicotear-entrega-de-credenciales-si-el-jne-resuelve-apelacion-sin-audiencia/"
     }
    ]
   },
   {
-   "titulo": "En directo: la participación en las elecciones de España alcanza un récord del 68,15 % a las 18:00 hora local",
-   "resumen": "A las 18:00, hora local, la participación en las elecciones generales anticipadas en España alcanzó el 68,15 %, según datos preliminares del ministerio del Interior. Están convocados 38,6 millones de ciudadanos para renovar el Congreso y el Senado y definir el rumbo del próximo Gobierno. Los últimos",
+   "titulo": "Franco Vidal habría vulnerado la neutralidad electoral al participar en camapaña de candidato regional en La Oroya, afirma JNE",
+   "resumen": "El alcalde de Ate, Franco Vidal Morales, habría vulnerado el principio de neutralidad electoral al participar en actividades de campaña en La… The post Franco Vidal habría vulnerado la neutralidad electoral al participar en camapaña de candidato regional en La Oroya, afirma JNE appeared first on Car",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/alcalde-de-ate-franco-vidal-habria-vulnerado-la-neutralidad-electoral-en-la-oroya-noticia/"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/franco-vidal-habria-vulnerado-la-neutralidad-electoral-al-participar-en-camapana-de-candidato-regional-en-la-oroya-afirma-jne/"
+    }
+   ]
+  },
+  {
+   "titulo": "César Acuña recibe doctorado honoris causa de universidad mexicana",
+   "resumen": "La Universidad San Andrés de Guanajuato otorgó el grado honorífico al fundador de la Universidad César Vallejo (UCV). Acuña agradeció el reconocimiento y reafirmó su compromiso con la educación superior",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/america/inhouse/2026/11/30/cesar-acuna-recibe-doctorado-honoris-causa-de-universidad-mexicana/"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/inhouse/2026/11/30/cesar-acuna-recibe-doctorado-honoris-causa-de-universidad-mexicana/"
+    }
+   ]
+  },
+  {
+   "titulo": "Kim parte a China: primera visita de Estado de un líder norcoreano a Beijing en cuatro décadas",
+   "resumen": "Cuando atienda la invitación de Xi Jinping el 1 de diciembre, Kim Jong-Un se convertirá en el primer mandatario de su país en reunirse con su homólogo chino desde que lo hizo su abuelo y fundador de la nación, Kim Il-Sung, en 1982. Se espera que ambos líderes coordinen un mensaje dirigido a Estados ",
    "seccion": "Mundo",
    "importancia": 4,
    "enlaces": [
     {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/participacion-electoral-en-espana-alcanza-un-record-historico-del-68-hasta-el-momento-noticia/"
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html"
     },
     {
      "medio": "France 24",
-     "url": "https://www.france24.com/es/europa/20261129-en-directo-espa%C3%B1a-vota-en-unas-elecciones-que-ponen-en-juego-la-continuidad-de-s%C3%A1nchez"
+     "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261130-kim-parte-a-china-primera-visita-de-estado-de-un-l%C3%ADder-norcoreano-a-beijing-en-cuatro-d%C3%A9cadas"
     }
    ]
   },
   {
-   "titulo": "Muere a los 85 años Mike Love, cofundador de The Beach Boys",
-   "resumen": "El músico fue coautor de numerosos éxitos del influyente grupo, y se mantenía activo pese a su edad. Su última presentación fue a comienzos de octubre.",
-   "seccion": "Mundo",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "medio": "DW Español",
-     "url": "https://www.dw.com/es/muere-a-los-85-años-mike-love-cofundador-de-the-beach-boys/a-80089775?maca=spa-rss-sp-all-1122-rdf"
-    }
-   ]
-  },
-  {
-   "titulo": "Tony Rosado revela que su casa en Piura se llenó de agua por las fuertes lluvias",
-   "resumen": "El artista contó que sus familiares están asustados por las fuertes lluvias que se viene presentando en la región Piura ante el Fenómeno El Niño.",
+   "titulo": "La inteligencia artificial: no hay aprendizaje sin esfuerzo",
+   "resumen": "“Son los jóvenes los que deben elegir si usan esta tecnología como una herramienta para aprender más o como un sustituto del pensamiento”, escribe Michelle Barclay, socia de CMS Grau.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tvmas/farandula/tony-rosado-revela-que-su-casa-en-piura-se-lleno-de-agua-por-las-fuertes-lluvias-ultimas-noticia/"
+     "url": "https://elcomercio.pe/economia/dia-1/la-inteligencia-artificial-no-hay-aprendizaje-sin-esfuerzo-por-michelle-barclay-opinion-cms-grau-noticia/"
     }
    ]
   },
   {
-   "titulo": "Temblor en Chile EN VIVO hoy, 29 de noviembre 2026: epicentro, magnitud y hora exacta del último sismo, según el CSN",
-   "resumen": "Consulta los últimos reportes oficiales del Centro Sismológico Nacional (CSN) de la Universidad de Chile sobre los últimos temblores registrados en Chile este domingo 29 de noviembre del 2026, con la hora, epicentro y magnitud en Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras ",
+   "titulo": "La sucesión familiar comienza con una conversación",
+   "resumen": "“Las familias que mejor resuelven su sucesión empiezan años antes de necesitarla, cuando todavía se puede decidir con calma. Es la recomendación que más repito y la que más cuesta seguir”, escribe Patricia Dibós, Head de Asset Management y Global Wealth de BBVA en Perú.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/dia-1/la-sucesion-familiar-comienza-con-una-conversacion-por-patricia-dibos-opinion-bbva-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar: moneda cierra este lunes 30 de noviembre en S/3,47",
+   "resumen": "El precio del dólar cerró hoy en 3.4700, registrando una subida de 150 puntos respecto al cierre del día viernes que estuvo en S/3,4550.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/precio-del-dolar-moneda-cierra-este-lunes-30-de-noviembre-en-s347-l-cotizacion-del-dolar-l-dolar-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Venezuela hoy, 30 de noviembre: epicentro y magnitud del último sismo",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
@@ -241,566 +252,542 @@
    ]
   },
   {
-   "titulo": "Carlos III y el príncipe Harry se reunieron en secreto en el castillo de Balmoral",
-   "resumen": "Carlos III recibió al príncipe Harry en Balmoral para conversar a solas y mantener una relación cordial tras años de tensiones familiares.",
+   "titulo": "Wall Street termina en verde un mes marcado por las tecnológicas y las elecciones de Estados Unidos",
+   "resumen": "Wall Street terminó este lunes en verde un mes marcado por las empresas tecnológicas, especialmente Nvidia y Anthropic, la victoria de los demócratas en las elecciones de medio mandato de EE.UU. y las caídas de los principales índices, que llegaron a entrar en territorio de corrección.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/europa/carlos-iii-y-el-principe-harry-se-reunieron-en-secreto-en-el-castillo-de-balmoral-reino-unido-ultimas-noticia/"
+     "url": "https://elcomercio.pe/economia/mercados/wall-street-termina-en-verde-un-mes-marcado-por-las-tecnologicas-y-las-elecciones-de-estados-unidos-l-mercados-l-wall-street-l-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "La Tinka hoy, domingo 29 de noviembre: a qué hora es el sorteo, cuánto está el Pozo Millonario y dónde ver en vivo",
-   "resumen": "La Tinka EN VIVO: resultados y sorteo del domingo 29 de noviembre que tiene un Pozo Millonario de S/12′006,752. Revisa también la bolilla del Sí o Sí.",
+   "titulo": "Ministerio de Trabajo aprueba lista de más de 94.000 microempresas que recibirán el BonoMYPE de S/100 por trabajador",
+   "resumen": "El Ministerio de Trabajo y Promoción del Empleo (MTPE) aprobó la lista de 94.035 microempresarios elegibles para recibir el subsidio extraordinario, denominado BonoMYPE, de S/100 por trabajador.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/loterias/la-tinka-hoy-domingo-29-de-noviembre-en-vivo-resultados-del-ultimo-sorteo-y-jugada-ganadora-tinkanet-pozo-millonario-loteria-si-o-si-boliyapa-intralot-lbposting-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/ministerio-de-trabajo-aprueba-lista-de-mas-de-94000-microempresas-que-recibiran-el-bonomype-de-s100-por-trabajador-l-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Con Noriega y Carrillo, Corinthians vs Gremio: hora y canal para seguir el partido por el descenso del Brasileirao",
-   "resumen": "Corinthians vs Santos EN VIVO: revisa los horarios, canales TV y dónde ver la transmisión ONLINE del partido por la fecha 37 del Brasileirao 2026.",
+   "titulo": "¿Más agotados? 6 de cada 10 talentos dicen que sufren de Burnout",
+   "resumen": "Según el estudio Burnout 2026 de Bumeran, la app líder de empleo de Latinoamérica, el 65% de los talentos en Perú afirma estar agotado laboralmente. La cifra bajó 13 puntos porcentuales respecto a 2025, cuando el 78% de las personas trabajadoras afirmaba experimentar el síndrome de burnout.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/peruanos-en-el-mundo/corinthians-vs-gremio-en-vivo-hoy-con-erick-noriega-y-andre-carrillo-horarios-canales-tv-y-donde-ver-el-partido-por-el-descenso-del-brasileirao-2026-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/mas-agotado-6-de-cada-10-talentos-dicen-que-sufren-de-burnout-l-trabajadores-peruanos-noticia/"
     }
    ]
   },
   {
-   "titulo": "Lluvias en Perú por El Niño: EN VIVO: pronósticos y reportes meteorológicos del Senamhi",
-   "resumen": "Lluvias en Piura y regiones por El Niño EN VIVO HOY.",
+   "titulo": "Comisión de Ética aprueba informes que recomiendan amonestación y multa a diputados Christian Aranda y Milagros Santana",
+   "resumen": "La Comisión de Ética aprobó este lunes 30 de noviembre los informes finales que recomiendan amonestación escrita pública y multa a los diputados Christian Aranda (Renovación Popular) y Milagros Santana (Partido del Buen Gobierno).",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/peru/lluvia-en-peru-en-vivo-hoy-fenomeno-de-el-nino-oleajes-anomalos-inundaciones-y-pronosticos-del-senamhi-piura-tumbes-crecida-de-rios-quebradas-activadas-danos-en-viviendas-coen-lbposting-noticia/"
+     "url": "https://elcomercio.pe/politica/congreso/comision-de-etica-aprueba-informes-que-recomiendan-amonestacion-y-multa-a-diputados-christian-aranda-y-milagros-santana-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Colonos queman garaje con 30 coches en Hebrón, Cisjordania, tras intentar incendiar casas",
-   "resumen": "Unos 30 vehículos fueron incendiados por colonos israelíes en Cisjordania. El ataque también afectó propiedades palestinas y generó daños materiales.",
+   "titulo": "ESPECIALISTAS señalan que 7 de cada 10 trabajadores peruanos tienen más de una fuente de ingresos: estas son algunas razones",
+   "resumen": "ESPECIALISTAS señalan que 7 de cada 10 trabajadores peruanos tienen más de una fuente de ingresos: estas son algunas razones. En medio del aumento del costo de vida, una plataforma especializada reveló las razones por las que los profesionales peruanos optan por tener más de dos empleos. Todos los d",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/oriente-medio/colonos-queman-garaje-con-30-coches-en-hebron-cisjordania-tras-intentar-incendiar-casas-ultimas-noticia/"
+     "url": "https://elcomercio.pe/respuestas/que/especialistas-senalan-que-7-de-cada-10-trabajadores-peruanos-tienen-mas-de-una-fuente-de-ingresos-estas-son-algunas-razones-tdpe-noticia/"
     }
    ]
   },
   {
-   "titulo": "Oscar Reto, presidente de la Cámara de Diputados: “El Reinfo es un problema muy complejo, pero tengo que ser imparcial”",
-   "resumen": "A pesar de las críticas por su “tibieza” frente al Reinfo, el presidente de la Cámara de Diputados del Congreso, Oscar Reto (Buen Gobierno) mantuvo su postura y afirmó que tiene que ser “imparcial”, al ser consultado sobre si este mecanismo utilizado por la minería ilegal para operar debe ser o no e",
+   "titulo": "Leila Pereira: la empresaria que convirtió a Palmeiras en una potencia y acaba de hacer historia en la Libertadores",
+   "resumen": "La presidenta del ‘Verdão’ se convirtió en la primera mujer en ganar la Copa Libertadores al frente de un club. Detrás de la consagración está una empresaria multimillonaria que llegó a la institución como patrocinadora, impulsó un modelo de inversión y gestión y tiene un objetivo que repite desde q",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/oscar-reto-presidente-de-la-camara-de-diputados-el-reinfo-es-un-problema-muy-complejo-pero-tengo-que-ser-imparcial-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/leila-pereira-la-empresaria-que-convirtio-a-palmeiras-en-una-potencia-y-acaba-de-hacer-historia-en-la-libertadores-copa-libertadores-noticia/"
     }
    ]
   },
   {
-   "titulo": "Expertos en sueño revelan por qué algunas personas necesitan el televisor o música de fondo para concentrarse o dormir",
-   "resumen": "Descubre por qué el silencio absoluto puede dificultar el enfoque o el descanso y cómo el enmascaramiento auditivo, el ruido blanco o marrón y la estimulación sensorial ayudan a regular la mente según la psicología cognitiva y Frontiers in Neurology.",
+   "titulo": "SNMPE: exportaciones mineras peruanas entre enero y septiembre del 2026 sumaron US$64.436 millones",
+   "resumen": "Las exportaciones mineras peruanas entre enero a septiembre sumaron US$64.436 millones, representando un crecimiento de 48.8%, respecto a igual periodo del 2025 (US$43.318 millones), informó la Sociedad Nacional de Minería, Petróleo y Energía (SNMPE).",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/por-que/expertos-en-sueno-revelan-por-que-algunas-personas-necesitan-el-televisor-o-musica-de-fondo-para-concentrarse-o-dormir-tdpe-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/snmpe-exportaciones-mineras-peruanas-entre-enero-y-septiembre-del-2026-sumaron-us64436-millones-l-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "¿Usas ventilador ante el calor excesivo? Conoce aquí cuánto estarías gastando en cada consumo",
-   "resumen": "Es un aparato muy valioso en las épocas de calor, pero ¿la energía que consume recarga más el precio del mes de la electricidad?",
+   "titulo": "Entel Perú se vendió a Millicom, dueña de Tigo: operación asciende a US$1.714 millones",
+   "resumen": "En Junta Extraordinaria, los accionistas de Entel S.A. aprobaron la venta de la totalidad de las acciones de Entel Perú S.A. y Americatel Perú S.A. a Millicom, grupo internacional de telecomunicaciones que opera bajo la marca Tigo, por un Valor Empresa de US$1.714 millones. La decisión contó con un ",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/cuanto/usas-ventilador-ante-el-calor-excesivo-conoce-aqui-cuanto-estarias-gastando-en-cada-consumo-tdpe-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/entel-peru-se-vendio-a-millicom-duena-de-tigo-operacion-asciende-a-us1714-millones-l-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "6 aeropuertos en emergencia ante fuerte impacto de lluvias por el Fenómeno de El Niño: ¿Dejarán de operar?",
-   "resumen": "Las intensas lluvias que se ha visto en el norte del Perú ha puesto en riesgo los aeropuertos y podrían cerrarse para proteger las instalaciones",
+   "titulo": "Roque Benavides: “Si se ponen en valor todos los proyectos mineros, se generarían 2,3 millones de empleos”",
+   "resumen": "El presidente de Compañía de Minas Buenaventura advirtió, también, que la exportación de oro no legal se ha triplicado en los últimos 15 años y representó el 47,7% de la exportación del metal precioso en el 2025.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/que/6-aeropuertos-en-emergencia-ante-fuerte-impacto-de-lluvias-por-el-fenomeno-de-el-nino-dejaran-de-operar-tdpe-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/roque-benavides-si-se-ponen-en-valor-todos-los-proyectos-mineros-se-generarian-23-millones-de-empleos-buenaventura-noticia/"
     }
    ]
   },
   {
-   "titulo": "Elecciones Generales en España 2026 EN VIVO: la participación marca un récord histórico y más noticias",
-   "resumen": "Elecciones Generales en España 2026 EN VIVO | Más de 38 millones de españoles están convocados a las urnas para elegir un nuevo Parlamento en unas elecciones que enfrentan al socialista Pedro Sánchez, al conservador Alberto Núñez Feijóo y al líder de la extrema derecha Santiago Abascal, en una jorna",
+   "titulo": "CCL: trabajadores del sector privado recibirán gratificación por Navidad más bono extraordinario",
+   "resumen": "La Cámara de Comercio de Lima (CCL) informa sobre las disposiciones que deben tener en cuenta los empleadores y trabajadores del régimen laboral privado, respecto al pago de la gratificación por Navidad, cuyo plazo vence el 15 de diciembre próximo.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/espana/elecciones-generales-en-espana-2026-29n-en-vivo-a-que-hora-inician-las-votaciones-quienes-son-los-candidatos-y-mas-detalles-de-ultima-hora-pedro-sanchez-alberto-nunez-feijoo-abascal-lbposting-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/ccl-trabajadores-del-sector-privado-recibiran-gratificacion-por-navidad-mas-bono-extraordinario-l-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Elecciones en el Poder Judicial: ¿Quiénes disputan la presidencia de este poder del Estado y cuáles son los escenarios?",
-   "resumen": "Los jueces supremos Carlos Arias Lazarte, Ulises Yaya Zumaeta y Ramiro Bustamante Zegarra se postulan para la presidencia del Poder Judicial, cuyas elecciones se realizarán este 3 de diciembre.",
+   "titulo": "BCR pone en circulación moneda de plata conmemorativa del tricentenario del convento de Santa Rosa de Ocopa",
+   "resumen": "El Banco Central de Reserva (BCR) informó que pone en circulación desde el 26 de noviembre de 2026, una moneda de plata conmemorativa del tricentenario del Convento de Santa Rosa de Ocopa.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/elecciones-en-el-poder-judicial-quienes-son-los-jueces-que-disputan-la-presidencia-de-este-poder-del-estado-y-cuales-son-los-escenarios-noticia/"
+     "url": "https://elcomercio.pe/economia/peru/bcr-pone-en-circulacion-moneda-de-plata-conmemorativa-del-tricentenario-del-convento-de-santa-rosa-de-ocopa-l-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "¡Es oficial! ¿Cuándo reestrena Spiderman Un Nuevo Día en Perú con escenas inéditas previo a Avengers Doomsday?",
-   "resumen": "Con un material adicional se reestrena Spiderman Un Nuevo Día en el país que promete sorprender a todo el público que irá a ver y a sus seguidores",
+   "titulo": "Pretenden extender el Reinfo hasta diciembre del 2028: Los peligros del predictamen que impulsa Yenifer Paredes",
+   "resumen": "El predictamen sobre la Ley MAPE- elaborado por la Secretaría Técnica de la Comisión de Fiscalización de la Cámara de Diputados, conducida por Yenifer Paredes (Juntos por el Perú)- propone que el Registro Integral de Formalización Minera (Reinfo) se extienda hasta el 31 de diciembre de 2028. Es deci",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/cuando/es-oficial-cuando-reestrena-spiderman-un-nuevo-dia-en-peru-con-escenas-ineditas-previo-a-avengers-doomsday-tdpe-noticia/"
+     "url": "https://elcomercio.pe/politica/reinfo-comision-de-energia-y-minas-que-conduce-yenifer-paredes-busca-extender-el-reinfo-por-dos-anos-mas-los-detalles-del-predictamen-de-la-ley-mape-noticia/"
     }
    ]
   },
   {
-   "titulo": "Cuidado con la intoxicación por alimentos: Cómo mantener tu comida en buen estado para llevar al trabajo o universidad",
-   "resumen": "Con el incremento de las temperaturas los alimentos perecibles requieren mayores cuidados para evitar su descomposición y prevenir intoxicaciones",
+   "titulo": "La gastronomía peruana necesita líderes: Le Cordon Bleu relanza su Escuela de Posgrado con dos maestrías",
+   "resumen": "",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/como/cuidado-con-la-intoxicacion-por-alimentos-como-mantener-tu-comida-en-buen-estado-para-llevar-al-trabajo-o-universidad-tdpe-noticia/"
+     "url": "https://elcomercio.pe/publirreportaje/la-gastronomia-peruana-necesita-lideres-le-cordon-bleu-relanza-su-escuela-de-posgrado-con-dos-maestrias-noticia/"
     }
    ]
   },
   {
-   "titulo": "Temblor en Colombia EN VIVO hoy, 29 de noviembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SGC",
-   "resumen": "Revisa el reporte oficial del Servicio Geológico Colombiano (SGC) para saber la hora exacta, magnitud y epicentro de los últimos sismo en Colombia hoy, domingo 29 de noviembre de 2026 en ciudades como Bogotá, Bucaramanga, Medellín, Cali, Popayán, Armenia y otras zonas del país.",
+   "titulo": "Chats revelan las órdenes de Catherin Palomino para cuestionar y “golpear” opositores y otros altos funcionarios: ¿Quiénes son?",
+   "resumen": "La diputada Catherin Palomino, vinculada al expresidente Pedro Castillo, aparece en más chats en los que imparte instrucciones a los trabajadores de su despacho para cuestionar o “golpear” a rivales políticos y funcionarios del Estado. Los mensajes, intercambiados con sus colaboradores, revelan cómo",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-29-y-30-de-noviembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/"
+     "url": "https://elcomercio.pe/politica/chats-revelan-las-ordenes-de-palomino-para-cuestionar-y-golpear-opositores-y-otros-altos-funcionarios-quienes-son-noticia/"
     }
    ]
   },
   {
-   "titulo": "Descentralización: energía cara e infraestructura deficiente frenan las inversiones en las regiones",
-   "resumen": "Descentralización: energía cara e infraestructura deficiente frenan las inversiones en las regiones La República",
+   "titulo": "SBS sancionará a bancos y aseguradoras que no reporten ciberataques y robos de datos de sus clientes",
+   "resumen": "SBS sancionará a bancos y aseguradoras que no reporten ciberataques y robos de datos de sus clientes La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY1BsQjh1OGN4cUpNWi1YQWticzRyRDNaeHgwZzlKeVc0YXdwbGNYTlVCdUV1Rlh1UG9yOTAxV0s4LU1CeDJ6LWpfdC1NWVhENjhzZldlQXUxZ1ZoaWRoRlgyZVpic0N1SHg4VDhFdlZsbEtPZzNTcDk4RHVXOXFiejV6a0x6MHp1WjJTdC1OVzZ5Z3hWcUtidkxNZmhoLVpqdUgwbkpfdUlwS3FmWHRDUzJOU0dZNFo2U2xNRDd5Uy0yNHl0VHFGRkt5eHlwcnB1cWU2Wld6MDNRcjdsaXFwYjhOV2xFUmNXYlFB0gHwAUFVX3lxTE1NQ1p1STVVbUVfbG5DZnpzaG1WSmpNR1hUT0oyUjFrVXJDZWVOVElKRDVJcFFZTE5qZmw3WDR2cUtXX2VjaTVaaFExMlNPQ2RoTC1ZLWtlTDZaS2I1a2JQbV9PcFRQS2gyUkVINFZrSUt2MW9oOEphQkhub29nNnluZUh5NWVMS1dsUHZ3eDlKSHd5dVRWZXlwbHFNbFhzVzl4SkVTczhjVG5MRl9IanhJbFFGelQ4eW1OMFFxUVZUVXlWSC1DVlluNGJvQWs5LXZJbGg1OHNDaU9RdU8xU0huLXRwZlVpZHc5RUNNS2dkNA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaEtPR29CX3RkNmxVcDBWMHhHQ1B3YVpldzhuS0E4R2JmR2hfcDV4NlNnZ0FNelRDMUU5UVRrVERlMEJOdWlPM0hUdllnaWFzRmh3blMxS2tEZjZUSjZPeENmbDczQTZkb2lXaWpBb0lnYVJQUW1rTFQ3NjJ6RW5RS3A5azVlUjdfcGRwTGxqMUxOUzZYWTJhSjlkTFR6RFd2cDc4RnVoV29uUjJVZ2tyUWUtXzdNYnExQW9VeHhCODVNY08wNzBBMTBnRGFjNlhBeFo4Szgwd2djYkkxdzVnR0d5MU40ZThrNVFxNy0xdGZjZHZuX2dXMkxn0gH_AUFVX3lxTFBsbFEtZE1LNEVPRHNMX0lUVmZiUmFJRURjSTVfTVpXcG1aRHQ5RXZ6ekVmVlBadEg3V3BRWFAzaWJtRE1icXVUWDY0UG1MLU1tRUpMaTFuT3oxQUhrbFRacUZRZkg1eEVTOUw2dEN5SjA0V013eWp5V09yNmowWmhsaTVDVXpXTTFGWTZzM0FkajRjWmpwTHQ0dFVxY1luelNzTmtsY1RhbTlOeURLT2VpbnJMSms0SnN4NnFTNWZ4Qk5UR3VhQzhMSUpFTFJDak96dkg1ZXFFTEdmX3Zsd3FNMjBwQ0k2bFR1UFZKang3djFWTURST2ZZTzNLaGhNcw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Robos a empresas aumentan y golpean a casi 3 de cada 10 compañías, según encuesta de Ipsos",
-   "resumen": "Robos a empresas aumentan y golpean a casi 3 de cada 10 compañías, según encuesta de Ipsos La República",
+   "titulo": "Continúa la impunidad contra los defensores ambientales",
+   "resumen": "Continúa la impunidad contra los defensores ambientales La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWTJwREJ5dTJicVNaTEpOYnlWMHNLWXkxUEp2R0xYU251c1pGeUIxZHA4enpvZFFzaXk5QmRvODZpTHM2c1A0Y1ZYT1NXYkJUY2FDTmN4SC1YdGVCeU5CRExpLTVVUzZyeG05YXZaOTRHbnJJdncwWXNHQVhLWlJHV3hDREZUaXFFSXlwbDN3YWVUc180ZUllemZTa3VIUFRRcmY5SEVLOU5DdGRVTUM5b3k5M0FlVnBaWUFSamthclVOVi1NUGlENXpWWWVJWU1ibUFZYzN1U1VjN0NTNFJn0gHkAUFVX3lxTFBsS3F0U2JPVkoyMU9FOG1USFdyRVlZZVpadEdfbUJvUmd2YV84aXVURmFuMmRna0E0ZnAwV09sSFF4R044Nk1Ib1hWQjhiS1Jqa0dyYVhOVUpzbGJmVVdrdDZoSmdfZTk3SERDLVFhMldLdy1sYW5EMWZHb1UxTW16X2JNem55NUdZQUtQZ2xIMEp5VUV4NFVwc3I3VFNwY3dicThnT0todmVMT3dHTGpvUTkyOV8xREJ5RlRINy1OQ1EwamhpVWtaYW5Ud1dLa3UxWVpUai1KTmhuNzdBSEtsY0hxWg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXk3SVFadUdRd3cxREN5QkV6SVkyVDdoQTJYTVdCUGhIaThkVXd5OVhxR1VxOHlGODJlVWFyanBGTGdVZzFCZWJiZDNoNGFxRUtVREhUZG9Jcml0T290VEl4M1ZJRjFPYWc4OXQ2VmVKRl93ZmJ1ZHd2bmE3LWxPd0JYbDhsMHVTQWlCMTdnY0RCNFZhMHZ4ckNjRXdnLTUtSjl0ZGFvTnN5bW94cDlGNVEyS3jSAboBQVVfeXFMT01ZZ0NhVVdBODlvVlNJVHpjUTdSTEZCQ2gxZDYwTmo5MFp6NlZDZFh5SDE4V2hLdUJBXzlXYldJWXBuMGozSVNSVzdIaWV3eXBNbER4TW8tTWdLNVBuZjdLc2lVUlc2VGFHRC1wVXVpdTBvcVUybDFHVkhzcUFYM3JYMWV1Vm5lUU1WZkZtZGRSckJOOV9HdndoTktXeDFMZlZXdERKeFpJcS1OdDc2UU9jM0MzVmF3ZER3?oc=5"
     }
    ]
   },
   {
-   "titulo": "\"Cuchillo” desde Colombia delata a policía implicado en red de minería ilegal",
-   "resumen": "\"Cuchillo” desde Colombia delata a policía implicado en red de minería ilegal La República",
+   "titulo": "AFP podrán cobrar una comisión adicional por administrar los aportes de la pensión por consumo",
+   "resumen": "AFP podrán cobrar una comisión adicional por administrar los aportes de la pensión por consumo La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNi1YYlREUEZxemktcE5xZjdUZTRaRFZacjV0RDVWcUR4aEd3aFh6Y1g0M2ZrQlpVNjRxcWxpWVFLa1JHcVdBZVFPSkZkNHdXanEzNEJ6SGJMR3NxT3hCc2ZLek1zenFjWVVMWk8xWnBjeHJKWHFmTWxUQlNmeVFLazcyVmJHSE5kMjNDMngyTWRmTHNGZEx0QzNiS2poTy13MElWQlhXaDhKOGRaQUxJVVdxRk1KMGhfdE0tMW1lOG5uRGtZblU3UWR0QdIB0AFBVV95cUxORGVlNE8xSnFNeUU4THp0X0JBRU4wZXZlX1lJd1pqc2xjNmlMYXFBdGZEdnFlenVDU3FVMVYybjFBX21rTnRubGhTUy1LWU9ZV0Y1bjNlLXJ3YkR5SXp5RnVSc0x4MEdrMVEwd3BSemxxbHlzYW1HSEpPZEZ0U1o5UWZ4aEFGSS1hc1p2SXJVU0xHVU9EWldpZW04LXVIamFfSzcwZ3M0bDlJV1JUVktjdi1abGJuYWdWMVNzc293N3NkNU1WeDBrVmNfdXFXc1Fy?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNlNUckRVTnJOLWw1bWVFbm1zd0twX3dEWlJDZGFPaENYcjFKd1IwOWFBSkh5SFo0V2JrS3pHNVo2NnBPcy1TTi02NjJ2eDdWbV9uUU1RVEpjbW05dW5zOGhHU295Q19kbHQxb0huSGd0UUV1cVZETzg1MUtDNTFTYzZ6V0VpcTN3OGduY0kyTTRYOFZ0ZVJIVHZVc2ZBcEg1c1RraExrM0lWMy15Qld4UF9sVVVjWlV6NDNEQWpRa3I1UzBIa3dsSGZtMGxOS2Ewcm5Rc21HTDIwZGZLN3lDM1A3dnTSAeoBQVVfeXFMTXk5NHdmbE1kd0xjdGxIUE5RSHUzeDV4ZE5Mc0RnUkN4cjhCWlB2NG9sZFJFNzN2QzRzWEQ5OUc2UmtkZ09wWWtNdVF1bHBIcWYtUk00Q1d6Y3E0X1hOam9qX0xkQVp2REdpNjVKaWRqTmlMWXc5dkRUalRPa2xyUjZocVRCbTdhbWFxUDFsUUt3SFNwOTVyUTQyeExKTHpIVG1uc3FKZGtTUGRNRC1KTkNLTWhWVzYtVWNRT3NtRlUyZGNBanl4dmNzUmk0WXlPMVpFQ3oyeGJ6OUxsN2pVeUx0OTVhdHN0X3BR?oc=5"
     }
    ]
   },
   {
-   "titulo": "Piura: inundaciones golpean a miles de familias pese a S/67 millones de Vivienda y alertas por falta de mantenimiento",
-   "resumen": "Piura: inundaciones golpean a miles de familias pese a S/67 millones de Vivienda y alertas por falta de mantenimiento La República",
+   "titulo": "Reinfo se ampliaría hasta 2028: predictamen de la Comisión de Energía y Minas plantea un censo y nuevas condiciones para los inscritos",
+   "resumen": "Reinfo se ampliaría hasta 2028: predictamen de la Comisión de Energía y Minas plantea un censo y nuevas condiciones para los inscritos La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTUxfZklZTDNRTXg1emFQUUw4amZldFppWktsX2E0ekRFZ09sSzZaMG5rTHdWZ2lUMGZLRlhMWnVNdWVjMXh6bFVEMC1zQXFCdU1VaVFiQjE4ak1GdUpnb0tGcVZxR1AtYk5jVUQzdExZUzNqWkRENERudFktMC1pZmJhdDhnUmljbHdYRThmNldoczJicnVKcElILUlPTDUzRm5SaWY0MjhKWU9OSmtEeGotajY1cmRxRFhkdzlHM1lmaGdsWFYtZ0RselBIMnpoVmp5a1VieUpSTWVUa1lIUmhwdlI5bzBTM295T3NfamQwRVA2RzNzNnNESHZZSGpIUXfSAYcCQVVfeXFMUFZTOHRpamk0MjJsMmJBQVNNYzZleFlPbEQ3bUwtTjBhbDdMR1h1eDZqVGVmSFFUaUhZeDRSV1BZa1o2TE9zalhLSDlqc3huLXZlQU16YkViTkFDbFFyZHlYTF9EVXFWcGZfSnlyU3NMVGM2UmtpVTV5SWM5dTRyWW1hU2NsZWotOUtWaW1CcElxdXkwM1ROLUxrb1hnd1VSYU5LazJXYUJWQ3hYLVdLaEI5YmowanczNEJzQ1pQTmtTM2RYWXVpTW5UX091ek4yWTdmTFVMbmJhZkJiLXgtOEZkdG15VnB6eUJkdm82ZkFvWE5uWGJpTzlueFA1UHhZTTk0T2U5bW8?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRHJrdWlCd1hoM1pTQ2QxTXlfTXlRdFlUeVVPaUFwcV9CSVhwV2czdmRGTFhsYXdtM2sxcUxFcmN0Y0hoeEl0NjlPWTNDc0FlWlR6RXdHSmJPaXhuTHVMSlJNTnNLRUJRaWlhbFFCVjhPZHVNc1gtMXNZdlNsaFZwckNRS3VoVjV2VmNIZTR4TEQyTFVQdVZiRG0wSjJKTlIzbXNZbFc0ZUdvaXNnRExxTWROS2g3dGdJSzlTYnZqM2FFZ3NLazJ0OFhUOUFPRExmY3BOdlhuXzlDNUVORUp1MlowQkNRZzNIaEp3NnVOeXhVTTFRUmtJeTZUb1FyT2Y1RkhFYm45VV9weU9xWWhITlJEekx4YnlF0gGeAkFVX3lxTFBvekJJMzRDazU5bms0MklmMXROLVRlNXBVNkY0MWEwaTlub1hBbTBGazc5UkwxM0diQ01jbC1mWk84bDVwaV82enpQUDVBVUtPUHB6ODdrWngzOVVkRWlzTldLLWdwWWtKZjlUNjFVT2ZNazFYMTRBcGlzcjRJcVpLMVEzd0ZKS01IUkR6Y01MUGR5M0M5QmdXNkNQeDVqak1WQUswQ0pFb0pBWWU2NEItQUV6NGZGa3ZrUXNVLVZ5UlM5LTJjTEhsYllCX1NXcDNmc3lZNzVzRVVuZm9HQlRKdzkzd0Zwa2NYSWNOdkVhS2F6QThjbkRtR25UZ2x6SDE5SDZ2ZWZuMVBBVUViMzVWSHNPS2JFTXdhWVhSYnc?oc=5"
     }
    ]
   },
   {
-   "titulo": "Diputados de JP constatan motobombas paradas en Piura y acusan al Gobierno de improvisar: \"No existe ningún plan\"",
-   "resumen": "Diputados de JP constatan motobombas paradas en Piura y acusan al Gobierno de improvisar: \"No existe ningún plan\" La República",
+   "titulo": "Inversión minera en Perú supera los US$5.500 millones, pero exploración crece menos que otros rubros",
+   "resumen": "Inversión minera en Perú supera los US$5.500 millones, pero exploración crece menos que otros rubros La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSXdHc1VOMEhxeUx4MkFYNTQ0V1A4Qmc5NzVrN3diYWRKZ21GWjNJcWV3Q0lOOE41SExOM0NhTTYwNU1NZGh1MWp3Yk1xMG4tRnFpcUh5am5hUUdLZmJMUkZ6VGlOMEZaa0t0ZlNhc3hUa3BPU2FKcExBYS1MM3l5bnE2QU9uQUZEajZ5S19Yc3NsZFdoYk5Bc09vVGczVEo3RlpXaU5mZFFMZTZXVUE5a3Jjekt4UGVKWVdEbU8wUy1RMmpGYzV0U3hqRnN4V0NNVVdLbk03QzNlQ211aWJWMC1VZjlfbGFjakJjZkpyaldBRGxLVW1sTGpMUdIBgAJBVV95cUxQZ3NzaHVKQnV4bHpWNE45Tnp3TTRuR2N0eEdkc2NveHVWOGl3MXRMeWZybkYyY0hvbEFUTnpvZDF4OVlsYm1uTDhibkJNZWd1QVFKZndLR1VvdHczeHFWVkhIQzlsSnNiUUx2Mzg3ZEhXamdrZ3ZMYVRLWnpoaHJEMWdlRmJJZDhIdm1kMWllTHM2OUctX1JrTDNuNHo2b29ONm1jQWlvVW1jdEloR2hwY05GalNlcG5TOHlENUVUUDlVVW9WSVNPUS1EZnVDbmZDeXE0and3ODI0U3NEamdOMFZ2VTA1WWwwSHBOY3JTZXJ3eElfMVUzSklnUlc1eDFW?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZDNsY0lYc2V2SDZacjF0d2tXRlBaMTJPblM0M3IxX1ZNMlFuams0b2JuZDdTRHBaYjZJZGV4Njg0MEhYWEM5Z0d1SFJXSEQxOEJYQnk3ZlF3MjAwZnA4ek1PamwwOENPQ2NCcEc0elJOUGRJai0taE1WbllvSG9mUFo3SHlvYUVWam1NTmM4UTk4cVB2U3hTRGRnb21Hb3E5SEw4Mk5DT21IN3o1WmRjS09ScVlhZlc1dV9weEk2ajRIaHR5MDZDSmpIUGwyTXFERXhJYnFYTlhKaDhHYVl3U3ln0gHnAUFVX3lxTE9Bam1JQjlBVUxHR0VTVVE0RHJZOHBJTHN3Yzhkc2Myd3lyVGtDazNGQ1d4Z0JETHNraGd6WkMxRnF6aXVlTTYzSktXMEVtUmdaWkxGaUdIRGtRbkVxalJvYkQ4SWY4T19HZWtuN25ZSjhHci14OFdSa0wxaEhxLUFQcWxhTTFJZEhsTXdLajNtZS1HWWRPY1RYREhyeUZaRzYzV044U3VsNi1sS2ZTVGhtQXZ5NF9ycDhZYk0xTXFFMnpRTldmX1U2dmlaWjhrd1A1NmVIS2hHVnVNVGJHVjd5ME5uRXlVVQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "CADE 2026: Perú busca atraer capitales y convertirse en un polo industrial para el mercado global",
-   "resumen": "CADE 2026: Perú busca atraer capitales y convertirse en un polo industrial para el mercado global La República",
+   "titulo": "Diputado Raúl Camargo respalda ampliación del Reinfo si no avanza la Ley MAPE: “Es un mal necesario”",
+   "resumen": "Diputado Raúl Camargo respalda ampliación del Reinfo si no avanza la Ley MAPE: “Es un mal necesario” La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOemVYTTRqRGxRYW5TUDU0cTYwT1FNX243dUw1emY5cnVrRnBEcExjOGlFM0tkZm1HZk5BRHpQS2MxZG84aEhaNUduUzFzN0dnbjZvSTU0YkNQdHV2UjRZbGkxTzJUWTBHVWJDWkFuRGxkQ00xNVQxdFF0Q3RURVRwOW5DSjFWRnlmbDdqQWNVczNIMWFuQVdsUUducDdoQTJnV1hOdENWVGlFTXRCOC1BZC1LeDdRaGE5UXVxUkVhclVWSEp0YVFFMVF2MGI4ZGdyWVJXazhVYmxUUXdHMk5HQmJ5QW1Yb3At?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYXRpMzZmdjduQkoyd21CMENHMHV3Z0dDYVMyZVY2TTR5ajRKVzBzR05zaTNRcmdOd1l5WDhHS2xIOVRiYkxLMG1fUEVqSHcwSmJkNTJfWjZFTnRwc0ljY2IwanRBWU9ycUVOdjJ6MzUybl9ya0w4dF9POTNZbzR5LS1Zejg3Z21BUkpxZnpUbUE3bnRWWmtldlFyLUJLSExyaDBLNUtWR0E3TTRvUktFZVRxRVNVVWV4MU41N19kamR2WnJ3YS10WTZmenlpeWZjamg0b1FEczRNU0J3NXR3Y1J2SnRDbGlsUFHSAe8BQVVfeXFMT0R3TS1NWXU1OGtHN0pHLVY1aFB3NmMtNmktSEs5Q1lMdlRhZlowYmlYUUVnMTEzYTVsQ0lyNEpfMF9iVlk4eDRCRVdTaXhxbmxYRnpwaVpQLTZLZGxlUW9RQWhYYnM0Z0JTWmlLSlFNaVlTTHBBbjNIYlEtcENYcy1qNklZRHE3MUNQemF1T25VeU43XzlKeF8xanllNURNWENadWJGcTN4d0s3M1hmbXFUOUVWMmJnektudmNGVVBnYzJ1bXVjamM3aElMbHptVWFhcVZtdVgtQ1dQQWNuSlJySldJVnBGV3hoUElWY00?oc=5"
     }
    ]
   },
   {
-   "titulo": "Lluvias extremas en Piura dejan más de 2.000 familias damnificadas y calles inundadas: emergencia ya cobró una vida",
-   "resumen": "Lluvias extremas en Piura dejan más de 2.000 familias damnificadas y calles inundadas: emergencia ya cobró una vida La República",
+   "titulo": "Relleno sanitario Kurumi que recibe basura de 7 distritos tiene la licencia vencida",
+   "resumen": "Relleno sanitario Kurumi que recibe basura de 7 distritos tiene la licencia vencida La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMVVpOVNiQmtycVFnYl9KZ2I3S0JtVlVuNHl0SVoyZVdYODNWYXdGWjFPTTVVRmVLZlQ1TlRYR09fMk1SUTVXU2pzdzFSMUlaMU9NbG5yLWgyRDZKcTAyV1hCQjQxTmIwdk5nUEF0QW9GR1dlMDk0MHhkWmVSQi1aWEs2MDd0V2xZM1NHa0JrSVZyeUhYdERzb0tESUdYYVdVOVJjU0ZCT0hWUGNfTGhDMExiVXlIb0tNV2x5dERKaHkxYjNlS3ZFT2NJSVB0T3hwOVF3aTJlMHZBZVllY0FEZEpuY09qY3pWcnZXTVFnQVkyMHc0cnfSAfsBQVVfeXFMT3lCa0ZVQ0RZQWFlYlhLUGNYa2twemxicWI1WEdyeFNxdnJlaDZoTV9tRFdxWEJCN3B4dDZfSThxX2swRlk1UHNuQXVDMVlqeUdFMEVHeEhmbGRHdHZsQi1QZzNPckZZd0cwcUNJSnMtb0VfN0tSdXpEZFlfZUw1MjEtYnZ6NEtlV3Y0OUhrb1N0RFp6ZnNHcko3MTdtZl9iUWxDU3g0T3ROR0JLYm9MTUxhancyRk5sSl9UTFB6Y2pmMk1wcG5JOFZBaUxoRjJ6REZFUDBpc1pueXdVQWJwZFgyU21SNGZHQjFydy15YzZWNHd6OXp0S3NFZ0E?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNX1hZellkSms0NjEzRS1YbmlQVC15TjVlNWdMNm5XMmRETHZHQ2dGaVBXWjl5NTVYWGVIUEhHY01XcEVqWWJIMTk5YnA0UlZNQ1N5a0xrVFI0T1ZOZndYOG5wamx6STdfdEZWY1dvMGZYTXRaTm9DTlc1b2VRT0x1OVp3THdKSi1KTW5WZ3ZhWENfS2dNMG9BTGZXeF9KZlMyN3B1ZlA1aU5VRjVlSnNRT0M4QmdScXNHSUt6SHRXY2hDTG4wRUJoYXY5S3FIdTRCN0FfMW4wTm9yR2FrV2tfbnZxTnJ4MV9qRHY3WS00ZVdrSl81a25qbTF0NjBvRUJINHVRZUM1TFV3NENwdnfSAZMCQVVfeXFMT1hvX1J1RVpIQ2tvcEdDMXZBTE1Sdnc4d3pUYngxWkhxRG9RaFBHaGJUSEx6XzYxWWpybXFPd1lUcUpYd19qMzBwV1dZRkFlWkw1c3RodTdEc3JIT3lYSHdNbVk1Umlhb1V4MVkycUE5anlRcEFhVldpUXV3OUJ1VWl2YkNRZVBHUklFS1BnbzcxRWRLZ2dOX3BWS3BNalAtbVN5M0NPZHdQYl8yekVxNk52cWgwdkFiWGQtYzNtcS1NQll6dkFEbkRCZUwyVEdhZ0VtUEg0NkFGaXp6V3RyZ1JsY2VtOW9EOWNkM2tHOXNYajBjVzktSGl1LXYxd2M2eHUzRThaOUstN29IZGdFTWdSRFU?oc=5"
     }
    ]
   },
   {
-   "titulo": "Alcalde electo Jorge Muñoz pide a Keiko Fujimori reunirse por el Fenómeno del Niño: \"No puede esperar al 1 de enero\"",
-   "resumen": "Alcalde electo Jorge Muñoz pide a Keiko Fujimori reunirse por el Fenómeno del Niño: \"No puede esperar al 1 de enero\" La República",
+   "titulo": "Ministro Marco Vinelli reconoce que el sistema de evacuación del Gobierno se vio vulnerado por las fuertes lluvias",
+   "resumen": "Ministro Marco Vinelli reconoce que el sistema de evacuación del Gobierno se vio vulnerado por las fuertes lluvias La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOX0pnVnA3TndwQ0FUcFRjZXRxMS1HQ3gza0JWSjBObl9sd1I2VFpUVWpwUE54RmdvOHJRU2NEUHNCSnowajJ2N19wSkJ3ZHd1b1RHU3FPODNYNHU4X1BERHQ0bDhnVVlaT3QzVlEyOVN3S19tRVRfVklZSUxmWXEtYmZSQWlkZFNSLWdVNEdVN1h3V2ZSV3JuWWIxaTdTUDVfLTF5WVd2OUxOaERYXy1Wak9qMWdwb0hTdDVRcGpEc0FLUUlrUFJEZUUzTy1PRGdzWksydzB2dEhVaWhpZC1XQjhzWTFIa1FwZzJidFBNbHJ2MC0zSlNzMG4xRkFJN2vSAYQCQVVfeXFMUGt1Y2pSVE40dl9WbldTeW9aeExUeU9uaHpCblRza1lMNUZld2pHc1A0bExrNXRkYjA4MG5VRkp5Sl9lX083TXA0N1NFaU53Znk4UWJWWkVUdFRoWE5XLXF6TWh3MlQwT3pqdF9oczM4c2RpZDVQeU9SVGZMdVVWNVp4aTZqZEtXY1g5S0ZCcEdKeDNiUjhUcEs3bnJsWkx1aXlFWlhnaWVLYWVXVTJuLURmWHo3V2w4ZjhXdmUxckFSdnNkWHNBRmNiSWRvcnYtdk56N1k4SEFaQUJGTFVocDZkWHBXeklmd1JXdG9qczZnMlZ6TUhfX21XVHRrckR3YzRXOTM?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMWtZaWtkeW44eGRsSWg3UHJlZ2pZakdEMV94MmxmMXRHa1VSSnR6V1R5WTRIZ3d6RnRNTVZqczlhSXR0RWxNOGY3ZzZRY1JuUGMyR09RZ3BJUWRVcHNqZFR4NTRDdmgyNnMzcENRSUs1cnY0YXJGT1BDc2tWblJZMDluMThOM3ZGcEFQUEcxYW5yTHN2X0pSU3pCS2xTZDdFYWVYeThYVndJRFlMYlJCdExtRld0SHU3UUphb2lIZkJkMGZPYTBEN2VhZWZhdGZqTy04a1ZSTG51VjI2Yl9BWm5MLUJKUkF2SUFTMmxRZnRuMkRwbnBNZF9RekRTMUlw0gGGAkFVX3lxTFB0eFJlOHpVZXVZcHdhRDU1MVRjQWVlanRDaFZuWkxDaEhrdm9nR284VzA2bWY4QThDaE1UUUJzNTMwR0VZUUo2TlFkS01uaU1rZzBPZW5YT3hHRWpMTTRLQzFScUxkUFRkTUZRWUpvRzdxemRFQlEtZkZWeTA3a3VybURjWURyNXJZbEMxbGdiMU5xaDdqaUtFWjZIQjVHMF83NmFXRTZUUnJ3U0x0bHZIQzJhWWQwMVE3Sk0tSWRuSENhaFhNUVVtSGltY2dCYkdkTHpKS2g3VGpFdXd3d3M3a0pLWF84aklUdzVZOVd4SUsxemRmbWZsdGFJbTdBU2xVRTd3RUE?oc=5"
     }
    ]
   },
   {
-   "titulo": "Alcalde de Piura arremete contra senadora Karla Schaefer: “No es posible que vengan cada 21 días a criticar”",
-   "resumen": "Alcalde de Piura arremete contra senadora Karla Schaefer: “No es posible que vengan cada 21 días a criticar” La República",
+   "titulo": "Jorge Gavidia niega intercambio de favores con Fuerza Popular tras ingresar a la Comisión de Justicia",
+   "resumen": "Jorge Gavidia niega intercambio de favores con Fuerza Popular tras ingresar a la Comisión de Justicia La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUklELXpNM0kwVHEyNEYzSm1SSFUzcDNCM0hIZXNpSTJ4OTN6TU93ckhPdlRLdkNpTjNuMThVbEtHOWdjbW1tWWFnU0c4WWkxMkN0Y28wcE14S2pQSTU1WFk4em1tUzdueDF4Q2FFa1hPOU1rd0RuNFlRQWgzV2NMMWNpSXNaZW5Nekd5Q3BXQWdVcktMa0VUQld6YjJ4MUtYUTJDcWdxSmFSbXI5TmxfNUF0eEg4MWYxQUtPbW45bFBvUjVybEtibkRILTN2ck1JWHhFd1NlUHNETVl3alJZYlpvU0ZkcGhjc1cxd1pPX2t4Vl9C0gH6AUFVX3lxTE9uVmxVRXZRNWc1VWNQVmlLeGUxVTFmaWVhTUVBRHdQanFQenBVb21lYUpWaVVxWGpSUm83dF9pVWd5S2dkcDlaZ0RqOFBKTjhTeGFGRU5GRHlERUgwcWxXbUZDWXhySlBvM21mY3p0WENXbEpoaG10NEFuS2FaU2xTY20zbWhTckRLVEg0NGUzR0tVT0xxS0NGSkt1NFFqN1lpMGFYNXdxczJHWVQwdWFzNWY3bVlWVHh4NTJfS0V3ZlIxLVZvZjF4UTd6VWRFS0ZoR0lCaV84a2Y1NkEtUkFabWZHamhTMVdOcVlKVDhwOUxad0tKSW5qd2c?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTA4ODNqeldhTzUtdFNXZmhMMUw1NERYYmlEU2hMQm5CSDlpYlV5SV9BTjFEaU45eUJEQzhhTU54a2dXaC1LY2M2UDM1S1c3X2czZlN5TDc5YlpybW1JOXNkZTY3SGFiMXlzZnJ5OTdtVmpUUnJhQlVsQ21HdmZNX1A2UW42OHNzRDljVVpJR2s4MlRQTEZDZktKQ3FWOG42MmVqMEQxbENTU1kwMHBqV084XzY0UnNNMEEyNkpucHhyamowcUtaNC1NODBLdk14ZWhJVENNVnROZFN2SmpfYUl0WWVmMDNLQWlLa0tuY9IB9AFBVV95cUxOWFV2SWxsOGFMUDhjY0VzcmNneTcyVmpjZmc5RUNDc2VIZnp0MGJnUG9sU21nNFhBcFZYZTRueExRQlR3MWdvTmpsdGZzZEhtcnVZaUg0WXJvR0JvZHJBYThVT08xbnJGTXlxWE9nRXQzYnc0NE14bFJGQklVNFNUaHYxRDQxOHRSME9lQ3ZIWlpfME9Rc1otdVZSUmR0S3pKdThVZE1MeG81YnFVOHZSeWJZX3QyeTRQYlUwajlZZEFGajBDUlpQZEFuZkxQWWtRaHRCQzlsbnF1VUlrb2x5N05WOXBHVTU1amUxc1J1YXhCR2FI?oc=5"
     }
    ]
   },
   {
-   "titulo": "Ministro de Salud ofrece teleconsulta las 24 horas en Piura pese a que región tiene cortes de luz por las lluvias",
-   "resumen": "Ministro de Salud ofrece teleconsulta las 24 horas en Piura pese a que región tiene cortes de luz por las lluvias La República",
+   "titulo": "Congreso: Tres asesores de la Comisión de Ética registran denuncias por presunta agresión contra la mujer",
+   "resumen": "Congreso: Tres asesores de la Comisión de Ética registran denuncias por presunta agresión contra la mujer La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQlJmbHRMQXJBMEJCRDJaX2E4aG9CMmljdGd1d1lBQUs1WWJfUFdzX1FMLTc4VzRDTjN4bWZ5LUktMTdOV1NvZFJzY3M4b3Zzd3JMbUVaamVsWHpqbkI1cEZvRjdiRmVrdE1YQThKa1Vna0JTTW50dGF2NTl5UVFNSEVoZGFyTTBwalltV1RUSk11a0x1WjEteDhyUFVxMGh4WndkUkNNekx4RWh5Q2lsR0l2bDV0eDROSkh0SlZ6ZXRQYWVVNzd6aFBYUHFiMHBfOC1fempNVVR4VFFiNTdzWFNfWHVyckdXWGNiZ3QxMUxlSm9TQWpmQ094d2t3QU3SAYQCQVVfeXFMUFIyaUg4UTRSVWtJdEFxYlZUeWtHa1FFZldwenhSbGFpZWNMTGZkZGpWb1hYMURmc256S081WXdtRlJPX3d6Nk5NdFZValNYakxEWWQxOEh1bEM3dTBJYS13Tll5ZTh2TXJHTVc2Sm1qNnhaNllfeGJMcDBwT0xGWHdoWjRNeU9rMUZlc2hTZXg2N1lIZXB3QWxmdUtmTzBTNkFWZlhoWWowMmx2SlZYYmZNalJGT1JuWTVoN3BwQUJfdU9VcHBzdXBTS2c0TVB4TzR6ZXlkTDdEZ3k2dlpRSW9mZHRJdV9scXJBLTlPbzJDR25YcUdRZFp1em52cldKTTNxbm4?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUFyamhYcXo5NUZBTW90M0V2N1R1NERuOFpIT2dzZDR5b2hMbG9nVjlZUjZlY19hWlQwZ0FCdjU1WWhzMFdEaGFmNFBuUVVtRVpGblk5MEVWWEc2Ry1zc3lQanNtUTgxSWs3MzVEVHZ3NlU5TnNwUWNIOTVLYkl4bHpMYW9vejY4ZFhvYkg4a1pjdERpVEg1MC1zYUc4ZC16Ny1xNHZIQlZKa3VGVkcyQzMxNTBJS0NQOF9rMWdZM2owa1IxQWJyUG9qcGRVRU9GbEM4aUNLU1NQcTZCZElPVVc2Qkg4QmV1SVhBUlZzbmVsVTU4Q2fSAfsBQVVfeXFMT3dXWWJScnpjN29BMVo2YVVCUUo3ZzN0dm1Dd3NnUUVCNG1MbHlWTHJ1UjcyWlNpWjlCMDVtYm1HaVNfd2ZocHhwWlc2MjU3MS1PM0pkeHFvaHE1UG1PS2xUUVF5S1lDaHFBNVlTcEtlMXVZaWpnaDFIWWM3QkU5b0ZuY0dUc0pTaTQwT25tVDU2QThMcjdYS0JyX3FhNEM4ZU1iVm5qSlRqV21pbE9sbzNvTkY2ZnhMYXhxbXZ3azh6Zlc5Szd2azhmTjZoRmI3dkQyejJIb2VLeE5zUDY0TWRJbmtlY3NYajU5blVHNHVnNVFLS3RWc2tPVm8?oc=5"
     }
    ]
   },
   {
-   "titulo": "Ciudadano increpa a ministro de Vivienda y este lo manda a callar: “Te estoy solucionando las cosas”",
-   "resumen": "Ciudadano increpa a ministro de Vivienda y este lo manda a callar: “Te estoy solucionando las cosas” La República",
+   "titulo": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
+   "resumen": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2VBdmJFS0NkX3BUd0xBaS1zOW82VGF1NjVZVDdSdGZXdFM4YlhHM0lkY18welI4c0lmTEV5T3RKU2J0YU5ibHhPMGNGOS1odW5qTkpaZ0NWS1FERWVmUmE1QThaX2NFeEdaTU5WN0swUzdwdlJRQVM0M1VfQ21kSmlycUZkalZOcUF6dzI1a1dPRFpITnRSakdzdC1oeDQ2bXBySUJwTGxVbG92aGl6UThLNVhyanZ2b211cnEyMGlNbXpyS2hwWHZxNmdpaHdGTjc5TWJvajBGbGdtcWROONIB5gFBVV95cUxPc3lhOEQ5MDZHT1RNUTZZT0NZWF8tdERiU2JCZUdpT0Y1WkNNY011UVltVHI3blFhOG1hLXhHZVFzZzFXU21JQ0J4ZGtLVnEyMFpMbXctNDh5LXI3Y25tMFNDZXdQV1NNdGpjUmJXa3JJTU9CUzNHazVuTWV4Zkw0Zmh2SG8tUGp3ZEstd0dYZml0R0wtaGExZ1FvMk1ZWHlkQzJaNEVTLU5sQ2RySy1vdmlEX2hGSTJpTDRtQmdtNzFERjI3ZUVDM3dDWktncEJzVEQzOC1hR185dUo4cEIxSU90WU01Zw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVk9TdnJnSzFNWldfa2lHTnBQdmVoZEZIZHlsYS1LUDIyZlR3MUFOSFN6SHk1Q1pRdnU3ek5XeUJIM2tkVXhfMXZ5Y0gwUllqRWRWZ0R1NkxHaGNLLU9mTVBSUEVSRWx6WE1BajVaYUQxMXNtRDRtcWI0c0hqaUZGSy1OQ1NjN3gtek9jOVYyZFRQcGxpV3hTeXRlRm5vbUlsR3F0eXkxMXVHSXc3ek10YnNvdUhyQ0c3Y0FBYzFqMGFBQWJHbWFYSHc1NnlFMkkwMGRxcGp0WF9wS3ZxRVBxYWhQczNvbTAtN2U0MF96Z3M3WjcyeUlqSnhn0gH_AUFVX3lxTFBwcWx1OTM0ME1PY0pUcG1yZ1ZoLXNReGFoLUtHMUZ5N1JTX19CWjVHMEFGRVRtejJ2YUlWVnZIbE15NGExSm1rMFJsWlppX3RoWEwxSWI0RHgtTzZiZXN1bmdyLXFYQzY0YlFNOTBIVVNqcXlWTnlxeW1sd1pOclV0bmtkYmNYU1ZSeVpYRk1WWDZTUlh6Y3pUVFo0Q3JIbnFXVkFhcXktUExQdVZhc05USzRraGNnSS1qWV9lOF9NOHR5bmxHWmZzTmZJTkVPZkwyYVhsQ3MzYUhNdTRjM0kzSlgyZnRvOW5VVVMyS2tfNFZsbHBvMTVMSW15dkJkWQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "España vuelve a las urnas",
-   "resumen": "España vuelve a las urnas La República",
+   "titulo": "El letal mercurio se infiltra en las comunidades amazónicas",
+   "resumen": "El letal mercurio se infiltra en las comunidades amazónicas La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ad2ZZaHdUQ3RlZ0J0N3AxdDFJamJCY3Nzdmg0N0ZXZ0J4VEZfWHllaTI1aWxSdWxvNFZHN1lNbl9FOXdEMjNBSjZXMjd1MDhuUEI0X0NSYkNVZE9YalJKQW1kbHZoQVZmelhTT1Z5eXpvVG5fb2Y2U3ZDbllDWjjSAYQBQVVfeXFMTnZQeVJIQWljNTRsZ0xYdWYtc3RtTGVMM0FmNWhINnpaNGdWMDhKNlp3N25QaHdJLVpFUXA1TC12R1h2TGlFalFuNVRFOGdQaFFkWTZwaUZ1cW13Vi1pbjliU1JBUEQ4MGFleGlVdW1zRGFLRXlCSkZLNU1malV0N2RuRGJK?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON3FqX0hlSENPSkhZMjM0bEhYcGFzR1VlaTN5N2RncXRfbl9DN1ZBRTJFYWZiNHJLWG9Obk52NTJqZTZ1UENIbV9YQldGbVFlMjlnYlAyRzlxdjVEN0N6WlREcVRRb3lEOERxZ29PTGJjeDhvWXV6SVBwVTZYNWMtWjhlMUVQb2ItcXotNS1tZmJWOVl2RnNDZnhPWW9vV3EyRjNTU2x5MEQzNmpCdW5PMW5CYlpFV05WNWY2U2xVRVdOWlhGSmxyNzZaY9IB0AFBVV95cUxNMzV0YzJ2cFExMGlHMVd0ZGNBcWs4ZVhDV25oY19zbllIT2JuZGo4SG4weDc0NUVYbjUyaDQ5LWdlZmFmLWVOdWdSbmtqR0t6MjBYUGJDenNRVmZrdmVZMFNGSFBtQ1hkSWJTamdIV3JzaldXb0JwQ2RuZG9oSFNaM0k5SUhmYndPLWRiWHFQdnhLaHAtYWVMVy1ncDliNzZ4MEU5Ui0zR21wN01sMDBhdUZqWEpCcjN2anQzZ09zNWQtNWUyeDNuOWFJWDl5bGVr?oc=5"
     }
    ]
   },
   {
-   "titulo": "Recuperar la palabra: pactos y reformas profundas, por Juan De la Puente",
-   "resumen": "Recuperar la palabra: pactos y reformas profundas, por Juan De la Puente La República",
+   "titulo": "Revelan que más de 50 legisladores viajaron a votar el 4 de octubre con dinero del Congreso",
+   "resumen": "Revelan que más de 50 legisladores viajaron a votar el 4 de octubre con dinero del Congreso La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWw0ei00OEpLZ3ViTTBsZEpFYWpnWFZRaHhBd1pROUU4ampxOUc1SWRqdjZDbzMxNnlCUFkycXJ0YXo4NlgzS01MZkMyS20tXzFoWnJwMTBQNDBmUm1va2FNcFZUVVVlMWpTT0gtUDlQTmlrMjYtZ1d6bVFqVVRuWjJrVXhXTTRuSTZXQ2h0R25RaENINW9fMWt0OTNnT2VGOG50VFVQRDRGNkNKdEtRZFlQT0JKRHNVUDgtb9IBwgFBVV95cUxOQ2NJNFpqWXM0MWk0V25JQ04wM0t4UnYwYUYtRDBRRDZrMWJlUUJObkdQelFaVDJ2VHZncWpISUNKRFJ6VHlnMjVWSW5ZT0R1VXlzelpUb0RxeXV5WVc1aWlpMjFsTVEzRENQcW04Zzluak9iYnQ5dzkwaVFETURfSUtjYVp2X2pyVUtQOWhSal9Hdk5jdFRrZ0tncElycnZNVlZRNDB6TFUyYTRCQXRSM3BfaUljNW4xZzM2ejF0ZHJlQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemF6b1JEeFcyOFB2YVZMTkVDOVVkTi1jNlp6bXB4VG1iT203UWR5ckhMOHRVNDNDR0hMMnphRXFGcG1BUjhJNE5OdFNDc1FQdzVBZ1VZSVBibUxsTVJ2azBRWWpsd1FSLU9vMTVNTjItaS00aEdTRF9IVVZvU3RPTVlfM0VWOTE4Y3JKXzh5X1FnOThzMTMyaTFVWThXdWlFSXBKMzJqZU1uTWxvVDk3amVoNGprWkVNQldfbWxnXzZwNkpRd3AzM3RZRmFRcV9STE1ZdkRZaDBxVmRrSnJuMjVB0gHnAUFVX3lxTE8xQ2ZMblFmcjU5dTVXV05VTGtncEE4WUpuNGxCVG9Mb1prcFB2UERRYmVPWXBoajdTT2REZ3ZJU01sNTFyQ25la3RlR1hPR3lNNDR3alQ3ZUlqZDAyUVJ4dmxSYUFmRGF1cVR0MFJ3bnJRZXBaSjF6Y0NQVFhrclItamdOVHExVmNZV3RIT2xXVU42ODJTV1dHUWkwdVVSckxSMmZ1MjItVzlCRTg5dU9zYmZ5LTRNMlhKQVdqM0FTMFRWMldkTHNFQlh5cy12M19BNDU1WXNuaUVlR2VKMTF1TjI2ZnZhRQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Pensión 65: más de 824 mil usuarios cobrarán desde este lunes 30 de noviembre bono extraordinario de S/350 más subvención bimestral",
-   "resumen": "Pensión 65: más de 824 mil usuarios cobrarán desde este lunes 30 de noviembre bono extraordinario de S/350 más subvención bimestral La República",
+   "titulo": "Segunda vuelta regional: ONPE confirmó que material electoral de Piura y Tumbes no fueron afectados por lluvias del FEN",
+   "resumen": "Segunda vuelta regional: ONPE confirmó que material electoral de Piura y Tumbes no fueron afectados por lluvias del FEN La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZUQwNGxLaWtCeFFqMVlOejZCdjg2R2trVGgyTktHY0pxdmpNc2UyYy1NejFGeWJCZUdMNnpXeXp0YWtHanBiM25UYWtqVXRkak9OUGlrUjMtZ3Q2dXlwTEp5WUN0QVVXTFBsa2lMdWNTbWtqT0hjSGZrXzEyWENJQVZkUG0wMkxISGdseTE2RVMwYVhncmllRW5RNG1yZVpGbzB5TWZLNTZRdnlnS1hVUXlfSWtNUjJRMVhTRGFsaUk3dkVZQ2s5aTZTMUkzaHdrUlgtbGxhQTBYN3NNNFZiMVk5OF9sSjE2ME5NSTkxaHVuNHByUHpmV1Z6VkRacVhYcGt4MVBQMU5PRGPSAZACQVVfeXFMTzR3ZlAtQlQtOWw4bGNoWjdqRGNxT05VT3FWSTdGcW1PUjl0R084NHo2MUoyeXRjZTFIYTE3TGFXcWxZRFRpQ1FsMWVnQ0MyN0RyOXRsQUhmNEFJWDVwVm02Z1J0bGkwbXVmaW9YN0lGWms4YjEwNjhPSFhaN3A1SXdIVWlPT2l2Y2pRNEdCRllkZHI1b1JYYjN1cFoteWtHczR6dl9FbHlIWVplU2dWX3hTUmlxS1B0bzh0aEZERmJuWkNGVktIVkFYeTZqbEFSRVhBNFhrT2oxeVFOTHJVcE1LQ0MyU2pDSU04b3J5UzNQcm41WFRjM3hnWkg4VG9QYkhwNmRQaEJxTmVXNGd5UU0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUGV6ZGdqVDc5UHJzZm1PYzRlLUpBbG1ZX0ZzN3lGSWVxR016MUkxQzRFbWJGUkxRSFJkQ2FPXzZVcUhnRG9YNTJKdHB5Wk1ybnJuNkNuSVJ0QWMzX2ZqdS1oY0c0MTB1T1RYLXQyZEpkRmVPV0k4SWN2by0yNHpCZFEzZlB0V1FnNjhJQUhIRGg4S0V1dFprVF9QQmJWZ2ZFNDl1MnVMdGYwUWE5bm90SnNvQkNrNUZiRUNteEdTS1ZnWTRtTVMtRnJWWVVzMmpmMUh4ZUFSajQ0SzN0QURZWG12OE04NTZWRnZ1V0k0WnItN2FuWHNnenpiYUlUOVZ1SXRRNmtn0gGLAkFVX3lxTE1HZjZ3VkhJcGRQdElTNE8tRjhSaHdxT2lSTFNyR0Q3ci1VR3hFcVdNMk1mdXAxRWliMUxxZ3lmbzR4NDVtRTR5V2FReVNqVXFXMUFkcHRPbGRWMzk0Vzl6Y19zUHdIV1FUSGx2UjFzYjhNR2cxTklQSHVkQ1VxSWlwa0g1d2lxRkxIT2ZrR2JHSDBHX2dYemlIMkgwRzlpWmc4azFvclk4RkRHdnBGTmNCNGl0MWNkQkpNdnJGM1R0TUxwcW5pX09lYUVweUdTcEE5bGF3RTJWOHVJbExaOXNBekpQWDlZWURnd3I5Z2N6b2ZzT0RwSEdPVXdFeXdFQUFzVnZPYkVLcUN2WQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Los partidos que tenemos, por Fernando Tuesta Soldevilla",
-   "resumen": "Los partidos que tenemos, por Fernando Tuesta Soldevilla La República",
+   "titulo": "Pedro Castillo habría llamado por teléfono a simpatizantes de Juntos por el Perú: “Les agradezco bastante por escucharme”",
+   "resumen": "Pedro Castillo habría llamado por teléfono a simpatizantes de Juntos por el Perú: “Les agradezco bastante por escucharme” La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTE5JeTlFZzFhamVOQVpKWlZYaVk0bi1fdzR4TUNGX3dfZHo4empweGotWXNnWnlnQWY5ZU41eGcwU2ZUX1RkbWJtd1B4a1kxMms5ekdmVlJDS1FGbVdMV2FyZTBWUFpBQmNpMmxyRkVxcGFsZ3ZMaVByUDhpMGM4SnV0ZmZoZmtZSFgwSWh2eUk0ZXR5em5OcEF3UXgtb0xJT285N2pCTVTSAa4BQVVfeXFMTlF0STRSR015WE9SZVVzZTFNYXg0ZG5KQWlHd2tZOHFKLVo4cEw4OGU5MG5ScGlQWGlfZTF3ZVptdWwzdF9McHNzM0VoSVZzWmREZTg4TGlrV29kOFVYSkJMdm51MW9KZW5vT0drdUlCQUUzVzFoc1RjLVpEejhRdnRiRjFMV3ZuZkpncWcwc3BUTlFfTUhWY3N3VTFsSVVGVkpWUm5HdElKazIxSC1B?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkgtaUpkYW5nMmxlN0xFTzQxLXdMTDhzRndzeWR0cmZmcDk1ZTBYQmFZVmxUUkExeVZIaXluMlZCMTYtc09DRDdvcTR5NV9HLW1LZFpzSUdhRmMtNTVuQ2VwM2NOb1N6ZEtEc3JPMUt1T0RIbW95cUxnS2dka2VTZVQ3Mjh0WnRUUjFiczEtTm91aU5Qbnk1eWsyZFBMZXlqOHJWUGhmSkl1ZFc1cVF4Ym9ucHBvSFZhQVBqZlp0MEVoWTE5c0YtOG50bDg5U1pqVGFTWUt5cnNfYlBLemRuYTZHX3hYOENmR29BY0hXRDJMdml0dkZXZzhMM0lxejRoRDM4RNIBigJBVV95cUxNTTZ4cUladEk3Y1lZTlNDRW9LaVJwOC1LQUVxS1pFS3lYYXhhaVVaMWhGNnZwNnZLYVlTSHJ6eDhsQXNhbExJUTdPN045NFI5bU0tVlVlTTBKanZDX0JpTTJBN3Zlb0hxNDFWTkVxYVdfSjh4MGFleTRTLVVBY1pwR0xNTUZNc2xaam1sZ1hJT2swTFRUSmpoZHg2dEhpYVpjOGRtRjV2cnBIa3pOYVU4d1VjNmJMOTB6WGtHbjhtUkdBa2VvV3lkNmVpVzFrYVRlTDlzbHBtaUUtTTVEU1IwZ1BkaS1JcUw5d0RCX2ZKZHBaZnR5RmlPTDU5OXoyT1pocjRDYTUzbENZdw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Premio Nacional de Literatura 2026: pros y contras",
-   "resumen": "Premio Nacional de Literatura 2026: pros y contras La República",
+   "titulo": "Carlos Arias Lazarte es el favorito para presidir el Poder Judicial en el periodo 2027-2028",
+   "resumen": "Carlos Arias Lazarte es el favorito para presidir el Poder Judicial en el periodo 2027-2028 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFFUbXk0cU5EdUJaRzhhNDM3NXBnLVdoc1BFeFNVLXB0Y1Z1MDNWNDJEY3FwVk9RVXl4TVdOb180WkhsREJhaUR6SmhRbHk1LUltMU5kSlpfSldnVmlVN2Zpa1FWLXVkOUhCcEpsc3NyLUYwa05ZRDBxRE15QndDbVUwS1BZdVkyZ196UnNBNGpKZzU3N1B5bHNkV1pDV3pmQ0E5eExBcm96QdIBrwFBVV95cUxPTmtERGZVbW1LTUNBSW1qdWNzbm16elhLQ3ROV3ptWUNVb2ZZSVFpaW1NaTJHNEo2bDhOa0R3WE41dUY5N19KdnlqNzdMZmMzNUU0bHlJNF9tTVBHVDJ0Sm5nVF9ROXlDbzAtdmRaNHRpTU9Oc0V2eE04UjFhcHlmSHNGaGJ6SUlDaWxPbzBBalFjaFdOSEUzNjhSdlFPd1FiRng5S0xXV3pUX2g5dUpV?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUjViWEF0SjY2M0pQekYtRlE4Ulh6eWNSZ0ZoNXE4LVNmZzAzNXZkOUhPaGVwUkxWVGt3ZFpfNW5MWVVWQWNNZ1MzUWxIeHVsdjY2enNQYU5WclNIRnkzanY0TUsxT1JCdXNQajd4MEVRV1RJa3dVZmRzZVNMX3lfdGFlRFFIczdwV2Vhbkw0RU5ocFlwUE1TNlFGLUhoX2FUeXh2VE1wenZqTHVBYUYweDRkM01Cb3cwdlZnY2tEZENYNEFmRERiWGtMMGVzRm4yNWRwUThPUmbSAd4BQVVfeXFMT3BvcVM2eWc0bkpDN2RycEE3akFENXhTb190Vk1wYVcxZHktTlNSVkNBR2lMejhCa3NrTTB5c1BGVlFxTXo0MzZSSFRydGp4VXY1UVhuNllDb19NZHEwNWVabVdCZkFsemhlWndKVEs3LTViM1paRTNYaDhDc3BydzdMMG52LTlRakNVSWJGSWxSRDNTR1laSEhQbERKOWVNQ3BReXNBbnU4SW1lQWMwZ3plTnlkVXY3ZDJ2d0JmYUJMMnJNdU1vUTBibzE2djZQcVk1c2JJT1lNMjB2Q1d3?oc=5"
     }
    ]
   },
   {
-   "titulo": "Con el agua al cuello, por Rosa María Palacios",
-   "resumen": "Con el agua al cuello, por Rosa María Palacios La República",
+   "titulo": "¿Qué es el 'factoring' y por qué es la mejor opción de financiamiento para tu empresa?",
+   "resumen": "¿Qué es el 'factoring' y por qué es la mejor opción de financiamiento para tu empresa? La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkVIVUhrcFNXQnl0ZEc3ejMzSlNfMzN6c3U5YnluWFJRZ2hGS294T2RJb0c0cEFEWUFWcDBtYWI0UG9qYVZMT1FDd2FfcXd1SUtGRHhrdjhQMi1xRGpWa25FSUxzWUE5Skd3M2hfTGJVaTRTbUNWeGVfVktiQnd2V1BHSi1BZ0FUTFpISnJOLURGOGVpUnBuN0RB0gGfAUFVX3lxTE9FQ2dHSzNQMlppWGFvZTAwclZUOU1icUc4c2pMRk1Ea3pMdFlTWGZCVzhCMGNzWWo0ZjZpaEVjRmYwMzQ0WHJuTndhT2ZWRlJJaFZXeVI4SEdLS1RDZnpfZXoxNml0YjlMUEJLcGJZQldoTm00WHRnWDJQRTRFS1N6d1NGRUM0OERMQ0FwbzV6c3Rndk1XVEkyLXBGaWJjRQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzJaLWlUUFNmZVBOeVpQbnFJX3dPd2JMOGZGbEo0MlF3RHYtQnBzRlJXQ05DbE9jZXI3cXNTVVNUUExZN2hRUmJXR3VCX0NkT0VvYTJmdmtfZUYtNUdWTDFobkExRWllSEZUdmpoT1hCYnlsRzZ1VlBnVG8ySktBTXZzekktSTFqRnI0bG96ODM0c0QydXdTV19vU2JVTGlXTy1LM2t2aGpNUWRlemdSU0N0WWNsVTV4cHNPOU5LUGo5RHZ2MWg4M2UxVF9aS1lrdy1DWWo3bznSAd4BQVVfeXFMTzRTVjFKdUdVTU9Bel84aVNidVdvenNRZVBBN0VlUGxoakRScURMdlV6S21MZkNXNFktTldCUVh5dHNtVDdEVFlrbnhYZmQ3SFlrV09KS0xKeU9yaHplZ1FIajNxSW9OVUdtRGdwMDItQ0U0NEFKYkVvaWl0X3dESzVaRlJTdHJ6a1FST01iamZXQXQzMXNLOTFzaTVSVkMyZlhDN1A3dVBGeXMwZFlsXzg2WVBrSFZlTDZzNGpzdkxUNTNTZHl5dTVzYlNTc2JWWnNfeHRESkxweC1fZ3Nn?oc=5"
     }
    ]
   },
   {
-   "titulo": "Emergencia en Piura: hallan motobombas sin operarios ni conexión en zona inundada de San Ramón mientras familias pierden mercadería y enseres",
-   "resumen": "Emergencia en Piura: hallan motobombas sin operarios ni conexión en zona inundada de San Ramón mientras familias pierden mercadería y enseres La República",
+   "titulo": "Carlincatura del lunes 30 de noviembre de 2026",
+   "resumen": "Carlincatura del lunes 30 de noviembre de 2026 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQclFsc2htUEd1OEJ4cFgydmlKZkFUMmtBbklScjZnR1AzTzFLNjhFeE9zbzJhZ25Vd3ZWcDlMXzNXaldIVkNJdkI0Q1hGQldFZ3pPWnZ2UTV1NUJ4R1dPWE8zWEVEYl92MWMwa2ExazlxeGZ1WVo2RDY5U0NIc3BQSGwtYl9KczZObFlibHQ1T0pweEg3UkN0SXR0SWFuTFZHdVloTXFOMWhnNWV5aHFOZmRud3JzcHZVNDE4ejh1UVRTWkVBNzlfZEsyZERaRjBhekM4QVhuWnRGN3ZUQVNxRnpaaldyRWhkWmxOa3JyY3lTZzBNYVFBRl93TElxeHlFamFKN2ktaFplcDZwQzV5MmtuNzJ6VVUzbVpV0gGgAkFVX3lxTE5JYzFUcHJrcThvdG5EVHJWYk5fVzRVbUxmSTJkS0VfUEl6RXZiUE1lQy12QVJMU05FRG9HZWpLejUybFVkSHJjR2lPZE1EbGZSSHFZNlZ3aVFmalUwNXd2R0w5RW5zS19SVGI1T3hnRHZodHBzMF9BNXh2Q0hvcnRscFdPYm9qdE1CYlJTSTh5QUt3WlpHUXB2SV9FT19iS05vX1BWNEpKalZKdEhOS0dwX21teGhfME1FQy1xc09iV3N0bGxBMkFvWjJhRDJPd29pcGttZ1FHWi0tdDgxdVhCMTNTem0ySmQyc19HZDN3LWx6S05uSVRrQ3owcm9nUFI2Q3BkSlVVX0xLZkdUczRMODZBQ2k2ZmdwWEY2cjZmTg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZXBzQllpaWxLLTl1X2xLNjNad29Qd0VuY09WNUtueFlPT0lDczdTNEM2U0ZUTFFqV0Z4ZXk4YlYwOGRRZ1B0dHQtaWwxWTVnVTN1V2ZpYmMzX3VndFJJZjRuWHlzenlSUDBfbXdJZWUzamtxMFp6WFlHblRhb0ZJTGt4clpxSmJ4dmw3QTBnSGZhVjZXU3Q4eFdHVFhMQVBHdVNF?oc=5"
     }
    ]
   },
   {
-   "titulo": "Transporte por aplicativo ya reúne a 327.000 conductores en Perú: el desafío es cerrar los vacíos regulatorios",
-   "resumen": "Transporte por aplicativo ya reúne a 327.000 conductores en Perú: el desafío es cerrar los vacíos regulatorios La República",
+   "titulo": "¿Qué trabajos están en mayor riesgo por la inteligencia artificial? Bill Gates apunta a los empleos de entrada",
+   "resumen": "¿Qué trabajos están en mayor riesgo por la inteligencia artificial? Bill Gates apunta a los empleos de entrada La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaW9fQTVxZ2phSm9xZ2tBc2VBX1QwaV9YR2x3LUFnclItdW9DOVNOY1VxdnlwaEZxeGQycGpGZV9RaU9ZMjZVbFk5eGlXaUdCVi1hZGJqWUduN2prVkx2dFdmdkdCQVBZY3RqME5Zd0Z0c3hQTVM0QVF2SjBXaHVLa281el91TENvR29Jd1puOXJrZ1pmRlZ1ZmxhMDJLS0JyTkNJY25WTi1EbEY1a3haYm9SRlRBbWg5aHZCenI3Mmo5N2RwZ1FGNTBIUTZnM0NvamlrQkZwdlJHc19pV3VuclNoa1BRWmotSVM1dGRTVnpSMVdnd2RGQtIB_gFBVV95cUxNZWFjN0FHQ1dNdWpYYmNJNTNPREl4SUlvRm5ZSVlQUl9aOWZ0Z1E1ZUs3WFlVVWxSSU9zOTF4bU9hRWNza1N4bGlDVjhCQ2ZZR0xPRzBBNmlmMG50NU5MTXozOHU3YmdGWE41eEhlUVMzR2tXWEQ2YV9SdW5HdzR6M3hXNTlFUDVHcnNIT0Zja1dwekRtZ09sVTZtN2s5Q1h5d2xLZGRQYm9zYjRNSjhRaEhScG1SZlZtR0I0LVZoc2xoSXRtTUxzUVdGTkxGcmtEWm9NUm55TERpM002WlhEVENGZkFYVmhQX2JZdlhIYmZ3YlZzMER0c2Y0UF9Bdw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGhfMjg1Sjh2dE4teTRfckI0dl9EQ3FoeVhKaXdsMTVFMGZNcU5XVkdoeWs5TzlGWXRGTDJOdDBkMGRCR21yVzRsbmhtRG5jSHhHQWw5RE9pMGFGSnRCTmc2bmVjWlRjME0zWnJFSTQtV0w5OTJIZ3UtZFlMV1piLXRIZlV3WHdScFEzd2RpQlNpRlg0RklPSzVqZ0EyU1RGc3Q4cWhybXJ1ZEpvbkRHX2M2dFRPc1doYWxFY0dYZEhaN09PUWVfLVd2MHlrWGNnTUE?oc=5"
     }
    ]
   },
   {
-   "titulo": "Sandra Gamarra: “Mi retrospectiva se inscribe en un momento donde parece que la historia se repitiera”",
-   "resumen": "Sandra Gamarra: “Mi retrospectiva se inscribe en un momento donde parece que la historia se repitiera” La República",
+   "titulo": "Antonio Quispe, médico epidemiólogo: \"Estamos calculando que vamos a tener en el pico de la epidemia de dengue 2027 más de 83,000 casos por semana, ocho veces más de lo que tenemos ahorita\"",
+   "resumen": "Antonio Quispe, médico epidemiólogo: \"Estamos calculando que vamos a tener en el pico de la epidemia de dengue 2027 más de 83,000 casos por semana, ocho veces más de lo que tenemos ahorita\" La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVctRl9JTWh5bkx6UnYzN1c2XzFvd0VIMkhyRHVWVi1qUERNUFRITGFYZGdFcHdfTlJ6bTFUQzJoMVM4Y2lZZW4wNl9wQXo2QzlET1YzcWNHT3o2MHlqaWpseE9EQ19lVmxxVlpGcWRwTzM1R3dLYTQ0VzZpY2ViRGtpMFZXQXdGeWZLUnVLU0F5RVpjQkh1UWJlSmlZOFdVb3pOV2RKYU5ibkp1Yl9wUmJHMktKRHNmNTU1N1NPNkRhS0FhSjBrN3hjZ0RoRGplMXdnblgyQkZ2SGtDMGtIMEd1TjVfbWtqUmZJLdIB8gFBVV95cUxOMGpWSUR0VWFIWUdsWFpIYzlLdmxkX2tjTEJ0OXhzUHNfQy1lRks4N2dfNHMwZDBVZTVWQTRZNG42RVBvRW9ERElPcURIekphVWxJRVhRVXY0NllyV2Z6eU80NE55M0k2NTk0OVlyT0FNRjE4aUt5ZWxzQ0hNbDNER1A3RFQxenBBcEFvZDBGc1BnTTE0TDFBTlpNTzVlRndnNlNEeEIwQWdORnhiaHF0Vkl5SThwTFBrR1RBM2FqZ08wd2hiYUFYX1ZCODR3bHVpTXNXdVdhQ3N0ZkJZUF9ib3Z1b3F2ZFBSMEZJSnZqdC1ZUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQT0ZjZ0ZTUGUyaGpDbVdpQWdCelRFZ2tqOGNMWmNyalFyTlgwVkFmdVJiVWdMM0hmZVNhMElaT29uZ2FHOW1EM1o5V01iT1dEXzN2RXN4bmFsYmRQeUVpenl0eEV5SGhtNVZlWHl1VG55YWZoQnJic0FTdFVaQjlSMDZxaWZvdFlqT3NzT2lRYUY3eDFUb1BVNzEtWldVd0JVVUw5ajFJWW1kM3Baakh4aDc0Qllla3RZZzNqRGM1ZEtsUHhaRFhCVXlBSkFhNWN1Y2dsb1JscjIxcDV5UlA0R3BNNE01bVVPZ0xfSEtKNEF6bFFDaHF5WTBQcjlWTXlXRWdjT2NvU0dULVk2LXM5UHowLUdiMFFYUFNXWXQwVDI3Vi1TY1loUzFXUWcxd3BjSUpIcDJOOGt1Z0tiSkxhMlFtRGp6cWJXUEVvWlBJNTZzajVuYXpOa9IB2AJBVV95cUxQT0ZjZ0ZTUGUyaGpDbVdpQWdCelRFZ2tqOGNMWmNyalFyTlgwVkFmdVJiVWdMM0hmZVNhMElaT29uZ2FHOW1EM1o5V01iT1dEXzN2RXN4bmFsYmRQeUVpenl0eEV5SGhtNVZlWHl1VG55YWZoQnJic0FTdFVaQjlSMDZxaWZvdFlqT3NzT2lRYUY3eDFUb1BVNzEtWldVd0JVVUw5ajFJWW1kM3Baakh4aDc0Qllla3RZZzNqRGM1ZEtsUHhaRFhCVXlBSkFhNWN1Y2dsb1JscjIxcDV5UlA0R3BNNE01bVVPZ0xfSEtKNEF6bFFDaHF5WTBQcjlWTXlXRWdjT2NvU0dULVk2LXM5UHowLUdiMFFYUFNXWXQwVDI3Vi1TY1loUzFXUWcxd3BjSUpIcDJOOGt1Z0tiSkxhMlFtRGp6cWJXUEVvWlBJNTZzajVuYXpOaw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Martín Salas: “Un escritor no puede ir en contra de su naturaleza”",
-   "resumen": "Martín Salas: “Un escritor no puede ir en contra de su naturaleza” La República",
+   "titulo": "Jamie Beaton, el eterno estudiante con 13 títulos de élite que convirtió la admisión universitaria en un negocio",
+   "resumen": "Jamie Beaton, el eterno estudiante con 13 títulos de élite que convirtió la admisión universitaria en un negocio La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnJETnhHSGxkSnBxQ0FHYS1IS1lYRTRUcUg4U0Z5ZzdlXzhVYU9OVFdwMS1tNW51MHJWNjRTcUpTWGxISlQ1Y296VDEwLWdVQkYzOVJyaWhZSnU5V1oyZC1wYl9keU5INzNvOHVLRHQ3d2p5YUU4QnU1VVhRaF9KejJRYkIyQzk2blpJWTRwdU5TUlR3dk0yUXBxYzFaNHZLZVN6MXpkczNmWFhydHIyQklHYmlndFhxbTdOR9IBwgFBVV95cUxORDFUeFZFQWFpTjRFVmZXWFpvdURsSTlYcFI4YkRXRXZkd1ZoUE5hZkQwT3NpMUFEc2FPa041TGVPaUZfTWJuSzNTQ0kyU1BuVXdWNkVvUm5qNFRkQlpVRTBZZ1RwRU1nYlVmaC1YVEV2eUhYLTNzX3diYWh5cXROeUxVVVBkMEl5NGk0eDZqTUw0NDE0QlBfWjZ1TTFncUFIOVY5M0pLSUVsNGFxaGIyanJTbmstWVkwdFpfX1lHeXpKUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNaHdPQXZVNll2V2JPOURyMFpRVTNERk9CWndZakNmSDdnNUdXLWhodzRDYTl5MDhlTjkzb2Z6c2RBaXB6Ylk0Xy1NNDFmSXQ3QnBnWmJlblFCanUtMnpEYnU4N19fNjR3UUJuclo2dXVldllHUURmVUV6T19IMExLZzRtOUhkajNzMDB5aGtoWlZQT1doNEk0bm5RX0V4a013eDBwUUtERTBLT3l2SnR0cklDSmxBX05nbEtkWXVKT3JzV3BKMG1DU3oyTVRmY19aOG5lYnlsV2xsQnFsQmF0eXlseERvajFPOUJ0d2hiUkozN1k5b3BELXA4ZWdhQnNLS0dCNXBqcEJGNUU4VVNVYy1INWh4S1BVUUtOdXplQ2Y2RjM3WVA4bE9RTDU5WUp5REcxQTNBTzc?oc=5"
     }
    ]
   },
   {
-   "titulo": "Robert Prevost, Tania Libertad y Zaña, por Eduardo González Viaña",
-   "resumen": "Robert Prevost, Tania Libertad y Zaña, por Eduardo González Viaña La República",
+   "titulo": "Mastergrama del domingo, 29 de noviembre de 2026",
+   "resumen": "Mastergrama del domingo, 29 de noviembre de 2026 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHpSZ2c2YTFfVFBCZFJOZi14enZDVUQzRFdQLVpkZFY0NzlwTmtnOUhkdnVSSmRESV9PZ192NnloS3VBUDlEWGxiTVZPYXpQeDZhTGdsSFR5S3JheXlWSDFfaGlvcENDdER6RThPby1OUUNUT1ZDVGl5NzdJbzZPaVowY3YtMEQwRVhSWFNESG83bkcyVE1BRVU0Qnp2TlJOS09RclRIbjNuaWVSeklDd3Nha3NsNllQRnp5atIBwgFBVV95cUxNak5lMmNMU2pZRTVoQjlSVzRIS3Z1SFk4Rnp4emhTNnQxQ2hFTUpjSWNCOGs0cnFYMXFjUXdab0VUQnFON2tMR1Vxc3VZaHZkVVF6SUgtRDZBTkV1MTROeUdxRlVFQUc5YWk0d0UtWUljRWJ6VW04dUhqRTZzUVY2T2J0Wm04N2V0WHVCTlZwM0hKZTdodi1GSGF3RTRRZjY1MjdNVDJLTHA5X2JzWWZhQjU4VnczQkstam5PLVYydkdHQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16QV90cjhHRGxCdkh5VGhpQmcwQ3BUWE9IVFFQM1NtX1dqeGFtdXUtTEt3bmdyZnRRZnQwZnR4b2RCZnVzb2VhOEg1ZkotMFJRcXFJUXNEaTJYVWI4T2JfMXJn?oc=5"
     }
    ]
   },
   {
-   "titulo": "ADA Cajabamba vs Viargoca EN VIVO vía Bicolor+: juegan en Villa El Salvador la gran final de la Copa Perú 2026",
-   "resumen": "ADA Cajabamba vs Viargoca EN VIVO: sigue la transmisión del partido por la gran fina de la Copa Perú 2026.",
+   "titulo": "“Para nosotros el arte es político y no hay miedo a decirlo”",
+   "resumen": "“Para nosotros el arte es político y no hay miedo a decirlo” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0UtRk85S2ZsMjdCU0JlTGxReXlReG9CM3VfMmVLeUZTZG5JcXF1cHNNOEUxcnU3Tm1PMnl2M3hHRmNJby1zMGcyb1dZRUtoNmVneE0tSmR0RThuLU1QWE5oeW1ueG44NEhmSzdXSDFabkRoN2hVVFhFRjhIamNqWlBjbVEyTENxMkthZGNKbnY4TTRfZ2RET1FESmVYSW5hWVBjOFB3TlVoSnp6LW9ZQ05GTnc3QdIBuwFBVV95cUxNZmNyWGxwN0xKdmRlUWM5QWwtc1gxRWFpN2JrYkpsVFJzZEhOY0dDUUFJSWNzQWw1V1NKN1lmWElaNGpPWkkwdzBFd2s4RG1GMlQ3OHBaTm9RNFNJYUIzeE5PbUNRbmU4eW9zaEZzd0dsdFVYNzRuTG4xUElvaEJjXzBTM0R2UEZSVDZHQjRxeVFXTEt0Ri1STHp0bjd2cDdmQzVfcnJOWDhkRTdRMDItQkh3ZGtJOWFWN1Yw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Crear bajo sospecha: el arte peruano frente a la estigmatización",
+   "resumen": "Crear bajo sospecha: el arte peruano frente a la estigmatización La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTJtS3lZTGktUUZRcjRsN3FoVjJoNU91Y2NlNE9fVVlrNl9HMEthc2RRTWhwZTFhTktkYTdfOUtORHc5UkZUd0tibnRvVVEtZlo1VzJNT1BUcjc4ZHdTYjhJNG9lMUF3NU40NG1qSFFxam96MG9jWHB4Sk0xT1BKR04yM0tTQ2hLbGlsRUgzUFJ3OUpqQmw1MmZFbGZralJtU2UwX1dVWHd3UGZjamszOWVMazDSAboBQVVfeXFMT0VlV251akVMZU5xSkJSV2ZBOEljb1l2cDZkcWNzbE1qY2d0alZGVWdyNWVYMTFTTlhaZFpDek5OeUtMXzlLSFk2N1dxWmtRTDFIYXNCVGZBX3NjWjZwdk5IcTA1R0pscHhLdzVJNjlEWUdBWXdKU3BkQTN5UHMwX1VHZUR6NWJjMFpWbjdFWC05VkFja1JEUnJuSXRXQjVyajNNWFpndnRZclRPcklYZThWMWctWmtoLTF3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Prioridades, por Marisa Glave",
+   "resumen": "Prioridades, por Marisa Glave La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVG92bzhaMzY2TVk4RG9LVDlZTnZBelo3RVQ4T0hwMVpDWWJSUE9rRzhwaldDTmNod05CTWo5RWxDaHZYYjUxcERtUjhWX0tSei1sR21hOE1YVmJBbzJBNU9sUUpOTnFWbDNSWWloVGlaTWpNX0hkcDFGLWxWNW5IYTRVTDhwWm0zZE1QQdIBkgFBVV95cUxPT0FmT052ekI2c0NXUFpnWjctU1VBcjFhYUhKUUVUbDVSc1djNVpUNFVGWGpGcmowbFYtVUlSYkF1NFA2X3lmZWxtY0ZndzVpc0FFd1dzcXpUeW5mM0NnUk11UURiamhyUVRkb1Q2RkFfTjBFSWF5R2dCRFNQcERmd0JOQlpVRWV5MTFNb2NXd1Rvdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "ENFEN prevé lluvias de fuerte intensidad con récords de temperatura hasta el verano de 2027",
+   "resumen": "El monitoreo del fenómeno El Niño confirma un incremento de la temperatura del mar en el Pacífico Tropical, lo que desencadenará precipitaciones superiores a lo normal en la costa y sierra occidental, crecidas de ríos e impactos en la pesca.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/copa-peru/ada-cajabamba-vs-viargoca-en-vivo-a-que-hora-juegan-y-donde-la-gran-final-de-la-copa-peru-2026-link-bicolor-youtube-gratis-partidos-de-hoy-noticia-1720275"
+     "url": "https://rpp.pe/peru/actualidad/enfen-preve-lluvias-de-fuerte-intensidad-con-records-de-temperatura-hasta-el-verano-de-2027-noticia-1720586"
     }
    ]
   },
   {
-   "titulo": "Empate de infarto: Arsenal y Manchester City repartieron puntos 2-2 en la fecha 12 de la Premier League",
-   "resumen": "Arsenal y Manchester City empataron 2-2 en un partidazo de Premier League, marcado por goles, tensión y una polémica mano que el VAR no sancionó.",
+   "titulo": "SENAMHI: Pronóstico del clima hoy lunes 30 de noviembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/futbol-mundial/arsenal-vs-manchester-city-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-12-premier-league-2026-via-espn-disney-partidos-de-hoy-noticia-1720290"
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-30-de-noviembre-2026-noticia-1720454"
     }
    ]
   },
   {
-   "titulo": "Liga de Francia: Derrota de Stade Rennes ante Toulouse a pesar del doblete de Esteban Lepaul",
-   "resumen": "Toulouse vs Stade Rennes se enfrentaron por la Francia - Primera División. Aquí todos los detalles y resumen del encuentro.",
+   "titulo": "Universidad Andina del Cusco consolida su calidad académica con acreditación y reacreditación de ICACIT",
+   "resumen": "Ingeniería Industrial e Ingeniería Civil obtienen la reacreditación, mientras que Ingeniería Ambiental logra su acreditación. Psicología y Estomatología avanzan en sus procesos de acreditación internacional.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-stade-rennes-visita-a-toulouse-por-la-fecha-12-noticia-1720243"
+     "url": "https://rpp.pe/campanas/publirreportaje/universidad-andina-del-cusco-consolida-su-calidad-academica-con-acreditacion-y-reacreditacion-de-icacit-noticia-1720584"
     }
    ]
   },
   {
-   "titulo": "Sport Huancayo vs Universitario EN DIRECTO: sigue la transmisión de la semifinal de ida de la Liga 1 2026",
-   "resumen": "Sport Huancayo vs Universitario se enfrentarán este domingo en el Estadio IPD de Huancayo por las semifinales del torneo nacional.",
+   "titulo": "Conoce los mensajes del papa León XIV después de su visita a Sudamérica y al Perú",
+   "resumen": "El Pontífice, norteamericano de nacimiento y nacionalizado en el 2015 como peruano, dio importantes mensajes al pueblo uruguayo, argentino y en especial a los peruanos. El sacerdote peruano Emilio Garreaud Indacochea lo explica.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/descentralizado/sport-huancayo-vs-universitario-en-directo-sigue-la-transmision-de-la-semifinal-de-ida-de-la-liga-1-2026-live-3736"
+     "url": "https://rpp.pe/columnistas/ursuladelgado/conoce-los-mensajes-del-papa-leon-xiv-despues-de-su-visita-a-sudamerica-y-al-peru-noticia-1720524"
     }
    ]
   },
   {
-   "titulo": "Corinthians vs Gremio en vivo con Carrillo y Noriega: ¿a qué hora y dónde ver en directo la fecha 37 del Brasileirao?",
-   "resumen": "Ambos equipos llegan igualados con 41 puntos y conscientes de que una victoria representaría un paso decisivo para mantenerse en el Brasileirao.",
+   "titulo": "Accionistas aprueban venta de Entel Perú: “Podría ser la mejor alternativa para capturar todo el valor creado en más de 10 años”",
+   "resumen": "La junta extraordinaria de accionistas aprobó la venta del 100% de las acciones de Entel Perú y Americatel Perú a la multinacional Millicom, por US$1.714 millones. El presidente de la compañía chilena explicó las razones estratégicas detrás de la operación.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/corinthians-vs-gremio-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-37-brasileirao-via-l1-play-partidos-de-hoy-noticia-1720298"
+     "url": "https://rpp.pe/economia/economia/accionistas-aprueban-venta-de-entel-peru-podria-ser-la-mejor-alternativa-para-capturar-todo-el-valor-creado-en-mas-de-10-anos-noticia-1720547"
     }
    ]
   },
   {
-   "titulo": "Jefe de Indeci exhorta a autoridades de Piura a coordinar acciones con el Ejecutivo para registro de afectados por lluvias",
-   "resumen": "El funcionario señaló la necesidad de que las autoridades distritales mantengan la coordinación con el Ejecutivo para la evaluación de daños, pues algunas municipalidades han registrado retrasos en este proceso. Por ello, pidió mayor participación de los gobiernos locales.",
+   "titulo": "Perú anunció el inicio de la venta de entradas para el amistoso ante Panamá en Cusco",
+   "resumen": "Perú se enfrentará a Panamá en Cusco el miércoles 9 de diciembre.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/peru/actualidad/jefe-de-indeci-exhorta-a-autoridades-de-piura-a-coordinar-acciones-con-el-ejecutivo-para-registro-de-afectados-por-lluvias-noticia-1720391"
-    }
-   ]
-  },
-  {
-   "titulo": "Piura: así es la labor de los agentes de Salvataje de la PNP ante inundaciones en la región [VIDEO]",
-   "resumen": "En lo que va de la emergencia por las intensas lluvias, la Unidad de Salvataje de la Policía Nacional ha logrado evacuar a cerca de 950 personas en embarcaciones con motor fuera de borda. Los efectivos también apoyan en el reparto de víveres y agua en sectores anegados como Ignacio Merino, El Chilca",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/videos/actualidad/piura-conocemos-la-labor-de-los-agentes-de-salvataje-de-la-pnp-ante-inundaciones-noticia-1720404"
-    }
-   ]
-  },
-  {
-   "titulo": "Flor Bertotti en Lima HOY: horarios, accesos, setlist y todo sobre su concierto en Costa 21",
-   "resumen": "La protagonista de Floricienta se presenta este domingo 29 de noviembre en Lima como parte de su gira Otra Vuelta. Conoce a qué hora abren las puertas, qué canciones podría interpretar, cómo llegar a Costa 21 y qué objetos están prohibidos.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/musica/conciertos/flor-bertotti-en-lima-hoy-horarios-accesos-setlist-y-todo-sobre-su-concierto-en-costa-21-noticia-1720401"
-    }
-   ]
-  },
-  {
-   "titulo": "Policía acudió al campo de entrenamiento del Manchester United tras una protesta de hinchas",
-   "resumen": "Manchester United se encuentra en el penúltimo lugar de la Premier League con solo 8 puntos.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-policia-acudio-al-campo-de-entrenamiento-tras-una-protesta-de-hinchas-mauricio-pochettino-noticia-1720399"
-    }
-   ]
-  },
-  {
-   "titulo": "¡Golazo del 'Cyborg'! Erling Haaland anotó en el partidazo entre Manchester City vs Arsenal [VIDEO]",
-   "resumen": "Erling Haaland rompió la igualdad después de una buena jugada colectiva de Manchester City en duelo por la Premier League.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/futbol-mundial/ver-gol-manchester-city-erling-haaland-anoto-en-el-partidazo-ante-arsenal-noticia-1720400"
-    }
-   ]
-  },
-  {
-   "titulo": "Goleada azulgrana y \"hat-trick\" de Raphinha: Barcelona venció 5-1 a Deportivo por LaLiga [VIDEO]",
-   "resumen": "Barcelona goleó 5-1 a Deportivo con un triplete de Raphinha y una gran actuación ofensiva en LaLiga.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-deportivo-la-coruna-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-14-laliga-2026-via-espn-disney-partidos-de-hoy-noticia-1720285"
+     "url": "https://rpp.pe/futbol/seleccion-peruana/peru-vs-panama-venta-y-precio-de-las-entradas-para-el-amistoso-internacional-en-cuso-noticia-1720558"
     }
    ]
   }

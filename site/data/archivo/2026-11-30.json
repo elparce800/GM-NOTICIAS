@@ -1,0 +1,795 @@
+{
+ "actualizado": "2026-11-30T18:27-05:00",
+ "modo": "titulares",
+ "total_titulares": 301,
+ "medios": [
+  "Andina",
+  "BBC Mundo",
+  "Caretas",
+  "Correo",
+  "DW Español",
+  "El Comercio",
+  "El País",
+  "France 24",
+  "Gestión",
+  "Infobae América",
+  "Infobae Perú",
+  "La República",
+  "Perú21",
+  "RPP"
+ ],
+ "noticias": [
+  {
+   "titulo": "Pocho Prieto, vocalista del Grupo Río, atraviesa delicado estado de salud: ¿qué se sabe?",
+   "resumen": "Pocho Prieto, vocalista y fundador de Grupo Río, atraviesa un delicado estado de salud. Este lunes 30 de noviembre, Lucio ‘Cucho’ Galarza,… The post Pocho Prieto, vocalista del Grupo Río, atraviesa delicado estado de salud: ¿qué se sabe? appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/famosos/farandula/pocho-prieto-vocalista-de-grupo-rio-atraviesa-delicado-estado-de-salud-noticia-1720581"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/espectaculos/grupo-rio-anuncia-que-su-vocalista-pocho-prieto-enfrenta-un-problema-de-salud-pedimos-que-lo-tengan-en-sus-oraciones-noticia/"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/ellosellas/pocho-prieto-vocalista-del-grupo-rio-atraviesa-delicado-estado-de-salud-que-se-sabe/"
+    }
+   ]
+  },
+  {
+   "titulo": "España: Pedro Sánchez da un paso al costado y deja el liderazgo del PSOE",
+   "resumen": "🇪🇸 Pedro Sánchez anunció su salida como líder del #PSOE tras la derrota electoral que dio la victoria al Partido Popular y consolidó el avance de Vox. Con este cambio, España inicia una nueva etapa política después de ocho años de gobiernos socialistas.",
+   "seccion": "Mundo",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFNUYVZGNGJXRWswQ3o5eVJzRnIzTHRIdWpjZ2tSRENscXU5S2J1bzVDSWdhbUItRE1aZ1NLdDlNMURyS01XN3pBWjV6aV9jTzZwXzRTcVh1aEFXZlJYc2xvdzFRa0VPZmZmVkxDWVVlcGt4QmZ4bFJxUURpdHVvaFhkaGF4ZXU0WmdvYlNHWWRLM3loV0o5dDFXUTI2Z3ZnR1BYXzRoTXBVSE9jWUtNcUd1My1iWDFZ?oc=5"
+    },
+    {
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/video/20261130-espa%C3%B1a-pedro-s%C3%A1nchez-da-un-paso-al-costado-y-deja-el-liderazgo-del-psoe"
+    }
+   ]
+  },
+  {
+   "titulo": "“Gracias por todo”: Sporting Cristal anunció la salida de Cristian Benavente",
+   "resumen": "El ‘Chaval’ se despide del club rimense tras un año y medio, y poca continuidad en el primer equipo.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/gracias-por-todo-sporting-cristal-anuncio-la-salida-de-cristian-benavente-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/sporting-cristal-anuncio-la-no-continuidad-de-cristian-benavente-liga-1-noticia-1720583"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor HOY en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 30 de noviembre de 2026",
+   "resumen": "Los especialistas del instituto advierten que los movimientos leves y moderados diarios no disipan la deformación, por lo que recomiendan preparación constante ante la eventualidad de un terremoto superior a 8,5",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-sgc-servicio-geologico-colombiano-choco-lbposting-noticia/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/11/30/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-30-de-noviembre-de-2026/"
+    }
+   ]
+  },
+  {
+   "titulo": "Keiko Fujimori: inversión de US$72 millones permitirá generar energía para 230.000 hogares en Ica",
+   "resumen": "Keiko Fujimori, presidenta del Perú, puso en marcha el primer complejo híbrido de energía eólica y solar a gran escala del Perú, ubicado en el distrito de Marcona, provincia de Nasca, que contribuirá a fortalecer la seguridad energética del país y diversificar la matriz eléctrica nacional mediante e",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/keiko-fujimori-pone-en-marcha-el-primer-complejo-de-energia-eolica-y-solar-a-gran-escala-del-peru-l-ultimas-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/keiko-fujimori-inversion-de-us72-millones-en-parque-solar-beneficiara-a-230000-familias-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Metropolitano instala ductos de ventilación en buses para reducir el calor [video]",
+   "resumen": "Los buses del Metropolitano contarán con ductos de ventilación en los techos, con el fin de reducir el impacto de las altas temperaturas y mejorar las condiciones de viaje, informó la Autoridad de Transporte Urbano para Lima y Callao (ATU).",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/actualidad/mtc-atu-instala-ductos-de-ventilacion-en-techos-de-buses-del-metropolitano-para-mitigar-calor-noticia-1720560"
+    },
+    {
+     "medio": "Andina",
+     "url": "https://andina.pe/agencia/noticia-metropolitano-instala-ductos-ventilacion-buses-para-reducir-calor-video-1102025.aspx"
+    }
+   ]
+  },
+  {
+   "titulo": "¿España será el gran aliado de Venezuela? La reacción de María Corina Machado tras las elecciones",
+   "resumen": "La líder venezolana expresó su orgullo hacia los españoles por la participación en las elecciones del domingo y aseguró que el próximo Gobierno de coalición será \"el gran aliado\" de su país.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/actualidad/espana-sera-el-gran-aliado-de-venezuela-la-reaccion-de-maria-corina-machado-tras-las-elecciones-noticia-1720557"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/maria-corina-machado-dice-que-proximo-gobierno-espanol-sera-el-gran-aliado-de-venezuela-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Renovación Popular amenaza con boicotear entrega de credenciales si el JNE resuelve apelación sin audiencia",
+   "resumen": "La agrupación de Rafael López Aliaga cuestionó que el organismo electoral pueda pronunciarse sin escuchar sus argumentos y exigió garantías para ejercer su derecho de defensa",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM1Bhb0V4RVJXYTMtQnZ4X2RnV3NVR3k0SHFJbUZsako4ZXBUZGtIZzlPdV9ZbnVoWkNmelpmc2p5djN6LTFTMjRrZDlBeGtlUWZPbWVTMHBwOGRVR0JiTHhvRFkxTG1qdmpZaHVDQmRjcF9UNHM2cDdDTkgyUzFnVHNtSUExeDhzRkozREdZTnJ5V04xam1rRkF3WXRLSFU1SkFSV0lSdmRBcGhBTjAtVEtPWkRoX3FRZ0thME5ScHEyLWo3S3dJTEV3eVZLbndheVBYbkdFQ2I?oc=5"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/11/30/renovacion-popular-amenaza-con-boicotear-entrega-de-credenciales-si-el-jne-resuelve-apelacion-sin-audiencia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Franco Vidal habría vulnerado la neutralidad electoral al participar en camapaña de candidato regional en La Oroya, afirma JNE",
+   "resumen": "El alcalde de Ate, Franco Vidal Morales, habría vulnerado el principio de neutralidad electoral al participar en actividades de campaña en La… The post Franco Vidal habría vulnerado la neutralidad electoral al participar en camapaña de candidato regional en La Oroya, afirma JNE appeared first on Car",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/alcalde-de-ate-franco-vidal-habria-vulnerado-la-neutralidad-electoral-en-la-oroya-noticia/"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/franco-vidal-habria-vulnerado-la-neutralidad-electoral-al-participar-en-camapana-de-candidato-regional-en-la-oroya-afirma-jne/"
+    }
+   ]
+  },
+  {
+   "titulo": "César Acuña recibe doctorado honoris causa de universidad mexicana",
+   "resumen": "La Universidad San Andrés de Guanajuato otorgó el grado honorífico al fundador de la Universidad César Vallejo (UCV). Acuña agradeció el reconocimiento y reafirmó su compromiso con la educación superior",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/america/inhouse/2026/11/30/cesar-acuna-recibe-doctorado-honoris-causa-de-universidad-mexicana/"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/inhouse/2026/11/30/cesar-acuna-recibe-doctorado-honoris-causa-de-universidad-mexicana/"
+    }
+   ]
+  },
+  {
+   "titulo": "Kim parte a China: primera visita de Estado de un líder norcoreano a Beijing en cuatro décadas",
+   "resumen": "Cuando atienda la invitación de Xi Jinping el 1 de diciembre, Kim Jong-Un se convertirá en el primer mandatario de su país en reunirse con su homólogo chino desde que lo hizo su abuelo y fundador de la nación, Kim Il-Sung, en 1982. Se espera que ambos líderes coordinen un mensaje dirigido a Estados ",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261130-kim-parte-a-china-primera-visita-de-estado-de-un-l%C3%ADder-norcoreano-a-beijing-en-cuatro-d%C3%A9cadas"
+    }
+   ]
+  },
+  {
+   "titulo": "La inteligencia artificial: no hay aprendizaje sin esfuerzo",
+   "resumen": "“Son los jóvenes los que deben elegir si usan esta tecnología como una herramienta para aprender más o como un sustituto del pensamiento”, escribe Michelle Barclay, socia de CMS Grau.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/dia-1/la-inteligencia-artificial-no-hay-aprendizaje-sin-esfuerzo-por-michelle-barclay-opinion-cms-grau-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "La sucesión familiar comienza con una conversación",
+   "resumen": "“Las familias que mejor resuelven su sucesión empiezan años antes de necesitarla, cuando todavía se puede decidir con calma. Es la recomendación que más repito y la que más cuesta seguir”, escribe Patricia Dibós, Head de Asset Management y Global Wealth de BBVA en Perú.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/dia-1/la-sucesion-familiar-comienza-con-una-conversacion-por-patricia-dibos-opinion-bbva-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar: moneda cierra este lunes 30 de noviembre en S/3,47",
+   "resumen": "El precio del dólar cerró hoy en 3.4700, registrando una subida de 150 puntos respecto al cierre del día viernes que estuvo en S/3,4550.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/precio-del-dolar-moneda-cierra-este-lunes-30-de-noviembre-en-s347-l-cotizacion-del-dolar-l-dolar-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Venezuela hoy, 30 de noviembre: epicentro y magnitud del último sismo",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-hoy-en-venezuela-ultimos-sismos-del-29-y-30-de-noviembre-hora-epicentro-y-magnitud-segun-reporte-del-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Wall Street termina en verde un mes marcado por las tecnológicas y las elecciones de Estados Unidos",
+   "resumen": "Wall Street terminó este lunes en verde un mes marcado por las empresas tecnológicas, especialmente Nvidia y Anthropic, la victoria de los demócratas en las elecciones de medio mandato de EE.UU. y las caídas de los principales índices, que llegaron a entrar en territorio de corrección.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/wall-street-termina-en-verde-un-mes-marcado-por-las-tecnologicas-y-las-elecciones-de-estados-unidos-l-mercados-l-wall-street-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Ministerio de Trabajo aprueba lista de más de 94.000 microempresas que recibirán el BonoMYPE de S/100 por trabajador",
+   "resumen": "El Ministerio de Trabajo y Promoción del Empleo (MTPE) aprobó la lista de 94.035 microempresarios elegibles para recibir el subsidio extraordinario, denominado BonoMYPE, de S/100 por trabajador.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/ministerio-de-trabajo-aprueba-lista-de-mas-de-94000-microempresas-que-recibiran-el-bonomype-de-s100-por-trabajador-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Más agotados? 6 de cada 10 talentos dicen que sufren de Burnout",
+   "resumen": "Según el estudio Burnout 2026 de Bumeran, la app líder de empleo de Latinoamérica, el 65% de los talentos en Perú afirma estar agotado laboralmente. La cifra bajó 13 puntos porcentuales respecto a 2025, cuando el 78% de las personas trabajadoras afirmaba experimentar el síndrome de burnout.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/mas-agotado-6-de-cada-10-talentos-dicen-que-sufren-de-burnout-l-trabajadores-peruanos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Comisión de Ética aprueba informes que recomiendan amonestación y multa a diputados Christian Aranda y Milagros Santana",
+   "resumen": "La Comisión de Ética aprobó este lunes 30 de noviembre los informes finales que recomiendan amonestación escrita pública y multa a los diputados Christian Aranda (Renovación Popular) y Milagros Santana (Partido del Buen Gobierno).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/congreso/comision-de-etica-aprueba-informes-que-recomiendan-amonestacion-y-multa-a-diputados-christian-aranda-y-milagros-santana-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "ESPECIALISTAS señalan que 7 de cada 10 trabajadores peruanos tienen más de una fuente de ingresos: estas son algunas razones",
+   "resumen": "ESPECIALISTAS señalan que 7 de cada 10 trabajadores peruanos tienen más de una fuente de ingresos: estas son algunas razones. En medio del aumento del costo de vida, una plataforma especializada reveló las razones por las que los profesionales peruanos optan por tener más de dos empleos. Todos los d",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/que/especialistas-senalan-que-7-de-cada-10-trabajadores-peruanos-tienen-mas-de-una-fuente-de-ingresos-estas-son-algunas-razones-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Leila Pereira: la empresaria que convirtió a Palmeiras en una potencia y acaba de hacer historia en la Libertadores",
+   "resumen": "La presidenta del ‘Verdão’ se convirtió en la primera mujer en ganar la Copa Libertadores al frente de un club. Detrás de la consagración está una empresaria multimillonaria que llegó a la institución como patrocinadora, impulsó un modelo de inversión y gestión y tiene un objetivo que repite desde q",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/leila-pereira-la-empresaria-que-convirtio-a-palmeiras-en-una-potencia-y-acaba-de-hacer-historia-en-la-libertadores-copa-libertadores-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "SNMPE: exportaciones mineras peruanas entre enero y septiembre del 2026 sumaron US$64.436 millones",
+   "resumen": "Las exportaciones mineras peruanas entre enero a septiembre sumaron US$64.436 millones, representando un crecimiento de 48.8%, respecto a igual periodo del 2025 (US$43.318 millones), informó la Sociedad Nacional de Minería, Petróleo y Energía (SNMPE).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/snmpe-exportaciones-mineras-peruanas-entre-enero-y-septiembre-del-2026-sumaron-us64436-millones-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Entel Perú se vendió a Millicom, dueña de Tigo: operación asciende a US$1.714 millones",
+   "resumen": "En Junta Extraordinaria, los accionistas de Entel S.A. aprobaron la venta de la totalidad de las acciones de Entel Perú S.A. y Americatel Perú S.A. a Millicom, grupo internacional de telecomunicaciones que opera bajo la marca Tigo, por un Valor Empresa de US$1.714 millones. La decisión contó con un ",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/entel-peru-se-vendio-a-millicom-duena-de-tigo-operacion-asciende-a-us1714-millones-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Roque Benavides: “Si se ponen en valor todos los proyectos mineros, se generarían 2,3 millones de empleos”",
+   "resumen": "El presidente de Compañía de Minas Buenaventura advirtió, también, que la exportación de oro no legal se ha triplicado en los últimos 15 años y representó el 47,7% de la exportación del metal precioso en el 2025.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/roque-benavides-si-se-ponen-en-valor-todos-los-proyectos-mineros-se-generarian-23-millones-de-empleos-buenaventura-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "CCL: trabajadores del sector privado recibirán gratificación por Navidad más bono extraordinario",
+   "resumen": "La Cámara de Comercio de Lima (CCL) informa sobre las disposiciones que deben tener en cuenta los empleadores y trabajadores del régimen laboral privado, respecto al pago de la gratificación por Navidad, cuyo plazo vence el 15 de diciembre próximo.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/ccl-trabajadores-del-sector-privado-recibiran-gratificacion-por-navidad-mas-bono-extraordinario-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "BCR pone en circulación moneda de plata conmemorativa del tricentenario del convento de Santa Rosa de Ocopa",
+   "resumen": "El Banco Central de Reserva (BCR) informó que pone en circulación desde el 26 de noviembre de 2026, una moneda de plata conmemorativa del tricentenario del Convento de Santa Rosa de Ocopa.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/bcr-pone-en-circulacion-moneda-de-plata-conmemorativa-del-tricentenario-del-convento-de-santa-rosa-de-ocopa-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Pretenden extender el Reinfo hasta diciembre del 2028: Los peligros del predictamen que impulsa Yenifer Paredes",
+   "resumen": "El predictamen sobre la Ley MAPE- elaborado por la Secretaría Técnica de la Comisión de Fiscalización de la Cámara de Diputados, conducida por Yenifer Paredes (Juntos por el Perú)- propone que el Registro Integral de Formalización Minera (Reinfo) se extienda hasta el 31 de diciembre de 2028. Es deci",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/reinfo-comision-de-energia-y-minas-que-conduce-yenifer-paredes-busca-extender-el-reinfo-por-dos-anos-mas-los-detalles-del-predictamen-de-la-ley-mape-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "La gastronomía peruana necesita líderes: Le Cordon Bleu relanza su Escuela de Posgrado con dos maestrías",
+   "resumen": "",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/publirreportaje/la-gastronomia-peruana-necesita-lideres-le-cordon-bleu-relanza-su-escuela-de-posgrado-con-dos-maestrias-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Chats revelan las órdenes de Catherin Palomino para cuestionar y “golpear” opositores y otros altos funcionarios: ¿Quiénes son?",
+   "resumen": "La diputada Catherin Palomino, vinculada al expresidente Pedro Castillo, aparece en más chats en los que imparte instrucciones a los trabajadores de su despacho para cuestionar o “golpear” a rivales políticos y funcionarios del Estado. Los mensajes, intercambiados con sus colaboradores, revelan cómo",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/chats-revelan-las-ordenes-de-palomino-para-cuestionar-y-golpear-opositores-y-otros-altos-funcionarios-quienes-son-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "SBS sancionará a bancos y aseguradoras que no reporten ciberataques y robos de datos de sus clientes",
+   "resumen": "SBS sancionará a bancos y aseguradoras que no reporten ciberataques y robos de datos de sus clientes La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaEtPR29CX3RkNmxVcDBWMHhHQ1B3YVpldzhuS0E4R2JmR2hfcDV4NlNnZ0FNelRDMUU5UVRrVERlMEJOdWlPM0hUdllnaWFzRmh3blMxS2tEZjZUSjZPeENmbDczQTZkb2lXaWpBb0lnYVJQUW1rTFQ3NjJ6RW5RS3A5azVlUjdfcGRwTGxqMUxOUzZYWTJhSjlkTFR6RFd2cDc4RnVoV29uUjJVZ2tyUWUtXzdNYnExQW9VeHhCODVNY08wNzBBMTBnRGFjNlhBeFo4Szgwd2djYkkxdzVnR0d5MU40ZThrNVFxNy0xdGZjZHZuX2dXMkxn0gH_AUFVX3lxTFBsbFEtZE1LNEVPRHNMX0lUVmZiUmFJRURjSTVfTVpXcG1aRHQ5RXZ6ekVmVlBadEg3V3BRWFAzaWJtRE1icXVUWDY0UG1MLU1tRUpMaTFuT3oxQUhrbFRacUZRZkg1eEVTOUw2dEN5SjA0V013eWp5V09yNmowWmhsaTVDVXpXTTFGWTZzM0FkajRjWmpwTHQ0dFVxY1luelNzTmtsY1RhbTlOeURLT2VpbnJMSms0SnN4NnFTNWZ4Qk5UR3VhQzhMSUpFTFJDak96dkg1ZXFFTEdmX3Zsd3FNMjBwQ0k2bFR1UFZKang3djFWTURST2ZZTzNLaGhNcw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Continúa la impunidad contra los defensores ambientales",
+   "resumen": "Continúa la impunidad contra los defensores ambientales La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXk3SVFadUdRd3cxREN5QkV6SVkyVDdoQTJYTVdCUGhIaThkVXd5OVhxR1VxOHlGODJlVWFyanBGTGdVZzFCZWJiZDNoNGFxRUtVREhUZG9Jcml0T290VEl4M1ZJRjFPYWc4OXQ2VmVKRl93ZmJ1ZHd2bmE3LWxPd0JYbDhsMHVTQWlCMTdnY0RCNFZhMHZ4ckNjRXdnLTUtSjl0ZGFvTnN5bW94cDlGNVEyS3jSAboBQVVfeXFMT01ZZ0NhVVdBODlvVlNJVHpjUTdSTEZCQ2gxZDYwTmo5MFp6NlZDZFh5SDE4V2hLdUJBXzlXYldJWXBuMGozSVNSVzdIaWV3eXBNbER4TW8tTWdLNVBuZjdLc2lVUlc2VGFHRC1wVXVpdTBvcVUybDFHVkhzcUFYM3JYMWV1Vm5lUU1WZkZtZGRSckJOOV9HdndoTktXeDFMZlZXdERKeFpJcS1OdDc2UU9jM0MzVmF3ZER3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "AFP podrán cobrar una comisión adicional por administrar los aportes de la pensión por consumo",
+   "resumen": "AFP podrán cobrar una comisión adicional por administrar los aportes de la pensión por consumo La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNlNUckRVTnJOLWw1bWVFbm1zd0twX3dEWlJDZGFPaENYcjFKd1IwOWFBSkh5SFo0V2JrS3pHNVo2NnBPcy1TTi02NjJ2eDdWbV9uUU1RVEpjbW05dW5zOGhHU295Q19kbHQxb0huSGd0UUV1cVZETzg1MUtDNTFTYzZ6V0VpcTN3OGduY0kyTTRYOFZ0ZVJIVHZVc2ZBcEg1c1RraExrM0lWMy15Qld4UF9sVVVjWlV6NDNEQWpRa3I1UzBIa3dsSGZtMGxOS2Ewcm5Rc21HTDIwZGZLN3lDM1A3dnTSAeoBQVVfeXFMTXk5NHdmbE1kd0xjdGxIUE5RSHUzeDV4ZE5Mc0RnUkN4cjhCWlB2NG9sZFJFNzN2QzRzWEQ5OUc2UmtkZ09wWWtNdVF1bHBIcWYtUk00Q1d6Y3E0X1hOam9qX0xkQVp2REdpNjVKaWRqTmlMWXc5dkRUalRPa2xyUjZocVRCbTdhbWFxUDFsUUt3SFNwOTVyUTQyeExKTHpIVG1uc3FKZGtTUGRNRC1KTkNLTWhWVzYtVWNRT3NtRlUyZGNBanl4dmNzUmk0WXlPMVpFQ3oyeGJ6OUxsN2pVeUx0OTVhdHN0X3BR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Reinfo se ampliaría hasta 2028: predictamen de la Comisión de Energía y Minas plantea un censo y nuevas condiciones para los inscritos",
+   "resumen": "Reinfo se ampliaría hasta 2028: predictamen de la Comisión de Energía y Minas plantea un censo y nuevas condiciones para los inscritos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRHJrdWlCd1hoM1pTQ2QxTXlfTXlRdFlUeVVPaUFwcV9CSVhwV2czdmRGTFhsYXdtM2sxcUxFcmN0Y0hoeEl0NjlPWTNDc0FlWlR6RXdHSmJPaXhuTHVMSlJNTnNLRUJRaWlhbFFCVjhPZHVNc1gtMXNZdlNsaFZwckNRS3VoVjV2VmNIZTR4TEQyTFVQdVZiRG0wSjJKTlIzbXNZbFc0ZUdvaXNnRExxTWROS2g3dGdJSzlTYnZqM2FFZ3NLazJ0OFhUOUFPRExmY3BOdlhuXzlDNUVORUp1MlowQkNRZzNIaEp3NnVOeXhVTTFRUmtJeTZUb1FyT2Y1RkhFYm45VV9weU9xWWhITlJEekx4YnlF0gGeAkFVX3lxTFBvekJJMzRDazU5bms0MklmMXROLVRlNXBVNkY0MWEwaTlub1hBbTBGazc5UkwxM0diQ01jbC1mWk84bDVwaV82enpQUDVBVUtPUHB6ODdrWngzOVVkRWlzTldLLWdwWWtKZjlUNjFVT2ZNazFYMTRBcGlzcjRJcVpLMVEzd0ZKS01IUkR6Y01MUGR5M0M5QmdXNkNQeDVqak1WQUswQ0pFb0pBWWU2NEItQUV6NGZGa3ZrUXNVLVZ5UlM5LTJjTEhsYllCX1NXcDNmc3lZNzVzRVVuZm9HQlRKdzkzd0Zwa2NYSWNOdkVhS2F6QThjbkRtR25UZ2x6SDE5SDZ2ZWZuMVBBVUViMzVWSHNPS2JFTXdhWVhSYnc?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Inversión minera en Perú supera los US$5.500 millones, pero exploración crece menos que otros rubros",
+   "resumen": "Inversión minera en Perú supera los US$5.500 millones, pero exploración crece menos que otros rubros La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZDNsY0lYc2V2SDZacjF0d2tXRlBaMTJPblM0M3IxX1ZNMlFuams0b2JuZDdTRHBaYjZJZGV4Njg0MEhYWEM5Z0d1SFJXSEQxOEJYQnk3ZlF3MjAwZnA4ek1PamwwOENPQ2NCcEc0elJOUGRJai0taE1WbllvSG9mUFo3SHlvYUVWam1NTmM4UTk4cVB2U3hTRGRnb21Hb3E5SEw4Mk5DT21IN3o1WmRjS09ScVlhZlc1dV9weEk2ajRIaHR5MDZDSmpIUGwyTXFERXhJYnFYTlhKaDhHYVl3U3ln0gHnAUFVX3lxTE9Bam1JQjlBVUxHR0VTVVE0RHJZOHBJTHN3Yzhkc2Myd3lyVGtDazNGQ1d4Z0JETHNraGd6WkMxRnF6aXVlTTYzSktXMEVtUmdaWkxGaUdIRGtRbkVxalJvYkQ4SWY4T19HZWtuN25ZSjhHci14OFdSa0wxaEhxLUFQcWxhTTFJZEhsTXdLajNtZS1HWWRPY1RYREhyeUZaRzYzV044U3VsNi1sS2ZTVGhtQXZ5NF9ycDhZYk0xTXFFMnpRTldmX1U2dmlaWjhrd1A1NmVIS2hHVnVNVGJHVjd5ME5uRXlVVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Diputado Raúl Camargo respalda ampliación del Reinfo si no avanza la Ley MAPE: “Es un mal necesario”",
+   "resumen": "Diputado Raúl Camargo respalda ampliación del Reinfo si no avanza la Ley MAPE: “Es un mal necesario” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYXRpMzZmdjduQkoyd21CMENHMHV3Z0dDYVMyZVY2TTR5ajRKVzBzR05zaTNRcmdOd1l5WDhHS2xIOVRiYkxLMG1fUEVqSHcwSmJkNTJfWjZFTnRwc0ljY2IwanRBWU9ycUVOdjJ6MzUybl9ya0w4dF9POTNZbzR5LS1Zejg3Z21BUkpxZnpUbUE3bnRWWmtldlFyLUJLSExyaDBLNUtWR0E3TTRvUktFZVRxRVNVVWV4MU41N19kamR2WnJ3YS10WTZmenlpeWZjamg0b1FEczRNU0J3NXR3Y1J2SnRDbGlsUFHSAe8BQVVfeXFMT0R3TS1NWXU1OGtHN0pHLVY1aFB3NmMtNmktSEs5Q1lMdlRhZlowYmlYUUVnMTEzYTVsQ0lyNEpfMF9iVlk4eDRCRVdTaXhxbmxYRnpwaVpQLTZLZGxlUW9RQWhYYnM0Z0JTWmlLSlFNaVlTTHBBbjNIYlEtcENYcy1qNklZRHE3MUNQemF1T25VeU43XzlKeF8xanllNURNWENadWJGcTN4d0s3M1hmbXFUOUVWMmJnektudmNGVVBnYzJ1bXVjamM3aElMbHptVWFhcVZtdVgtQ1dQQWNuSlJySldJVnBGV3hoUElWY00?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Relleno sanitario Kurumi que recibe basura de 7 distritos tiene la licencia vencida",
+   "resumen": "Relleno sanitario Kurumi que recibe basura de 7 distritos tiene la licencia vencida La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNX1hZellkSms0NjEzRS1YbmlQVC15TjVlNWdMNm5XMmRETHZHQ2dGaVBXWjl5NTVYWGVIUEhHY01XcEVqWWJIMTk5YnA0UlZNQ1N5a0xrVFI0T1ZOZndYOG5wamx6STdfdEZWY1dvMGZYTXRaTm9DTlc1b2VRT0x1OVp3THdKSi1KTW5WZ3ZhWENfS2dNMG9BTGZXeF9KZlMyN3B1ZlA1aU5VRjVlSnNRT0M4QmdScXNHSUt6SHRXY2hDTG4wRUJoYXY5S3FIdTRCN0FfMW4wTm9yR2FrV2tfbnZxTnJ4MV9qRHY3WS00ZVdrSl81a25qbTF0NjBvRUJINHVRZUM1TFV3NENwdnfSAZMCQVVfeXFMT1hvX1J1RVpIQ2tvcEdDMXZBTE1Sdnc4d3pUYngxWkhxRG9RaFBHaGJUSEx6XzYxWWpybXFPd1lUcUpYd19qMzBwV1dZRkFlWkw1c3RodTdEc3JIT3lYSHdNbVk1Umlhb1V4MVkycUE5anlRcEFhVldpUXV3OUJ1VWl2YkNRZVBHUklFS1BnbzcxRWRLZ2dOX3BWS3BNalAtbVN5M0NPZHdQYl8yekVxNk52cWgwdkFiWGQtYzNtcS1NQll6dkFEbkRCZUwyVEdhZ0VtUEg0NkFGaXp6V3RyZ1JsY2VtOW9EOWNkM2tHOXNYajBjVzktSGl1LXYxd2M2eHUzRThaOUstN29IZGdFTWdSRFU?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ministro Marco Vinelli reconoce que el sistema de evacuación del Gobierno se vio vulnerado por las fuertes lluvias",
+   "resumen": "Ministro Marco Vinelli reconoce que el sistema de evacuación del Gobierno se vio vulnerado por las fuertes lluvias La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMWtZaWtkeW44eGRsSWg3UHJlZ2pZakdEMV94MmxmMXRHa1VSSnR6V1R5WTRIZ3d6RnRNTVZqczlhSXR0RWxNOGY3ZzZRY1JuUGMyR09RZ3BJUWRVcHNqZFR4NTRDdmgyNnMzcENRSUs1cnY0YXJGT1BDc2tWblJZMDluMThOM3ZGcEFQUEcxYW5yTHN2X0pSU3pCS2xTZDdFYWVYeThYVndJRFlMYlJCdExtRld0SHU3UUphb2lIZkJkMGZPYTBEN2VhZWZhdGZqTy04a1ZSTG51VjI2Yl9BWm5MLUJKUkF2SUFTMmxRZnRuMkRwbnBNZF9RekRTMUlw0gGGAkFVX3lxTFB0eFJlOHpVZXVZcHdhRDU1MVRjQWVlanRDaFZuWkxDaEhrdm9nR284VzA2bWY4QThDaE1UUUJzNTMwR0VZUUo2TlFkS01uaU1rZzBPZW5YT3hHRWpMTTRLQzFScUxkUFRkTUZRWUpvRzdxemRFQlEtZkZWeTA3a3VybURjWURyNXJZbEMxbGdiMU5xaDdqaUtFWjZIQjVHMF83NmFXRTZUUnJ3U0x0bHZIQzJhWWQwMVE3Sk0tSWRuSENhaFhNUVVtSGltY2dCYkdkTHpKS2g3VGpFdXd3d3M3a0pLWF84aklUdzVZOVd4SUsxemRmbWZsdGFJbTdBU2xVRTd3RUE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Jorge Gavidia niega intercambio de favores con Fuerza Popular tras ingresar a la Comisión de Justicia",
+   "resumen": "Jorge Gavidia niega intercambio de favores con Fuerza Popular tras ingresar a la Comisión de Justicia La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTA4ODNqeldhTzUtdFNXZmhMMUw1NERYYmlEU2hMQm5CSDlpYlV5SV9BTjFEaU45eUJEQzhhTU54a2dXaC1LY2M2UDM1S1c3X2czZlN5TDc5YlpybW1JOXNkZTY3SGFiMXlzZnJ5OTdtVmpUUnJhQlVsQ21HdmZNX1A2UW42OHNzRDljVVpJR2s4MlRQTEZDZktKQ3FWOG42MmVqMEQxbENTU1kwMHBqV084XzY0UnNNMEEyNkpucHhyamowcUtaNC1NODBLdk14ZWhJVENNVnROZFN2SmpfYUl0WWVmMDNLQWlLa0tuY9IB9AFBVV95cUxOWFV2SWxsOGFMUDhjY0VzcmNneTcyVmpjZmc5RUNDc2VIZnp0MGJnUG9sU21nNFhBcFZYZTRueExRQlR3MWdvTmpsdGZzZEhtcnVZaUg0WXJvR0JvZHJBYThVT08xbnJGTXlxWE9nRXQzYnc0NE14bFJGQklVNFNUaHYxRDQxOHRSME9lQ3ZIWlpfME9Rc1otdVZSUmR0S3pKdThVZE1MeG81YnFVOHZSeWJZX3QyeTRQYlUwajlZZEFGajBDUlpQZEFuZkxQWWtRaHRCQzlsbnF1VUlrb2x5N05WOXBHVTU1amUxc1J1YXhCR2FI?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Congreso: Tres asesores de la Comisión de Ética registran denuncias por presunta agresión contra la mujer",
+   "resumen": "Congreso: Tres asesores de la Comisión de Ética registran denuncias por presunta agresión contra la mujer La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUFyamhYcXo5NUZBTW90M0V2N1R1NERuOFpIT2dzZDR5b2hMbG9nVjlZUjZlY19hWlQwZ0FCdjU1WWhzMFdEaGFmNFBuUVVtRVpGblk5MEVWWEc2Ry1zc3lQanNtUTgxSWs3MzVEVHZ3NlU5TnNwUWNIOTVLYkl4bHpMYW9vejY4ZFhvYkg4a1pjdERpVEg1MC1zYUc4ZC16Ny1xNHZIQlZKa3VGVkcyQzMxNTBJS0NQOF9rMWdZM2owa1IxQWJyUG9qcGRVRU9GbEM4aUNLU1NQcTZCZElPVVc2Qkg4QmV1SVhBUlZzbmVsVTU4Q2fSAfsBQVVfeXFMT3dXWWJScnpjN29BMVo2YVVCUUo3ZzN0dm1Dd3NnUUVCNG1MbHlWTHJ1UjcyWlNpWjlCMDVtYm1HaVNfd2ZocHhwWlc2MjU3MS1PM0pkeHFvaHE1UG1PS2xUUVF5S1lDaHFBNVlTcEtlMXVZaWpnaDFIWWM3QkU5b0ZuY0dUc0pTaTQwT25tVDU2QThMcjdYS0JyX3FhNEM4ZU1iVm5qSlRqV21pbE9sbzNvTkY2ZnhMYXhxbXZ3azh6Zlc5Szd2azhmTjZoRmI3dkQyejJIb2VLeE5zUDY0TWRJbmtlY3NYajU5blVHNHVnNVFLS3RWc2tPVm8?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional",
+   "resumen": "Gobiernos regionales exigen a Keiko Fujimori medidas contra el FEN: aseguran que no convocó a Consejo de Estado Regional La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVk9TdnJnSzFNWldfa2lHTnBQdmVoZEZIZHlsYS1LUDIyZlR3MUFOSFN6SHk1Q1pRdnU3ek5XeUJIM2tkVXhfMXZ5Y0gwUllqRWRWZ0R1NkxHaGNLLU9mTVBSUEVSRWx6WE1BajVaYUQxMXNtRDRtcWI0c0hqaUZGSy1OQ1NjN3gtek9jOVYyZFRQcGxpV3hTeXRlRm5vbUlsR3F0eXkxMXVHSXc3ek10YnNvdUhyQ0c3Y0FBYzFqMGFBQWJHbWFYSHc1NnlFMkkwMGRxcGp0WF9wS3ZxRVBxYWhQczNvbTAtN2U0MF96Z3M3WjcyeUlqSnhn0gH_AUFVX3lxTFBwcWx1OTM0ME1PY0pUcG1yZ1ZoLXNReGFoLUtHMUZ5N1JTX19CWjVHMEFGRVRtejJ2YUlWVnZIbE15NGExSm1rMFJsWlppX3RoWEwxSWI0RHgtTzZiZXN1bmdyLXFYQzY0YlFNOTBIVVNqcXlWTnlxeW1sd1pOclV0bmtkYmNYU1ZSeVpYRk1WWDZTUlh6Y3pUVFo0Q3JIbnFXVkFhcXktUExQdVZhc05USzRraGNnSS1qWV9lOF9NOHR5bmxHWmZzTmZJTkVPZkwyYVhsQ3MzYUhNdTRjM0kzSlgyZnRvOW5VVVMyS2tfNFZsbHBvMTVMSW15dkJkWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "El letal mercurio se infiltra en las comunidades amazónicas",
+   "resumen": "El letal mercurio se infiltra en las comunidades amazónicas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON3FqX0hlSENPSkhZMjM0bEhYcGFzR1VlaTN5N2RncXRfbl9DN1ZBRTJFYWZiNHJLWG9Obk52NTJqZTZ1UENIbV9YQldGbVFlMjlnYlAyRzlxdjVEN0N6WlREcVRRb3lEOERxZ29PTGJjeDhvWXV6SVBwVTZYNWMtWjhlMUVQb2ItcXotNS1tZmJWOVl2RnNDZnhPWW9vV3EyRjNTU2x5MEQzNmpCdW5PMW5CYlpFV05WNWY2U2xVRVdOWlhGSmxyNzZaY9IB0AFBVV95cUxNMzV0YzJ2cFExMGlHMVd0ZGNBcWs4ZVhDV25oY19zbllIT2JuZGo4SG4weDc0NUVYbjUyaDQ5LWdlZmFmLWVOdWdSbmtqR0t6MjBYUGJDenNRVmZrdmVZMFNGSFBtQ1hkSWJTamdIV3JzaldXb0JwQ2RuZG9oSFNaM0k5SUhmYndPLWRiWHFQdnhLaHAtYWVMVy1ncDliNzZ4MEU5Ui0zR21wN01sMDBhdUZqWEpCcjN2anQzZ09zNWQtNWUyeDNuOWFJWDl5bGVr?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Revelan que más de 50 legisladores viajaron a votar el 4 de octubre con dinero del Congreso",
+   "resumen": "Revelan que más de 50 legisladores viajaron a votar el 4 de octubre con dinero del Congreso La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemF6b1JEeFcyOFB2YVZMTkVDOVVkTi1jNlp6bXB4VG1iT203UWR5ckhMOHRVNDNDR0hMMnphRXFGcG1BUjhJNE5OdFNDc1FQdzVBZ1VZSVBibUxsTVJ2azBRWWpsd1FSLU9vMTVNTjItaS00aEdTRF9IVVZvU3RPTVlfM0VWOTE4Y3JKXzh5X1FnOThzMTMyaTFVWThXdWlFSXBKMzJqZU1uTWxvVDk3amVoNGprWkVNQldfbWxnXzZwNkpRd3AzM3RZRmFRcV9STE1ZdkRZaDBxVmRrSnJuMjVB0gHnAUFVX3lxTE8xQ2ZMblFmcjU5dTVXV05VTGtncEE4WUpuNGxCVG9Mb1prcFB2UERRYmVPWXBoajdTT2REZ3ZJU01sNTFyQ25la3RlR1hPR3lNNDR3alQ3ZUlqZDAyUVJ4dmxSYUFmRGF1cVR0MFJ3bnJRZXBaSjF6Y0NQVFhrclItamdOVHExVmNZV3RIT2xXVU42ODJTV1dHUWkwdVVSckxSMmZ1MjItVzlCRTg5dU9zYmZ5LTRNMlhKQVdqM0FTMFRWMldkTHNFQlh5cy12M19BNDU1WXNuaUVlR2VKMTF1TjI2ZnZhRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Segunda vuelta regional: ONPE confirmó que material electoral de Piura y Tumbes no fueron afectados por lluvias del FEN",
+   "resumen": "Segunda vuelta regional: ONPE confirmó que material electoral de Piura y Tumbes no fueron afectados por lluvias del FEN La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUGV6ZGdqVDc5UHJzZm1PYzRlLUpBbG1ZX0ZzN3lGSWVxR016MUkxQzRFbWJGUkxRSFJkQ2FPXzZVcUhnRG9YNTJKdHB5Wk1ybnJuNkNuSVJ0QWMzX2ZqdS1oY0c0MTB1T1RYLXQyZEpkRmVPV0k4SWN2by0yNHpCZFEzZlB0V1FnNjhJQUhIRGg4S0V1dFprVF9QQmJWZ2ZFNDl1MnVMdGYwUWE5bm90SnNvQkNrNUZiRUNteEdTS1ZnWTRtTVMtRnJWWVVzMmpmMUh4ZUFSajQ0SzN0QURZWG12OE04NTZWRnZ1V0k0WnItN2FuWHNnenpiYUlUOVZ1SXRRNmtn0gGLAkFVX3lxTE1HZjZ3VkhJcGRQdElTNE8tRjhSaHdxT2lSTFNyR0Q3ci1VR3hFcVdNMk1mdXAxRWliMUxxZ3lmbzR4NDVtRTR5V2FReVNqVXFXMUFkcHRPbGRWMzk0Vzl6Y19zUHdIV1FUSGx2UjFzYjhNR2cxTklQSHVkQ1VxSWlwa0g1d2lxRkxIT2ZrR2JHSDBHX2dYemlIMkgwRzlpWmc4azFvclk4RkRHdnBGTmNCNGl0MWNkQkpNdnJGM1R0TUxwcW5pX09lYUVweUdTcEE5bGF3RTJWOHVJbExaOXNBekpQWDlZWURnd3I5Z2N6b2ZzT0RwSEdPVXdFeXdFQUFzVnZPYkVLcUN2WQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Pedro Castillo habría llamado por teléfono a simpatizantes de Juntos por el Perú: “Les agradezco bastante por escucharme”",
+   "resumen": "Pedro Castillo habría llamado por teléfono a simpatizantes de Juntos por el Perú: “Les agradezco bastante por escucharme” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkgtaUpkYW5nMmxlN0xFTzQxLXdMTDhzRndzeWR0cmZmcDk1ZTBYQmFZVmxUUkExeVZIaXluMlZCMTYtc09DRDdvcTR5NV9HLW1LZFpzSUdhRmMtNTVuQ2VwM2NOb1N6ZEtEc3JPMUt1T0RIbW95cUxnS2dka2VTZVQ3Mjh0WnRUUjFiczEtTm91aU5Qbnk1eWsyZFBMZXlqOHJWUGhmSkl1ZFc1cVF4Ym9ucHBvSFZhQVBqZlp0MEVoWTE5c0YtOG50bDg5U1pqVGFTWUt5cnNfYlBLemRuYTZHX3hYOENmR29BY0hXRDJMdml0dkZXZzhMM0lxejRoRDM4RNIBigJBVV95cUxNTTZ4cUladEk3Y1lZTlNDRW9LaVJwOC1LQUVxS1pFS3lYYXhhaVVaMWhGNnZwNnZLYVlTSHJ6eDhsQXNhbExJUTdPN045NFI5bU0tVlVlTTBKanZDX0JpTTJBN3Zlb0hxNDFWTkVxYVdfSjh4MGFleTRTLVVBY1pwR0xNTUZNc2xaam1sZ1hJT2swTFRUSmpoZHg2dEhpYVpjOGRtRjV2cnBIa3pOYVU4d1VjNmJMOTB6WGtHbjhtUkdBa2VvV3lkNmVpVzFrYVRlTDlzbHBtaUUtTTVEU1IwZ1BkaS1JcUw5d0RCX2ZKZHBaZnR5RmlPTDU5OXoyT1pocjRDYTUzbENZdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Carlos Arias Lazarte es el favorito para presidir el Poder Judicial en el periodo 2027-2028",
+   "resumen": "Carlos Arias Lazarte es el favorito para presidir el Poder Judicial en el periodo 2027-2028 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUjViWEF0SjY2M0pQekYtRlE4Ulh6eWNSZ0ZoNXE4LVNmZzAzNXZkOUhPaGVwUkxWVGt3ZFpfNW5MWVVWQWNNZ1MzUWxIeHVsdjY2enNQYU5WclNIRnkzanY0TUsxT1JCdXNQajd4MEVRV1RJa3dVZmRzZVNMX3lfdGFlRFFIczdwV2Vhbkw0RU5ocFlwUE1TNlFGLUhoX2FUeXh2VE1wenZqTHVBYUYweDRkM01Cb3cwdlZnY2tEZENYNEFmRERiWGtMMGVzRm4yNWRwUThPUmbSAd4BQVVfeXFMT3BvcVM2eWc0bkpDN2RycEE3akFENXhTb190Vk1wYVcxZHktTlNSVkNBR2lMejhCa3NrTTB5c1BGVlFxTXo0MzZSSFRydGp4VXY1UVhuNllDb19NZHEwNWVabVdCZkFsemhlWndKVEs3LTViM1paRTNYaDhDc3BydzdMMG52LTlRakNVSWJGSWxSRDNTR1laSEhQbERKOWVNQ3BReXNBbnU4SW1lQWMwZ3plTnlkVXY3ZDJ2d0JmYUJMMnJNdU1vUTBibzE2djZQcVk1c2JJT1lNMjB2Q1d3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Qué es el 'factoring' y por qué es la mejor opción de financiamiento para tu empresa?",
+   "resumen": "¿Qué es el 'factoring' y por qué es la mejor opción de financiamiento para tu empresa? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzJaLWlUUFNmZVBOeVpQbnFJX3dPd2JMOGZGbEo0MlF3RHYtQnBzRlJXQ05DbE9jZXI3cXNTVVNUUExZN2hRUmJXR3VCX0NkT0VvYTJmdmtfZUYtNUdWTDFobkExRWllSEZUdmpoT1hCYnlsRzZ1VlBnVG8ySktBTXZzekktSTFqRnI0bG96ODM0c0QydXdTV19vU2JVTGlXTy1LM2t2aGpNUWRlemdSU0N0WWNsVTV4cHNPOU5LUGo5RHZ2MWg4M2UxVF9aS1lrdy1DWWo3bznSAd4BQVVfeXFMTzRTVjFKdUdVTU9Bel84aVNidVdvenNRZVBBN0VlUGxoakRScURMdlV6S21MZkNXNFktTldCUVh5dHNtVDdEVFlrbnhYZmQ3SFlrV09KS0xKeU9yaHplZ1FIajNxSW9OVUdtRGdwMDItQ0U0NEFKYkVvaWl0X3dESzVaRlJTdHJ6a1FST01iamZXQXQzMXNLOTFzaTVSVkMyZlhDN1A3dVBGeXMwZFlsXzg2WVBrSFZlTDZzNGpzdkxUNTNTZHl5dTVzYlNTc2JWWnNfeHRESkxweC1fZ3Nn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Carlincatura del lunes 30 de noviembre de 2026",
+   "resumen": "Carlincatura del lunes 30 de noviembre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZXBzQllpaWxLLTl1X2xLNjNad29Qd0VuY09WNUtueFlPT0lDczdTNEM2U0ZUTFFqV0Z4ZXk4YlYwOGRRZ1B0dHQtaWwxWTVnVTN1V2ZpYmMzX3VndFJJZjRuWHlzenlSUDBfbXdJZWUzamtxMFp6WFlHblRhb0ZJTGt4clpxSmJ4dmw3QTBnSGZhVjZXU3Q4eFdHVFhMQVBHdVNF?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Qué trabajos están en mayor riesgo por la inteligencia artificial? Bill Gates apunta a los empleos de entrada",
+   "resumen": "¿Qué trabajos están en mayor riesgo por la inteligencia artificial? Bill Gates apunta a los empleos de entrada La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGhfMjg1Sjh2dE4teTRfckI0dl9EQ3FoeVhKaXdsMTVFMGZNcU5XVkdoeWs5TzlGWXRGTDJOdDBkMGRCR21yVzRsbmhtRG5jSHhHQWw5RE9pMGFGSnRCTmc2bmVjWlRjME0zWnJFSTQtV0w5OTJIZ3UtZFlMV1piLXRIZlV3WHdScFEzd2RpQlNpRlg0RklPSzVqZ0EyU1RGc3Q4cWhybXJ1ZEpvbkRHX2M2dFRPc1doYWxFY0dYZEhaN09PUWVfLVd2MHlrWGNnTUE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Antonio Quispe, médico epidemiólogo: \"Estamos calculando que vamos a tener en el pico de la epidemia de dengue 2027 más de 83,000 casos por semana, ocho veces más de lo que tenemos ahorita\"",
+   "resumen": "Antonio Quispe, médico epidemiólogo: \"Estamos calculando que vamos a tener en el pico de la epidemia de dengue 2027 más de 83,000 casos por semana, ocho veces más de lo que tenemos ahorita\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQT0ZjZ0ZTUGUyaGpDbVdpQWdCelRFZ2tqOGNMWmNyalFyTlgwVkFmdVJiVWdMM0hmZVNhMElaT29uZ2FHOW1EM1o5V01iT1dEXzN2RXN4bmFsYmRQeUVpenl0eEV5SGhtNVZlWHl1VG55YWZoQnJic0FTdFVaQjlSMDZxaWZvdFlqT3NzT2lRYUY3eDFUb1BVNzEtWldVd0JVVUw5ajFJWW1kM3Baakh4aDc0Qllla3RZZzNqRGM1ZEtsUHhaRFhCVXlBSkFhNWN1Y2dsb1JscjIxcDV5UlA0R3BNNE01bVVPZ0xfSEtKNEF6bFFDaHF5WTBQcjlWTXlXRWdjT2NvU0dULVk2LXM5UHowLUdiMFFYUFNXWXQwVDI3Vi1TY1loUzFXUWcxd3BjSUpIcDJOOGt1Z0tiSkxhMlFtRGp6cWJXUEVvWlBJNTZzajVuYXpOa9IB2AJBVV95cUxQT0ZjZ0ZTUGUyaGpDbVdpQWdCelRFZ2tqOGNMWmNyalFyTlgwVkFmdVJiVWdMM0hmZVNhMElaT29uZ2FHOW1EM1o5V01iT1dEXzN2RXN4bmFsYmRQeUVpenl0eEV5SGhtNVZlWHl1VG55YWZoQnJic0FTdFVaQjlSMDZxaWZvdFlqT3NzT2lRYUY3eDFUb1BVNzEtWldVd0JVVUw5ajFJWW1kM3Baakh4aDc0Qllla3RZZzNqRGM1ZEtsUHhaRFhCVXlBSkFhNWN1Y2dsb1JscjIxcDV5UlA0R3BNNE01bVVPZ0xfSEtKNEF6bFFDaHF5WTBQcjlWTXlXRWdjT2NvU0dULVk2LXM5UHowLUdiMFFYUFNXWXQwVDI3Vi1TY1loUzFXUWcxd3BjSUpIcDJOOGt1Z0tiSkxhMlFtRGp6cWJXUEVvWlBJNTZzajVuYXpOaw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Jamie Beaton, el eterno estudiante con 13 títulos de élite que convirtió la admisión universitaria en un negocio",
+   "resumen": "Jamie Beaton, el eterno estudiante con 13 títulos de élite que convirtió la admisión universitaria en un negocio La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNaHdPQXZVNll2V2JPOURyMFpRVTNERk9CWndZakNmSDdnNUdXLWhodzRDYTl5MDhlTjkzb2Z6c2RBaXB6Ylk0Xy1NNDFmSXQ3QnBnWmJlblFCanUtMnpEYnU4N19fNjR3UUJuclo2dXVldllHUURmVUV6T19IMExLZzRtOUhkajNzMDB5aGtoWlZQT1doNEk0bm5RX0V4a013eDBwUUtERTBLT3l2SnR0cklDSmxBX05nbEtkWXVKT3JzV3BKMG1DU3oyTVRmY19aOG5lYnlsV2xsQnFsQmF0eXlseERvajFPOUJ0d2hiUkozN1k5b3BELXA4ZWdhQnNLS0dCNXBqcEJGNUU4VVNVYy1INWh4S1BVUUtOdXplQ2Y2RjM3WVA4bE9RTDU5WUp5REcxQTNBTzc?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Mastergrama del domingo, 29 de noviembre de 2026",
+   "resumen": "Mastergrama del domingo, 29 de noviembre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16QV90cjhHRGxCdkh5VGhpQmcwQ3BUWE9IVFFQM1NtX1dqeGFtdXUtTEt3bmdyZnRRZnQwZnR4b2RCZnVzb2VhOEg1ZkotMFJRcXFJUXNEaTJYVWI4T2JfMXJn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "“Para nosotros el arte es político y no hay miedo a decirlo”",
+   "resumen": "“Para nosotros el arte es político y no hay miedo a decirlo” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0UtRk85S2ZsMjdCU0JlTGxReXlReG9CM3VfMmVLeUZTZG5JcXF1cHNNOEUxcnU3Tm1PMnl2M3hHRmNJby1zMGcyb1dZRUtoNmVneE0tSmR0RThuLU1QWE5oeW1ueG44NEhmSzdXSDFabkRoN2hVVFhFRjhIamNqWlBjbVEyTENxMkthZGNKbnY4TTRfZ2RET1FESmVYSW5hWVBjOFB3TlVoSnp6LW9ZQ05GTnc3QdIBuwFBVV95cUxNZmNyWGxwN0xKdmRlUWM5QWwtc1gxRWFpN2JrYkpsVFJzZEhOY0dDUUFJSWNzQWw1V1NKN1lmWElaNGpPWkkwdzBFd2s4RG1GMlQ3OHBaTm9RNFNJYUIzeE5PbUNRbmU4eW9zaEZzd0dsdFVYNzRuTG4xUElvaEJjXzBTM0R2UEZSVDZHQjRxeVFXTEt0Ri1STHp0bjd2cDdmQzVfcnJOWDhkRTdRMDItQkh3ZGtJOWFWN1Yw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Crear bajo sospecha: el arte peruano frente a la estigmatización",
+   "resumen": "Crear bajo sospecha: el arte peruano frente a la estigmatización La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTJtS3lZTGktUUZRcjRsN3FoVjJoNU91Y2NlNE9fVVlrNl9HMEthc2RRTWhwZTFhTktkYTdfOUtORHc5UkZUd0tibnRvVVEtZlo1VzJNT1BUcjc4ZHdTYjhJNG9lMUF3NU40NG1qSFFxam96MG9jWHB4Sk0xT1BKR04yM0tTQ2hLbGlsRUgzUFJ3OUpqQmw1MmZFbGZralJtU2UwX1dVWHd3UGZjamszOWVMazDSAboBQVVfeXFMT0VlV251akVMZU5xSkJSV2ZBOEljb1l2cDZkcWNzbE1qY2d0alZGVWdyNWVYMTFTTlhaZFpDek5OeUtMXzlLSFk2N1dxWmtRTDFIYXNCVGZBX3NjWjZwdk5IcTA1R0pscHhLdzVJNjlEWUdBWXdKU3BkQTN5UHMwX1VHZUR6NWJjMFpWbjdFWC05VkFja1JEUnJuSXRXQjVyajNNWFpndnRZclRPcklYZThWMWctWmtoLTF3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Prioridades, por Marisa Glave",
+   "resumen": "Prioridades, por Marisa Glave La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVG92bzhaMzY2TVk4RG9LVDlZTnZBelo3RVQ4T0hwMVpDWWJSUE9rRzhwaldDTmNod05CTWo5RWxDaHZYYjUxcERtUjhWX0tSei1sR21hOE1YVmJBbzJBNU9sUUpOTnFWbDNSWWloVGlaTWpNX0hkcDFGLWxWNW5IYTRVTDhwWm0zZE1QQdIBkgFBVV95cUxPT0FmT052ekI2c0NXUFpnWjctU1VBcjFhYUhKUUVUbDVSc1djNVpUNFVGWGpGcmowbFYtVUlSYkF1NFA2X3lmZWxtY0ZndzVpc0FFd1dzcXpUeW5mM0NnUk11UURiamhyUVRkb1Q2RkFfTjBFSWF5R2dCRFNQcERmd0JOQlpVRWV5MTFNb2NXd1Rvdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "ENFEN prevé lluvias de fuerte intensidad con récords de temperatura hasta el verano de 2027",
+   "resumen": "El monitoreo del fenómeno El Niño confirma un incremento de la temperatura del mar en el Pacífico Tropical, lo que desencadenará precipitaciones superiores a lo normal en la costa y sierra occidental, crecidas de ríos e impactos en la pesca.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/enfen-preve-lluvias-de-fuerte-intensidad-con-records-de-temperatura-hasta-el-verano-de-2027-noticia-1720586"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy lunes 30 de noviembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-30-de-noviembre-2026-noticia-1720454"
+    }
+   ]
+  },
+  {
+   "titulo": "Universidad Andina del Cusco consolida su calidad académica con acreditación y reacreditación de ICACIT",
+   "resumen": "Ingeniería Industrial e Ingeniería Civil obtienen la reacreditación, mientras que Ingeniería Ambiental logra su acreditación. Psicología y Estomatología avanzan en sus procesos de acreditación internacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/campanas/publirreportaje/universidad-andina-del-cusco-consolida-su-calidad-academica-con-acreditacion-y-reacreditacion-de-icacit-noticia-1720584"
+    }
+   ]
+  },
+  {
+   "titulo": "Conoce los mensajes del papa León XIV después de su visita a Sudamérica y al Perú",
+   "resumen": "El Pontífice, norteamericano de nacimiento y nacionalizado en el 2015 como peruano, dio importantes mensajes al pueblo uruguayo, argentino y en especial a los peruanos. El sacerdote peruano Emilio Garreaud Indacochea lo explica.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/columnistas/ursuladelgado/conoce-los-mensajes-del-papa-leon-xiv-despues-de-su-visita-a-sudamerica-y-al-peru-noticia-1720524"
+    }
+   ]
+  },
+  {
+   "titulo": "Accionistas aprueban venta de Entel Perú: “Podría ser la mejor alternativa para capturar todo el valor creado en más de 10 años”",
+   "resumen": "La junta extraordinaria de accionistas aprobó la venta del 100% de las acciones de Entel Perú y Americatel Perú a la multinacional Millicom, por US$1.714 millones. El presidente de la compañía chilena explicó las razones estratégicas detrás de la operación.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/economia/economia/accionistas-aprueban-venta-de-entel-peru-podria-ser-la-mejor-alternativa-para-capturar-todo-el-valor-creado-en-mas-de-10-anos-noticia-1720547"
+    }
+   ]
+  },
+  {
+   "titulo": "Perú anunció el inicio de la venta de entradas para el amistoso ante Panamá en Cusco",
+   "resumen": "Perú se enfrentará a Panamá en Cusco el miércoles 9 de diciembre.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/seleccion-peruana/peru-vs-panama-venta-y-precio-de-las-entradas-para-el-amistoso-internacional-en-cuso-noticia-1720558"
+    }
+   ]
+  }
+ ]
+}
