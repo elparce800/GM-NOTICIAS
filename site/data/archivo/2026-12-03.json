@@ -1,0 +1,791 @@
+{
+ "actualizado": "2026-12-03T07:41-05:00",
+ "modo": "titulares",
+ "total_titulares": 309,
+ "medios": [
+  "Andina",
+  "BBC Mundo",
+  "Caretas",
+  "Correo",
+  "DW Español",
+  "El Comercio",
+  "El País",
+  "France 24",
+  "Gestión",
+  "Infobae América",
+  "Infobae Perú",
+  "La República",
+  "Perú21",
+  "RPP"
+ ],
+ "noticias": [
+  {
+   "titulo": "Censura ronda a canciller Carlos Espá: La ruta que seguiría la moción y quiénes la respaldan",
+   "resumen": "El portavoz de JP en Diputados, Ernesto Zunini, explicó que la propuesta responde a la “acumulación de desaciertos” en Torre Tagle.",
+   "seccion": "Perú",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/congreso/censura-ronda-a-canciller-carlos-espa-la-ruta-que-seguiria-la-mocion-y-quienes-la-respaldan-noticia/"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2tLVHUtRk9rX1hoZU5uWEZWR1NxOUtFT0RnZUduNGFleG5CM2F6UktLYm5MVzlTV0p5X2ZnYjR2ZFFsMmxLeTFFY3NCR1NyQm1yOGdreXBnNjBuemtySllybUw5cEVSZUVhV1RQMk93aS1TdXFqQWtEdHBqOXpIbXRhVDNMYi03R1pmLU0wS0VQdExzRW1SbjBkZ0hMSHUxNzFB?oc=5"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/politica/carlos-espa-avanza-la-mocion-de-censura-contra-el-canciller-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "JEE entregará a Jeanette Alonzo la credencial de alcaldesa de Lima este viernes 4 de diciembre",
+   "resumen": "El Jurado Electoral Especial (JEE) de Lima Centro entregará este viernes 4 de diciembre las credenciales a las autoridades electas de la… The post JEE entregará a Jeanette Alonzo la credencial de alcaldesa de Lima este viernes 4 de diciembre appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/politica/jee-entregara-este-viernes-credenciales-a-jeanette-alonzo-como-alcaldesa-de-lima-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/jee-lima-centro-convoca-a-jeanette-alonzo-para-que-juramentar-el-4-de-diciembre-como-alcaldesa-de-lima-noticia/"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/jee-entregara-a-jeanette-alonzo-la-credencial-de-alcaldesa-de-lima-este-viernes-4-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "titulo": "El Niño más intenso jamás observado se extenderá probablemente a mayo, alerta la ONU",
+   "resumen": "Jamás observado con tal intensidad, se espera que El Niño alcance su punto máximo entre diciembre y enero, si bien este fenómeno natural capaz de alterar los patrones climáticos mundiales tiene 80% de probabilidades de extenderse hasta mayo, advirtió este jueves la ONU.",
+   "seccion": "Perú",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/el-nino-mas-intenso-jamas-observado-se-extendera-probablemente-a-mayo-alerta-la-onu-noticia/"
+    },
+    {
+     "medio": "Andina",
+     "url": "https://andina.pe/agencia/noticia-onu-nino-mas-intenso-jamas-observado-alcanzara-su-punto-maximo-entre-diciembre-y-enero-1102384.aspx"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/el-niño-más-intenso-jamás-observado-se-extenderá-probablemente-a-mayo-alerta-la-onu/a-80126043?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Nepal declara muertas a 3.915 personas desaparecidas tras el devastador deslave en el Himalaya",
+   "resumen": "El desastre, provocado por el colapso de un glaciar del Himalaya en agosto, arrasó varios valles en la frontera de Nepal con China. Entre las personas declaradas muertas figuran 623 extranjeros de 19 países, mientras las autoridades aún verifican otras identidades",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/asia/nepal-declara-muertas-a-3915-personas-desaparecidas-en-el-deslave-de-agosto-noticia/"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/nepal-declara-muertas-a-3-915-personas-desaparecidas-en-el-deslave-de-agosto/a-80125271?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar en Perú del jueves 3 de diciembre: ¿cuál es el tipo de cambio?",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, jueves 3 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-jueves-3-de-diciembre-a-cuanto-esta-el-dolar-y-tipo-de-cambio-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/economia/economia/precio-del-dolar-peru-y-tipo-de-cambio-hoy-03-de-diciembre-del-2026-noticia-1721016"
+    }
+   ]
+  },
+  {
+   "titulo": "Partidos de hoy, jueves 3 de diciembre del 2026: horarios, canales TV y dónde ver fútbol en vivo",
+   "resumen": "Partidos de hoy, jueves 3 de diciembre del 2026 EN VIVO: revisa la programación del día, horarios, canales de televisión y dónde ver ONLINE los partidos.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-jueves-3-de-diciembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-gratis-monterrey-vs-chivas-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-jueves-3-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-premier-league-y-copa-del-rey-noticia-1721006"
+    }
+   ]
+  },
+  {
+   "titulo": "Presentan moción de censura contra Carlos Espá por fallas en la misa del papa León XIV en Las Palmas y adhesión al Escudo de las Américas",
+   "resumen": "Diputados de Juntos por el Perú, Ahora Nación, Obras y el Partido del Buen Gobierno sumaron firmas para presentar este miércoles 2… The post Presentan moción de censura contra Carlos Espá por fallas en la misa del papa León XIV en Las Palmas y adhesión al Escudo de las Américas appeared first on Car",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOa2Z0eFVaNXZjM2x3UzJwLU05d3FMWWNOcVY2bFcwNE9UMmdibGJtbnRLWHF3MTlLTENvdkc1MHBMRVZ6T0xHdk5VSlNCSGdxdl9SQU8yTHd0UmpJRm1lc3dzOGlsc1V6bFhfSDBFdzdGNzJoYjhqQlRfX0trMld5Vm1XbFRQRm9qQWFNYi1GczRheXVYUUluQ1dTQWpFNGJkUnQyRm4tOXBVR2JtNTAxSjVTeVQwTUMxejJEZjJzMzNwX0R5MmtMRExpRi01aVJrbnRmejgzNGdNdE5LZGdSRXhXVDFMTnN6V1VwQ2tfXzBqemg4SVJrclNEeFlOYWVJ0gGGAkFVX3lxTE9LcnVHVnpxNUtrUVJqdEdXQzFhendHUjR2WVhnbFo4NUNIdF8tS1JOS3lBaUdxekozZ2xnRTg3cS1SVlBwRV9FRi1yUFRZQU0tMno1cjk4MUhHNjc2YlpHZmlHV09kUW1iT3dMX1IxdjlnMnRPOW95UGJvT1FpdXZqbVZKejNsc0hwNW9RdUdhakRIcHc2MzVkSTVhTjdRZlYtX3JsR3lUbktjZVFVRnFiV1VvTWN6VThYQktkcTNCRXBla3NDdl9hNjhXNXNrdE1iSHJfcjJoUVhUNkJmbjUxZk5JMEZYTElZV0lPQ1Q4Ry1XVm56NkdKZmlMWHh5UW43Nl8zV2c?oc=5"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/presentan-mocion-de-censura-contra-carlos-espa-por-fallas-en-la-misa-del-papa-leon-xiv-en-las-palmas-y-adhesion-al-escudo-de-las-americas/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartelera Cine en Lima y Perú hoy jueves 03 de diciembre",
+   "resumen": "La cartelera de películas de cines en Lima y Perú se renueva cada jueves. Revisa los títulos que se estrenan y mira los trailers.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/cine/cartelera/cartelera-cine-en-lima-y-peru-hoy-jueves-03-de-diciembre-noticia-1721017"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/03/este-es-el-precio-de-la-gasolina-en-lima-hoy-jueves-3-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Cofre: admiten denuncia constitucional contra Dina Boluarte y Juan José Santiváñez por presunto encubrimiento a Vladimir Cerrón",
+   "resumen": "La Comisión de Acusaciones Constitucionales de la Cámara de Diputados admitió, por unanimidad, a trámite la denuncia constitucional presentada por la exfiscal… The post Caso Cofre: admiten denuncia constitucional contra Dina Boluarte y Juan José Santiváñez por presunto encubrimiento a Vladimir Cerró",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/politica/caso-cofre-admiten-denuncia-constitucional-a-boluarte-y-santivanez-noticia/"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/caso-cofre-admiten-denuncia-constitucional-contra-dina-boluarte-y-juan-jose-santivanez-por-presunto-encubrimiento-a-vladimir-cerron-congreso/"
+    }
+   ]
+  },
+  {
+   "titulo": "Las autoridades británicas deniegan protección oficial al príncipe Harry y a su familia",
+   "resumen": "Las autoridades británicas rechazaron otorgar protección policial financiada por el Estado al príncipe Harry, Meghan Markle y sus dos hijos. La familia continuará dependiendo de agentes privados durante sus visitas al Reino Unido.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/europa/las-autoridades-britanicas-deniegan-proteccion-oficial-al-principe-harry-y-a-su-familia-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Un chifa vegano? Fumanchú, la propuesta que desafía los estereotipos sobre la cocina basada en plantas",
+   "resumen": "Fumanchú, el restaurante de chifa criollo, ahora tiene una carta vegana cocreada con la chef creativa Alessandra Arce. Una propuesta que busca mantener los sabores de siempre y demuestra que compartir un chifa también puede ser una experiencia para todos.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/somos/gastronomia/un-chifa-vegano-fumanchu-la-propuesta-que-desafia-los-estereotipos-sobre-la-cocina-basada-en-plantas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Martín Vizcarra: Poder Judicial decidirá si confirma o no su condena a 14 años de cárcel por corrupción, los detalles del caso",
+   "resumen": "La Tercera Sala Penal de Apelaciones Nacional anunció que su decisión, sobre el futuro legal del vacado exmandatario por el Caso Lomas de Ilo y Hospital de Moquegua, lo anunciará el jueves 17 de diciembre.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-emitira-sentencia-que-decidira-si-confirma-o-no-su-condena-por-corrupcion-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Dengue en el Perú: 171 muertes, vacunación rezagada y hospitales sin camas UCI a puertas del verano",
+   "resumen": "",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/dengue-en-el-peru-171-muertes-vacunacion-rezagada-y-hospitales-sin-camas-uci-a-puertas-del-verano-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Elecciones bajo amenaza de El Niño: locales de votación inundados, cambios de última hora y el riesgo de nuevas lluvias",
+   "resumen": "La segunda vuelta de las elecciones regionales se desarrollará este domingo, 6 de diciembre, en 15 departamentos del país, pero las fuertes lluvias y las altas temperaturas en Piura y Tumbes, así como el riesgo de huaicos y epidemias, a consecuencia del Fenómeno El Niño extraordinario, han causado p",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/lima/sucesos/segunda-vuelta-electoral-en-piura-y-tumbes-reasignan-locales-de-votacion-y-sedes-alternas-ante-posibles-lluvias-intensas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en EE.UU. EN VIVO hoy, jueves 3 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS",
+   "resumen": "Consulta los últimos temblores registrados hoy, jueves 3 de diciembre de 2026, en Estados Unidos, según los reportes oficiales del Servicio Geológico de Estados Unidos (USGS), con información sobre California, Nueva York, Texas, Hawái, Georgia, Alaska y otros estados.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-3-y-4-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "El Comercio sobrevoló zonas más golpeadas por las inundaciones en Piura: más de 10.000 afectados",
+   "resumen": "El Indeci reporta 5.323 viviendas con daños en la región desde octubre. Ante el nuevo período de lluvias de hasta extrema intensidad previsto por el Senamhi entre el 3 y el 5 de diciembre, el ministro de Defensa, Rafael Belaúnde, adelantó a El Comercio que se gestiona la incorporación de al menos 20",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/piura/el-comercio-sobrevolo-zonas-mas-golpeadas-por-las-inundaciones-en-piura-mas-de-10000-afectados-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Poder Judicial elige hoy a su nuevo presidente 2027-2028 entre tres candidatos",
+   "resumen": "Los jueces supremos Carlos Arias Lazarte, Ramiro Bustamante Zegarra y Ulises Yaya Zumaeta, candidatos a la presidencia del Poder Judicial, expusieron sus planes de gobierno.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/poder-judicial-en-vivo-nuevo-presidente-2027-2028-sala-plena-de-la-corte-suprema-carlos-arias-lazarte-ramiro-bustamante-zegarra-ulises-yaya-zumaeta-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Comisión de Diputados aprueba prórroga del Reinfo hasta 2027 y suma nuevos contrabandos: los entretelones de la sesión",
+   "resumen": "La Comisión de Energía y Minas aprobó extender el Reinfo hasta el 31 de diciembre de 2027. La votación terminó con siete votos a favor y seis en contra, tras un empate inicial. La propuesta también incorpora disposiciones cuestionadas sobre la formalización minera.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/comision-de-diputados-aprueba-prorroga-del-reinfo-hasta-2027-y-suma-nuevos-contrabandos-los-entretelones-de-la-sesion-de-la-comision-de-energia-y-minas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Hailey Bieber y Ariana Grande lo pusieron de moda, pero podría dejarte sin cabello: cuidado con el ‘clean look’",
+   "resumen": "La tensión constante puede provocar alopecia por tracción y debilitar el cabello de forma irreversible. Especialistas explican cómo identificar este problema a tiempo y cómo lucir este famoso recogido sin riesgos.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/somos/estilo/hailey-bieber-y-ariana-grande-lo-pusieron-de-moda-pero-podria-dejarte-sin-cabello-cuidado-con-el-clean-look-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Los unió el amor por los chilenos más queridos: así nació el club de fans peruano de “31 minutos”",
+   "resumen": "Hay canciones de 31 minutos que varios pueden reconocer desde los primeros acordes, personajes que forman parte de la memoria televisiva de más de una generación y chistes que, con los años, se entienden de otra manera. En Perú, ese cariño por el programa chileno encontró una forma de reunirse: un c",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/somos/tendencias/los-unio-el-amor-por-los-chilenos-mas-queridos-asi-nacio-el-club-de-fans-peruano-de-31-minutos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Venezuela hoy, 3 de diciembre según el Funvisis: consulta los reportes de los sismos",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-segun-el-funvisis-del-3-al-4-de-diciembre-de-2026-y-ultimos-sismos-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "No reventó el Pozo Millonario: conoce los resultados y números ganadores de La Tinka del 2 de diciembre",
+   "resumen": "Resultados de La Tinka EN VIVO: Conoce aquí los resultados del sorteo que juega el miércoles 2 de diciembre, que tiene un Pozo Millonario de S/12′300,991.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/loterias/la-tinka-hoy-en-vivo-miercoles-2-de-diciembre-2026-resultados-del-ultimo-sorteo-numeros-y-jugada-ganadora-pozo-millonario-resultado-si-o-si-boliyapa-intralot-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados de La Tinka del miércoles 2 de diciembre: esta fue la jugada ganadora del sorteo",
+   "resumen": "La Tinka EN VIVO: resultados y sorteo del miércoles 2 de diciembre que tiene un Pozo Millonario de S/12′300,991. Revisa también la bolilla del Sí o Sí.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/loterias/resultados-de-la-tinka-hoy-miercoles-2-de-diciembre-2026-en-vivo-ultimo-sorteo-numeros-y-jugada-ganadora-tinkanet-pozo-millonario-loteria-si-o-si-boliyapa-intralot-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias en Perú por El Niño: noticias y pronósticos para Piura y Tumbes según el SENAMHI",
+   "resumen": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/en-vivo-hoy-lluvias-e-inundaciones-en-piura-y-tumbes-por-el-fenomeno-el-nino-ver-pronosticos-y-reportes-del-senamhi-crecida-de-rios-huaycos-rescatados-indeci-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Calcula cuánto te toca de gratificación y dónde invertirla para obtener una buena rentabilidad",
+   "resumen": "Calcula cuánto te toca de gratificación y dónde invertirla para obtener una buena rentabilidad La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM3NSZ2xraHptc0x1dnEyVXBkbjViMWJZLXA5bnlYVjlPX2JqaUljN0tmYU1XZzRnQ2JpV1hwZFQ3YkdsR0tvSVRYTGdhOUZ0RVNqbG5FZ3J3N0U5ZmlrbVpYUWdpMlVWVTZFVDBqTEdwY1podFgtTEJsb04wODRteGozdDdwYmdHZjExS0k3NXVpMWRrSThwSW0wSmZuVkpEOVJfak9vVlB4OTZ3UjRRNl9sNzdQaTRmZmZwSV9XWXFpTjByY2phekFEd1pqZ2l1ZlpHckdERGFpX0pXUFZiMEVIM3RONTVGVEHSAe8BQVVfeXFMTjZSRkJUdWpFaTBlX3lZVWxRbVN1ZG5CVURUeXBUcDRZcjZfZlN0TUpwRHBmYzF6QTMzRVJZV2JNMExxd1lVWDFTeW5SVDd1WGZtYnlQa3Q4amNtZXB1cUpudGhoU1BaYmdkYjd2TDl5VVFzV1h1SDBidENsOXJzMFZEc3dIS2NMTHFZcllqdnFBempHMDNJODZwemlsWnlOdVZsaXRqbGNwM0c4ZGhzVGRxbDQ0Z1Vmd3N5NThqSUlsczZFVUVqdzRYQTVyTXBWLV81NmNlcXFKQ2VZclVuQU5oMUdVVFp4eUlkMk1za0E?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Al menos 7 candidatos con sentencias penales disputarán la segunda vuelta regional el 6 de diciembre",
+   "resumen": "Al menos 7 candidatos con sentencias penales disputarán la segunda vuelta regional el 6 de diciembre La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdDJ6Nml2R2pWQmFPVWgtUUMzd19Wa1VzdC1EMjVkdFpJWm9mVk1WN2xkNWpxMHptWDdZXzQ1WWhXV3NKVkNkdWR5aExnWU95a1RaLUVmZ0lBRVpFQnRMNXVZLVgzRmszN1FTUHQ2ZmRtMExYVk43VzZISFdwc2JCOU4wa3JXM01hZnZuMUtncTRVWUswaVpkOFo4VkJPM1d3NUgzWVBlclA0YWF0anZnY05kY3c2UHpMenBORTBzbGdjZFZNQTBvb010X1otazhSM1FYc3RoZHZkNjZtVXFPbVYteTR0Wm5VclFCMdIB8gFBVV95cUxQWS1MTWZwQmNGbGRFUkVHVWlhcTROM2NUMlp6ZzE0WlhDbUM2emxPWV9Dc2hRLVhYbXB5QXl0X1czOGtGQldBb3RFRy11X2hOMW9qejg3dURYcmpPYWpWZ3NyV2h0bXpVeHNlVTFZamc2ZFQ0MFJ6RmlpRWNkeHVrZkdQVEhFdHJFaG1aa0NLWjEtUlhsdGZ3MmJMbzhfSzV1dkMzOUI1RGlueG40Yll0WkxSMDlVX0N2MGI1NHNvS3hvckNKTnZZTFQ5U09TWHJJWVpsYmdOTUxLY21IdUdNMXRhZ0JkRlJaWTRhM3hYSmN3dw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Más de 7.000 alertas por mujeres desaparecidas en 2026: el 64% fueron niñas y adolescentes",
+   "resumen": "Más de 7.000 alertas por mujeres desaparecidas en 2026: el 64% fueron niñas y adolescentes La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSUk2VWxtVGNZNF8tV29nVEhnd21ENFZhOWFmU25YNDJYY1NJT0lOWnVnel9ZcU1xcjdycHB3TXRhalE2ellGQUJpejF1d1FwQ1FmVmFLTVVHdEVJQmpqMS01R2Q2VGUwdzQzV0tqdHAzbnkxeHVpN29jejFWd2dmSDZqWEdSNVlGTHVjbU9kVThpRkgyVUgzc2dHOGVqMDFVdVdzUnBiTldSOVRZSTRTVktfeGhWNENzeWlxZHZJT0UtNjkzV2xqMzlFS3o3LUN1SWdJOUNsTm1QcTJVZXfSAeMBQVVfeXFMTWd0OGllYU9IYzBEUGdUQWRJMXMzQmJQcUZ2SWNQLWY4MVJ0WVR4UVB0Z05fbWl5bWtxQTVSZm5fNmdDR1pFLVdYdFZEUGwzbjkwcnhPbl9GVDFYYXpZNjNJTW13U1g1ekFkSGoybkNNUFlDU18tOEtnOUd2VHZFM2ZSaGk4aUVja1BJQk50OV9Fdno2VHpzQTV4TTVyWnJtZXU3SVh1aV9JUDVYX2MzT1lBQ0ZNV1JUNkNWV2R5VVowa1pLZUtPdUtEakJ1LTJMQnFjeWpfX2FtcEhxQ0JfNU9qUk0?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Comisión de Justicia del Senado debatirá el predictamen sobre ‘Ley Soto’ este jueves 3 de diciembre",
+   "resumen": "Comisión de Justicia del Senado debatirá el predictamen sobre ‘Ley Soto’ este jueves 3 de diciembre La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeUZzdk5feE05T28xQVBzaTVhbmZQYlZ2RGF5dGM3X1BKRW4zQ3BvQTVkV18wRGE4aUgta1Y3V2hHN3hGMUpHeGpFWW0tTG9hT3BaZzBfREpEbVA0ZFhCeVJKa1NDUUdUN21ndEd3Y21ZMWJ2YlNJRF9xczV4X2JLdHBpVmg0SzYtQnRSU1VvUVMyVXdwbWhOR09hdm9kdDBNVDJxbDZJVXF3RF92Y1RDaktCZzBCOVZYVHc3b1dsMnIzNDJNU25rRjNGVHhrNTZ2ekRxSnZOb0prSWttRGpSUGZMM1BqZHpW0gHuAUFVX3lxTE5ILVFqTm9HdGtWMWNYMmx3Z1kyY3FLeGdWM0xFYnR5bDJlX0J6WTdVSUtfMEhUbUlWVkpSMGJTTTVRTG85WENqeDVfclNmNWNQdHh2U1ZSTlNneWVhSVBYSjUtNEFWS0h2OXpKVnB5SlFRMWNDeUtCejZteExYSUUxc2pWSnprX0Vxa0xvbkZRRUlDQWxtYUpIVUFhLUpnRmRDM1JaU0NUcTZTZ1ZrV2l6MTNFa1pNcHh3dWprVzQxYmhaTlhkYW53eG9GQ1c0ZGRqaXJpdGJSOGtjMzBDV21HVy0tekhVcUFkYWRNQkE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Juntos por el Perú propone ley ‘antiterruqueo’: hasta 10 años de cárcel para quienes acusen de terrorismo falsamente",
+   "resumen": "Juntos por el Perú propone ley ‘antiterruqueo’: hasta 10 años de cárcel para quienes acusen de terrorismo falsamente La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORVRlTUctVlhtNzI0WE5OS1dwQjE4LUo3T3lORU8xUW9PandJbHlnX2ozajFETFNyTzYxTXNYdktxN3BpSW5jM29KTk5Idnl4NUFXXzN1aTQ5YlZFcTdnbFdkN0dHM0pQeUJfbFpjbjJyTWo4MlRZM0tqeXhTWWF2ZmJPZy03NUpVTHoteENKdnlDTW9UdzRQQ2d4dEhHTDdCb3RIcXZnUDBXWk1oeHg1OWw2dWdwOGZxbm12bU1ueE9LcWp4akdPM0ZtS0thdmlYanFNWk01Z3AyMXZsZHhJZHIyVml5TnBXQ2NVNm1uYXNvN0phcURDbEh5MlTSAYICQVVfeXFMTkU0RFV6TkJTdnJiVV9yOG9DTVlZcFpNMVJPMGh4NEN5Nko4a2x5MzFVRkg5RTBBdV83NG9PQkRWOHdiMFhna25xLU8wZlVpUTdDMjg4NjZIQ3hzQVZuQmFrZTJ4TG5rQmJISDNwZnRvZHU4UmdtU2RXV0x1clN6M2F3ZmpKWGgwcm1IcVBMTlRiTWdDTFdTeThOZFNHVlM5YWhBNmVYdmRmblpaQ1k3YWJ5ZXFKOWNuZ0hHd0s5azB3NDBCNWZ4OEhaWmp1MHlkYnNQazBTOFFfelpYbW5Jak9WdW5nckktX3R5dDNCRlRDSXVYczh1N2Y4Y1NDYjc3Rml3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ahora Nación presenta moción para crear una comisión investigadora de la JNJ en la Cámara de Diputados",
+   "resumen": "Ahora Nación presenta moción para crear una comisión investigadora de la JNJ en la Cámara de Diputados La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM0ljZjZUZFBLTklCNmc3Y0VNNjdQNGpxVkdFeHFLZjAxUUgyeEZpWnh6TmE2azlTSmFFZlRsRUVhOVJFYnRjOUxiSGhVUnZISGFYVEFkbTZPTHprQVdoMVkyWFpQTHNsUXpUZGFXeUdsVklHMTExZVFfM0JaajdTYUh3MjZIS3g1V1otQXdZYk1YNUFEWFl0b0txZ0ZJOS1wZnhqUmRyUF9HNGZyT0YtdjhhTFVRN2xEY2VqVnpOMnZmMkFkeG9ZWi10REFGajRuU3E0NFR4cFprX0lyMDlEM29MbWlpTG91QkHSAe8BQVVfeXFMTUpkWkFLcVVId1VyeDQyS3kycFBuSU02d2NpQ0xPMUdFLWpwTy1lM3ZSNVNqcXQ5alNKelZVQWJKRV9HRGNYTmFEaHJiZjMzdkw1dWJPLXFqT1IycU9CVnZWLW9vQkE4d19uQlJJY3BYZGI3ellmUHFvblVyWDBPcjlkcG1qQ2M2SkIzXy1CRmFjTXhUd2RpbFpTMER5N3o4YWpCeWQzcDc2WHdxS01nOGpjUXdFWTdDY2dSLTBxUUVVVEdha2c2cC1XTDF6MzI0NnQxazFmRWRyTEp4MWptOEQ4REFmTUluYmJQMEpqWFU?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Indira Huilca cuestiona al fujimorismo por no asumir responsabilidades en Piura: “¿quién gobernó los últimos 20 años?",
+   "resumen": "Indira Huilca cuestiona al fujimorismo por no asumir responsabilidades en Piura: “¿quién gobernó los últimos 20 años? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcEVDazdxYUFrNnNTMjJkbV93c2xzV3lyS0hFaUZpU0JoWlhoM0s2cDZUV0p0LUViX2t3XzhfeE8xc3dlc2tZRThYbVRzcUVLV3lPMl9UNnBaMW1heXJkQ0pvZXUyLS1pTk1oSEV0bHVZTENmT0hnanF6UDNoSU9Fck1Yb0Q2ZmdqTnFidUJsQXpYWHRnWTU0aXF4RklZTDdXdGFVSUFKOWFYSkVfN2l5Uk1XWDYwV21UTllJZHktcklDZkR3MjdaSWhfYmJGQkpkLWRLcUdkR1Qtbi1Na0p3dnJZVVJoZVJFZ3NadWd6S1dJSXktQkFmRVMydlZtQdIBgwJBVV95cUxPRHF6Nkk5YUQyNDRRQk11cURTS0dfSkh0WlZoVGp5QndlOEVmN2dzaWNiekEzM0pqZjRkMGZEc3pkVE5IOWx5T043dWQzSkxUWTRTSTRFR0htT0lBMTByZGhnVEhka3BGZjZ2TEVLa2tPOGdYWkxQT1ZPcGhySkdfR3NUMjl4OUZjSVhoM3VvNFM4WEtBU2F5VXZJcE1MTW1MWmdUQmE3Ym9VQ0Roak5nLUxqOTJDOFI0V1RiN0t3dlR6WEZ1QXhzOVVqVDZSS1NKRTBhbWZGOTM2b3NzR0NlTHlzREFPbmFQQ0V5WUZwQ3FQOGxMNHJ1cHRnVHE1di1Ic2ZZ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Relevos en el Comando Conjunto y en el Ejército generan tensión",
+   "resumen": "Relevos en el Comando Conjunto y en el Ejército generan tensión La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPci1aR29pS2ZqQmdwZ2dIVTlEV09fR0hyRFRDYVFsWjMxeWhaYnhyY0NxVmtxZ2ZSU3ZKUnpOV283dlhtWDN6MTVlV3Fad1ZiMXh2VWNVcXU2ZFBEWGF2dWZpVWFmbWV2eE1ZdlhjSlRvektrU29tT0g5NUpOXy0xYkdHOHFnSG1LX1hBQlU1Q0hHX3hadGtDazQ3eEZ3SVZMU3V6TjhZdzFNZGdnVnlHSC00aGJQOXV2VFBaQVUycTlqaW1X0gHKAUFVX3lxTE9USVpOejI2ajFaeTdnbWxzRm5fZ2w2LWVwajFvcFRQQTJjLVhQMWtuQ1VMLS1OQy1hYkJHQTFtRjh3VlRid0x6YnVfbzF2MUNPSngzMU5mVjNiWktDcGg4V3lpbW4zYnBreVQ1eUVWdHJlZjFTdzBsZzhXQTJQcjJqZzBvTzdUZE16R0RSd2ZFSDZoSWo5SUYzVnJzZGF1SVdaQklQR1dGRXVKNDFEelJwdUlhZDNYYUVfZlJKWVJYdWpoeFZlT2Ryb3c?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Martín Vizcarra: PJ decide este jueves 17 mantener o anular su condena de 14 años por corrupción",
+   "resumen": "Martín Vizcarra: PJ decide este jueves 17 mantener o anular su condena de 14 años por corrupción La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZnFzeFJFWkxJTlg5S0lpTlp1WFFMSFg1NnJzb0RLc2h3WXFpa2t4VkxuSzhUUG1WR3dZTjNQV1hyN0ZEcjBmQlFaUXJQTEhXSk91WkhqLW1MV0x0b2dUc29zYkU3TG1PbVFRTTAtRXQzUlZZNnJ2X0VXUkVCbjJMcXlKVUVoVmRJMTB0cXNhRElNQ2daaFc3Qjl3ZWxqZFFmOFgtMUtvd3RkWXFFLWZQaDNaUEYwSC1CNWN3RGdLbEVqTlBaUFIwQ2xZTjc3QUpReHNtRjQwUEtfVXRLbWVrVnhRU3Zad9IB6wFBVV95cUxQZU1wQ0Fhel9ncjlwRmQ1c2dvazlRemgzZzJtQXdiVlR5LXRGZ0NhMndGN2RNSVVGYTJkek5xNElhS0tWcW1MM3JVRnVGemRfNEFVdmtyd3p2NEpNRFRkVUptUUZpNmtRa2lDU25WSnZqeUFRWDJ4ZldERkVDX2JlQTNkcFh5ZHE4SmFCV3pvMkVZTFA5Z1hUb3ZhdzkyOVlnaVdhS0g4WjU4a21mRVBheGh4RjBxT2JITVNNTDhfX1NLU09RVDFFRzZlUmNpdkRFZFJnLU41X3ByNEFHUkNkNFN5V2NQUjJwX3NR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Piura: reportan 120 viviendas afectadas por lluvias en Sullana y denuncian que motobombas no funcionaban",
+   "resumen": "Piura: reportan 120 viviendas afectadas por lluvias en Sullana y denuncian que motobombas no funcionaban La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYTZyeVZRX1BRdnFNUzJXN3dlT0gzRDExZ3lWU0Y3dnByOTcxRUJZRE5OV2RwcE1Zc21CeG1wZ3JqdzE0WGdGWUtjcU9oZkQtYzdQNVBfODl2UmQyTmFfd05CNF95Zm43VWVXQWR4bWYySU5HS3dvVDVQUDRhaTZ2cWl5Qk91NDhzVlRTUW5laDBQX0NoS2wxRWkyTm5OVklCMF9aRS1ZcmRaOEphS2Z2ZHNVbUxOdnZlakZDajlvbHVXY0tUX3dEVzk3QkNJbnFQd09Hc0lwNFhhcU5lR29Sd3BOSUNfNjdC0gHuAUFVX3lxTFBZdGNoMDJ3NW9WZXhZX2pEb2FsLWkzM1J2MU44VHZDWUt6dmRuUG5mYW04N29UeTNPYkZXUkVPSjJ0alo0THV2MDFzcEFPQVdyM1FyRWFadVRaNG53eTI0VVZBSEh6Vnh0QlBSRElGVVZHcFlaWTFQemFUVDJNT2ZKaFYwUE9lSkxaOXd2UlFjanR1LXhYZjdJWnBueEc3amZTWmNicWhKaVBRNC1pVFpzZ3BUZjc1d3M4VjluT2VSRm9MWWY0WFMzc1R2SnZQYmVLdVVTQVpHRkdpaVpYSG5QRXBqZG5QT0ZXYlU2WXc?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias en la selva central dejan vehículos varados tras activación de quebradas entre Pasco y Huánuco",
+   "resumen": "Lluvias en la selva central dejan vehículos varados tras activación de quebradas entre Pasco y Huánuco La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUkJwYVp3OGozZlhIU1lpUVZkTzFaLW5qWmo5VE85WlZRa2ZrWHNpcDd0VllVd0F2Z0ZIWGtHcnhTSGM4YmFmMTV5Z0tncDMtLTVJZDNOLTRab3dLSWUwMnBLbUQ2Nm8wZFdPdXZWYUdFODZ3a2hFMGZTWlBRWjZKV2J2VjhOQ1JGbzBCRkJjTEVqLUc2X1FxSDdjQTRyR3J4X3ZjQnpvei0ydXZPRUd0LUlOQnlwMVRWLTlRb0tIVW9WRVk3TW5rbGYtVm54WloxRUdBQU51TnFGNGVKcTVaeXlTSnVmZ9IB6wFBVV95cUxQTGU3aVF5WEpHYnNZQzlnUHhKUlU0SkxDLXZIZk9qYjNzTU9mVlJXY3ExcVc1SlRVdXNudVgtQktfODkxWkZZbFBYOGN4SEZhUlk5UGFMM3NvRHlDOThjWmE1VE5YMWlIOVR3X1UycmF6cGt2QVQ1TW5mZkF6VG1CLTVDUnUxTEVOQ1dSNmh4TkRwXzlMTGFhVFVTcTNiS3NKNHhBSFNJR0RTMVVPWkdSSGx5T0p1RTQwZy1YellyaDU0enhFelpGU0U3WHE2N1JhNGlEOGZIdEpsMmhvVVhUS2dFZnIwcDd6TkxZ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Buscas empleo? FAP ofrecerá más de 400 puestos de trabajo en feria laboral gratuita: ¿quiénes podrán postular y dónde será?",
+   "resumen": "¿Buscas empleo? FAP ofrecerá más de 400 puestos de trabajo en feria laboral gratuita: ¿quiénes podrán postular y dónde será? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdWZlcG1FZy1HMGRzWVhrSElBemUxX2lMSmJwUXpLVS05QWh3MFRtd2ZWdUtjQ01lU05Rb1Y5YmFsbDVBRERLVHV6c1pLOE1WR0pCeHNkMGNESmszT0tqZ0s3NjFHRno1cS1LNHFyWXY0RHlBSktyNEJ3anFTb0VzSktyNURrc0R2aFdHQUtVbTdmTUJCdnpRUEhoal9LZUlqRTdvS3Z2OThmbXBIQ3pKaS1DZ2NabG0yd3Q1X0l3RkdXWm5LMnBXa0poVWM4LW5aMkxra0hKLUh6VTEyZzBIWl9qZ2hYMkl3OWRWek9vcDNCMWM0OFFDZklUZU3SAYICQVVfeXFMTjNubTdMUk9weWNWV09qUWQ1OGR4RDF5clh2MlN2azk4NEdqaFZYSG5nQm5PdEJiT21rN2hSd21mbGJoZ0pDWm1ya0pnQUgzM3RrWnItQkR1VW5pX2U1SENreUdfMEEwUDFjay12Sk5NYVI0bmFEdHk0S3RhdV9ibzB5a1BYbVgtcnNXMEZkVGtyS0ZuSlp0N18zdFVTaEhBcDhNRmxRM2RjVlVVNmdPZ1EwcTdqUG1acU9BQ0F5YW40ZGtHQnQxSVpQMFJ3WmxmRmdCM0NUcVhPbHgxbXlkTHpHNERQcEIwSkxjZW1pZWFtVTM3STRzdEZQZElhNE15Y3Vn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ministro de Salud advierte que Lambayeque tiene la mayor tasa de mortalidad por dengue: “Triplica el indicador de otras regiones”",
+   "resumen": "Ministro de Salud advierte que Lambayeque tiene la mayor tasa de mortalidad por dengue: “Triplica el indicador de otras regiones” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRHRXRzJwaHRaVFlMb1hkRkZabVd5R1RObEUwcVRXTFFlSlc0d2FrelAwT0Y2QW9XRnZsby1UVkJNMnN2WnN1bVBoNnJ0TlJPZzh1UnBMekxSVVRONy1LY2doanE5bVowVldNZFRCSUpsZjdncExCa3BINXRnWDRQbXdJUDlxZUpzUWtVdnFFdmhOTWpYejRxQ0MyTDg2aExpbXBYMlBYT2otQ1ViNUlnWHVkaXR3bXBJaUcwSGF2VnpmUGRuZDg5NUIzbDN4NllET3lzWEQzcDk5Qll5Z1RjNGk3ZXg4eWdMMk5RV3FhMGdKQmR6MHVGUzlOdUIwd3duRE1GaENB0gGLAkFVX3lxTE5JX0tibXpZaG5VQnRnUG15UGZRZ29nbEo2NFpoN2d3dHpxaUFsSHdwaWhBRlZZWWVrWVkzOTRDdld3b2ZJMl9oRjNUeEVVbUpNWHlJOGhGVVN5clI3cE9wVUplbllRdmhxczlRd1VlOG03NV9WaU5ETHNHVzU3ZzdiS1FYUG42dldmMDNRc3Y0V1A2Unp5NWRnN1pFdnZySk0zMkxGOTVQOE9IT21GZkNROHRIeG5zTlAzWVFDYkdYTkFnc0tyaVdqX2hDM3dwSUpDbzJwZzhoMlZSakdrTlhTeHdrVW9HMmQydlBnUUpPT01oVVdMUWRCZHlFeXFFTUNrQzF6RFhlVlFhRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Condenan a más de 4 años a policía que pidió S/20.000 para asegurar ingreso a escuela PNP: alegó tener contactos con altos mandos",
+   "resumen": "Condenan a más de 4 años a policía que pidió S/20.000 para asegurar ingreso a escuela PNP: alegó tener contactos con altos mandos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUW5aM01tR3JaenJGM0k4Y2doOGMwUnhRSkNEWjhNR1M2SkllRnNIeVNyalhuLTV2Ym5qVlRKWjhHOHh2eTA3cEZZQ2NQdW4wNUlZVk1kMWc4ZEwwZWYtRDdRVXR1QVpwcEtYWEJkd0pXQl8xd0VOS1RyaEsyckROakZheFJJVEVTeC11STdNOXRrQlBnaDltWFZJU2ZOZ3JqZTJKcDdqZU1hdnhjTDBqWDRFeVlDYVYtTDlycW4zUktaNUEwek5ZdDJtb21GVnNreU1Bb2NKeXY0VFVBdl9DNzZqcEVlOS1sTzVWc3FTb3JwWWdDcHhKR1czZHkzMW1iY1BMcEFSONIBjAJBVV95cUxNTDVVdVJncXVCTWNqZ0M0djM4VFFIaEpfS3lVMGV6WEh2al9PQkhoaFlZRm9zQWVNU0x4MXNPS0laQUwwaUZEV2JkcGtLYmptMS16ZUxqc0FRdFNsRUFyZEEyRkd3aGVHQmJGX1V3UjJJUXBTd2F2LThENVJIOUEzZjJOWmd2dW9QS3RuNXV0cm81ZlNaLUoxalFqeXBrbjg2SjY1ZW4wYTNYQzkzQzg4TE1sVk93bE90OVVULUE2ZWVQS3ZXUzc5NnhUNDVwNV9LSWpjMXVKeDdlX09DTEpjUU9RM0lRYU41Q3Y4d05sV1VPMUJiWVRveE5zWmpRdk1oTWlwWGxKa0xfN0lT?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias intensas en el norte del Perú y Ecuador: advierten tres periodos críticos durante diciembre por El Niño",
+   "resumen": "Lluvias intensas en el norte del Perú y Ecuador: advierten tres periodos críticos durante diciembre por El Niño La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObmxDV1A5RGVXS0pFb3Z3RTlBdWc2OVZtWXVvVzlETFpUWnJtVV9CRXd1S1ZGRUtUZ0l2a1MtSF9iSE1WTEhOVjIxNG9peGlocHVyXzBwMGlvcWd6MXlmN1BPLTZUNXlQaW5fRFE4UmxvbTY5LVJ4aGlFdWdpWVJidFdLbktVVXAyOTV2UzhTTUM0RU9pNTlXVlo1VVF5U20zdlppc1JSdXZRODlIM0V5cGVPdTNrMDNSV01uLXA4Ylh3dHVpbzZPX2h0M2VUaGxzU0F1WjkxaThqX1cwT1JlTENCZ1VDR21hc1Y3TDVlRE_SAfYBQVVfeXFMUHYwZkhhekE5aVhwVFFaN3A3STUtVVR6MENCa1JCZkdQeUFzc0F4ckR5cllRZWkyUGp6WWJMZmw3YU5rakVEYmQtN0RGOWRwS3h0cDd4Rl9TX3lvTkl5Vlhhb3Q0R1k5TVA0d29JRHBjazI3NGkzMGdaOU15ZnNDR0RpamtKVjUtVUJ4dkY1RkxGSmVnSG1xMFdoRHRuWnBIUHJ6bGJnZzFDdGh1SzUzdlZLTF9qNTM5NTZrYVVtcnh4b0NxeldYaGQtWTN5ZEJBckl6NkRqam5CM0RiTkRLLUdHbGtaOGtUOUNHQlZtZS1vVmRpRVN3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Magos del Reloj: allanan sede del Ministerio Público por red que cobraba S/40 por adulterar asistencias",
+   "resumen": "Los Magos del Reloj: allanan sede del Ministerio Público por red que cobraba S/40 por adulterar asistencias La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXVGZDJLdThWX2FDcTlFQkxDVDFRSG9STl9lcm1PYjFicXFmbmpqZFRRcFBaTEUySHZrOTBsR2diWnVwaVFSWS1qRjlGZjdTT0xxN09vODUyMU1NaU5Qdy1iTWNjWlpEeklqTXE2WTVublIzUE15bUU3ZHNDeXlyWVJoaE53QzU3aWpiZFl0b2d3Q1NWMWt5S3QxdXI0SFJheG9GRjZUZHZncWsySXJkTDJsaWNtTEtaVlJEZ1B6NjF5UnVoQ0hEYkNwQ19CZnZDNkxhRDNwUVc1MF85dlZkeWw2M3dvSFVuNzktZmJuaU1tZmRF0gH6AUFVX3lxTE5YdF9uTzB4NDNfOWxGNXJnV2Z6MFVyVlJMQVFuYk1FZHRRNmpjZ2U3aDhIallNSVBvVTRneTVTTjlUN0F5R0xXdG9oZUpaT0djS2IwQXRuUkc0cUtqWVFPajQzNVNWWjhCbUloS2hZN1NtUC13WjBlTVp4QmdrcnpuTmNBZm5VOGZHSTJ2b1laWm15Ulkyem00NjZaQkVsSzRfdWpUUnIwRXZkVjZHU2diY2pIalR3YWxqaWNSVnI3Rm5MRXE1WTRkQ3NPYUhvRGxhQmkwSVJqYVJHVzY2cTlOUUFNcTlRbEZwQ1EtanpVTHoyZ1dfTi1TdVE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Balean a policía durante operación encubierta y lo dejan en estado crítico en Comas",
+   "resumen": "Balean a policía durante operación encubierta y lo dejan en estado crítico en Comas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlFEcktWMEg2WERlMWswa1dhZkZncHNaZEJuWXNURlp3SjlXQ1pURUI4WjBmVjhoRGZwVFpjYktra2VETFpqZ1JxN181SGpBNzBOeExpNE5oaG8yTHpBMVRKZUpvcFhZcmwxYVdMdjduMWJZeGhnT3ZtQ3hEUnFJUFZQbGZzT0x4TlAxaTV5Rl9jWFE0Nk5YQjh0T1hkdlVvelFuUHIwMzVRT0x4dF85Z19BeXFJaXpXOVVDdEstZEV2MkN5anl0TmdqLU_SAdIBQVVfeXFMTi03eXJOUWJkbEtSV2NJWEZsOFpTQmN1Q3JKdzFFWXktSTFMX3BjVnhfYXpTV21GeDJhNkxrZFVCclBfVGZDYXdRUUVmS0JfNWRvd0p1OGpLS1ZGSnMxOWl3NHNmVVp3NHNZbXBHNlA3YVp6b2tyVVZWd2FjTG1VdmtkSEJFbk9IaHFNN1c2MXBtZU5wdXRNSXBwRlp1YVRyRHV0eUdUUkFIbjRpd1pGMWRlS2hqWlpoRW4yNUxKeGZ3ZWtaQmE4QmUtbFZCSkQ5dGlB?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Barranco: deportistas y pescadores rechazan intervención en playa Yuyos y denuncian retiro de sus equipos",
+   "resumen": "Barranco: deportistas y pescadores rechazan intervención en playa Yuyos y denuncian retiro de sus equipos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNjh6V2paekYtV3JLVENPMW1oT1FzM29ibXlvZWtpeHR4R2M4UUJoTE82aUJfSlc3RDkxSk9SU1dJWGxmUy0zd0pXekRLOHcxNzVwczBzZ216YTV0cUdjQXZkMFFMdENRYzFycVVFM2VTWTI2ejdMYTlNdGlVbldLMmF3SDRDSVYwM3N5QnpYTS1KMDU2TWRTUEZEdUUwdWpSRUNPRW9KVDhWcS1RVjJNQkZmbjVmcVFrOVZBek9kdGlwX1UxR2xzQ09VeldDdFE3clVKT2JQVHRocFVDSmNJdVI1ZTRlcGFWekHSAe8BQVVfeXFMT19MeHFqOHluaFBjT3RfSGU5STJ1TkpHQ2hIc0NXNFJRMk9SMWVrYk1sWDExdzEyT1Z4NDR3V1NDQmt1RHZOZWtEMWRVWURpYktqR0pXendIV1BjSFhVZzdYYzJINW5Td0RtVFpnTGlsZEdicHl2bGNWQWhFajBGaEFXLTFVdlR0UGVjeWpEcEFqNU80RFJJVXZPck1tbVNTUWdGaS1mLW4tMGROSUdFMFV4QlZ5S0E3aHpoOV9EZjN1em0zNlRrVnIxZDVoM2xOV2FOeGpYTzdEQkNKOU0tSVFuRHViZVcwTklybWhpVlk?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Familias de Catacaos llevan casi una semana entre aguas residuales y denuncian falta de apoyo de autoridades",
+   "resumen": "Familias de Catacaos llevan casi una semana entre aguas residuales y denuncian falta de apoyo de autoridades La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSmtZSG9EZlNsR29EVGhWbkI2UHZaYTIybXhtT3BJZklxSE02Rnp5R2Y4ZnRUZy1yUmZ1YWlvaWt6bmdtc2FpMFQtd00tWEJqTFlmbUdRUzJNMnRMejdudUxLa0lZQm1KSTRQbUxVZ2hiUkpfMFNFNFFOcW1NWjYwYWZsSjNKWTdZcWthNkZwdlFrZmpqeXdLbUxydlllX2oyTEd3d01MVU5HaWN0LVNUSEc3VlJ1N1YtYWxNd1k2R2Q0UjNoTExBUXNkVGhWZThFVXRIeHYxUXJqcGxXeWlySmlGU2k5dUZ6ZE1QQlV30gHzAUFVX3lxTE5rNVdZcmVrTHNQZFV2aGc5R0s1aGVUZ1doalhkTEtNWFZ3aXdiSHZSNjBXNGJVQ0VTdkxsaGh0MFlZV29GQTBrTnhjWDIyU0JubV9LNllGTFRnRm1IMFZNVm1CSmZ3RDVjZGR4UWJCQUhiX1RyVE5TVjVSejlMSkFFWjlaZ3J2clY1NG5Ma2tmZDVfXzBIUUpfeW4zcU05VWY3elphOUFXWUFpODQwajdtSExBd2ZuREptbGl5WG5YQlNZT2FVSkdlSmRhemtVMTByTWlyblJWbDFBdnJkVzJ4NmNIRkFkQ25fSkN3R3JadTVlRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Carlincatura del jueves 3 de diciembre de 2026",
+   "resumen": "Carlincatura del jueves 3 de diciembre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEpuYkxmWUwxVVlNb2E0N0xhUkYyTDhMTmdGSDlGcVF0X0xveG5yY2c0bkRnb01saXBMdldDVnNSSWtLWXR3SWpmUzl0MlFoQ2hCRENQMFNTckVlQjZZaWNiNFhGclBraXVLendGa0M5SWNCaTF5ajYzeXFhTjREaURXYmJuYUtEN1dmY2RlaHN1R2N4R0VfczJ0QmJ1ZVo5?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "China enseña inteligencia artificial a sus niños para liderar el futuro",
+   "resumen": "China enseña inteligencia artificial a sus niños para liderar el futuro La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQWs3WDdMcExabV9MWmhzaUtHX21DZVdlSkRlLTVCZE1taDBzelJITWtkTHJGcGg1cVh4SHM3VndMeldHZV83YVRuc0tkVWlSaGl1RzdhcnNCQ080bDRrTGJTbUF6SVFBeU4wQS13V0dvVUszeHhkTVNrYnNBcmY5MFNHbHNYS0VzcE5yaEJEOThOT2k2b2xjU1ItUGlqbjJCUE9UMm9HTTJYQmJjbjhmcU9hU0x6d0hVUHdrVkNTeFg3YUpMenl2WlQzZmtwR25XX3JOUklBa3FMWGRadlRz?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Luiz Quineche: el sanmarquino que pasó de estudiar sin internet a una universidad de EE.UU.",
+   "resumen": "Luiz Quineche: el sanmarquino que pasó de estudiar sin internet a una universidad de EE.UU. La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNREdVeTNsdHMtWGxQUlliWVRUWUVPM0VCajdwa3ZwY1NfNXNxektQY0hySjVmdC1BV3RER0NWX09hMUJPemxRUU1Nd2JuTkRkZTY5VldKaUxuTlZSV21NQTl4ekQtdEszbURKem9VQm10dWYwTG0tMnRNdFdNcmNmN3NwUzVFTWZWVENvcGdxRFd6aUFQbFVvMTBBODhuYmJRRFlXdENNdWpFbVJHZzVyNTFqa2wtSlB6T0lDQnU1RERQZDRpTkN2ZGdFMGk4MG56X3VqeDgtWC0wMW05eWNxRWw1WUZzMFJTR1V5cHQyLUpUWWhYczdmYWtn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Primera infancia: la deuda pendiente, por Misión Educación",
+   "resumen": "Primera infancia: la deuda pendiente, por Misión Educación La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUc5TENkeG9vN1ItZ01aZnJoRlYtT1U4SVRMZzVLWGRDY2pnS2FqYkN6MnA2VDU1N01DWDFqVmhXTUhqd1BIcEJXeVpzVWwtdi1qMEtMS1NkSXJnSmNVdmhRYkw3R190UGNLSzZHUVlKRWFpMVJOVVAwZU9QbmFiR0JvWjJhU2pJY29XNGxibWVnQkwyQjdfMkV1QlR4WDItN3BMU1dQa0PSAa4BQVVfeXFMTl82QVlIWWZLdGF4LVhoc3IyaWdUaXBRTUprMmc5ZURTU01qMWpCMGtXMlZNQk1aeUxZLWFwOGlrMVE4amYybkYyU2pFci1CemlPeDJheG1DZGgxUzVaVm5iUWdQaTRzampTTnZ3NVJTTkdiZjlEOUxNRWRqQmNENm8xem4zaGx5MGhBY0JieFBwSTBPdFViVGhoQ2dNRHVKcUEwNmlPWEFFaWF2QThB?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Otra inauguración? Apuntes sobre la experiencia curatorial, por Daniel G. Alfonso",
+   "resumen": "¿Otra inauguración? Apuntes sobre la experiencia curatorial, por Daniel G. Alfonso La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0FmdjZxd3Y4RTR3YXUxbU5xc1JscTlOOTVsWVJkcmtuSDI2S3FLbUtuOFRaUlEyRzk1X1BpMFFzUUtldEMtSDdxdEc1cGs4Y2xWeWJCWWR4Zkhjd0w0MjFSSlJTX3lYR2gwQWdMU0VGeldXUUgzMHFCRjRZMTNMWVM4OHRKbHFENzR5NV9VM0NOLUNleVViOFlmVUY3N2M4OG1KWlVFOFhBenNpWHAwZU5ISy1DOGNhUEltZHFfdndEVmtEcFBvMDBHUk9QMFHSAdQBQVVfeXFMT09NbWFDeXNaYkx0MUlfcVRPY29YNk9KMmtIa3NfNzFZbXNBekVocFpXRWhJcy02b0tVTWZyRHlTelpROFl6c0dwLWJmbi1pZjYzU29icVBzOGpJa3I1eFdtaWhjNWgtNVo4MHJOTW9zT0ZydGhyX2VjbFBpSU5SQTI5M3QxakdDZmhpYzZiV2g1OW5ab3pxUjFhRUxOWFNFZEFuOUxyVW1mdEZmRGUzV2F4UUQ4b2Fua2RMMzlQWUxkYXE4N0ozSWZDTUFqNjI4WUgzbEU?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno amplía presupuesto sin pasar por el Congreso en más de S/1100 millones: incluye bonos a policías y militares, y otros gastos ajenos al FEN",
+   "resumen": "El Gobierno aprobó dos créditos suplementarios mediante decretos supremos, al amparo de una disposición de la Ley 32744 que permite al MEF incorporar recursos sin una nueva votación del Congreso. El Consejo Fiscal cuestionó el uso de este mecanismo porque evita una nueva discusión presupuestaria en ",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/economia/economia/gobierno-amplia-presupuesto-sin-pasar-por-el-congreso-en-mas-s-1100-millones-incluye-bonos-a-policias-y-militares-y-otros-gastos-ajenos-al-fen-noticia-1720922"
+    }
+   ]
+  },
+  {
+   "titulo": "Decimosexto friaje del año se aproxima al Perú: fenómeno alterará drásticamente el clima en varias regiones",
+   "resumen": "El Senamhi reportó que una masa de aire frío se aproxima al territorio nacional, lo que provocará una alteración significativa en el clima de varias regiones.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/decimosexto-friaje-del-ano-se-aproxima-al-peru-fenomeno-alterara-drasticamente-el-clima-en-varias-regiones-noticia-1721022"
+    }
+   ]
+  },
+  {
+   "titulo": "Estrenos de Películas hoy 03 de diciembre del 2026",
+   "resumen": "Estas son las películas que se estrenan hoy en Perú en las plataformas online de streaming. Revisa aquí la sinopsis, puntaje y trailer de los títulos de Netflix, Amazon Prime, Disney y Max.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-02-de-diciembre-del-2026-noticia-1720852"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy jueves 03 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-jueves-03-de-diciembre-2026-noticia-1721010"
+    }
+   ]
+  },
+  {
+   "titulo": "Minam declara en emergencia el manejo de residuos sólidos en Chorrillos ante deficiencias en la recolección de basura",
+   "resumen": "De acuerdo con la resolución, la problemática se originó tras la resolución de un contrato con la empresa Servicios Generales Rambell E.I.R.L., encargada de la transferencia de los residuos sólidos, debido a una deuda pendiente.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/actualidad/minam-declara-en-emergencia-el-manejo-de-residuos-solidos-en-chorrillos-ante-deficiencias-en-la-recoleccion-de-basura-noticia-1721021"
+    }
+   ]
+  },
+  {
+   "titulo": "Alarma en el Rímac por incendio en almacén colindante a un grifo",
+   "resumen": "Hasta 11 unidades del Cuerpo de Bomberos acudieron a atender la emergencia, reportada en horas de la madrugada. Una persona resultó herida y tuvo que ser evacuada de emergencia.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/actualidad/rimac-alarma-por-incendio-en-almacen-colindante-a-un-grifo-noticia-1721020"
+    }
+   ]
+  },
+  {
+   "titulo": "Callao: vecinos denuncian foco infeccioso y proliferación de zancudos en predio abandonado [VIDEO]",
+   "resumen": "Rotafono de RPP | Los vecinos de La Punta, en el Callao hacen esta denuncia pública porque desde hace un mes solicitan a las autoridades correspondientes sobre una fumigación en esta casa abandonada.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/rotafono/servicios-publicos/callao-vecinos-denuncian-foco-infeccioso-y-proliferacion-de-zancudos-en-predio-abandonado-dengue-video-noticia-1721019"
+    }
+   ]
+  },
+  {
+   "titulo": "Amaia Montero fue hospitalizada de emergencia en plena gira de La Oreja de Van Gogh",
+   "resumen": "La cantante fue internada apenas días antes de un concierto que la agrupación tenía previsto ofrecer en el BEC de Barakaldo (norte de España).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/famosos/celebridades/amaia-montero-fue-hospitalizada-de-emergencia-en-plena-gira-de-la-oreja-de-van-gogh-esto-es-lo-que-se-sabe-noticia-1721012"
+    }
+   ]
+  },
+  {
+   "titulo": "“Es como si nos conociéramos a través de los productos”: así nació Tropicana, la colaboración entre Butrich y Estudio Luxus",
+   "resumen": "Inspiradas en el trópico latinoamericano, las diseñadoras Jessica Butrich y Nardy Serrano unen sus universos creativos en una ambiciosa colaboración que celebra su afinidad por el trabajo artesanal. Esta es la historia detrás de Tropicana.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/cultura/mas-cultura/asi-nacio-tropicana-la-colaboracion-entre-butrich-y-estudio-luxus-noticia-1721015"
+    }
+   ]
+  },
+  {
+   "titulo": "Kim Jong-un visitó tiendas y realizó un paseo nocturno en China antes de regresar a Corea del Norte [FOTOS]",
+   "resumen": "El líder norcoreano visitó la ciudad portuaria china de Tianjin, donde recorrió una calle comercial y realizó un paseo nocturno en barco por el río Hai, según imágenes difundidas por la agencia estatal norcoreana KCNA y reproducidas por medios chinos.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/china/kim-jong-un-visito-tiendas-y-realizo-un-paseo-nocturno-en-china-antes-de-regresar-a-corea-del-norte-fotos-noticia-1721018"
+    }
+   ]
+  },
+  {
+   "titulo": "Ventanilla: hombre fue asesinado a balazos en el sector Pachacútec",
+   "resumen": "La víctima fue identificada como José Fernández, de 31 años. De momento, se desconocen los motivos del crimen.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/callao/ventanilla-hombre-fue-asesinado-a-balazos-en-el-sector-pachacutec-noticia-1721013"
+    }
+   ]
+  },
+  {
+   "titulo": "Joven de 26 años muere tras ser atropellada por bus de transporte público en la avenida Alfonso Ugarte",
+   "resumen": "La Policía informó que el conductor fue detenido y conducido a la comisaría de Alfonso Ugarte para las diligencias del caso.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/accidentes/cercado-de-lima-joven-muere-tras-ser-atropellada-por-bus-de-transporte-publico-en-la-avenida-alfonso-ugarte-noticia-1721003"
+    }
+   ]
+  }
+ ]
+}
