@@ -1,0 +1,780 @@
+{
+ "actualizado": "2026-12-06T13:46-05:00",
+ "modo": "titulares",
+ "total_titulares": 297,
+ "medios": [
+  "Andina",
+  "BBC Mundo",
+  "Caretas",
+  "Correo",
+  "DW Español",
+  "El Comercio",
+  "El País",
+  "France 24",
+  "Gestión",
+  "Infobae América",
+  "Infobae Perú",
+  "La República",
+  "Ojo Público",
+  "Perú21",
+  "RPP"
+ ],
+ "noticias": [
+  {
+   "titulo": "Segunda vuelta regional 2026: 15 regiones eligen este domingo a sus gobernadores",
+   "resumen": "Desde las 7 de la mañana de este domingo más de 12 millones de peruanos podrán acudir a las urnas para elegir a sus autoridades regionales para el periodo 2027-2030. Sigue en RPP el minuto a minuto de los comicios.",
+   "seccion": "Perú",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/elecciones/segunda-vuelta-regional-2026-15-regiones-eligen-este-domingo-a-sus-gobernadores-live-3746"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMk54aTFRdXBoY01GRHVDbzdBT3JkNklLUUNkdVh3NGZUTVB0UXpva2JQX1R2NTQtanZYWHR5dGpHZlRHZGhWajNpWE5qN1VOT1lNVzVYRnJ1MHd2STZwdTV5MVdpdVlSUUJiZ2YwTS1KZm1aaXJlc1k5U2RrcTEzeGNERC1xc2NfMWRfLTNiSEQ4MkpVSFpDU1I4Q2dQZkNkT3ow?oc=5"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/peru/en-vivo-peru-elecciones-2026-segunda-vuelta-regional-minuto-a-minuto-resultados-local-de-votacion-miembros-de-mesa-candidatos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Muere Marlyne Barrett, actriz de 'Chicago Med', a los 48 años",
+   "resumen": "La intérprete, recordada por su papel de la enfermera Maggie Lockwood durante diez temporadas de la serie médica, falleció el sábado tras una breve enfermedad. En 2024 había anunciado que su cáncer de ovario y útero estaba en remisión.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/tvmas/famosos/marlyne-barrett-actriz-de-chicago-med-fallecio-a-los-48-anos-ultimas-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/famosos/celebridades/muere-marlyne-barrett-actriz-de-chicago-med-a-los-48-anos-noticia-1721530"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias en Piura: Fuerzas Armadas logran evacuar el agua en Ignacio Merino y El Chilcal tras recuperar sistemas de drenaje",
+   "resumen": "Las Fuerzas Armadas lograron evacuar por completo las aguas acumuladas en las urbanizaciones Ignacio Merino y El Chilcal, en la ciudad de Piura, luego de las lluvias registradas en la región. El ministro de Defensa, Rafael Belaunde, destacó que la intervención permitió responder con mayor rapidez qu",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/lluvias-en-piura-fuerzas-armadas-logran-evacuar-el-agua-en-ignacio-merino-y-el-chilcal-tras-recuperar-sistemas-de-drenaje-ultimas-noticia/"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/edicion/piura/fenomeno-el-nino-piura-fuerzas-armadas-evacuaron-aguas-acumuladas-en-ignacio-merino-y-el-chilcal-tras-lluvias-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Rafael López Aliaga: JEE envió a Renovación popular su credencial virtual como primer regidor de Lima",
+   "resumen": "Rafael López Aliaga: JEE envió a Renovación popular su credencial virtual como primer regidor de Lima La República",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYXZxVjZnWlRMZDY2NThDVkJpTWRDN1Q3MWdva20xNDZZRzVBQm1wRFNmMHVvSnFTeHlqRllleE1nSG1wN1BWZDNxTlNXZVNnOUJld2cxb0h6TVBOVXVFWEVuOEZzZm4xYlNpd3pNdE1XSk9HLXJvSVJJVzJfbkMteXc1UlpwV1BTZmlMaGZvNUJkaE40S2hFaE5xUkpqWXJQdEY4YVpwMUV6cF9DZW5yd19Lc0pEa3ZrMldsNFpDYmpleEw0UU90QjNFSUJSZno5ZkViVGs2bW16eXBZbzVYcTdRNWdGbFFVb3VzRNIB8gFBVV95cUxQRmhxSFI2OHI1cDVkRnpvWUhwWE1XVV8wc2U1RFY5TVVSM1V4RFE5clBURk1wUE52TVFIanI2d3JER1RERmw5cU5TSkd5NHltZVVXd1ZVQXgtR1NldHpVZ3luX2NjUXdLZjNCblhfOFI2bUpNQ3QyQ1JqU2tDbHZFRHdZY0FvdmtqUmVVczVDZFhLSkhpVEJtbmlXMVVfejFSUU9ISTNoV1l6cHN2ZFZBLUlVNDRRa3NsTVFGb1hIUVNXQkFSVTR4U0M5dVQtcWhMOGxJTUEyTnM0dkp3STNvWXRuS1R6MjREYUhCZmlMODFWUQ?oc=5"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEdiN3JDVTZGcTJtT25wQzgwLUVNMU5oU0Z3dndOQ0h0VEN4UXVLUUUwUVQ1dVljVHpPRkV6YngwZy1wREZOT28zUHdrRWRwSl92WS1welpXaHo5Nms0eHpTWGpiQ3F6Y1REZS0wQzlkblJmczdEUnFBMjItTkFGdFdhVUpQMV9QcmR3dmxEdkZWdkVueUh5S3RLZXZXbHVkU3h4aEc2MA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy domingo 06 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-06-de-diciembre-2026-noticia-1721504"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTDBNVE5hQ2c2anVtdS1oM1VSQW1VaDhvcGZyWG5YVFNVZWREdFNOQnFMYVBMNjJ1blktR1ZUTVhNVVNZaldCZ2t1Z2s1UkdaRGozZy13eVhOYldFMjh5VXlrZ1VBMk9ZZ2tuSS1LR1VXR244Z0pocjlsZ0pEampCbWd3QV90THB5YkZXaHMzUlVZQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ejecutado por fusilamiento el autor de tiroteo en base militar de EEUU",
+   "resumen": "\"Nuestros soldados llevaron a cabo esta misión con profesionalismo y disciplina\", afirmó el secretario interino del Ejército.",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRjhJZkZ3WkwwQmwzMm9OV3JJVVhtVDdpOEpCVU9mWEtwZ0lSbDJwaFpIUzFMSXYzMzN4VktvSzlQZ3dObzd2NDVVdktyOWxPODVSYjAyYVpUcExUbXJfN2hmV0h3N0FRZE00NnQtS1ZPQjJpMVhoNWFyYnRYZ3g1amptZjdiYzlpZDlqZ3o2dk9xQ1piNW5nRWFfVzhZYTQxNmNiSDFpT1NWeVR2bHp6OUZVQTlpQmxOeHNZ?oc=5"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/ejecutado-por-fusilamiento-el-autor-de-tiroteo-en-base-militar-de-eeuu/a-80151327?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "JNE: ausencia de Jeanette Alonzo en entrega de credenciales no impedirá que asuma la alcaldía",
+   "resumen": "Jeanette Alonzo era la segunda regidora de la lista para la MML, detrás de Rafael López Aliaga. El Jurado Electoral Especial (JEE) determinó que RLA no puede asumir la alcaldía. El motivo es que ya ejerció el cargo en 2023-2026, y la Constitución prohíbe la reelección inmediata.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/politica/jne-asegura-que-jeanette-alonzo-asumira-alcaldia-de-lima-pese-a-ausencia-en-entrega-de-credenciales-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/roberto-burneo-de-jne-ausencia-de-jeanette-alonzo-en-entrega-de-credenciales-no-impedira-que-asuma-la-alcaldia-de-mml-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Tensiones políticas marcan el primer acto público de María Corina Machado y Edmundo González",
+   "resumen": "Simpatizantes del oficialismo venezolano perturbaron el transcurso de la caravana encabezada por la líder opositora María Corina Machado, en el marco de la peregrinación hacia el santuario de la Virgen de Coromoto en Guanare. También se celebró una misa con tono político, mientras el obispo retomó v",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-tensiones-pol%C3%ADticas-marcan-el-primer-acto-p%C3%BAblico-de-mar%C3%ADa-corina-machado-y-edmundo-gonz%C3%A1lez"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias en Perú EN VIVO: últimos reportes del Senamhi hoy, domingo 6 de diciembre",
+   "resumen": "Lluvias en el norte del Perú EN VIVO: conoce las últimas alertas del Senamhi, el pronóstico de precipitaciones y los riesgos de inundaciones en Piura y Tumbes.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/lluvias-en-peru-en-vivo-pronosticos-alertas-y-ultimas-noticias-del-senamhi-en-piura-tumbes-y-el-resto-del-pais-reportes-del-senamhi-crecida-de-rios-huaycos-indeci-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Quini 6: sigues los resultados y pozo estimado del domingo 6 de diciembre",
+   "resumen": "Quini 6 EN VIVO hoy domingo 6 de diciembre: Controla los resultados del sorteo 3432 de la lotería de Santa Fe y descubre si te llevaste el pozo acumulado.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/argentina/quini-6-en-vivo-resultados-de-hoy-domingo-6-de-diciembre-2026-controlar-sorteo-3432-y-numeros-ganadores-tradicional-desquite-sale-o-sale-loterias-de-argentina-lbposting-ar-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "La Tinka: cómo jugar, plan de premios y resultados del domingo 6 de diciembre",
+   "resumen": "Resultados de La Tinka EN VIVO: Conoce aquí los resultados del sorteo que juega el miércoles 2 de diciembre, que tiene un Pozo Millonario de S/ 12'542,518.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/loterias/la-tinka-hoy-en-vivo-domingo-6-de-diciembre-2026-resultados-del-ultimo-sorteo-numeros-y-jugada-ganadora-pozo-millonario-resultado-si-o-si-boliyapa-intralot-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en México EN VIVO hoy, domingo 6 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía SSN",
+   "resumen": "Revisa el reporte de temblores en México para este domingo 6 de diciembre de 2026, con la hora exacta, magnitud y epicentro de los últimos sismos que registra el Servicio Sismológico Nacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-domingo-6-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-ssn-microsismo-cdmx-nnda-nnrt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Lotería Nacional de Panamá EN VIVO: sigue el sorteo dominical del 6 de diciembre",
+   "resumen": "Lotería Nacional de Panamá EN VIVO: Conoce los resultados y números ganadores del Sorteo dominical de la Lotería Nacional de Beneficencia de Panamá y descubre si eres uno de los ganadores.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/loteria-nacional-de-panama-en-vivo-sorteo-dominical-hoy-resultados-del-domingo-6-de-diciembre-de-2026-numeros-ganadores-chances-premios-lnbpma-pa-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Ley MAPE, carrera contra el tiempo, una crónica de Fernando Vivas sobre el trámite en el Congreso para el fin del Reinfo",
+   "resumen": "Se habrán sorprendido cuando vieron que en la Comisión de Energía y Minas de Diputados, ganó un dictamen que aprobó la ampliación del Reinfo. Pero, ¿cómo?, si los que se oponían de Fuerza Popular (FP), Renovación Popular (RP) y el Partido de Buen Gobierno (PBG), sumaban 11 de los 19 miembros. Faltar",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/ley-mape-carrera-contra-el-tiempo-una-cronica-de-fernando-vivas-sobre-el-tramite-en-el-congreso-para-el-fin-del-reinfo-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Segunda Vuelta Regionales EN VIVO: últimas noticias de las elecciones 2026",
+   "resumen": "Segunda vuelta Regionales EN VIVO: a qué hora inicia, dónde debes votar y últimas noticias",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/elecciones/region/segunda-vuelta-elecciones-regionales-2026-en-el-peru-en-vivo-a-que-hora-inicia-donde-debes-votar-y-mas-para-este-6-de-diciembre-via-onpe-jne-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Canales para ver Boca Juniors vs. Rosario Central: horarios del partido por semifinal del Torneo Clausura",
+   "resumen": "Revisa los canales TV que transmiten el partido de Boca Juniors vs. Rosario Central por la semifinal del Torneo Clausura 2026 desde el Estadio Gigante de Arroyito.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/argentina/donde-ver-boca-vs-rosario-central-en-vivo-gratis-por-semifinal-del-torneo-clausura-a-que-hora-juegan-hoy-y-en-que-canal-tv-online-transmiten-partido-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Chile hoy, domingo 6 de diciembre: últimos sismos reportados por el CSN",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-5-y-6-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-socaire-ollague-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar hoy, domingo 6 de diciembre: conoce cuál es el tipo de cambio",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 6 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-cuanto-esta-este-domingo-6-de-dicimebre-tipo-de-cambio-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "VER AHORA, Gremio-Palmeiras EN VIVO con Erick Noriega: transmisión GRATIS y ONLINE de la final de la Copa de Brasil",
+   "resumen": "Gremio vs. Palmeiras EN VIVO: revisa los horarios, canales TV y dónde ver la transmisión ONLINE de la final de la Copa de Brasil 2026.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/futbol-mundial/gremio-vs-palmeiras-en-vivo-hoy-gratis-con-erick-noriega-por-final-de-copa-de-brasil-2026-a-que-hora-juegan-canal-tv-y-donde-ver-partido-online-streaming-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Ministro de Trabajo de Bolivia renuncia tras polémica por hablar de “mujeres tóxicas”",
+   "resumen": "El ministro de Trabajo de Bolivia renunció tras calificar a algunas mujeres de \"tóxicas y conflictivas\" y reconocer que reprodujo prejuicios machistas.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/ministro-de-trabajo-de-bolivia-renuncia-tras-polemica-por-hablar-de-mujeres-toxicas-williams-bascope-rodrigo-paz-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados Sorteo Zodiaco Especial EN VIVO: ¿a qué hora inicia el sorteo?",
+   "resumen": "Sorteo Zodiaco Especial 1771 EN VIVO: Conoce los números ganadores del domingo 6 de diciembre y descubre si eres uno de los afortunados premiados.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/mexico/resultados-sorteo-zodiaco-especial-en-vivo-numeros-ganadores-de-hoy-domingo-6-de-diciembre-2026-pizarra-de-premios-youtube-lotenal-mx-loterias-de-mexico-lbposting-cdmx-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Telekino EN VIVO domingo 6 de diciembre: sigue aquí la transmisión del sorteo 2457",
+   "resumen": "Resultados del Telekino EN VIVO: mira aquí los números del domingo 6 de diciembre de 2026 y sigue el sorteo 2457 del Telekino con un pozo acumulado de 350 millones de pesos.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/mexico/sorteo-zodiaco-especial-en-vivo-resultados-de-hoy-domingo-6-de-diciembre-2026-numeros-ganadores-y-lista-de-premios-del-sorteo-youtube-lotenal-mx-loterias-de-mexico-lbposting-cdmx-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "El romántico beso de Rosangela Espinoza con su nueva pareja que desató furor en redes",
+   "resumen": "El romántico beso de Rosangela Espinoza con su nueva pareja que desató furor en redes. Rosángela Espinoza compartió en sus redes sociales detalles de la nueva aventura que vivió fuera de Lima junto a su actual pareja, el piloto Ricardo Sala.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/farandula/el-romantico-beso-de-rosangela-espinoza-con-su-nueva-pareja-que-desato-furor-en-redes-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "El fin del Reinfo",
+   "resumen": "La estrategia parecía bastante arriesgada, pero finalmente tuvo éxito. Fuerza Popular, Renovación Popular y el Partido del Buen Gobierno apostaron por las ausencias coordinadas durante la sesión de la Comisión de Energía y Minas del último miércoles. Con ello, permitieron que se aprobara el dictamen",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/opinion/columnistas/el-fin-del-reinfo-por-hector-villalobos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Roque Benavides: “El Perú debe iniciar una nueva etapa, donde la formalización sea política de Estado”",
+   "resumen": "Presidente del directorio de la Compañía Minera Buenaventura analiza la situación de la minería informal y plantea no solo un proceso real y transparente de formalización como política de Estado, sino que también apuesta por empoderar las tareas que tiene el Ministerio de Energía y Minas.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/roque-benavides-el-peru-debe-iniciar-una-nueva-etapa-donde-la-formalizacion-sea-politica-de-estado-reinfo-ley-mape-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Zelensky critica no haber sido invitado al G20 en Miami y pregunta si quien manda es Trump o Putin",
+   "resumen": "Volodymyr Zelensky acusó que la decisión de Washington sobre el G20 favorece la posición de Putin en medio de la guerra entre Rusia y Ucrania.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/europa/volodymyr-zelensky-critica-no-haber-sido-invitado-al-g20-en-miami-y-pregunta-si-quien-manda-es-donald-trump-o-vladimir-putin-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Aldo Corzo se retira: ¿es el Puma Carranza de los años 2023, 2024 y 2025?",
+   "resumen": "El capitán crema anunció su retiro tras 19 años de carrera. Se despedirá en las finales ante Alianza Lima, pero su historia con Universitario continuará fuera de las canchas.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-aldo-corzo-se-retira-es-el-puma-carranza-de-los-anos-2023-2024-y-2025-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Problemas profundos, reformas imposibles, por Rosa María Palacios",
+   "resumen": "Problemas profundos, reformas imposibles, por Rosa María Palacios La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0hzQ0drMnZRR2lCZE93cXhRQnNKZURzd0VQWG1BQTUwQzRuWWpiRFo2V3VVSEx3Tl83VktncjRUdlVZdGFhZno4d3lFOFJ1UGFPY2tlRHNxbWhReG9RV19qRGFWNHAzeG9ibWZ6WThIVnh5Z2tWWTFSZV9xTDZwbVl6ZDA1b1gzdE9SWWNEbXdkWmFYTkFzUURHWWtUUWtHT0xaSGNaeW81VXVsaGZUZNIBtgFBVV95cUxPX1RPSmZBaDdtejZldl9TQThyNkUtSjNqUndQcl9CcU9LdGNvYVNwRVZVYWNQclhGajNhZFBwRDFmQk5ydVFyenk1LV8xR3NkWThXTjZZaTNhZk1QaXVQZjhBV2Vua00zZjRwUGVndnVpZ2RIZTA2NDd2N1NWbG1SRm40NUFqUzBKZDYxX0NuZDgwdHJ5VEZKUGczaTVWdkdIOHpyVkRKbF9fNzMtR2hHVnNLYllEUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ollanta Humala: \"El país necesita resultados concretos y eso no lo veo\"",
+   "resumen": "Ollanta Humala: \"El país necesita resultados concretos y eso no lo veo\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0p6bl9ZdjNaSUdYYnQ1YWpFWHZPSXdoZGloNjV5WXcxLUhmdnJFWVZtU3J3U3BEd3ZSLWpKcXR5UVNqc05MTVlYeFRpZ2p2d2lYdDRjaGRVa3ZKOFJrLTRDTUZRaEhUcDlidlViRmhLUHRhUHJMc3U4Z3k2RjJxT19qd1l3SXowY0pWeVhycFFPUTlaVzdNejhKWGhxR255WHdzWmVyS1c3aXpRSHAySlQtd0V3OXRs0gG-AUFVX3lxTE0yVGJ0Y2Z6U3pXajlCSXNUbHJSX1BRY1JDcnoxUVBMbVVwM043ZVBuUF9yb0pONkk4MWNnYkk1amxRY3JNSm1MQnhGeGYzYWswcGM2U3ZVVW9IejdZR1haODJfeno2MWFSREJHVE1VXzRfSW9OWVdXYmZlZlFvN2htNEY3dXo0ME1NZDFCb3FSdVVVTl8xaE9ad1ZaTnNZd2l0Y2ZuSExkS19Nc3FvSmprOE1UUl9sTFpxOE9oT2c?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Dengue supera los 140 mil casos y 176 muertes en Perú: lluvias por El Niño agravan el riesgo de contagio",
+   "resumen": "Dengue supera los 140 mil casos y 176 muertes en Perú: lluvias por El Niño agravan el riesgo de contagio La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ1BkRWxoTWRnYWVIcDNrd2FEdE9wSDZ1eWhVUkpfTVRkZ0Fma3ZBRjFzZHJacTVlbzl5c0xlbEwwc2hFUjFCUDBraHRmVlI4WU4zQzJBNXJ0OUVpM0JKaE4tNGZwM2d2a0RHbXA5SXlKRmRXamVlYUU1X1dFUVFJalg5VE9scm5lWExpMHJBNXVGZ2dNcGxoWVFaRG5JV0xsOU5VTHFmMXdCbUdISEIxUWZudU56Uk0wLTFYMEYxamI3eWI4QVdJQmJ5UENsaWx4ZDhLUWFoa0tqc09EWWVfR2R4d1JEeHNX0gHuAUFVX3lxTE1xeGVMVEY4d25GZ2ZJc1d5ZE1JTy04bzB4cFpfLVIyZW5Oc0JLT003V2VLMEV4bGxicnFpT1FjanZPSm9mS2VwckZmY1VjNkF3eURXeDRNSzkxMEhBX194OS1tR0dXaFJvS3REV0FGbkVwVWI5bl8xamFSc21lb0ZpdlBPcW9qTHRnemRtd0Z5enRLQnl5cXRsMFY5Z1A5YV9MSUY0WFhrX2t3M1Jvci1pTDFiUERmSXpwN0Q0M25FS0NTaTlXVVhzYjVqV0JxcTZXVGNQVjFPS0JmaGZCcUUxWWxiRTZndzV2bnB0Y2c?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Administrar la crisis no basta",
+   "resumen": "Administrar la crisis no basta La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVjlTVnYzbVBMcnVxN0NiMHcxNElfdWxGMm80NEVKc3VmWFEwLVBVMFdtLVRSNFFaVkQ3cE5YU1BlWDR6UjBDTTQwMHRjX19uMjdvUTUtb0l3b0tBSUhFYXdsU1dpSk00OVlpQm1BckpBeUc5Z3VDZVkxYmNyQ2I3TmtDMnJaZ9IBiwFBVV95cUxONlE2NDQzTmRkM2VaMmJMamdTbU5jY0gzWHp4SkNac21IaGQtNlhkdVAySDdkcXVIc1gzRnN1cTdqd2doekdscGRVRkpieXctX3R6Xy1ZUkgzX2V1WGRWaVNoYnVwVGRGZHE4LXh4RWN2ZEJuMUdHdEI4djNoSmVSSjE1QnQ3YnhWMTdF?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Reinfo: Senado podría ampliar plazos de la propuesta de Diputados para que mineros se formalicen",
+   "resumen": "Reinfo: Senado podría ampliar plazos de la propuesta de Diputados para que mineros se formalicen La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSVFHMThCV0F2dTdxSzdoa0NOcUZWQl9FVUVSdUV0SXRYNFRKOHgwMVZHM2dyQXFqSHZJSDFpeVFjREVFS0FDSEZkZXZ5aVd5MktwVlJFQ0FmVUpJWVU3aV81N1ZCYVUxZllUNjRDb29ZbDV4N3lZYnRRS25QZVRMRWF0b2ZCYWcyaXNzUFhlb2F3VmNnUHJWU2tZUWduRGlrWFRUeXA2VVUxdVllakg2aHgwb1ROSzl1dFZkOE5udUhjcEljcm9OY19vRjQxbDIzc2xjcTBHcmJfMFpyWEVGVXloVEhJd9IB6wFBVV95cUxQMkZEOXlTN2dDSmVJc3RwSkl1VTF2ODRodV95MHRtTTdWSk0zTWZ4UnpfTDBBMENHWEptM0F6eFFmd3NObmg0VlRJVFp0dXdtQnR1LWZOd1k3c01IQWljTzluVHFQRXRUSnpkWVRTaDFONXRBZnNHYWMzajA3bVpzZlFYZEJERmxaVzhyR3dISk9BczM0RkRVWVBhVlFNLXk5bTFLcEpxQ2hnQzNPbUZKRVNXeFhWbnNzUjVveGF3cG5OazZ6ZzdSVFlIU2lVRXNpaS1wdnY1dGlQT0dabE5UR3VoakZ5enlPcGR3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Segunda vuelta regional 2026: 15 regiones elegirán a su gobernador regional para el periodo 2027-2030",
+   "resumen": "Segunda vuelta regional 2026: 15 regiones elegirán a su gobernador regional para el periodo 2027-2030 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeHlZeURJdkpTSFBaSnk5VWhmRU12WEVPNUJFQi0zbThfNlJYNkdSWTJxbkVmZUEydUVyamc2NWx0OWQ3YjRDZ0dKZEVwZWxyQlR0NXJXQmxEZTNIYzdmQmw5VWpvcGoySEpGc0MxTnB3dHY4N1ItSUo0NnFnZ21iZG1CRHdHSWtZdXRmblJ4T0l3N0wtWmlBVURzQ0Q2OFE5VVN4MmIyTnpSYUtjUk9jTnlfOU5ZUGoyLVBSdERTQzVZR1V4TEQ4Z1ozZEpBX283bXp4Q1NwOG9RbGpCbVBnWVRMRkZ6MEphYWNj0gHwAUFVX3lxTFBxbmRZZ01qQjhqNzdCbjQtZ0Q5VUFHSVZiOU1Zd1k1Zl9mbFNWYzV1cjJLZjI4RkJ6bFQ1MzhpaUM5ZWkyWlR0YkE3RFFvbmt6UUNhMnJTRTFzWGR3NTk0X2pKWjBndjNPM05WVzBjelNhcDVqNzJSdS14V1RUYy14bnhEWFY3bVVPcWw1VHBHZzNwd090Rm9PYmVoS0tPUUN2azdLNUpfaFh4SUtRcW9jbk1YYzJlTk50V3V5MVlEeVZfMWk3SEZGN3MxSWZwVzFKWHZLSlJkU0hMMnA3cTZYWkdjZGdweGNhcmlPeERUOQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura",
+   "resumen": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkk0VUIzdG85ZllLS1JHUU5SeEpuajUzNFU3X3FvcktXdDV4eWFkZU90TW1uaGxEd05fSHZ0UVpYUGN0NFhVemdVS3VSZjNIZUE2d2hfbE51ckU2LXdQc2FtR0ZuSHZrT0JPM2Q1R0xvaE9EZE5DVDFwTkc2TjZjVUFhTThlV2ZMTHVYOC1nSE02TzlPdXhCSExvY0ZkUXhLMWZuTHUtRnMxLWJDa19LdTlTRGVDSFRhaHF4X0oxTjdHVWd3Yk83S25sT09XcWp4YzkwNGFXWm5GOXIwMWRaNE1pbVFCMEt6akdvY05ndWI1OVBWamZfTkpwYVU4c0xqakFmUtIBigJBVV95cUxNR2o1ODJiWE04Um5MVzJnNXMxcjJYeU1UOE52RV9sUHlMMWtKU1pwQm9wZ2ROZUFxUVYwS0REakZmQkRDTmZ5d1l6R3BZZmtwd0NoWV81Tkc2T1dkOWoxdFMwRk1BN3ZwZXFwZXBGVlNSZncyTXdoZEVQdDFUbk56MFRNZkhwUHJ1bzNYOVJrWkQxQVRRSm53eWl2bmx0V3ota1NTcmpXQURiYjVvZTQtZS04cGtxcHBWci1oeTFPSEc5UmN0NDJTOEhyMDloOEoyUFFvOUY4YW1kNFU4OUd4T25kUGhHaXVNYXBld1hKeWFSRmZEVXg1bzQyUkYzX1hvQlhGRWd6TENldw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Mauricio Arnillas ante inundaciones por lluvias en Piura: “Ica también se tiene que preparar para lo peor”",
+   "resumen": "Mauricio Arnillas ante inundaciones por lluvias en Piura: “Ica también se tiene que preparar para lo peor” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcExGeVBpNGhLNVd3QWdpaFpQWHE0cmotVHJLOVgwMkk3cUpyQUJ6cDVxU2ZvV1NQVWF2RzBkRVlleFdBb1RQQWF0VzVIckQzOUhRSTZ6UjYtUW1FX2djeGhoOFlJOUYzd2tfX051cHFOZko3RFFZNWkzc3phMEszNXVQeHpELWVaajJ1b01tQXNOODVfTWtjZzZ6cmd2UWwzYWIzTV93b1lnRHVOdzVHS01JejYxVDhod25JbzBDZVdKaDg1UFlVSTYyY2RUM2RGeE9nOHpGal90VTI4VXd4WVNFYkZIaTBVXzVBRkQ5Z9IB9AFBVV95cUxPSFNmQ0xISWowOVFlcl95UERjRlBabGstemNST1ZoQjV2UWxsV3JHZVZYSlhPanBldlBUaUxZcEFHLVNqZjlheThoc1B5QnVpMzRCTV9lVkl4SFBXUDY3bTgzR0lRZm5ydmlXSEJYdUNqclBzQ2l4R0g0Njg3N0djOTBRZGNheFZBeGt0ZlBISXNSZ2dKc2xnLWlJMTVwbG1vSFZYTUREeXRDU09SN0xldGt6S3hpUXlfVjU3UVRDOVRrTVN3aEJkeVhpc2EzblF0WlN4ZEFiTkQ3X2ZmUVNKdDlNZmllSDNZS2RHOGdCRExUTUFY?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Federico Falco y Esteban De Apellániz, operadores de Fernando Cerimedo",
+   "resumen": "Federico Falco y Esteban De Apellániz, operadores de Fernando Cerimedo La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSXpUaWhXLWZtQk9zNFZYcnh3cG1OaUMtUVBEVy1QUGxlRDZSSk1pQUFlb0dJNHhueGpjMWdjcmNURWhBOGU5dmE0d0NSZmItNlZvRE1QT1AtTGpVVTFYcDZ6Q0lKZTVwSW1zdnVnMXBOVHA1QmlKeHo4WkI2Z3loT1ZyZnNJRHIzQXJkWHlXN1RKRW5FWlZEV1ZmaEFrdnFDb19ONGxOaHhFYXZSQlFJWmYydWtYN3Z5bEhZY3M0cktNVGNONkZ4akQ2WkQtWkJwMGNySUVaSTE5QV9MaDBhWWVlYTdhbjdmcjhYYThBY1R1QdIB9wFBVV95cUxPeEhnMVdKVDZSc0tyUmk2VnpyamNEUDMzSW1BNE9GOE5YQXRXMndCdzhHNktaeXcwcVk3ZGtlQTZNQ2xJczZKbU1Pb0RjNDg1THZKSk9QLXlBb2VPVkxqX01GbnV5U2VpNm1Bbk1FQ05BNVlkREJzQ3h5bEN5X0xLMWJ3dXpVZEl1N1I3STFIRUl4RHptVzI3RmJheTdNVWp4OWllc1lFYldKOXlMd05TcTNwTG5nTjk4c29Pa1Q0eWFiYTY0Z0JoQzdEWW05WEVKc0tXN01IRkIyWGlybDlHNkkxSjNmWXNRaVlhUGpiTjhPOGQ3bFZJ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Roberto Burneo tras ausencia de Renovación Popular en entrega de credenciales: \"Ellos van a tener que ir a juramentar\"",
+   "resumen": "Roberto Burneo tras ausencia de Renovación Popular en entrega de credenciales: \"Ellos van a tener que ir a juramentar\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQW41TWYyQVRJenp0TGN4Z3FXVU53NWRGNDlPX0NoaTd2UmZhZ3Awek9EZGpTNnp3a2hnVVRzSFJjTVV3VGNHTzhEU1NOM2tfcEpOSldQX3FvWDFVTC1RX1ZMRkVDTmdCUVdVcDdtakk1U0M0ZWU5dGJCSUh6bExWYy03UEtEcDBJZEh0VnZPcVFOTFFGSXR2YkJQUWpUVFA4RC1ueWZoWTZXVjNhaFhLay1UQ1EwQXVWUW1hbUdGUlI2UmNQRDlCallicmNDUkNrZ1B1a3R4ZkJUa3VmUkU2emNTa2FZbHl0eG0wbVpuN011VUEyN0hSRml6TU1HN2pY0gGGAkFVX3lxTFAxOGVmU1dBTmU0ekotdG5IUXJCdmhVbUdmY3dweDhtZlpwN0NKN3kzcktXeG0wcFlaTXZFdEtkMmtZdlQzVVlITC1Pb010RXBObnczdkVSMFU1VUtIVHk5WkRSdVFaRFRVUlYwRV9Qalp6U01hd1pVWTJXRGxhRm1RdUt1TkRIcTBpdHVnNTZZV2Z1djhCX3h1VE1JTzRPYzhvYXk1STkwT3JtTlI1NEtGdWVtSUVOVVRpeTNKTUhLV1MtNUtPNVBNMmRVdHNLbUg4ZXBRUFo4VTZNUlo1b2g0OGgtQ1lLLVhsUWFJcFU1Y1BVOGZ2SjVSUWdRUDBGUlBkTmEyemc?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Aldo Corzo se retira del fútbol profesional: le pondrá fin a su carrera tras jugar la final de la Liga 1 con Universitario",
+   "resumen": "Aldo Corzo se retira del fútbol profesional: le pondrá fin a su carrera tras jugar la final de la Liga 1 con Universitario La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPb3NzYjZjcC1lX1d6Y2I0U1R4OXZmcXJHamUxNWZnckxaU1p4NHNNZ1EyNEdDcFlKUFJiTjEwSlB1ODZnWS1wWWJwaDVrMFpSazc2dy1pV2g0em9TS2gzcmgxMnhDYzZxUjMzaWhHZndLeVlfamMyNUxDSjhnc1VrSFlGOFdTZE1IVThCdUhCdUkwWVpMdHBWUmwtTmplSV9oQVhiREpBQl9yR25DYUJEelBLZ2dFX3JMMm9JUXh6Z1k3OGFJQkhTUXN0SVdMQWYzT3BpUUVQYl8yaXRHMlBZcFdPWWR1czQ1ZGZrWkcwSVh2SGJkNWNMVjVKV2djVnPSAYQCQVVfeXFMUEE2ZWFLOE5XWWxQWk11QmJXZ0MtODMwMkhvWHlGQnVTdGtpNU1GUkN4NkJjdjkyN3hBSHhDblNrSm1PRzhvXzVMLTFwdUxDNUc2YWV2TDNraE1BMXdWWGE0QVFwMWdYV19Sclpqbml1MU5sYWdQOFRxaVRqS2EyWktweE5PUVN3amRiSHJVeFI5R2xFd2FBVnV2XzRWVzJnTzlFTjl5VTlHdXh5RGRlYlR6RlJEZWZHMHdYVnFndUUzcXlvMzBLUTFEd25HVmZoMVVzUjFpX3BxVWZoQTNzZWxXMTBMVHNvZnd2d29JTkpzVE5YcmdTQURKMTcwbnc2Ni03OUg?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Electores de Piura enfrentan calles anegadas para ir a votar: ''Y estamos en colapso por el dengue''",
+   "resumen": "Electores de Piura enfrentan calles anegadas para ir a votar: ''Y estamos en colapso por el dengue'' La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3BDcDVWS2JxRzhLUEk1andMdUttWWUyZm5KNDlLYldsaVRsb194SzQ2dGp3Wjc4WXlIMFh1WTBYZWZKaU9oOTB3bW03cFlJcHFYXzR2Sl9jbmlzNWpfWmpjVDBsdjQxUDFSQzQycjh0Qlk1OEZnUDF1bGhDSE9kSkNQTXdvUXhTS3VWR0dRektkdWJRZEtuMDAxaDhVdFhIdzhNT003d3JjUW5zRjJnaXNMaUlXY0I2TzFoNFV1VS1JaE9NcG1rVWVBd3JWZWZRUkZFYnIzTFZuVUptdEHSAeMBQVVfeXFMUEZlcVllMk1nQk15VVlIdjh5NlozTEp3a091ZE1rSlNrUUd0LThIVXFxdEM5VEhQTlZzUFFpTXBNMjlTazNFOFN6LVBmN0FGU0c1ZmdaaXhMOXhSZm05M1R4Zm1JX0FTcVNhUU1XeHJQWXZqNzkwaXZJcXhxckpOMGk1SWl5VHdQNkVXcng5OGVsdVBEQlpiWUx4QUtyZVNnQkVlQzdma2ZZWXM2T3R4X0tQWHQyZTJmaTd3UVRxY0ZjWUZtNjd3M09mSmJ0NHh6TmNmLWdmSFBsekNUR2Zha3d3MFE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Fujimori a Verónika Mendoza: “Podemos quedarnos en la crítica, en el debate (…) ¿y qué ganamos?, nada”",
+   "resumen": "Fujimori a Verónika Mendoza: “Podemos quedarnos en la crítica, en el debate (…) ¿y qué ganamos?, nada” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTkVRRDd5WDVibTNWeERnYkRJTmU3bXh2SEM2RmlDQ1c0dUFZODNWQ2FWSGQzYzZBMmtZVE1lLVQtSzNGdElMQ1d6UEZYWFRTd3ZxMUVfSFVVeWtsdVlET0pWWnBLOERQeEFkaXdqRkZzQl9WU01VNlVydjB5RFJGY09qcjlscE85Q1RpNGtwdWIwN1BvcVQxY2hOcTd0LVNiOUZMeWpmMkdiLUR6Y2h5Z0NRaGFXYnBzSS13Y0JCd25tRFJsQTltcWJnVnRTQnJHSDh4aHBjcU1SOW1KU21XTNIB5gFBVV95cUxPd21KRTZ4aUdLQ01VMGVyMzBMVVg2dnJXMVlRS3otRGpGSk9LalBjQUFMcC1nLU16Ml9ha3B6OTVYaUROZk8yVDFVTW83bFBSaldOWFktOTlzNzdBMW11SFZUQ0J3ZFNLZDJadXdsYmpzeERkQmZpSUNpdWNfeGdndERodml4N19pZzBMYlQtSG4wbnVjanJhSTVwcmVVdmF2XzZkSElkZmxsM2RpN0s3MDM0UEFtYms4Rm5uY3dfdDhkSGZQWXg2VnZKUlJjcGxudG9qRHVicWl2anNTcVBqV0dJNFJhZw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Extraditan desde Chile a ‘Yeikol’, presunto implicado en crimen el periodista Gastón Medina",
+   "resumen": "Extraditan desde Chile a ‘Yeikol’, presunto implicado en crimen el periodista Gastón Medina La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOHNoVDltSDIza3ZoYS1ZZ3VFaWZKTTBkTnp4d1hJeTZsc3lNWmV3U3ktQlNlNmdoWjhyaXIxUTZQSFVUNDYtUWFCZ0I4RjJ0SHZEMXkzT2JpbUVDQXNjTUdzdC1vdHVjanVKV004LWNGMXdIUWV0VTlRLXVSdmpxaXNPdk9rN1hYVUVxNkFqd0dKUktGLUpQWjRfTFlpc0lBSFRjeTlNX1pMOEY5T0Z0M1JiZ0tTRTNteHpFNGRtcWpIYjhfSzQ3VkdubUczX3lfWVA3VjEwZ1NDZHVlLS01UFFidVZRTzgtMW1JbjlGMkrSAfYBQVVfeXFMUFdkMkhveTk2akMxUlFMTWczOG9TWHVVZ1ZfblZiRVlQTUM4dWlFZVRRMFdSVXM1MklxbzVVOWZ3ekRZbElmZThZWUkzZHB4dFc1d3FQU2Rrc1FLQnZndFJSOEJrVlNTNkw3MS14SFpyMk9fZ3h5bmRmUFlQUE9zc09VaDhNVVNQZzNtQnNnek52WnRyd01qNXRqd1pOcjMzOWJTMGc0UnJfZTRxaktjU3lTTDUtd2R6UHlkZ2pCUW90UzJZM18zZVBPQkRzcGhNQVlSQXQxdjctTzVlZTRrS2dfUFYtTU1lQ3g3WUxyN25YVzFLNU1n?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Despacho Presidencial fija ingresos de hasta S/12.200 para trabajadores del régimen 728",
+   "resumen": "Despacho Presidencial fija ingresos de hasta S/12.200 para trabajadores del régimen 728 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNanREZEdFZ3l6NlZobE9fNzZCWW5oektkcXBfSnFiLUQtdW5fd3dqU1B3U091UXR5amtFblZhWUx1Vmo3SHVPWUU1a2xJR2hKeFdKMlh6eGFueDVLamd1Wk9NQkdRZ0l2R0w5LUtYZERrdzRYdjg3NjR5YndBQWpkVk83dXBEUmlCdVJZbW5WdEgyNGNKeTd2TVQwb19ib1VCS3BwMjFBR3ZfVmd5LVJVOGVnN2tudUJzcXVjc2JFU0p5X2xDQV9UbDJPeUpmRElyR1FJLU5UUDjSAd4BQVVfeXFMT0xyVnlWTHVJSjlDV3JuUUFUVzY3TFExN1BKaFJobGl6MHR1WWZBU3R3TTlVYjNwMmNCSXNDbUJGUEYxa3I3YUE4bFpaN1UyYks3bzc0UlItRkhNOE9TRGxOMXhXekxsOHByTXNQRzlSZVJTUjAzZ3ZheGR1d2EtbTNQNHo3YnVTMHlWZnJ1WWttRGx0dlI4UUwweW8xOEhWVlNrV2xrZk5WSXU5TG5UWFd3Z3BYUUdRWU1fZUlkWkMwTmJuQnVUYjFDd1RkUXR6VkJsWFJVS201c0g4T2hn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Fernando García señala que Carlos Espá ya no cuenta con el respaldo del fujimorismo",
+   "resumen": "Fernando García señala que Carlos Espá ya no cuenta con el respaldo del fujimorismo La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTW5uTWtfbUhUMFJFMzR4bDJBbjhEeFE3ZG1sQ3R3RkVoQ04wNEh6SVRaOURmVVF5TzN4STF4eThPS3AxeFplNDRCU1VTa2lLOWNMbXU5S2IwbTNuOGtaY3NaYlF0MlVDTG90eWxGdWhMdlh3LWFPNXFTNlgxMkVKZTQtaGVOTXF4TXY3OVFlaEhKOHdEbWFFR1Z4UENwMjBGeDhmalo1eG5PRmt2aTN5WjNlb1BZNkktNDcyY1NJVFNQRVBLMlZaQU5HWS14bXF0OXFYUkFB0gHbAUFVX3lxTE9zblhrZEtMT1hCUFR6NFhieGdTVnZncnZlVG1NYjE4bHNxc0tGNXRBUHIzbnRWdEdUM3ZCUkl0Mk5sZWNTVmFWSGVfWm5ncE9SWVJGLVA2dmlYRmloakpUalpieUxBbjJyVnNXSU9NVEowdlNTcmV0RmNuM0hIVFlIdzhvdndvUl9XTFk1eVU2RE1xSWVfSFFYbjlzVUhRekVWelNSSS1KRkQ3ZVNUZl9xVVo1Y2Rwc2pXQ0lyeXFzVHRLbGFDWGplZ3NZUXRVem5SQTFwd3pyQ0VvVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Audiencia de Pedro Mo: fiscal no logra precisar dónde se sustenta la imputación por adoctrinamiento",
+   "resumen": "Audiencia de Pedro Mo: fiscal no logra precisar dónde se sustenta la imputación por adoctrinamiento La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeHJHVGFBR1Nqay1kUVoxSmh6cnlnY0c4YVZCNERIMHBWR05zbHVaU1BLME50NlI5d1hpUjN3bExjYkwtQkg0N3JrMGllbVNycHRaT2tBZk8xSVQ0eVBMZDhJY3plcVpOTE5Wd2tnUTZDOWVXeUdwM2hxclA4MFcxZ21lbmdoX3RlWDFVbGEzOFNfX2RRN2lfUEFQVGtMcWFWVHdZeVNtS1d4bUFsTWRGYk5aWjBEQnRJY2hVbzhHUkN2T1pWSTRnTldvNzEya2R5WmtLQ0ZGMkF1bWtxUGlJaDFvRENIZjFhbEHSAe8BQVVfeXFMTVVnMDhYS0JFZ1NNQ05HbUpCNmgzTXNXWk5oU3BlaDlNTG5HZUx4dWNSS3RDTm50TklhblMtNmVhb1NnVF9YX0tMM0xLUi1RaXFYUGlqdnRkc1ljR01aOFVrSmtaSmdoZmt2LUpENFM5Z3VLblpUaFBudWVyZ0ZNUzljNm15UU01SzVJZ3lYWndKT3NWWlpnTTZ3MEdyaGFhT2R6a3ZRRWdBY0JwQW9LcmliMnhDSF9xeE80T2tYS0dkR3cwMWlOa0c2N242VUk0R0dpanVTbnBYeHlXMFZla2Y5SkNlYkM3aDVOVDZwUEE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Río La Leche: Senamhi advierte riesgo de nuevas crecidas por lluvias en Lambayeque",
+   "resumen": "Río La Leche: Senamhi advierte riesgo de nuevas crecidas por lluvias en Lambayeque La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM2ZOUlY0MFMzQlV5RXJ5VTA5cmo1T2xtS1UzejNldkkzb0t3d2VFZk9aUUhpOGFBMDcxZFYwRjE3NWFDNlBNbU83MGo2SVF2N2Zta1l0NkhaSG9MbDlIZDZQVzNodmotTlVrclNERW91S2pEcm5yTG5yMVhtX243V04zRWNabFdoZVJVSmNqUFduMzg1Y1k2UWFyT0FzZm40M1IzVEdTck14NDZqWGhrTnhTbXhmQV9YQUZpY2VoM00tdERMMkVNc3AxNNIB0AFBVV95cUxPU3RQNElVa3lYUjVGWU10YWxIYTZSMnUyT1dXYmVnMXdlX1kwV3BIREJIM3JBcFYtUVNOeWlCY0xuZkxLUGNSMFRPSkIxSnRvVzBJTkQ4dUxzcGpOUE9jRGV2aHM3UjZ3dGppQlZzZEw2NVk1bmZaWDNvQTRTR0xtdDExUHlQZkpENktHQTJWNE5VeVJGZ2tZYmRienlUcXdrUU1Nay1nMFJ5QVJ2VlhwZWxxX29CQmRlay14SnhQN0xLY3pYRzVhTDJaSzhxa3pJ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias golpean el norte del Perú: Piura registra más de 50 mm de agua acumulada y Senamhi alerta por crecida de ríos",
+   "resumen": "Lluvias golpean el norte del Perú: Piura registra más de 50 mm de agua acumulada y Senamhi alerta por crecida de ríos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMjZfZV8zXzdtQl9tTWZHWm4zX2taMWVKTkRkcjdHMkl5YjRPZnhFejZSSWxZVWotUmhoSlVQbGZPd1ZxckJBeHBGMUtxODRFWnMyWlQ3N0FkQzJ4dHhaWDJ2anZrRXN5akVQRk5LNHFPUkNObWs0WFA5elNMWGdDdnE1S1lQb3hIdU5vbGRueGdta2ZXS2djY3o1Ry1QXzR0Q3ZkdmNYRlFYWU1iVktrb21FV0hLZW1MQUdQdGRVVXNzN0UzU2RLbTZXR29mNEl1MkJsWi1PS1FXUlZFWUxyOWFQZWFBQ2NrRmNpYk1pWWNtN2N4ZkRhWTRB0gH_AUFVX3lxTE1NNUpNcFdrX01VbE8yTFc1c05KTHgzWWJxT1NQT3VyZzNSSUtSYzhxVGxOaDJ0ajhuVERkT1NRODc0ZWRheGE4WjFRLWE0MFpNZ1RhUVgwRmVvRDRwRlZDcE1sNnEzVkt3QUFGSjBpZ3U0dGswT2JrcE9jWlBTUktOSUc2Smp6NE01dXJYQkZhb0FuWUtQbU5lZF9rSzlBclJpMU85RmVaV1Y0VUkzMVdrZGhzV2hWUFhLUy1PQlRwYUtVNlZheUo5OHNZaHZlLU92V1hzeDJDUERRV3BkNlBoQll4Wmg5STJKMjhjM3BoV2JMRTBRQzJ6X0E2UWJHZw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Sedapal anuncia corte de agua de hasta 16 horas en 5 distritos de Lima este lunes 7 de diciembre: revisa las zonas afectadas",
+   "resumen": "Sedapal anuncia corte de agua de hasta 16 horas en 5 distritos de Lima este lunes 7 de diciembre: revisa las zonas afectadas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS1ByX0NTUktTb2ROc3V3d2lVeDVTUzBNejZ5eHJNY0dGNWtCWUY4ZmFwSURJbWRkUW5OWDJUTWl4cXdKME5IU0tzT04tLWRtNWFaUDMwdUtJREN3bEU2dmtfX1NrNUJzV2VvNW1fYk1uZEV6T1p3QWRFM1ZEbGpLRm15d3lUcmN6MFRmaFhpTUtsU04yMndld2pZR0RxbTZLLWQtNGZxdFlkbFhPbWxlc2lRdUhNOWVVSFJOZFZJMlFNYjFjRXA3Y1NsRjBhUmJWVVZLaUZZdS0zUTBhdkdzVmlpOUx4d1BKdloxOUtGZHhqdjDSAfgBQVVfeXFMTTloWEE0NkZpYTNmajZIMExvVzItNlpVQjVfeVVRTDMtRFZNazJUQVlGeWhaZXF2dkRWWVNOcHkwLXZmSjJmbmpxeW5YQm5UY0lFbmdGcnl3TlQ5YkZDdUVzVnZ0VHg3ck1SSmhtYzktWm5IVENfRUlFVXFUSXR1RWp3U1V5ZzgySlNQbWc2N1MxTXp3a0JhX3A0UHpveVZpRjVRTlM4ckc3M294cEp3Tl9hZlRaTXV0WVcxX3gxcHRYcHR2OTVYRlV6OWd0TXRBN3RCNXV3REdrVThoZGlpQUlaVUtjQVBKRGNQdGJRVDgyN1NKLWxLcGM?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Callao: cuatro personas son asesinadas a balazos durante el fin de semana pese al estado de emergencia",
+   "resumen": "Callao: cuatro personas son asesinadas a balazos durante el fin de semana pese al estado de emergencia La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUDZVYUFfSDZRR0JhQVNIUTB2UGRNQ056SVhfVFlXZG00TDBxWnBmYlhMMy1fdWJ1UjNqTFFtNmM5RzQwS0FWNXdvbzJiM2RLMzc5b1RRTlZyTk1NWGd0SzJycXhTdzJIdnpiZmR4NHhiMnNhcGd4SEE2MEpTNDJWbUcwbkZFbGdqdWQyS3VqWFhkYlRVcXZwOW9EcFRvaE5IMzFBTnVPdDNrRURmY0gxd001ZFhQSkptOHliV2tnV3lqNmhPYlB2SXRoX2xmRVpXMHgyTGt0UmdCRVVRdFFTRVBCNnlyZ9IB6wFBVV95cUxQcXBDdXVUX2cwX25mNVQxcHh3Q0M5NldXRDJzdHVVb3BQT2dUWTBneFhwZ0JEV2hOcmNmYTlPaFVIOEdIYTJabDJiUWhGeEVPdmhodDJ4Nm1hWDl5MkVFZmNYZ29UOFpGQlUxRzRIaHFCZ0U2QWRwNkFDUEQ4YjVGVmh2UV9YUndXUFM3SXVsaGZSTldvVWNpSEx6QjN0TGNXT3VfY3hXOGVaRVR3T2VMakppazJMckdFZ0dmb1hPTVlWVjFUZ1pRTkY4bG5JRTRORFlWN25ldDRoeDFlOU5nVVFscVp1V3pxWnJV?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Oxapampa: Defensoría y Fiscalía investigan enfrentamiento que terminó con un muerto, 8 heridos y 11 detenidos",
+   "resumen": "Oxapampa: Defensoría y Fiscalía investigan enfrentamiento que terminó con un muerto, 8 heridos y 11 detenidos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEwtSDhZNVp3ZTY5YWpDZGVTVXNON3JwOWhSM0tkb1Rnb0N2dEJhM1RWSV9KZ3dqa09HZGc2R0I4NHBsaElrWnBHaXFERDFWbmd2RGNHUElJbnRFbXRsY0toeWlFc1lWdnpyTC1Da0JjZnlCQzllc3lfMkkyako2VUNSSXl4TXFvRF9FOXk5Z0hNNXBNVmstYktzNnJxcllHR08xcTU3SXdBWlM0UVdlUHlza2RqMWF4R1BjRjFld0tFUERBZXA4VlV6dnM4cEJqclAzcFZPNTdycUFDaG5sQ1ByOGhLQdIB6wFBVV95cUxQbWEwUjNsX3ZxcHBYaW5RYXNXVTlIN1BvSV9OcFRFWGJmYUJrZTNuZXpfbzRJcDZ2NWI5ZEdPMkJTNmhQd0toTm9aZG1DbUczZ0hYTTdoeVcwMVFrSWc4RzFtNjJMcWJvdGxSUWdkSDlvSGxBbWRRbEdHbTVhcnVlUlhwbEJ1MnZEWEtOcjRHXzRKbmJTOV8xaTc5bkRBSUU1NDVRS3EwSHBPeXhkY2R1NWFjU2FSZURuV2FnUnFLUl8tMjNqeUhuQk5lWnVIVmtFQ0JiT21Mb2JNYmkzR2V0LXkzNFVMck1Yam80?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Contrató a dos sicarios juveniles para matar a su amigo; los tres fueron detenidos",
+   "resumen": "Contrató a dos sicarios juveniles para matar a su amigo; los tres fueron detenidos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNzBHTlp3Z003RjlKOTRnWnJaOE1lQUVubjFidDR3dmlxdXFLa1RYQ0EzenBZMWRUZHdZb3BqblZNY0JySDU5Zm1SZzQ1aHA4Wl9TY2ZqeXNMblROT1lMUm5FUVBXS0RDcGE2b3RtRm5lYlNRRzN6dVFqd1paUTJ5eXZIVEVzZFZnU0ZtaUtNcGttSGN2SDFqT3AxTUZBMXliZ0RhcU9fVHZWSnkwTWFwMS1SRkdIbVd4SEtzVXJLdFEzZTRMendHbUhUX0NBZXFqWjVFZXRQM05BRFMxTVZuVGpzYjVLaXRyNWfSAe8BQVVfeXFMUFFGRHRRMG1DM3lpdV9mSW1veFRSSnp1bkJUMURBdmloa3lLbkctLVlrWnZYSWVFUzFsU3dMcW9MZElVVDhRZ3BKQXRqME43Q3E2dmswekFJRlNkbDVtenhBSnlLVC1FMEJ4UWQxbTFrRlJnOTdWeGx1NzRna3VhTE1SZUZ2OUtmdkh2dkJWM3RpeWMyRzd2cnJHV3BhaGdwWnJGZUxwdnBRRGhtcXcxZ3Z3S05sdTlncE0xMVM1ODNndVh0WDdIRTJkaE9BRWhCaWE1WFlzMlcxd3NDa0xCVXBTOTV5elJfNzdOckExOFU?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Senamhi alerta por lluvias de hasta extrema intensidad en Piura y Tumbes hasta el 8 de diciembre",
+   "resumen": "Senamhi alerta por lluvias de hasta extrema intensidad en Piura y Tumbes hasta el 8 de diciembre La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSEJuLVZNYm56ZnNnRzkySUlzRm9QeTJEYUpYV3pDWHAxTWR2NGVVX0g0MDJJanZtWFZvYjhEd3F3MUF5TkZoUmh2dXJSek92SXlDNWdaQ29aYkU3TDRWV2pNS3BETVVLUVZkMk1WbzhMa3JXTUswWUFqTE9UQzVXV0NhRkp3NEVMenpnaF9jTWUxQ1IweFZDalAzUXFFYjlaMWQxUHlwUEg3RjhmalRnbWs2bUt3emVKWkVaUjk3VnVHUTAzcVJHT2t6SlZLUkhWaTJSREVFVVlNMDJzZGlZ0gHkAUFVX3lxTE1RM2NFcTNRcWlGbWdoZERubGhZWlZiY3BQVGtNZGpOTU1CTlR6bC1OVU0xZTBDWnZ3X3R0T2NGYXh3Mm51Z3JNYXFOVGFSTGFPZHFWdl9rbEplX3B4WlpRdXdsMktfMTAtTG1HX2FaRlc3Wm15SDluMXZLRXpxak9ZbW5TaHBQaTh4ZGRwOVlneXBNOVlUS2tId2FOTjRSSjdOVzFVOUxMeGpWTDBXVlIxN0k0enQzQ1hwYzlpZkR0dXhQRk1kOUFsNWpwQVBvTWw2NlVvNlZyalZaUkRfTWdrTDI3YQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Premier League: Tottenham y Arsenal igualaron 1-1 en el Derbi del norte de Londres en el Tottenham Hotspur Stadium",
+   "resumen": "Tottenham vs Arsenal se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-tottenham-y-arsenal-miden-sus-fuerzas-en-el-derbi-del-norte-de-londres-noticia-1721390"
+    }
+   ]
+  },
+  {
+   "titulo": "Liga de Francia: Esteban Lepaul ayudó con doblete a Stade Rennes en victoria 4-3 frente a Stade Brestois",
+   "resumen": "Stade Rennes vs Stade Brestois se enfrentaron por la Francia - Primera División. Aquí todos los detalles y resumen del encuentro.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-stade-brestois-pretende-extender-su-racha-positiva-ante-stade-rennes-noticia-1721388"
+    }
+   ]
+  },
+  {
+   "titulo": "Gremio vs Palmeiras EN VIVO vía DSports: juegan en el Mané Garrincha por la gran final de la Copa Brasil 2026",
+   "resumen": "Gremio vs Palmeiras EN VIVO: sigue la transmisión del encuentro por la gran final de la Copa de Brasil 2026.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/gremio-vs-palmeiras-en-vivo-con-erick-noriega-a-que-hora-y-donde-ver-en-directo-la-final-de-la-copa-brasil-via-dsports-dgo-partidos-de-hoy-noticia-1721534"
+    }
+   ]
+  },
+  {
+   "titulo": "La Premier señala al Manchester City: fallo acusa a directivos del club de ocultar irregularidades financieras",
+   "resumen": "La Premier League concluye que al menos ocho altos cargos del Manchester City conocían y aprobaron un sistema de financiación encubierta que permitió inflar sus ingresos y reducir costes.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/futbol-mundial/manchester-city-fallo-acusa-a-directivos-del-club-de-ocultar-irregularidades-financieras-entre-2009-y-2018-noticia-1721542"
+    }
+   ]
+  },
+  {
+   "titulo": "Ley MAPE: diputados de Obras y Buen Gobierno expresan posturas distintas tras aprobación del dictamen en minoría",
+   "resumen": "En diálogo con Ampliación de Noticias de RPP, indicaron que los integrantes de sus partidos respetarán la decisión final que tome el Senado sobre la Ley MAPE.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/congreso/ley-mape-diputados-de-obras-y-buen-gobierno-expresan-posturas-distintas-tras-aprobacion-del-dictamen-en-minoria-noticia-1721529"
+    }
+   ]
+  },
+  {
+   "titulo": "¡La Muelita es de Primera! San Martín goleó 4-1 a ADA Jaén y disputará la Liga1 2027",
+   "resumen": "San Martín goleó 4-1 a ADA Jaéne, en el partido de ida de la gran final de la Liga2 y disputará la Liga1 2027.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/segunda-division/san-martin-vs-ada-jaen-en-vivo-a-que-hora-juegan-y-donde-la-final-vuelta-de-la-liga-2-link-bicolor-youtube-gratis-partidos-de-hoy-noticia-1721462"
+    }
+   ]
+  },
+  {
+   "titulo": "Piura: vecinos tienen dificultades para ir a votar tras fuertes lluvias en Tambogrande",
+   "resumen": "Rotafono de RPP | La crecida de la quebrada Miraflores y el río Piura, en el distrito de Tambogrande, impiden que los electores se trasladen hacia los locales de votación para ejercer su deber cívico en las Elecciones Regionales.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/rotafono/servicios-publicos/piura-vecinos-tienen-dificultades-para-ir-a-votar-tras-fuertes-lluvias-en-tambogrande-noticia-1721545"
+    }
+   ]
+  },
+  {
+   "titulo": "Exportaciones peruanas baten récord en 2026: en solo 10 meses superaron todo lo enviado al exterior durante el 2025",
+   "resumen": "El crecimiento estuvo impulsado principalmente por el sector minero, cuyas exportaciones alcanzaron los US$ 67 664 millones, un incremento de 39,8% respecto al mismo periodo del 2025.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/economia/economia/exportaciones-peruanas-baten-record-en-2026-en-solo-10-meses-superaron-todo-lo-enviado-al-exterior-durante-el-2025-noticia-1721544"
+    }
+   ]
+  },
+  {
+   "titulo": "Real Madrid se aleja de la punta: empató 1-1 con Athletic Club en San Mamés por la fecha 15 de LaLiga",
+   "resumen": "Real Madrid no pasó de la igualdad en su visita al Athletic Club. Aurélien Tchouaméni fue expulsado en el primer tiempo.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/futbol-mundial/real-madrid-vs-athletic-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-15-de-laliga-2026-via-directv-dgo-partidos-de-hoy-noticia-1721469"
+    }
+   ]
+  }
+ ]
+}
