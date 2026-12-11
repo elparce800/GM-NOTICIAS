@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-09T01:48-05:00",
+ "actualizado": "2026-12-10T22:37-05:00",
  "modo": "titulares",
- "total_titulares": 298,
+ "total_titulares": 309,
  "medios": [
   "Andina",
   "BBC Mundo",
@@ -15,268 +15,301 @@
   "Infobae América",
   "Infobae Perú",
   "La República",
+  "Ojo Público",
   "Perú21",
   "RPP"
  ],
  "noticias": [
   {
-   "titulo": "Alianza Lima vs Universitario 1-0: gol y resumen de la victoria ‘blanquiazul’ en el Monumental por final ida de Liga 1 2026",
-   "resumen": "Con golazo de Paolo Guerrero en los minutos finales, el equipo de Pablo Guede dio el primer golpe fuera de casa. Los ‘cremas’ jugaron todo el segundo tiempo con 10 hombres por la expulsión de Alex Valera. La revancha será el domingo 13 de diciembre en Matute",
+   "titulo": "Congreso suspende por 120 días sin goce de haber a Julián Pérez Mallqui por presunta agresión a su expareja",
+   "resumen": "El Pleno de la Cámara de Diputados aprobó suspender por 120 días sin goce de haber al congresista de Juntos por el… The post Congreso suspende por 120 días sin goce de haber a Julián Pérez Mallqui por presunta agresión a su expareja appeared first on Caretas .",
    "seccion": "Perú",
    "importancia": 5,
    "enlaces": [
     {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-universitario-en-vivo-cuando-jugaran-la-final-de-vuelta-de-la-liga-1-2026-noticia-1721893"
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNXBLM01DSi1TNXU3ZW5kNWJmT09PYVljcmtqaHNzUk5lbjZYSGNmbmVVaHoxZDJDbDJERDRGb1Z2b0xQdE9fQlY4OG9mOTZWd1pnTmpYQTdnM25Ucnh3NUJfTDdTT0dGOGduY1E2UU9KcmFycWlSdnBBMVNURU15NjI4ZkUwaGtaR1RrVEhLVlJJY2N0XzU5TV9yMXJfdllVbm9EQWJ4VUlJZlM5SHdsUXlHdnE0MG14dDVnNEpDLXVWTXVPSHZMX2JJcS1ZcEdFaGRrbzhYYWU3ODBrUkc2djdsSy1KZVg0YndlUW9fZFJGSDdZRnZ0adIB_gFBVV95cUxPVXNHNXVyX3BmNDMtaWVTNlZDSGVnZlVSOG1KU0hjZGlqRnBwVV9VdHJ3V1lpUjBkaWgtWEFuMmI5dnhPeHlzRnBidExVa0NRajNicWpqU1B0cTlXNTRkWFh6Tm12c1VHM3hncGhmNFBXZUdacnplejN6WVJFRVdoamRiWk53MFNkcUhJWkRLRHVBWEJ3V0dlYW5rYWZ5REFGLXFteF82bEhLRXpoTHFsUkcwbUljQ0FFcUxvRWNhUmhCaVVTX0NFcjNYNERkOTE1bXhUZW5CaG40YkhLLTl2WENReFJoajY5Zy1kRmM5ZjFkWlY2ajFMZGxldWdRZw?oc=5"
     },
     {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/deportes/universitario-y-alianza-lima-disputan-la-primera-final-de-la-liga-1-noticia/"
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZFl0b29rbGtLTkRPTFRyUUVmS05oSW9hcVBtd1FmWXkyTXU1YjBqbk11RHBLVnZNZjAwM3h5YkxpU1hpWDJycDhGdlZFRGt6RlpNN3JZMkk0Q0p6OE52enFKWjhGb05HWVZyYVpXMTIzTldyc3ZITEluNmdjOWduN21hQXNnZXAxUXpuSmkxTU1vazRlZkFJc3lpeGQ4LWZYSzBzWmFqSml4TlI3RVdKNDRnVVBtM1A0ZFd5Yl8zR2dOcVF0WGtsSlBxdE8xZzA?oc=5"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/pleno-de-diputados-debate-suspension-de-120-dias-para-julian-perez-mallqui-noticia/"
     },
     {
      "medio": "Caretas",
-     "url": "https://caretas.pe/deportes/kevin-ortega-arbitro-universitario-alianza-lima-final-2026/"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/deportes/2026/12/08/universitario-vs-alianza-lima-en-vivo-hoy-minuto-a-minuto-partido-estadio-monumental-final-ida-liga-1-2026-goles-resumen-resultado/"
+     "url": "https://caretas.pe/politica/congreso-suspende-por-120-dias-sin-goce-de-haber-a-julian-perez-mallqui-por-presunta-agresion-a-su-expareja/"
     }
    ]
   },
   {
-   "titulo": "Julián Pérez Mallqui: ¿por qué la fiscalía archiva la investigación en su contra pese a constatar lesiones en la denunciante?",
-   "resumen": "El fiscal supremo Luis Arce Córdova dispuso no formalizar ni continuar con la investigación preparatoria contra el diputado Julián Pérez Mallqui, de Juntos por el Perú, denunciado por agresiones físicas y psicológicas contra su expareja.",
+   "titulo": "Gadi Eisenkot gana el voto de confianza en el Parlamento y se convierte en nuevo primer ministro de Israel",
+   "resumen": "MADRID 10 Dic. (EUROPA PRESS) - El exjefe del Estado Mayor Gadi Eisenkot se ha convertido este jueves en nuevo primer ministro… The post Gadi Eisenkot gana el voto de confianza en el Parlamento y se convierte en nuevo primer ministro de Israel appeared first on Caretas .",
    "seccion": "Perú",
    "importancia": 5,
    "enlaces": [
     {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/justicia/julian-perez-mallqui-por-que-la-fiscalia-archiva-la-investigacion-en-su-contra-pese-a-constatar-lesiones-en-la-denunciante-noticia/"
+     "medio": "Caretas",
+     "url": "https://caretas.pe/mundo/gadi-eisenkot-nuevo-primer-ministro-de-israel/"
     },
     {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/politica/fiscalia-archiva-investigacion-penal-contra-diputado-julian-perez-mallqui-por-denuncia-de-su-expareja-noticia/"
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/09/fiscalia-archiva-investigacion-contra-julian-perez-mallqui-diputado-de-juntos-por-el-peru-por-violencia-contra-su-expareja/"
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/gadi-eisenkot-es-elegido-primer-ministro-de-israel-por-el-parlamento/a-80195337?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/mundo/2026/12/10/en-vivo-gadi-eisenkot-es-el-nuevo-primer-ministro-de-israel/"
     }
    ]
   },
   {
-   "titulo": "Kushner anunció que “en los próximos días” se celebrarán conversaciones militares entre EEUU, Europa y la OTAN sobre Ucrania",
-   "resumen": "El objetivo de la reunión será “planificar los acuerdos de seguridad y el apoyo a Kiev tras la guerra”, precisó el enviado especial de Washington en una publicación en X. Entre los participantes europeos mencionó a representantes de Gran Bretaña, Francia, Alemania, Italia, Polonia y la Unión Europea",
+   "titulo": "Gadi Eisenkot es elegido primer ministro de Israel y acaba con la era Netanyahu",
+   "resumen": "La era del primer ministro con más años en el poder llegó a su fin, luego de que el Parlamento votara este jueves 10 de diciembre a favor de la propuesta de Gabinete presentada por el líder opositor Gadi Eisenkot, que tendrá que gobernar en minoría. Fue investido inmediatamente, luego de un proceso ",
    "seccion": "Mundo",
    "importancia": 5,
    "enlaces": [
     {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/eeuu-anuncia-conversaciones-militares-con-europa-otan-y-ucrania-en-los-proximos-dias-noticia/"
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjFYaEtnZFNBTllMUVlrdC1uLXFLOVVzX0VDNnRWXy1kMjBPdGo1ZlVfMHlKYWlwbzdVdlY1Ykl3TDlycHFyN2pMbWFXWER3MVhwQ0tqaG1UUG90YTNHQldKM3pGdmVmdFkwc0hKZ2RleXBIX1BnN3l2NDJfTnM4Qkx0Q2kwSE9wVklOS09FUzBnWGJfUDdIV2NkR3N6azJR?oc=5"
     },
     {
-     "medio": "DW Español",
-     "url": "https://www.dw.com/es/ee-uu-anuncia-próximas-conversaciones-con-europa-otan-y-ucrania/a-80174086?maca=spa-rss-sp-all-1122-rdf"
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html"
     },
     {
-     "medio": "Infobae América",
-     "url": "https://www.infobae.com/america/mundo/2026/12/09/kushner-anuncio-que-en-los-proximos-dias-se-celebraran-conversaciones-militares-entre-eeuu-europa-y-la-otan-sobre-ucrania/"
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/medio-oriente/20261210-gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-acaba-con-la-era-netanyahu"
     }
    ]
   },
   {
-   "titulo": "Segunda vuelta regional 2026: así avanzan los resultados de la ONPE en las 15 regiones",
-   "resumen": "La segunda vuelta de las Elecciones Regionales 2026 se desarrolló el domingo 6 de diciembre en 15 regiones del país, donde los ciudadanos acudieron a las urnas para elegir a sus próximos gobernadores y vicegobernadores regionales para el periodo 2027-2030.",
-   "seccion": "Perú",
-   "importancia": 5,
-   "enlaces": [
-    {
-     "medio": "Gestión",
-     "url": "https://gestion.pe/peru/segunda-vuelta-regional-2026-asi-avanzan-los-resultados-oficiales-de-la-onpe-en-las-15-regiones-noticia/"
-    },
-    {
-     "medio": "Andina",
-     "url": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-mira-aqui-los-resultados-oficiales-de-onpe-las-15-regiones-1102840.aspx"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Qué se celebra HOY, martes 8 de diciembre, en Perú y por qué es feriado nacional?",
-   "resumen": "Este martes 8 de diciembre, el Perú celebra el Día de la Inmaculada Concepción, una festividad de la Iglesia católica dedicada a… The post ¿Qué se celebra HOY, martes 8 de diciembre, en Perú y por qué es feriado nacional? appeared first on Caretas .",
+   "titulo": "Temblor en Perú, hoy 10 de diciembre: magnitud y epicentro del sismo según IGP",
+   "resumen": "Actualización EN VIVO del último sismo en Perú hoy, jueves 10 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/cuando/cuando-es-el-proximo-feriado-en-peru-conoce-los-ultimos-dias-de-descanso-de-diciembre-de-2026-tdpe-noticia/"
+     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-9-y-10-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-santiago-socaire-ollague-lbposting-noticia/"
     },
     {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/sociedad/que-se-celebra-hoy-martes-8-de-diciembre-en-peru-y-por-que-es-feriado-nacional/"
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-9-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3752"
     }
    ]
   },
   {
-   "titulo": "Michael Jackson: Icónica chaqueta de ‘Thriller’ se vende por 13,3 millones de dólares",
-   "resumen": "La prenda es una de las dos casacas idénticas que se confeccionaron para el videoclip de aquel éxito musical, estrenado en 1983.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tvmas/famosos/michael-jackson-iconica-chaqueta-de-thriller-se-vende-por-133-millones-de-dolares-ultimas-noticia/"
-    },
-    {
-     "medio": "DW Español",
-     "url": "https://www.dw.com/es/la-chaqueta-roja-de-michael-jackson-en-thriller-vale-13-3-millones/a-80173002?maca=spa-rss-sp-all-1122-rdf"
-    }
-   ]
-  },
-  {
-   "titulo": "Río Piura supera umbral naranja con 1,115.2 m³/s y Senamhi advierte lluvias extremas de hasta 120 mm desde el miércoles 9 al viernes 11 de diciembre",
-   "resumen": "Río Piura supera umbral naranja con 1,115.2 m³/s y Senamhi advierte lluvias extremas de hasta 120 mm desde el miércoles 9 al viernes 11 de diciembre La República",
+   "titulo": "Comisión de Economía devuelve a estudio dictamen sobre nuevo retiro de hasta 4 UIT de las AFP",
+   "resumen": "El nuevo retiro de hasta 4 UIT de los fondos de las AFP no pasó a votación para su aprobación. La Comisión de Economía de la Cámara de Diputados decidió devolver el dictamen a estudio, tras aprobar una cuestión previa presentada por la legisladora Jacqueline Tapullima, de Juntos por el Perú.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNmJkejBYQUxzeElSbUdfNTR5ekVXa3M5eUZBZE5wU3R0VEhRcHNuTkM1cGpzWjZVeGdJRTRxdEtLZlU0NnV0LUhhdGFUOVJ0Q1N1ekloMFJCWjI4MDdvb004b2p4aUs5a1p2ZnhyOVhqUk9MSEdRMUhxMVp1enJ6b0twVVBXc08wRnNhOGllc0hFNmtqM2dObVdpTDE2QnZZbVFqeWZfNUZRTTVKQnZOVHYwcFh1OFZFN1EydlN4NFhYMHNUTm5CVkwtQVI3bHE4LUNqSWtkRnI5d2l2NGM1Z1NhZnBpRVd3cjFaMDFLWUNPal9kTHR6QXR4M0VWY2JCX3hLVk9oNjZkQ3JVbjliMlI4Q2gxZE9zUjJyR250c9IBpAJBVV95cUxNMmU2bU0zY19NSzZ5dmN5a2U4WlBTM2dQdktZOWJJRjJrOUQ4ckZ1RWoxdXFwTHBCa3VxNk15YjdVSHo4cjFpcjRDeEVzUWdZdDg5Z21rcHUwdW9TMEdxajlncG9CMjgzY21XbG96TThSQ2xJbXFIdThxRU53M1JySWRRVm9nNl9ZNXhEVGN3ck1semt5amlDeldhNjcyTTlaZnRDTFAyNUZnclFhaVJFYUJfNXBsX0xld0VFa0FsOTlRRXNPWWdEWV92RTA2VFhYUFlFOHM4YU9BLUxpM1hCWUxkRVFGSmRYajVreTFUN2FKVVFDcHd5MlVYa3hWdWk2WDVmbVhzcGJZVUpUd0t2TUxNeElnOWJrUEhaaUVxUGVVXzlH?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaDBaQ2t0eGF4QWF6bDI4VlFIbmRod3lFSGdEcm1NX0lzcnlWQjJXdHFzcUJTblZaUFhMTkRib1ByRVktRWZGSUVxWXp0U1VzU00xdFNtcmk0elNWdGFOVzlvMmtSQ0FwNTNFWER3MVpFQUVWdGJtS0NtRm9lMjdMR3piU05BNzFnMWRKQ0dsZHRfUC1VZUdwUXkyS2xCVUdDYVF0bi1XQWprTy1TamdFbXgwOFg1SnVjQ2wtZ1RyYzJKX3BKdmFWM3JIdXF0Si1kR2NEb0lycWxGaHdvZ1BzakVvY1hPZFA1ckVYdGYycWFVdnZjRDhCT1h3WXh6bXfSAYQCQVVfeXFMUF81X2k2QU15Q3ZPMFhGWUxfM1BHcWV5MEc3Wm9fYWhCWXU1LU1WRTRjRmgwUDRpdUpMMXExYVZEbXg3UzBrbFktSzNKZHh6VGtGNDh5WjFuaDZPS2RlX2FfN2ZzNmpYUXlPUmwyZHFMeFRLRkd1Y2xtcG5XS3hlTG5Gb3ptanhCVTFoMmw4LWVOR2l1b3hha0RrRThfay13b09ZamQ5dTdJRGo5QXU2MXNpZ2RmbHVCcFBGU3NNMEh1ZEp1SGJ2SF9udkMyR0pYQ2E1c0lZWU5RNnRBeVZCcE5fVXJvV2lqTjZia3JPSURjY2EyNy1uaXF1MVFyTnBpS3VwaUc?oc=5"
     },
     {
-     "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWRqUXpabURMWnJjNmFaeExKRkp2U1BoUHpZRU1fUlpORUlNUjE5cHpGVjJhOU5ZMUQ2S1diZ2pZMkxfYjlmTmJZVXJCbl9WQnhYNWpYbXI4QXRFdmdvLVcwMTdhbkpNSFpEeUxzc2RGVHVpNlRKM3FKNTVWOV9WRHQyNGc3bXM?oc=5"
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/economia/comision-de-economia-devuelve-a-estudio-dictamen-sobre-nuevo-retiro-de-hasta-4-uit-de-las-afp-noticia/"
     }
    ]
   },
   {
-   "titulo": "Defensa de expareja del diputado Julián Pérez Mallqui afirmó que Fiscalía \"minimiza\" agresión al archivar investigación penal",
-   "resumen": "El abogado Juan José Gutiérrez afirmó en Las cosas como son de RPP que el Ministerio Público desestimó un certificado médico legal con lesiones recientes y derivó el caso de Laura Bonilla a un juzgado de paz letrado como falta.",
+   "titulo": "Richard Concepción Carhuancho: JNJ lo destituyó por cantar Triciclo Perú durante un evento",
+   "resumen": "Richard Concepción Carhuancho: JNJ lo destituyó por cantar Triciclo Perú durante un evento La República",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSkVXRjhwM3dKcTRJQ1pVTTM3S2s2ZEFrVFdQMjBOUGQwekRibkZsTkFrTGJHX0wyZ0V0dTFUNzFWb2Z6cUZDc285aGF0VGh0V3Myc2FONXRjNmJSQUx5eHNQcEpTdHFwdEpoclFzZ3NkbFJBSmNPcE9fVUxtdWNEVk5ZQ2h6RHVhVjJtLVR0LWZsLWVSRU5wSlp6a0NvUVZhS3BRYzAybnZJX1N2eE1fNk1OWDdvT0RUdDZCMDYwN0ZtOHhlMGtMUk1aNGN5dVR4aVB2TTRFVkVXNUdTMnfSAeMBQVVfeXFMTjJMbGNqczVXWDZtZ2w0a28xT0VxYmoxMXN1aWdZbUVEQlBWWmxsODJZRFRjdFdzOGZZYlFVd0RDVXY5dEt0M0pNT1JXN0ZVeXJoNzhxN3VvV2dySXc1X1RqQXJBQlZIeWx3WUoxQV9ienIyTHBZblVlLUdVeHlfNE1LRzNvVDhXXzZmMS1NYi1rdkpjMU1wZG41bVJ3ckoxVWhpMlhIN3ZyUTk1akNobVpWUUZ0dU5VUDY1bmlYQlRSbHVYYmcyRGVQZUdqSDA0UHh1UlJoamNxdWg0LXFXV1RHUHM?oc=5"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjRPckNRU3Z4eVlZVExJWU85b2ZWN0dCb3M3UUF6Ml9RbUswWXJXenBldkdmZW0yWWdNdG9kSC1wczFzZ1M2MWx2bGRGblhySDJlaGlqN2ZMR3Q3d2FySGdMbE82ZTluQnotRUlBa3ljcGxlRjVNeGMzVk9iYzdhcnJBakhNM2RQdUhfRVJWaWw3VEx2LWEtS1VtUzJJNWRzYnJBT1F4VUZCM2hIdFE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy jueves 10 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/politica/judiciales/defensa-de-expareja-de-julian-perez-advierte-que-fiscalia-minimiza-agresion-noticia-1721905"
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-jueves-10-de-diciembre-2026-noticia-1722066"
     },
     {
      "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWDFiOGJoU1E2SFNsYUdtWG9rNWtZcVVielB3YmxkTEwwWkw0MmVYd2hvOVJzdXZtbm4zV1J4SDVCbnIwVUpfQld3cGVYdzd5OTlyNTdnYW9qeU9selV3WjN1UW00ODg0THVfRDBCSU1QZVd0bUFTc19Nc3BENHhjR24xM0lLdFk5NGJRVVdxM3lLWFpFT1B4c3UwYklZU3BrR3hPekZ0cG9iTVNYXzRtYUViRUxyRGo3RU1BLVVVdVFWQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeS1yUGRZN3NUZUEtWUtnQVEyMzB4YzNrTXRUR2Iyb1hfck5ERm9OV2JGMnFOaTA4eDJPQVVqZTgwclJTWmdhRjkta3FPZ0F2T3BXWjNJbVhHc25HSW1XVjVUOWhSQ0N1UUt2ZkVkWWZVZzB0dml0NUlVc2hiNDlQRG5IbEU2dTNpSm5qUFpZUXVOdw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Rafael López Aliaga confirma su intención de volver a postular para ser presidente en 2031",
-   "resumen": "El líder de Renovación Popular comunicó su intención de volver a competir por el máximo cargo del país durante una actividad en Huaycán. Señaló que espera contar con buena salud para presentar su candidatura dentro de cinco años.",
+   "titulo": "JNJ destituye al juez Richard Concepción Carhuancho por faltas disciplinarias muy graves",
+   "resumen": "Concepción Carhuancho fue sancionado por haber dado clases en un instituto privado y cantar en un evento público ajeno a su función.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/politica/actualidad/rafael-lopez-aliaga-anuncio-su-intencion-de-volver-a-postular-a-la-presidencia-de-la-republica-en-las-proximas-elecciones-noticia-1721904"
+     "url": "https://rpp.pe/lima/judiciales/richard-concepcion-carhuancho-junta-nacional-de-justicia-lo-destituye-por-faltas-disciplinarias-muy-graves-noticia-1722235"
     },
     {
      "medio": "Correo",
-     "url": "https://diariocorreo.pe/politica/rafael-lopez-aliaga-confirma-su-intencion-de-volver-a-postular-para-ser-presidente-en-2031-noticia/"
+     "url": "https://diariocorreo.pe/politica/jnj-destituye-por-segunda-vez-al-juez-richard-concepcion-carhuancho-noticia/"
     }
    ]
   },
   {
-   "titulo": "Fabián Bustos, optimista de cara a la vuelta de la final entre Universitario y Alianza Lima: “Para la ‘U’ nunca nada ha sido fácil”",
-   "resumen": "El entrenador de los ‘merengues’ apeló a los intangibles históricos de la institución para asegurar que sus dirigidos irán a La Victoria con el firme objetivo de dar vuelta a la llave por el título nacional",
+   "titulo": "Gobernador de Piura protagoniza acalorada discusión con diputados en el Congreso: “No tienen derecho a insultar”",
+   "resumen": "Durante su intervención ante la Cámara de Diputados, Luis Neyra sostuvo que fue objeto de faltas de respeto y rechazó haber desatendido a la población durante la emergencia ocasionada por las lluvias.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/deportes/fabian-bustos-confia-en-que-universitario-remontara-ante-alianza-lima-en-la-final-de-vuelta-noticia/"
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/congreso/luis-neyra-gobernador-de-piura-protagoniza-altercado-con-diputados-durante-su-presentacion-en-el-congreso-noticia-1722223"
     },
     {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/deportes/2026/12/09/fabian-bustos-optimista-de-cara-a-la-vuelta-de-la-final-entre-universitario-y-alianza-lima-para-la-u-nunca-nada-ha-sido-facil/"
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/politica/gobernador-de-piura-protagoniza-acalorada-discusion-con-diputados-en-el-congreso-no-tienen-derecho-a-insultar-noticia/"
     }
    ]
   },
   {
-   "titulo": "Afganistán lanza ataques aéreos contra Pakistán, confirma ministerio de Defensa en Kabul",
-   "resumen": "Afganistán lanzó ataques aéreos contra el suroeste de Pakistán, informó el miércoles el ministerio de Defensa en Kabul, en un nuevo episodio de la escalada en la frontera entre ambos países este año.",
+   "titulo": "BCRP mantiene tasa de interés de referencia en 4,50% pese al repunte de la inflación en noviembre",
+   "resumen": "El Banco Central de Reserva del Perú (BCRP) decidió conservar la tasa de interés de referencia en su nivel actual, luego del incremento aplicado en noviembre. La medida se adoptó en un contexto en el que la inflación anual superó el 6% y las expectativas inflacionarias para los próximos 12 meses alc",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/economia/economia/bcrp-mantiene-tasa-de-interes-en-450-pese-al-repunte-de-la-inflacion-en-noviembre-noticia-1722222"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/economia/bcrp-mantiene-tasa-de-interes-de-referencia-en-450-pese-al-repunte-de-la-inflacion-en-noviembre-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Nvidia reduce a 1 dólar el sueldo de Jensen Huang hasta 2028",
+   "resumen": "El salario de Jensen Huang quedó reducido a 1 dólar anual tras su reincorporación a Nvidia, según anunció el fabricante de chips… The post Nvidia reduce a 1 dólar el sueldo de Jensen Huang hasta 2028 appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/nvidia-reduce-el-salario-de-jensen-huang-a-1-dolar-hasta-enero-de-2028-noticia/"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/mundo/nvidia-reduce-1-dolar-sueldo-jensen-huang-hasta-2028/"
+    }
+   ]
+  },
+  {
+   "titulo": "Congreso: pleno del Senado sesionará el sábado para debatir dictamen de Ley MAPE",
+   "resumen": "El pleno del Senado de la República se reunirá este sábado 12 a las 10:00 horas a fin de debatir el dictamen del proyecto de ley que propone la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE), que se aprobó en la Comisión de Defensa Nacional y Orden Interno de esa cámara.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/economia/pleno-del-senado-vera-este-sabado-el-dictamen-de-la-ley-mape-noticia/"
+    },
+    {
+     "medio": "Andina",
+     "url": "https://andina.pe/agencia/noticia-congreso-pleno-del-senado-sesionara-sabado-para-debatir-dictamen-ley-mape-1103341.aspx"
+    }
+   ]
+  },
+  {
+   "titulo": "Sucamec inmoviliza más de 19 t de explosivos almacenados en empresa minera en Ayacucho",
+   "resumen": "La Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Uso Civil (Sucamec) inmovilizó 19,120 kilogramos de explosivos y materiales relacionados durante la inspección de tres polvorines de una empresa minera que opera en el distrito de Chumpi, provincia d",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "Andina",
-     "url": "https://andina.pe/agencia/noticia-afganistan-lanza-ataques-aereos-contra-pakistan-confirma-ministerio-defensa-kabul-1103108.aspx"
+     "url": "https://andina.pe/agencia/noticia-sucamec-inmoviliza-mas-19-t-explosivos-almacenados-empresa-minera-ayacucho-1103344.aspx"
     },
     {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/11/ayacucho-sucamec-inmoviliza-mas-de-19-toneladas-de-explosivos-vencidos-en-polvorines-de-una-minera/"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Acuerdo histórico! Minsa y San Marcos logran consenso a favor de Nuevo Hospital Loayza",
+   "resumen": "El Ministerio de Salud alcanzó un importante consenso que permite destrabar el Proyecto del Nuevo Hospital Nacional Arzobispo Loayza, gracias al cual se construirá una nueva infraestructura para este emblemático establecimiento de salud, así como su equipamiento médico de última tecnología y la recu",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Andina",
+     "url": "https://andina.pe/agencia/noticia-acuerdo-historico-minsa-y-san-marcos-logran-consenso-a-favor-nuevo-hospital-loayza-1103340.aspx"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/11/universidad-san-marcos-tendra-un-espacio-permanente-de-1500-m-en-el-nuevo-hospital-loayza-tras-acuerdo-con-el-minsa/"
+    }
+   ]
+  },
+  {
+   "titulo": "Netanyahu promete una \"batalla diaria\" contra posible Gobierno de Eisenkot en Israel",
+   "resumen": "Tras casi 30 minutos, el primer ministro en funciones de Israel, Benjamin Netanyahu, concluyó su discurso en la Knesset con un duro ataque contra el posible nuevo gobierno de Gadi Eisenkot. Netanyahu aseguró que será una \"batalla diaria\" contra el \"gobierno izquierdista\" y que acabarán con él \"más r",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c3kgd0n1qv55o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/video/20261210-netanyahu-promete-una-batalla-diaria-contra-posible-gobierno-de-eisenkot-en-israel"
+    }
+   ]
+  },
+  {
+   "titulo": "Don McLean, autor de \"American Pie\", murió a los 81 años",
+   "resumen": "Durante más de medio siglo de carrera, el célebre cantautor estadounidense escribió canciones sobre amor, dificultades, pesar y memoria histórica.",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
      "medio": "DW Español",
-     "url": "https://www.dw.com/es/el-ejército-de-afganistán-lanza-ataques-aéreos-contra-pakistán/a-80174101?maca=spa-rss-sp-all-1122-rdf"
+     "url": "https://www.dw.com/es/don-mclean-autor-de-american-pie-murió-a-los-81-años/a-80195702?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/cultura/20261211-don-mclean-el-cantautor-de-la-ic%C3%B3nica-american-pie-muri%C3%B3-a-los-81-a%C3%B1os"
     }
    ]
   },
   {
-   "titulo": "Hora y dónde ver Magaly TV La Firme hoy, miércoles 9 de diciembre",
-   "resumen": "Magaly TV La Firme EN VIVO HOY: no te pierdas lo último de la farándula peruana con Magaly Medina de lunes a viernes a las 9:45 p.m. desde la señal de ATV.",
+   "titulo": "Resultados de ONPE EN VIVO: sigue el conteo de votos de las Elecciones Regionales 2026",
+   "resumen": "Resultados de ONPE EN VIVO: segunda vuelta de las Elecciones Regionales.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/farandula/magaly-tv-la-firme-en-vivo-avance-transmision-de-hoy-en-que-canal-ver-y-horario-youtube-fb-tdpe-noticia/"
+     "url": "https://elcomercio.pe/elecciones/region/resultados-onpe-en-vivo-conteo-de-votos-oficial-de-la-segunda-vuelta-de-las-elecciones-regionales-2026-lbposting-noticia/"
     }
    ]
   },
   {
-   "titulo": "Gobierno entrega bono de S/ 200 por El Niño: Quiénes son los beneficiarios",
-   "resumen": "¿Qué requisitos debes cumplir para recibir el Bono de 200 soles por El Niño 2026?",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/tramites/que-requisitos-debes-cumplir-para-recibir-el-bono-de-200-soles-por-el-nino-2026-tdpe-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Lotería Sinuano EN VIVO: últimos resultados de hoy, miércoles 9 de diciembre",
-   "resumen": "Lotería Sinuano de hoy: Conoce aquí los últimos resultados de la lotería colombiana de Día y Noche.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/colombia/sinuano-en-vivo-resultados-y-numero-ganador-de-hoy-sinuano-de-dia-y-noche-hora-y-donde-ver-tdpe-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Carlos Gassols no está solo: Sindicato de Artistas activa una cadena de ayuda para el maestro de la actuación",
-   "resumen": "El gremio financiará una enfermera y medicamentos para el actor de 97 años y coordina funciones benéficas. Su secretario general, Guillermo Briones, detalla los alcances de esta iniciativa solidaria.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tvmas/famosos/carlos-gassols-no-esta-solo-sindicato-de-artistas-activa-una-cadena-de-ayuda-para-el-maestro-de-la-actuacion-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "El Niño no solo golpea al norte: lluvias, carreteras bloqueadas y pesca en crisis amenazan al sur del Perú",
-   "resumen": "",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/peru/arequipa/el-nino-no-solo-golpea-al-norte-lluvias-carreteras-bloqueadas-y-pesca-en-crisis-amenazan-al-sur-del-peru-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Lluvias en Perú EN VIVO: últimas noticias del fenómeno El Niño y pronósticos del SENAMHI",
+   "titulo": "Lluvias en Perú EN VIVO: pronósticos del SENAMAHI y alertas de inundaciones en el norte del país",
    "resumen": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú",
    "seccion": "Perú",
    "importancia": 3,
@@ -288,518 +321,506 @@
    ]
   },
   {
-   "titulo": "Cotiza dólar BCV hoy, miércoles 9 de diciembre | ¿Cuánto está el dólar en Venezuela?",
-   "resumen": "Consulta la última cotización del dólar en Venezuela según el Banco Central para la jornada de este miércoles 9 de diciembre.",
+   "titulo": "Eisenkot asume el poder en Israel: qué hará con Gaza, los colonos, Irán y la investigación por el 7 de octubre",
+   "resumen": "La llegada de Gadi Eisenkot al poder abre una nueva etapa política en Israel, pero no necesariamente un cambio de rumbo en seguridad y política exterior. Para el analista Carlos Novoa, la principal ruptura estará en la investigación de los fallos que permitieron la masacre del 7 de octubre: “Este es",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/venezuela/bcv-actualiza-el-precio-del-dolar-en-venezuela-conoce-la-tasa-oficial-y-dolartoday-tdpe-noticia/"
+     "url": "https://elcomercio.pe/mundo/oriente-medio/gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-pone-fin-a-la-era-de-benjamin-netanyahu-que-cambiara-y-que-seguira-igual-en-su-gobierno-iran-gaza-noticia/"
     }
    ]
   },
   {
-   "titulo": "Último temblor hoy, miércoles 9 de diciembre: lugar y magnitud de sismos en Perú vía IGP",
-   "resumen": "Consulta el reporte actualizado de los últimos sismos registrados en el Perú HOY, conoce dónde se ubicó el epicentro, cuál fue su magnitud y a qué hora ocurrió, según la información oficial del Instituto Geofísico del Perú (IGP).",
+   "titulo": "Ica: Reportan muerte de pasajero por paro cardíaco durante bloqueo minero en la Panamericana Sur",
+   "resumen": "Un pasajero falleció tras sufrir un paro cardíaco en un bus interprovincial que cubría la ruta Arequipa-Lima, luego de quedar varado en el kilómetro 395 de la Panamericana Sur (distrito de Río Grande), debido al bloqueo de la vía por mineros informales de las cabezadas de Palpa.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/peru/temblor-en-peru-hoy-igp-revela-donde-fue-el-epicentro-del-ultimo-sismo-magnitud-y-mas-tdpe-noticia/"
+     "url": "https://elcomercio.pe/peru/ica/ica-reportan-muerte-de-pasajero-por-paro-cardiaco-durante-bloqueo-minero-en-la-panamericana-sur-reinfo-ley-mape-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "¿La U está acabada sin Valera? El vestuario crema tras el KO de Alianza, lo que dijo Bustos y la ilusión con que se fueron 60 mil personas un martes a las 8:00 p.m.",
-   "resumen": "A las bajas por lesión de Polo y Lapadula, Universitario sumó otra ausencia para ir a Matute este domingo por la revancha ante Alianza: Alex Valera y sus 22 goles en el año.",
+   "titulo": "Daniel Radcliffe escribió a su sucesor en ‘Harry Potter’: el consejo que recibió Dominic McLaughlin para la serie de HBO",
+   "resumen": "Daniel Radcliffe envió una carta con consejos a Dominic McLaughlin, protagonista de la nueva serie de ‘Harry Potter’ en HBO. Conoce también qué dijo Rupert Grint.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-esta-acabado-sin-valera-el-vestuario-crema-tras-el-ko-de-alianza-lo-que-dijo-fabian-bustos-y-la-ilusion-con-que-se-fueron-60-mil-personas-un-martes-a-las-800-pm-noticia/"
+     "url": "https://elcomercio.pe/tvmas/hollywood/daniel-radcliffe-escribio-a-su-sucesor-en-harry-potter-el-consejo-que-recibio-dominic-mclaughlin-para-la-serie-de-hbo-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Cuatro años de un golpe",
-   "resumen": "El pasado lunes se cumplieron cuatro años desde que Pedro Castillo apareció en televisión nacional para consumar un golpe de Estado. Acorralado por las graves evidencias de corrupción que cercaban su despacho y a su círculo íntimo, el entonces jefe del Estado ordenó cerrar de modo ilegal el Congreso",
+   "titulo": "Resultados La Kábala del jueves 10 de diciembre: conoce la jugada ganadora y si reventó el pozo",
+   "resumen": "Kábala EN VIVO: Conoce aquí los resultados de la Kábala del jueves 10 de diciembre, que tiene un pozo acumulado de S/2'552,811. Además, puedes seguir el sorteo de Chau Chamba.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/opinion/editorial/cuatro-anos-de-un-golpe-noticia/"
+     "url": "https://elcomercio.pe/respuestas/loterias/kabala-en-vivo-resultados-de-hoy-jueves-10-de-diciembre-2026-numeros-y-jugada-ganadora-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia/"
     }
    ]
   },
   {
-   "titulo": "Paolo Guerrero héroe en un día muy íntimo: ¿Por qué el triunfo en la primera final es tan emotiva para su familia y el aliancismo?",
-   "resumen": "En el día en el que el pueblo blanquiazul recuerda a los caídos del Fokker, entre ellos su tío Caico Gonzales, Paolo Guerrero marcó el 1-0 de la victoria de los íntimos en el Monumental en la primera final de la Liga 1.",
+   "titulo": "Irán prohíbe durante dos años la navegación por Ormuz de buques que hagan escala en Israel",
+   "resumen": "El organismo de Irán que regula la navegación por el estrecho de Ormuz anunció este viernes una prohibición durante veinticuatro meses del tránsito por esta estratégica vía de buques que hagan escala en puertos de Israel.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/paolo-guerrero-el-heroe-en-un-dia-muy-intimo-por-que-el-triunfo-en-la-primera-final-es-tan-emotiva-para-su-familia-y-el-aliancismo-alianza-lima-liga-1-noticia/"
+     "url": "https://elcomercio.pe/mundo/oriente-medio/iran-prohibe-durante-dos-anos-la-navegacion-por-estrecho-de-ormuz-de-buques-que-hagan-escala-en-israel-pgsa-estados-unidos-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Paolo, un elegido: la historia detrás de la celebración por el 1-0 ante la ‘U’, lo que habló con Guede y qué preparan para el domingo en Matute",
-   "resumen": "Paolo Guerrero anotó el único gol en la final de ida entre Alianza Lima y Universitario en el Estadio Monumental. Este domingo en la revancha el once íntimo podría cambiar.",
+   "titulo": "Temblor en Venezuela: reportes de los últimos sismos del jueves 10 de diciembre",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-paolo-guerrero-un-elegido-la-historia-detras-de-la-celebracion-por-el-1-0-ante-universitario-lo-que-hablo-con-pablo-guede-y-que-preparan-para-el-domingo-en-matute-noticia/"
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-en-vivo-epicentro-hora-intensidad-y-magnitud-del-ultimo-sismo-reportado-el-9-y-10-de-diciembre-de-2026-segun-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
     }
    ]
   },
   {
-   "titulo": "Siete cineastas, siete obsesiones: Raúl Ortiz Mory explora en “ÍCONOS” las mentes detrás del cine",
-   "resumen": "El autor reúne a Martin Scorsese, Hayao Miyazaki, David Lynch, Werner Herzog, David Cronenberg, Clint Eastwood y Pier Paolo Pasolini. Con esta publicación no pretende levantar un canon definitivo, sino revisar las películas y las ideas que han formado su mirada.",
+   "titulo": "Cuatro republicanos de la Cámara de Representantes votan a favor de limitar poderes de guerra de Trump",
+   "resumen": "La Cámara de Representantes de Estados Unidos aprobó este jueves, por 213 votos a favor y 208 en contra, una nueva resolución para obligar al presidente del país, Donald Trump, a retirar las fuerzas estadounidenses de la guerra contra Irán, una iniciativa que contó con el respaldo de cuatro republic",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/libros/siete-cineastas-siete-obsesiones-raul-ortiz-mory-explora-en-iconos-las-mentes-detras-del-cine-noticia/"
+     "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-cuatro-republicanos-de-la-camara-de-representantes-votan-a-favor-de-limitar-poderes-de-guerra-del-presidente-de-estados-unidos-iran-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Temblor en Chile EN VIVO hoy, 9 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
-   "resumen": "Consulta el reporte oficial del CSN sobre los últimos temblores registrados en Chile este miércoles 9 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país.",
+   "titulo": "La psicología dice que quienes acostumbran a guardar secretos suelen caer, poco a poco, en una rumiación mental",
+   "resumen": "Descubre qué revela la psicología sobre este comportamiento.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-9-y-10-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/"
+     "url": "https://elcomercio.pe/mag/respuestas/la-psicologia-dice-que-quienes-acostumbran-a-guardar-secretos-suelen-caer-poco-a-poco-en-una-rumiacion-mental-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Horóscopo de hoy, miércoles 9 de diciembre: Lee aquí las predicciones para tu signo zodiacal",
-   "resumen": "Consulta tu horóscopo de hoy, miércoles 9 de diciembre del 2026. Predicciones para tu signo zodiacal.",
+   "titulo": "Matías Sarue, el hombre que armó el Melgar 2027, se va a Racing en Argentina: “Pedir disculpas, voy a hacerme responsable, no voy a dejar al club tirado”",
+   "resumen": "A falta de una firma de llegar a Racing Club, el exdirector deportivo de Melgar explica cómo se dio su salida del club y lo planificado de cara al próximo año con el ‘Dominó’.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-miercoles-9-de-diciembre-lee-aqui-las-predicciones-para-tu-signo-zodiacal-noticia/"
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/matias-sarue-el-hombre-que-armo-el-melgar-2027-se-va-a-racing-en-argentina-pedir-disculpas-voy-a-hacerme-responsable-no-voy-a-dejar-al-club-tirado-noticia/"
     }
    ]
   },
   {
-   "titulo": "Alcalde de Chosica, Oswaldo Vargas: “Hay 1.800 viviendas en zonas de alto riesgo” | ENTREVISTA",
+   "titulo": "Temblor en Chile hoy, viernes 11 de diciembre: sismos recientes reportados por el CSN",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-11-y-12-de-diciembre-2026-hora-epicentro-y-magnitud-segun-el-csn-centro-sismologico-nacional-santiago-socaire-ollague-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar del viernes 11 de diciembre: conoce cuál es el tipo de cambio",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, viernes 11 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-viernes-11-de-diciembre-a-cuanto-esta-el-dolar-tipo-de-cambio-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Aeropuerto Jorge Chávez: LAP prevé firmar en marzo la adenda para reducir TUUA de transferencia internacional, ¿qué incluirá?",
    "resumen": "",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/lima/alcalde-de-chosica-oswaldo-vargas-hay-1800-viviendas-en-zonas-de-alto-riesgo-entrevista-noticia/"
+     "url": "https://elcomercio.pe/economia/aeropuerto-jorge-chavez-lap-preve-firmar-en-marzo-la-adenda-para-reducir-tuua-de-transferencia-internacional-que-incluira-noticia/"
     }
    ]
   },
   {
-   "titulo": "Precio del dólar en Perú hoy, miércoles 9 de diciembre: cuál es el tipo de cambio del día",
-   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, miércoles 2 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "titulo": "La Tinka: conoce el resultado del sorteo del 9 de diciembre",
+   "resumen": "¿Te la perdiste? Conoce aquí los resultados que podrían cambiarte la vida jugando La Tinka. La lotería se desarrolló bajo la presencia de la Dra. Loudelvi Yáñez Aspilcueta, notaria pública de Lima.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-miercoles-9-de-diciembre-a-cuanto-esta-el-dolar-y-tipo-de-cambio-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/"
+     "url": "https://elcomercio.pe/videos/entretenimiento/la-tinka-resultados-y-numeros-ganadores-del-9-de-diciembre-nnav-amtv-video-noticia/"
     }
    ]
   },
   {
-   "titulo": "Efemérides del 9 de diciembre: ¿Qué pasó en el mundo un día como hoy?",
-   "resumen": "Efemérides | Conoce qué sucedía en el mundo un 9 de diciembre, un día cargado de nacimientos, muertes y otros momentos históricos que conmocionaron al mundo.",
+   "titulo": "Miles marchan en Buenos Aires contra Milei en el tercer aniversario de su Gobierno",
+   "resumen": "Miles marcharon en Buenos Aires este jueves en contra de las políticas de ajuste y la criminalización de la protesta que ha llevado a cabo el Gobierno del presidente argentino, Javier Milei, desde su asunción el 10 diciembre de 2023, en el tercer aniversario de su gestión.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/actualidad/efemerides-del-9-de-diciembre-que-paso-en-el-mundo-un-dia-como-hoy-francia-estado-secular-iglesia-ley-de-separacion-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mundo/latinoamerica/javier-milei-miles-marchan-en-buenos-aires-contra-el-presidente-de-argentina-en-el-tercer-aniversario-de-su-gobierno-marcha-de-la-resistencia-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "IShowSpeed regresa a China y sorprende a todos hablando chino mandarín en pleno directo",
-   "resumen": "Tras estudiar el idioma durante tres meses y en secreto, IShowSpeed arrancó su gira asiática en Shanghái sorprendiendo a fanáticos y locales al hablar chino mandarín fluido en pleno directo.",
+   "titulo": "⚽ Cómo mirar Cruz Azul vs. Chivas de Guadalajara EN VIVO GRATIS por final de Liga MX 2026 en TV abierta",
+   "resumen": "Conoce dónde ver por TV abierta y streaming online el partido entre Cruz Azul vs. Chivas de Guadalajara EN VIVO y EN DIRECTO GRATIS hoy jueves 10 de diciembre a partir de las 7:50 de la noche en el Estadio Banorte por la Liga MX.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/farandula/ishowspeed-regresa-a-china-y-sorprende-a-todos-hablando-chino-mandarin-en-pleno-directo-youtube-tdpe-noticia/"
+     "url": "https://elcomercio.pe/mag/usa/en-vivo-us/canal-5-tudn-en-vivo-gratis-ver-partido-cruz-azul-vs-chivas-de-guadalajara-en-directo-por-tv-abierta-y-futbol-online-video-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Expertos explican por qué seguimos subrayando libros y tomando notas a mano en plena era digital",
-   "resumen": "Escribir a mano y subrayar un libro nos obliga a filtrar ideas en lugar de transcribir en automático. Descubre qué dicen los estudios de Princeton y UCLA sobre cómo este hábito mejora la memoria y la comprensión real.",
+   "titulo": "Próximas al despegue: así avanza la llegada de Turkish Airlines, Emirates, Ita Airways, la low cost de Lufthansa y otras interesadas",
+   "resumen": "",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/por-que/expertos-explican-por-que-seguimos-subrayando-libros-y-tomando-notas-a-mano-en-plena-era-digital-tdpe-noticia/"
+     "url": "https://elcomercio.pe/economia/proximas-al-despegue-asi-avanza-la-llegada-de-turkish-airlines-emirates-ita-airways-la-low-cost-de-lufthansa-y-otras-interesadas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Expertos revelan por qué las baterías de los autos o motos fallan más rápido cuando no usas el vehículo durante varios días",
-   "resumen": "Dejar el auto o la moto parados varios días acelera la sulfatación, la autodescarga y el consumo parasitario. Conoce qué ocurre dentro de la batería de plomo-ácido y cómo evitar quedarte sin arranque.",
+   "titulo": "📺 Canales TV que transmiten Cruz Azul vs. Chivas de Guadalajara EN VIVO GRATIS por final de Liga MX 2026",
+   "resumen": "Consulta los canales de TV y plataformas online para ver el partido Cruz Azul vs. Chivas de Guadalajara, este jueves 10 de diciembre, por la final del Torneo Apertura 2026 de la Liguilla MX en el Estadio Banorte.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/por-que/expertos-revelan-por-que-las-baterias-de-los-autos-o-motos-fallan-mas-rapido-cuando-no-usas-el-vehiculo-durante-varios-dias-tdpe-noticia/"
+     "url": "https://elcomercio.pe/mag/usa/en-vivo-us/en-que-canal-de-tv-transmiten-cruz-azul-vs-chivas-de-guadalajara-en-vivo-gratis-hoy-por-final-de-liguilla-mx-2026-canales-tv-online-video-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Gaspar Morán tras ser removido del INEI: “La PNP no quiere reconocer una tasa de 10,7 homicidios diarios”",
-   "resumen": "Gaspar Morán tras ser removido del INEI: “La PNP no quiere reconocer una tasa de 10,7 homicidios diarios” La República",
+   "titulo": "La reelección de magistrados del TC debe archivarse",
+   "resumen": "La reelección de magistrados del TC debe archivarse La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObTViNkhtQ1ZySV8xRGJudnBrMFNNcFhxU2tRTmtfVFM5UkFtQkp0dDZuOGhUamNIWVN3YWtTS3lzRjU5aVRlam9EeG5BeWdNaFN0NEJaSVZOdnBIb01keUFsV25IRmJ4SlJjcjFmRVhOUUZZUkNMcERyM0xhZnBjeXVJUC05ZkpaVXhQYkt4cHFVT0ZMU1pnaDN6bXlfcWRJU1JsdmtLWENPYlFLQ2Utb2cxZ01sRnItd2tIbWRQV0ZzNTF5QmVZWklLaVpGaWpqV1ZKOHAyZDJoaVVLRm9ybFh2alJENXNlQ3V1aFJR0gHzAUFVX3lxTE5NSUVrc3ZWXzJyY3l3bGpQcEctU0d0dGwtSkdxY3FUYkVYenE0SUtPcGY0ODROOE9tTDYzTUhSczdwZXRvalEtX2VqZFR2cmhxRGpNVWlBT2czM1FfSG40OERmbVR1VjdGbm53U1J4R2JDZTRHSTh2TWk4OEttbWpySmw0TVZITDhOQlVkOFphX2F2a3E3YzRCcjFYS0gwVzM4bDh1c192WGlVa1VKVm5vRU9QQzdra3V0LUlUd2pmNW5FSVBEdkxNRkFXaks1UUFPTHFKQUdWLVd1Unl5by1wMFVZTEM0enJabTIxUnlFcXY1SQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWjZPcldWTDFWbG56WjBSTkdta3A5azEwT25iWDlTak5nd2dtMHNmMzhZNGNNa0FDTS1ocjlxNTNKa2daaVM5V0N4QXlQeHBkdFNRNWVDMWpNQnlwajBWNkszN3hoTkJNc3R3TVZseVFRTEs0cGwyLUpWaVVMMTZCS2V1WUY4Q24xcGNKMFlha0hPWTJFX0xqNERxZFdyQjBLbUHSAacBQVVfeXFMUGdUZWgyX3RWbUgtNXlNRlg5dWpXTERFVDdJTzBuRVBHSUZJZEJWWVVxMmRCejFUbzZDRjRYa2wzQ1RZaGJBYXJMREJOTzRaRVhkbWpud0RHeW5Td1I4b1drdXhUTXM0YldzRlI1elRyVVA1d0RLWTJtQV9GVkV0QlBoU3lBZ1RsY1BQVXZ4b1NQam41dk5zaHA4Ym9JdXNQZmdiY3AxLUk?oc=5"
     }
    ]
   },
   {
-   "titulo": "Gobiernos regionales y locales tendrán S/3.696 millones en 2027: 77% será gasto corriente",
-   "resumen": "Gobiernos regionales y locales tendrán S/3.696 millones en 2027: 77% será gasto corriente La República",
+   "titulo": "¿Dónde invertir mi gratificación para obtener una rentabilidad de hasta 28% anual?",
+   "resumen": "¿Dónde invertir mi gratificación para obtener una rentabilidad de hasta 28% anual? La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRTBFN292VlF4RVVUX0c3aWpnUXNHMTIwY1RTOEVCNld2NHpBVndzWDdzbzVJSlBpMkI0dVJXU3p6aFVkc2kzeW1tRGN1dVNUektsR2lnTWJieEY2N1E4WWVielB5Xy1PaHNmY0VRZWNpSEJYV2NUZlp3U0hNeHRQTUZpVU1qRDJVUzR0Yk1tVWp5T3BNM3lxZTA1Zmk1bzhTSVZhV0NJbGFuemhIOTJaTXQ5V3pFbXJrUGp3U3hiVUtZMG1rSjJMWVY0M3FEdVNUSmYxMGVJcXrSAd4BQVVfeXFMTkVPWVkySmd2bXZFS3pvd1RVZGE2c3JRNzRNMWtTdWd5bE94bFE2VlROSDZOcjgxRnJjbzEtakptOGJfdXE5bWs1Vno1bUhFeTV1Z3lWTHFyRnVNbGJ6SC1mck4xWW9GWXJUX19WWlBVejdiODl1eVNrZEhUNzdGT3pJdnl2MUd2OWNtOUwyMzRYamYzWEcwZDIyNDBsX2hjRmJ5OXZpOW1DX05jTjM4aVpJbmh5YnNtUGNXTGFPWlRyczFONEJoVFg4X18xMXNzUDdlaENaamxBNkc1U3VB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMFU0ZFIzQ3pMdlZaUkZRUHBtaUJ0NS1lSTlrR29qdWJpM2dpYkhLc0ZMVHUyT2FMWXgzQ0NBNWxzalh2Y2ptdEY5cF9fVGNRSEwtZS14MXZHNVZzS2pnT2txTzNDM3J0TThWT2ltUjRkUWN0bTcxVlNycmhiUTBOOFd4bnhkbGg1SEp1MnJhRG9UZFpHcmh3eW1tNnVoYzJ1aWF1M1A5OVlmTVZRQ25BWnpicjZqWE10VzdtYmV5YXVKYUZfTDlOeVdNMHFvRDg4MEFSUmJvZGfSAd4BQVVfeXFMTWp4QTh5X0g3Vko4V3ZET1pYWnZtMEZOcTdVaTE2cmpPMTVhdFNhQXF0ZGxsNEwwLWJnZlA2YVI2ZWNxMDdRYm1BUGdjMXh2WEEyRzZZVFBXMkRiSHZFaDU0Y0xaSXRaeEcyX3dGdnBtQ0x1U3h4Unl5a0JzdnQ2MzFQS3pzdDBqZnZ5V0dYZk1INHFBVlRPQTlvOWsxWk5vYUR3d2pncWJGUHVxd2s5RmpjZHJaVDNabjNUWTNnV3ZFS0xpa1VIamFTUXBGSnpuVVYwZGxjRFVyWkFKY1l3?oc=5"
     }
    ]
   },
   {
-   "titulo": "Obras presenta proyecto que lo salvaría de perder su inscripción en enero de 2027",
-   "resumen": "Obras presenta proyecto que lo salvaría de perder su inscripción en enero de 2027 La República",
+   "titulo": "Denuncian al ministro Guillermo Shinno por presuntas infracciones a la Constitución tras la firma de la adenda Cálidda",
+   "resumen": "Denuncian al ministro Guillermo Shinno por presuntas infracciones a la Constitución tras la firma de la adenda Cálidda La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlh4YjJTRElYVHhUR1pfSzZxZWxxYktyWU1MRFRJRVp3LU5jTGVKQWZ3dWVmZmUzZ2tlVlcybnYzVFV3UzNvWDlvcGFVRXVndGJoVEVJRnE0LS0tUmV0QUlsT2NwR04wMUxYR1IxNkFkS0RFNlVsb1NnT3FwaWtlV3VGS0N0REE5cFNiLXRlMjhTQ1ZPWEI4ekpXSWtwYVdkUmVtbFlQSFZlbXZURXNrM3Fkb2tLaFZUVTUzZ05jczU2aG1ZMmJPUkdGNTBaanoxT1lR0gHYAUFVX3lxTE04dDgyWHpqV0MydTdRTHNkX0VvaFJDVDZaSGFyTFI0d3FnTnRsb0J1b3lfWHFSdDBTWjV2OFVnM3VfZVJqREkwa0xUV0RFTnlqUFpOR1RMSXR3X3BaVGpqTXg1VV85OGJIelNiRTgzb2JmNkNRWmJpR3QxOWpXVUp2YnMzSFRseXNUWjhBNmVyLWN4cG9UeG5vclJaRnF5VjlZVGdWdFVJNHRDOWFhQW54VG5hUWpoVE5LdFc0c3NPckF5MkRuWlotRkxQdTVMLVlDNEpyMDl4TQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdzI4dWFkZnAzb0xlMHhpQTR3QUhtMTVtX2pobUs5Z0VhNFJyNHBrV3BWX0ZPb09ycVJYa2R0c2pxVGV4YmJuRUkzNjRKOUNJaXhiM0xFVTdhOF9tMFVKTXJkY2EzN0RqdnhqcjhVMklIY2JONjkyUlhoc2paZFlWMjhDSW9SQ3p1U004eFpia3BUdktibDhHZFN1S0UzeFFQWG5VMy1YQlNJVlBYNG1Nd1FJUVY3T0JrNXJ0NVNTNGNhN1dXcjdpWHgtQXZOOXBEb3NqLXQ5Qmc1ejB5TWtsa3JjV3JyUXVtU043NjNkZXY2anBFWS1hMVR3bVpOMzY5NERqN9IBigJBVV95cUxPTFppUm9mS0tseGtNdmFNV3lmdkdyMUZUWTVXQkR0TGxmblFFN1VlMklDRmJPSXp4aW9TT1I3c3dUSERkRWFzQlZPQVBpYUhqUzY2Wk5KYl9EbGxrOXU2cTg1MElwZmU0N0ZzaGQ2c0F4NnlkOGN3RmhyTzVHV0pvQlpqbUNTN2c4RDhyblJCc29JLTF4eGV5LTZKRjZNSkFWSE1pYXN5dHdTMXYzUi1uMlRPS2hvSHhiY3RsTTNRQnUyNE1UeVdFRlBhdzkteUlSRW5fWUN1TzB4c3RIYktuMHFOWnJORzQwOVZVYTdpTlFmdk9vWkw4dzhpODQ0Q2NUN3dlMzY5TXg0UQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Feriado 8 y 9 de diciembre: ¿El jueves 10 será día no laborable y quienes descansan?",
-   "resumen": "Feriado 8 y 9 de diciembre: ¿El jueves 10 será día no laborable y quienes descansan? La República",
+   "titulo": "Familiares de víctimas instan a Keiko Fujimori a venir a Juliaca para responder por las muertes de 2023",
+   "resumen": "Familiares de víctimas instan a Keiko Fujimori a venir a Juliaca para responder por las muertes de 2023 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzYyM0xMb1VrRktDNW1xQUIzSWVnemtJOHk2Z3dfZ1Z1UUNuTlNoT00tM2VZNHNkd0NteWwzd1F3NzVtQWVsRmtWNzBidUNmeklEdDUzWmJ4UHBOY0V4aGdqVGhxMlVWdi1tSmN0MnRabG1CeThnaDludUMwRW9nVHFoWTFYbEhYbl9QMWVWSHVZbjB2MjV1Z19QcWFOdm03dEJVY1hLeEVFVzhPeHBIYllfb1Jmam4xQlJtZGtaZWFsTW9OVldFcU1xd9IB0AFBVV95cUxPLW9aZjlsUFhUTG9ib2hlY1I4UXduLWZtdEVseGtEcjllX05uNkVPbXdUd1F5TklyRE1mTG1GYUVHa1dFX0NzWDRKLUJwWEVTTnJ6YTluWHJCTzJLVTRwUlJ5OFY0dUg2RFNLeWVCVzJhem9rZUlHWFpOc2s5OHQ0dkNVX19rRldSNElYSmdnSWtIN2dBVGY0UnNsUWdhVzU4QkZHeW1mb0ZjX1A2eE5MNFplU0s0MDVraWViNmR0ejJTTXQ4T3lQb1o3MTNBXzAw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLVpUVEs2clBKRXNyeDdyTVF4TUw0V3ZiWTJ1bnBkaDBaMG15T29Jc2UzNlNwc281SW0wNWk4c1dFVW1aY0ViRUhobGJiOWtKeW5pV2ZGMHNYUzByMjJpUmJLU2R2UHhvVy1NMVZiT2VQcC13d2t5aDhOem5McDB2ME83MVd1Wklmc0s5VHNNUFlQTnZXVTBjeEgzWWw4MXlGekNYRlE0cWdSb1JCWmhxT3BUZ0pOaUlXWGtjS2gxeTJtMjhfalFtU3pScWdqYkJVWFJQR1NsMVJiRndYdFdJdjJuaVpVY1Nkc1JkWkN4NDXSAfYBQVVfeXFMTjRqbFlaemhmYXRFUEVJWG9hYTJOTmgtZV96YUlaVXF5Wjh3cE16eWEyOTk1a0g4T3ZwX2VMTkZYR2hBUVVzOFhFUmFHQjFmM0l2VDBxeWxoYi1GR05Xd0xlWGM1MmdicTdxdzV5X1JFTEJBcXZUQzBaYVcydjZCREFBdXRMaTJQU2xBZFk4X2xUQjdnT1RwVW42MmRkS21vMVpEdkdkRURydHhsU2xPZkE3UnpmVFlFWjNVblNELU56NW01ZTZVMnFaSkxLYXE4LU5rb3lUTGRWNmFpa20tYzE2b3piS01WT3pTemlNMHVBMkYwbjBn?oc=5"
     }
    ]
   },
   {
-   "titulo": "Segunda vuelta regional: Somos Perú va ganando en 6 regiones y APP se impone en cuatro",
-   "resumen": "Segunda vuelta regional: Somos Perú va ganando en 6 regiones y APP se impone en cuatro La República",
+   "titulo": "Asamblea Nacional de Gobiernos Regionales denuncia “politización” del Fenómeno El Niño desde el Congreso",
+   "resumen": "Asamblea Nacional de Gobiernos Regionales denuncia “politización” del Fenómeno El Niño desde el Congreso La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa182WHh6RXJrbktzdFdIVnJndERMM21fMFRjNk54QThEZFN5dFVpdkJZVHVEak13RTI4VHdxa0ZIeHg2NWFEWnhuMWlNOTRmNGpMVy1mV0FoVE4yd3FuTEdvODJ0NTcxekxXXzFEZWduYkdhTGdLVndHUXVZeEM5SEJWb05sR2pEakZGa3R0VTRoTDI2OFVEdjlqYmNHZmx4ZlJ2WjZtd0FFSEZaV3ZGbC1wUEVKbkwwNVEwYlVvRFpnMmt4NXFFUG1XVS1JTVBsTGhfY3Nn0gHbAUFVX3lxTE9Gd0gwa0RUVkdpa3p5dUt5SDNheC1jWTRGcHh0VG43MjQzcGNTOG16NU9OWWk0M293Z0VHLU9kajUxQl8wMmNiNzBZYVZTazRWM0NGOWxpSFc2SG95STVBMi1ZeDRrWGtsX2pMWHJlRnNrV1N4Sl81UTRBN0pKTlUxZHlOdDl3T0NKclp2S0xZTmlWREZUVTNfVEV4TkRKakdjREs2LVJCdndYd1Ezd2d3Vmx6LUpuai05VGExdXNYckJwMlNNaTdxNDhnYThRd3p2RkFydGlNaGtWcw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeUVWX2JobjdDMWp4QjBaZVUxdndfd2ZJWEdMejNZNDFiN2VEWDhWOTdlb1lpekNENVRDd29rMm9QVTB5OEhLVW51ZEhPZUJDdWJ0eFZrdDFYUnJwYUx3OWg1T1JZXzJ0NTBibnhZeVBKSmRWeVBNQURsam4tTE4wcGxFNWlRY2tXU3FDa3FaUWtGNDhMQU1Lblp5V2haT3NKRGhQUzhKaFVjUElsakR5NGNGOFUzSU5mMGJQMGZnbmoybHBDdFBWNnlod01ZMGtCMmRaOVVObERnOW53Qk03bTlKVEEzMDR5MktIX0RqMNIB9AFBVV95cUxQZXh0ZTFmaWl5aUZ6bmJhRkhXVDdEUzZTZXhHZ1lNS1BUWnNlcUJscW9YQ0FSME5mSHpCbVRxQzRTaUxWQ0g3TFZtQktRekJNa2pJa0J6RThKNW0yOW1nTmFQcm02bzdEcDM3V2JadEhPNjdrZFV3OVN4MkxfQU55ME44SWxDS3pMclEzU1RKWlZLcjVZek5JSUw0alF4OFJZYkxqLUE2ejI4cllTamZoZi1oZ0VkRVlUMkJVWEtEdGdHX2FpeUlQRTJkNE1aLVpVb0FiYnhFU1pkUDd0NUV6TE9LTVN3cXp3RnNtR3RZMW5EQ1l2?oc=5"
     }
    ]
   },
   {
-   "titulo": "Esta es la fecha máxima en que pueden depositarte la gratificación de Navidad en Perú: revisa cuánto te toca y el bono extra del 9%",
-   "resumen": "Esta es la fecha máxima en que pueden depositarte la gratificación de Navidad en Perú: revisa cuánto te toca y el bono extra del 9% La República",
+   "titulo": "Gobierno de Keiko Fujimori busca culpar a los gobiernos locales y regionales para evitar críticas por el FEN",
+   "resumen": "Gobierno de Keiko Fujimori busca culpar a los gobiernos locales y regionales para evitar críticas por el FEN La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaGc4UHFaMHhhN1hFYUllVFpYcTNPWjE4YWwzV29ScVlFZmtoVG1UXzdmNFRWWWRkNXRUOVpHSm16RXRXN1VlTXZndWJhUGhJVHBIU0FoWlhicndvdmF6S1VaTjFIQlVBdWl2TFFNU0p1TkhyVXJIT0UzM0ZSSlJVb1drYlB6bGJWTUZVQ2EwN19kSm1XemcxREFqQ2lidXdWNzFsTUdLMVRuaFlDU2NVaUZxZmJUVEZIeE5UV0E5dmJhTnU1bzB5SkZsQUVuaHpXWkRUS2dubE9ra0tEbWZlSE5tNjJ0emxoN2tMbDN3MkVOYjdEd3NucENKaFdDNUpGNXpRZDNETzBVWUVn0gGSAkFVX3lxTE41UUtvekNFLXJlNktWNVZWbGZYRUVoOU1nMHlfQnppRWFQWUlNUlJGZVphd3VBbml6NGRDS0ZSLV95ZzQ4aVVXZ2dHSC1Qcmo1TFNyblE1ODRnZjd3THhvYkI2SDZmMEJJd2t6SV9SUklLdGk1SzR0TGVPcTFSTTAwaXdKdjBWT0NjNExteWtDQWlvcWdpQU5odTliVDA0Ums3bXVJUmlmb2U4ZTBGZEt4WHhFTEk3Z3JFSndJSE0wSk5WSEJRY0xvX1czLWpIdFdWRjNVekF2ZFNGbUNmN3Mtams5MTluM0xfSnRhOWFrdW1hV0dTd3NrZXJfbmVNVUFEN0ZVQ2tlOWo0OGxDZzJiVWc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSERjYzdud3hpMDczclFMWlVyU3pNMVVnak9xQTgzcjZTWkJTLS1pcXBDRThVRjlFSlBFcEFiZWNxX3M5SzdJb2FnTXIzUHI0aEZJVGhGZVlfdEVQVWFVU0hjdWFrWTJGajFIYUlVejBjd3VfU2NFMmt6cFg1UWctN0ZqXzkyOVEtU1dweVMyVVJCNG94S3oxekZyWUlIZlpDRzk1cDlvbkRMMVdIMURaQnlLTVNrVlZJZVBqUGQ3RUpXT0hTQTNXalNncjVJZ1loRmxzNzUzYndiQ29VNVNuN18yYlduZmFpQUhUaVZyX3BnRFN1Tkk40gH8AUFVX3lxTFBIVldGRXN3QUhnNS1WcG9IdW84ZXpfekZfQnRIVFJKczR6bjlDTnRnV3Q4aWtxaFdQQlhSWWR4b2trQzZMX3Q4ZERDT2I1WnJkV3ZYWWF2NTRWbUJPbnd2cTVoTXpWSjR6eWRPOFhDSGttcEpFMlZHRUF3N0NEVlFSUFJQRTNYYTZabzA1MEJLdEFEcURXQ0RxSzBvVWstNHYtSi1UcENzcXUzeU5GcnUzQWlkUVZvN1J1bWtjQmpBNURMWFlWbUF0bTYxekFyS0tBS0ptLWtlb1JDUXJqZG4yZ3BLVzEtc2hsSy14MGw4N0lQOW5sbFRZMk1lUw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Censura a Carlos Espá: Cámara de Diputados tendría los votos para removerlo de la Cancillería",
-   "resumen": "Censura a Carlos Espá: Cámara de Diputados tendría los votos para removerlo de la Cancillería La República",
+   "titulo": "Condorcanqui: menos del 3 % de denuncias por abuso sexual a niñas han obtenido condena",
+   "resumen": "Condorcanqui: menos del 3 % de denuncias por abuso sexual a niñas han obtenido condena La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc2dqQzBzX1JSRHZjTkRIOHFZUWVKX1Z6SER1T1oxUkdCRWhsUVV0QzRkVXpvclN3UDA3YkN0cnV0Zm9heXZYWEdhWVhuekNiZXExdHd2UG9HTlZwS19LQmdTdUhzNUtoQnFUaUxxTDFkRG8xUTRiVV9zUlVBRnBSYno1LUpiU21NS1JWaWV3QTltSGJBaW1UTmd1c185X0p4bjlIc2ZUbzJhU25XN2JkQlhiWURhN0ZDeFJiR2hyM01RQVoxVkdtY0hIUUotWHhfMzFoSWJJV1NTTEw3dUVwTnN1VdIB6AFBVV95cUxNRXJLWGJDTnNWR3FuYzZxZjhmN1hGRHlUNTFUMFM5TnN5dXoyVUJJMUlTRUt6YmYzZ01pb2hycjV1WDByS1VxX2J4dXJtaG9VX09kNzVYVU5Ob3g3TXZZa0M3QkM4blRvUldQOEtmQUhhQ1BpTW1nWnMwcjlYZ3FTR1RrVFI0ZWhfblkzNVBfQU8zQXRuVHRjWS1zc2swZWlUT1oybERIMHdOdlcwVjVHSzFVNDUybmd6bjI4UU5zV190bTduS2lvT2NoaUJKYm9VcDl6YkQ5d3JxOHFwNURHSXJmTGYxczdG?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMVNwT3A1WkFqRmxkVDg1eDVXWlpVdXBCT294bVhsTnE4R2ZrMy1kMEprOVkxNXpqX252amU2dEI2QUdVbElxMVFueU9iZi0zX0s3VlBiT2tlcE9pUUN0a01XQnp3cWNjbTZacU1yT0tjRHhUVHNaR3dIY3REa2t2UGVxNHNQWjJOU2QtaFItMjBFMEJEYjY0RU9FZWowLVQ0Wm0xLWZuNmRWTUdfQ3duUUJaRzJrWDVzdUpRYXhqZks5akdMckdmMmotQ045NUxJU1VRdFNn0gHbAUFVX3lxTE42U2ktMURFb2FkUDRPczJSYkpuWUh3ODZzVzQwanRieW5mTldFUlFxT01UWjBKTlIxR3B3NEs0d3l6bk4tclJkTVYzdjJ2N3BLWXotVTBTdGpiZDdaeTRoZ2VSMDRIRmhoUzlDbExHVTNrVW03N0tkalRtcVFlM3F2WUs3SmNxN0tSQmEyNEZBRTRsMi05WTZrWU9Dc3RKSnd0V296SWMtNE1XbGVBY2htZFIwSXFDODlRUVFoZV9MRjdlS0VWcnZ5cGtCem9iUHRRcE5ta05Od0Z3SQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Francis Allison no descarta ser ministro de Keiko Fujimori: “Aceptaría, pero con condiciones”",
-   "resumen": "Francis Allison no descarta ser ministro de Keiko Fujimori: “Aceptaría, pero con condiciones” La República",
+   "titulo": "Banco de la Nación restringe atención por huelga de trabajadores, hoy 10 de diciembre: ¿qué servicios siguen operando?",
+   "resumen": "Banco de la Nación restringe atención por huelga de trabajadores, hoy 10 de diciembre: ¿qué servicios siguen operando? La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWFQzdlczd2hTRC1xR01mOEpESzRBdWx1V2dXUVc0RmQwbC03NkRHTVJOcEcxRzg4N3Y0eWt0M0puOUFJNzNNRHU1NV9vQ2htS1BCYy1SQ1lfb2J3LWZETFNlaTQ0YXFORDJuRVF2Y3N3X0RocWZyYlBkWl9FNFNFVWxFcjN5MERWZms3eFdodk1lamxPd2c4Z1NrT2ZQQTBZcU9nbF85d1EyWElBQmg0OGppSEU2aFZxWUpEVEowenRpLUIxVEFnUi12bVg4Z2NBekRzSVNhZ3RzOFZNalHSAeMBQVVfeXFMTlhDd2gwckpBTkZ0bDY1dXVFMmlpYnE1a1MtTnQ3UWZvb3BwaElVTk1URVRoYTRWQ0ZESVVpZE9GZVp2TjFWc0VwUURtYTlSWDlvSDBjNTlIekUwbXVhcy1CYWdYWkNFWFVhVVZKTGxpT2FUdzVsVDU2bTMySzFSM2c4S25qNW9vRjdzeFhXTkFfVVluYi04ZG54REh5YmtVbV9icmxETTl0NzNhekRfZ0hqLU9VRjQ5UDBiTnkxbzhmMUtsOEdUZDlDNTRja0hkOG1zTlNtVWk1TTNjcWNVblpRbm8?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTWY1Q0VGWWgxd2RsRjVMS2hvbnU3MHV2XzRXTkN0ZE1qRVhaSnRqOWpabkttb3Nra25UREdmZ2RCTHhid2NGMHhYYW81dU8tQVFrSkZQcWlyMVpzaDhkNHRCU2tuU2Iyc3pvc3VQUFBEYTdJaGxWMGxYRHFqU1FfY2NfS3BSTnVRYXc5dVc2V1dSZ28xbHVoX3VxaEhyVFViQm5vS1gzckRsbWRtaHFrTTk2SHdiUm5HclVMZ2wtMURrNGZRMk01ODhKRzFHM2g0eXVCVXpmZlBEbEtCV3J0UmxOc0Jtb0lVcWRhTjJid2l2MHV5UW9j0gH8AUFVX3lxTFBWR2hzek1UUTV0YkRBR25rTzFuaF9DYVlOWnBwa0Q3R0tHRG5GMHM1NVdtdHBJdnpjZko5VlRTZF92Y1hkT0xJenFETXdhOGw2TlMtRXIzN0FNakpqYnctbmRuVk9TdE9LWFVpVkVPV3Z5SlYycXUtbTJfWkt0cmx6dHRmcHlWb19mSk5fR29GTXZPVU93LXRQQ25RSi00U0h5V3duaWRraVhYdEJxWjlXTXlLMUVqcWdfUmRDWVNabGp0QS1UMG8ySnhsV2lOQnU5SXVfSTBpa2tqWUVKQ1JXQkZVOGEwS21OWnVJbXdocG5QeDlYYVg5bGtvdA?oc=5"
     }
    ]
   },
   {
-   "titulo": "Temblor en Piura: sismo de magnitud 4,2 remeció el norte del país, según IGP",
-   "resumen": "Temblor en Piura: sismo de magnitud 4,2 remeció el norte del país, según IGP La República",
+   "titulo": "Víctor Piñán reconoce que Obras no cumplió requisitos para mantener su inscripción y rechaza cambiar la ley",
+   "resumen": "Víctor Piñán reconoce que Obras no cumplió requisitos para mantener su inscripción y rechaza cambiar la ley La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0FrZzl6OU9MWl9xNlVkaFRCa0Y3YWJvTmdSdUpSM0pOR2NUeGM5VWZtUEpUOU4zNEFNYl9NaHB4QVQzbUFfZXBNUFp3X3BlclhpRFpzNFRUNGZJSy1NcTZLTVBqRlYzT2tQYmVwc1R1Skx3UHZETGp3M25IZGpVdHlodmdjd09LWm41RVZMdWlLZHR0RnAzTzh4TzFyUWt6emRudExnWVlnWmJJcU5LOFA0YUZNa3BHN2wzVWJvdDXSAcYBQVVfeXFMTUV1cjVqbHZ3amtVaXE5NEJIQ1RuZ1lING41ZlhOcnNKYjhxci1HNDdQR2hvSXZXOHBIUU1Ca2lSWlBvUnppU05xYWRmYkl5dHcwSlhYcWI1M1NubHY2bG5EdUdRQ0VfS3FGOFE4dFk5OENvVW5wb3VjdU4wSi0wWTR4TDVmc01sbUlJQ0l6SFJ0czAyaW56dmxXQ3dlWmhzNm5jbjMzOVBuc1N1azllS2U3dHhScFlmMW5uVnJqaEhhb3AxcVVn?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTXZudE1oRkZSREJ4OUkzN1BjOE9SdnEwbzZ4blhrNDdtck5QbTZtNjhKNXVTQ3RRakhCd0NkSENMaTRqSjJqWGl4Sk5haXhLMzdfcUFFcGRwRmR2LWlqRk5UOG1ZX2U3emp2TklCS1ZMTXBKeTFWZnVvSFZoNmUyQThGT0hOTmYwZE5CQm9WR0FSTzRNWjVBQVJmSUNCSS1TemlTMVdVeFpIa3ZVRVV1ZzgxelNySXA2SFJ2YlNzeHNUVHhDbzBPdTAzS3pGS1ZnWEd0VEswOUpTVDJGUjk1MjZUbWtORUpxNmhxc1hXQWtfNmc2RWfSAfsBQVVfeXFMTl9QM0o0dmcxNkljVVljdWw0aGViZElsSnpsSFNDbldrOGszSGxTQnViaHhFT2EwbWs1NDFXY2JzSXFKY3lGeXE2M0x4cmtHdC1zbmQ2bm5CN3l6NEZLdFNUVnptTUhldmF6NFlDaXMzblZsZmJTd1JtS3RDLXBWWFNQOElGaElna1d3MllKS0QyWlJhU3NDLUUtSE1sLWt4dDNEQW5iYnhjdElQT2tNakZtUDJxSE9VYVB2V1VkY2EwM21UNUxhcXlrQWRvc0NUQ01jZUpjTjhqTDh0MEUxbUh6cTR2N25VTVVMMWRTamNyaVJvYkhzcXpwTzA?oc=5"
     }
    ]
   },
   {
-   "titulo": "Alexandria Ocasio-Cortez descarta competir por la presidencia en EEUU y anuncia que buscará un escaño en el Senado en 2028",
-   "resumen": "Alexandria Ocasio-Cortez descarta competir por la presidencia en EEUU y anuncia que buscará un escaño en el Senado en 2028 La República",
+   "titulo": "Ley MAPE: mineros del Reinfo tendrán hasta diciembre de 2027 para formalizarse, según comisión del Senado",
+   "resumen": "Ley MAPE: mineros del Reinfo tendrán hasta diciembre de 2027 para formalizarse, según comisión del Senado La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTzVBSWFhZUpwdnpJQkpwNV9tZEdTN1NuTFJrYm9Xc3hnSHVldnpHMW5ST2JEM2hMSnpJRDAxSm1qMWswa2ZlZ1NpUThQR0h2TjlIaTBsOHJCOXBaSFRHYjY3YkhvNHkwRGQ3MFhKdlEyNllSUXhrUFNHNXVrc3hhQUdDdm1kWEJsRUFFaDlXQmhZWS16MjVSM19pZVd0WFdZZ3VqM2ppalg0WThEY0xQTVV0TGMwRWxHWlM2cXV1V1RUX3RvVFRjZ28zMVRKdFpJNHRnQ1VfRjJqT3RhQkRjd1hRNWNlZzlBOWg0b01GZlJkTF9RNF9aazNQc3DSAYICQVVfeXFMUDUtUWVoV0VJdHZGX21OdF9OUkVjUXdSa3pjdDc4ZldnNUtaREgwT3lkV1NzakZnRlI5UEZQWURJU1NyMV9KMExwMGpMNHBMWWM3cTdiTExNM0x6aHdzaVZrNjg3RGl3aXBmU2FlQ3J2M3RZNDViaENVeDNaWjQ2MXdKUkY0Mms2c3lOMVBIOXFrWFRNcy1LWV9KN0pJUjJXMmlRcUwxeXJjRFptWGYzQmFSOEc3ZXBHbGJ1X0V0enVMTDNfTnhKeDBwNVRRMDQ0a0VCSHI5SXUwdl8xOEw4UFpjNDNZazF4cG5lcUpfbDNReHQ0SVNCMktoMmJuU3lGVHlR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR1lXc0RvbTB4TXpScERMdDY5azM1Y3VhUV9ZRkl4SmtrLUFwZUtPMlhNTHpxbEFKaTkwWXFHYmlNM3E0TU9RT0hfU1IzT0JlTU50ZmVJWEkwUEVjR1F2Yk9raUQxUGlHa0U2R3drcHp6SzNhOE9ZbVJ2UWdrTkVxVWhJaGZwcTI3ejBoWFRBYllyQjExdWE2UkRKS1JnbU5PdFRGZkRTVDdyR1I1aGE2amhfazNjdlBhbE0zWnJpd1gxWGJrVmFTbVI4eWc1a2JmelUyS2FvSW9BRzUzZFB5M2FNamtiSDZLeEQ5aG84NnPSAfYBQVVfeXFMTVg4b2RlWHpaNFEzUFRwOUYtQi1qaWxQU3lLZGRHbDQyS0puM3ZST3lxLU1USldNNUM2VVVfQzA2c1VhUEg1cHFBaUhwQ042VWhmdXgyTzhzUDdiQ0VHSDV3c0NMNFBiOUlSZUVYMV9GdE1IZjhyV2cwcGhpVlhqS0ZqOUp0THB5YVhPdjRNR2o3bFZvOGtmeU1Rd2ltV1l3UDJORERYNGdBbWVOMUFBbVlMdTZQWE9mZVZEaEd4NW5WVEQ4U1ZlVE5Nd2tmbjZNRmlQVzVwTExaVVBacEtqbFpmWlNScWZyWklXZnpLMEEzMGVxdTZ3?oc=5"
     }
    ]
   },
   {
-   "titulo": "Ecuador prevé nuevas lluvias por El Niño mientras las inundaciones dejan 47 muertos y 75.000 damnificados",
-   "resumen": "Ecuador prevé nuevas lluvias por El Niño mientras las inundaciones dejan 47 muertos y 75.000 damnificados La República",
+   "titulo": "Fed sube las tasas de interés y anticipa nuevos aumentos para 2027: mercados reaccionan con volatilidad",
+   "resumen": "Fed sube las tasas de interés y anticipa nuevos aumentos para 2027: mercados reaccionan con volatilidad La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN0JZOXR4cUt5RTRSSFlRaktEX3pOZVEzNmo3UlB2U05CeEtlMHJZaGNFS0N6U1RHNlZJX0JwMEpPYUZCdlZpMU9ISV9WMm83MTd0Mll3WWNRYUNYdFFGeVRxNWN6Ty1aLUlTRTRDbUtwT2twRWVRZXgyLU16REdZUjZYUDRlWXZZVllJYTVINktkOGJTQWxyVzl5UmZoNkRzbUlTWmdxY3ZNdUtMZ1FKcXVnV0l4REk0UDY2OGVfZ1lMSktwdkMwTFFaMTBGRE56dXVKWGtRb2I1SGNtczBqbmxJX3dmUdIB6wFBVV95cUxPc1duX0NKWnBBMlp2a21zaGJDMDdETmhCLTNEc0R5UnhHMlB3X1hOcXFDcUVoVTlfa2o1THo1MVhBR3VDLTZYMDJnRzQ2WEN3RnpISUlaeDNvc0JGM0hmMHJIbHNFNHZWVEJuZWlNckVoV1FuQ29ZNWMzYlNGVU9ITl9xOHlPNzBTVjloZWg0dXhpcVd2eWlQLTd2Z1FXNzhHNFBrOFNhaUlJbTY1ZkpWUE52cDdrWnUtWkpSYndiLTNkQU02VmJzVzh0TnR3TFQyTUtoaWtRUjU5LXdIQURSMHlDVC0tTkYzNXBB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa09veks1eDVjbWtUTDZlU1dfdm1jN2gycDhkZmgwNjVaNXVYaTNMNEpKb2NqMjZNaGQyVDZLdHVWSFhCN200YkV6TFVIN1I4VEVGUXZTY0tQX1BFekJncWZCQkNRM1JlN2g0S0pXTzgxUUpDRDROaGIwREZFTlp4eUVQUUNwN0szb1dmRDBzeDVHOGtQZXlOaUZzMld6b09zOFJuVHQwRTNrNk5ENVVUTk9ZWUxEQWRBeUJvcjZ0WjI4MkRvRHY2NThPZEpYMG5nLXJEMS1RTU1HY2ZJSDR6Um92Wndhc2PSAewBQVVfeXFMT0ROUGdVYzVuZ2dLMUN2Mm9ZM2hnZl9pSkxzQkYyM2pORDlXM3FnWEJXa3FPY0lOR2tMN1VjNE56VzJsN09Wa3pWUTMwX09WWDVhWktBUWlibE4wMzBtV1hIVWE2UlY3VlRYeHByd18zVjU2QUg4WVROSnFGZlFpVll0WlhHS0dSR19Kbnh5MHNpS3kyZ0xyS3FWb2NrQjNLM2dzY1pPd1FMR2NveTBvdDlhcmtGRFBma2o5WlpCSURGYTlUdW43bXM2Q0tBcF91cmtiaEJIei03eUtjUy15WVZaTE1TeE1WaWFYUWk?oc=5"
     }
    ]
   },
   {
-   "titulo": "Lambayeque y Piura registraron lluvias de hasta 118.7 milímetros en 24 horas y Senamhi alerta mayor intensidad hacia fin de mes",
-   "resumen": "Lambayeque y Piura registraron lluvias de hasta 118.7 milímetros en 24 horas y Senamhi alerta mayor intensidad hacia fin de mes La República",
+   "titulo": "Gobernador regional de Piura llama “geisha 2.0” a algunos diputados fujimorista: “En toda familia hay buenos y malos”",
+   "resumen": "Gobernador regional de Piura llama “geisha 2.0” a algunos diputados fujimorista: “En toda familia hay buenos y malos” La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWjJZZnpna2s1ZGsyLTgtdDZwUTAtVE50XzVmeTRjbnNFX1RWUVFFRk85Snk3R0U1cnExOTVqQXY1WW1uLUxVdjJaM00tTDVmcFB3RXdxZXY3QmtOTHRSbVFQeFZmZmltSmY3V1JWT19LZHREVldBSmZDZUJIS2ZEaXRXb1ZRVXRYNlN6cjVsQTdRQzZGOTFMb3ZEYkt6djFrTXlqclZRaTdKMVFYRy1CQWczam01eUNnUVJETkw5cDZCRTlWdDFaLXZ3eDVtTGtZcHNrU3NvY3FybkFtS2NxTFNfMU5raTYyTEpTNXREeTMtWWdwLWE4LVZqODJBTDFSa21ZTDBfRdIBjAJBVV95cUxQa2VOdHREUDhYazFtaG0zZWZrS0FUY3B5LURWdUpjZ1lOTmRqQlRQbUtEaWgtY0lVVU13aUVqdGpDWm50bjR4WDJTNFdfXzllZkF5Vkh6bk1kNnVNc3VCeEpGT095M2xHVGZ1V09RSFVhcGZ2cG9TWUxoRXNLR0s4czJrellweUYtb0ZhM0liM18zTVgyR2s0VVdWNWhzelVrUGhaS1c3S1c1SHFibGRRU2Q3YTA4cW9uTFFLWWJmbEllVUxyeV9Wd2JQZDg2S2tmWktHbzFXTzZKZjZTRjdUcldZZlJVSkczWTRJSENPQTZoWFhlSFYzMEp0MmJpWFJZZEJsYUpWQUZYNjA1?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeGtpX29rbVQyVkRmQUtSbWdaRUp3dUVxRFI3ZE1RUzZldWJ6WGplRzFIUWR3YnFRZHJ3N19iYkRzMUxpdzJ0ZXZxWGxtVUdOMDN0MkZyT3ljMXpxNFduQkh6QllncW5IOHpPZVhkaTlCdTJ6U1dsRVZQOFhVaHpTUUQ2Zmt3VTlJbndmdG1EQ2toYVgxejl0UUQ1WXBvaXpfYnFvM2h3RXhBMzBlSThZTjFCZXV1SkNoWUI1VjFsRWlqWFhPZVN4WHhrQVZ3ZXRVU25BVEZ3MTl3LS0wWi1BNVI1X0hYUjdrdjNDb0JEbWVXdmF5WHNGQkRYa9IBgAJBVV95cUxOQkpRekZib2xCRUZRZXZYR0pwbndvUHlpY3k4LU1hcWRxc0dYQWl3cFRZRnpNa1ZZLUNETlBFMDN3Z0xINEszejhxOVZPUVY2N3JrUnMwRjZfNnd4MEFxMnNJdHV6WElYVmZGb1dYYUtCc0x6Z2FWSVlEQUY1MnZHanRBUVo4VW9FTUo1aDVlLVdmZ1U3VWsxalh2Slo1U3dERFRqcnhDV2JEbk1hb3RfdWc4Tzk1ejhaeTZEMlJrMXE0WU5yRGhoWklFY1V2NkN3cGZqaGlGN09jT0VkaU5seWpTUFUxTjZYMjZLZXdLblQ0ak9TOHE4QXBMUzlCWUc1?oc=5"
     }
    ]
   },
   {
-   "titulo": "Presidente de CONFEMIN advierte que huelga minera será indefinida: “La gente está llegando”",
-   "resumen": "Presidente de CONFEMIN advierte que huelga minera será indefinida: “La gente está llegando” La República",
+   "titulo": "Comisión de Defensa aprueba predictamen de ley MAPE que amplía plazo de adecuación hasta diciembre de 2027",
+   "resumen": "Comisión de Defensa aprueba predictamen de ley MAPE que amplía plazo de adecuación hasta diciembre de 2027 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUXh0ME9LSEx4NjFmbW44al9VNjQySW1mQlVDUWMwM0UxRURubHJRV2VmOUNwYWRkSjJOSkdXZGJ6cXVQdTk0MXR1VDlMcGI1NkI4Mm5XT2dDcDVWYXpRRlR3VnpDXzRPbVN0eHM1ZlE1OHQ4V2dYcUZpcVBTOGE1cVhMZTNNQUZleUNkOG5lZ0dqVzR6WHdZcHlRQW9JOTNpbTJYektyQkdRT2YxNUNmbklIOFdLMmd3cXZObzh3dnJYOVdvOHNnY3FyTVVkQ3pITDZ4T1NkQlJFVXPSAeABQVVfeXFMTmx3YjBYN25fS0ZKeTc3TURjNVk1VVZGUkpBb1VRSlhMcmZhY3dMTjN5WXcyekpMLWxxU1g2dXdCQkkwelp2R1phUWhDOHdpZ2VJXzVSMjlOMHFKdGZ3NE5hSWJiWURmT0VCeDlmcmdaVl8yOTk5Ym5jdXRCeS0tVWhBOUNvWjItdkFwQ2I5Z2Z2SDIxOUNEaE5JU3hFRGtiVzVyMUJmQTJwWTJZSzRiSFFDc3lueXZOZ3I4V1hsQ3lzaVAzSXZrMFF4ZW42bEN4ZEJVNmtuejE5Z0x3VFVCZ2o?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSlVBZzNJVEJKM0cwMktwSXh2dGUwTGZHSFpjdFM3R2xZMS1zNFFveW5WVERGcjFsQTEyU2xyRVlfeWdaSDFhaEVGWDh4UEhpTXVmV0VmeTRXNmF4RWFSbkdHc2dFVDBtcmpOUENkSjh0OXk4bkMzaDBObHZJQ0wzd29WMldyUkNsdW1BdzZyUXVHSlo5dkdlaV9lOGRLbVNmZHdfN2xuQzZzVlhjaEQ0d1B6OGpnNFBNV195cFRKQVNLZzVRdU8yQ2tvY2dkU1A4VXVwTHE2UGFUZUN6a0xxeUdyUWZ1QlMzZklnNkxzSm51cTdj0gH6AUFVX3lxTFBPMVlfMWlxYjd6em1YdHk0UC03cWdkTHZxTVNKZ282Rnh3MG1VX1FSTnBMT3ZLMkRjVEVDVFBhclBnOGZqR1d2WHl0ZXZHM1YtdXZnRUNsaTVNVk9GR2c0cm9jb3NTSE15WU9CNUVUY0RKdjM3MkROU0UtUEw0dGpTMC04NWNPbF92RWU0dWNNV3BPRTJxd0tVdDBZcnZEbEtvdHhmQTJ3bEJncWFjbnFzSE9kREYzNGJKRzZvbkRmUUo4VnNyUnliYkZMelJ1M2RkU3JnY3ROZUhhQS1WdUdIYTE0dmFDM29NQWtTTXpkNk9CX3EwX3RFeFE?oc=5"
     }
    ]
   },
   {
-   "titulo": "La ultraderecha rompe un límite histórico en Alemania y logra gobernar una región por primera vez desde el fin del nazismo",
-   "resumen": "La ultraderecha rompe un límite histórico en Alemania y logra gobernar una región por primera vez desde el fin del nazismo La República",
+   "titulo": "Fujimori prometió formalizar a los mineros artesanales, pero su Gobierno ignoró la propuesta y planteó extender plazo hasta 2028",
+   "resumen": "Fujimori prometió formalizar a los mineros artesanales, pero su Gobierno ignoró la propuesta y planteó extender plazo hasta 2028 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLS0xUTNrV1lrUnVic2haSDRQNGptNkZ2enc4RFRjWnRQZUdQT0hBRkhIRXhjTG5rVHVjZENYYTFhZ1c0RDJpREpCX2c5UFc2R1dWNlFheTFENFNocTUxYkQwd0JUOVhmSENQekR1Z0piTDJ6N2wzYXc4b3gxY2lLLTNEMU5EdzBXSDh6cngwRDBRZUpmSkllN3M0bUo2THhWZUZQNXctbDNUTkpRYVYwR21odkRSU1RnTWpwc0RPdXdRb1dXS3JscTdkMTdxbU4wN2F6d2JmTUFwdzZ1Rm9lQnl1TG1ZVlhzR1dZMnVuTTdZbXo5UUVwSHB2VmlaQdIBgwJBVV95cUxQNG1jN1FReGFfYnd2cU4xMXQyTnlOU1E1SG9sTHdMT0JRbUJrTTFwZExmN1l5NHJ1TmFVRmpwYUd2NVpTcmZjTUxhU1hyMjVfZUJHRTJCcG5fM2NhTmpvOUpYTGtOczlqZmVhSEdKVlYxT3JUR052WnpOZHA0V2x5MDNMRGlzWmNPZjh5N2Q1UTFMMGtTUU5TZWJCTk9IejlvR0RuTE1lSWRRQjl5Qm5vOG9nZGd2aEdOUHJ5MkRkc3ktNjhmX2RndFU0MVIwRWNVbXI4b3RqeDdpRkxuMkNRS3JtZnpUcUk2TV9wU25BSlVNaGEwVXQwc1dfa3g0MHlaMk04?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQRExtSVh3bXdDWFF4aDVXS1o3bEtXa2RoNjZPV29XWHRTNTZ5VTBzZUd6UUd0WWd4Vy1icExCeURQNWJFRWVLc2dkdHZIUk1kbk5SbVJONFlhRHM2b2xjUkdtTWNkSWYwLWhJRTI5SUM0c2RxLXhkb0JyRU1qOGN2cEZmV1RNemZmUFI1a182SzM3UXpTVE5mSkRvY3NQcjNxaVBiUDBFd1U4TDdISGowV3dOd0pLYmlsVnZIZGNXMXZfbHFyUzlKWGRlY1gyZ1UyNDVRQlh5bjNuR0k3bVNYS2NIaXNHS0VTTlFWWURQUHc5YU8wWFFCZkE3SkZDWm1Sbkx1cEZkdkJQc09pRENHZ0xNQmNwdlZ50gGeAkFVX3lxTE82ZDVscVVRQ3JSWmNqTGdWSlFTZnJJb2ZZMlNDOHdjVFN6UWpVeklNcjJoeUgxMmJzVEdlQVZYaFdyOGd2RG5Ga08tdzR2Q1pRNEdzRlgzdjl4X1NTRFhxVXVlWkctTmhpRmNwb0Q4MVo5dlp6MllYeWFYYkNFakpPVERrbm43UGR3UHVyRmdtN25GM1hhemVBRHZhdjBfQW9JbmpIU3IyTXhuTWFja01ubmZHQTJtN3VxaVB5TnRQTWUwLXhiSzdRNElvX2EyQk5NNTdQeEoySWFlb2lrcDhHeWRhaUdlRTJCMER3MnVBcUhERTlHN24wRTZYdTc1ajJFTjBqd01MdlYzUkFHVGRWTFFILXVKX0ptRGtTaUE?oc=5"
     }
    ]
   },
   {
-   "titulo": "Accidente de bus de El Rápido genera congestión vehicular en la Vía de Evitamiento en San Martín de Porres",
-   "resumen": "Accidente de bus de El Rápido genera congestión vehicular en la Vía de Evitamiento en San Martín de Porres La República",
+   "titulo": "Depuración policial será estará a cargo de la Inspectoría General PNP",
+   "resumen": "Depuración policial será estará a cargo de la Inspectoría General PNP La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRDZHUmtzTnE4c0plV2JVTDcxVEN0eURnVlFlTzBGTFBEUW1KTTFCNnA3MDRIWngwMnJTXzJzMjJRWmRCODc5b2ZRVWZULXNHU1Q2bnBJQWRFR2VuYmlld2ZFNVNTbWdOUkRHRndVYWREU2JpTUZKZFlaeW5nS1drdTQ3WmtReFJka0prM0FuUmpNSE02T3NCRDV4MXNpSDhyRlY4aWJmeWZSVzF6TGJQbGgtZUkwTjZwdm4wZ3dKSEg0ZFA5ZDJMUkM2eDhENFJjY1ZjUDE5S1lRdVJuYmxQcGlrZU5xbDZZLXY1StIB8gFBVV95cUxQeEp5bEdYb0FRVW11SkxVbzNpdUFpN2c3eEJmTWRDNXY5UHNNUGhfdm1ZMmlCREp2dTBMcUlreWU2aHRIQjA0b2dNbS1jeGQzWEx2V2N0ZlFyZHhaVVBKNUppUEx4d2FLanNYUGVEUllyaHMxZmRPZ0JhSUppaVduTkNVQjFQeF93RnVrTlowRjAtUmxia005WEExQmxERkllR2Y3RC1NdXJGeURWM1htcGk2LTM4VVRyNUdTUGNiVDhFVUkxOTkyNDZzaFJMOS1Scjg0dktUOVI5NWp5U0lXdEtuUDF1dGRicGl2V1FGNmMzZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObXBHT1o3NzlFck9XQkpEcTgxWks0XzZfeUV3cDc0YUFPUWNIejFOOW9YSTIyQkpuSnNrT0lmQWFUTXBuVzBzS0Q0VXJjWm8zc2ZCMm1PazRqWHliOTd4Tkc1UVVzTjZHemhPdHFKVkkxeHFYeDVBdk5MTV9wN0ZIQzZSWFR2a0pQWjY2YmJwVmNDUS1NcGZYb2preXdLNl8zMXZuVFBxOU5xejVKWWl6M1NvZjBYdjcyV0tMbHl5T2Zhdl9GNE1DMTdMa19UTXdVd1HSAdcBQVVfeXFMT1RxS1VjUmJkTi1UU0lLOU5uUHRKVk1JWEFVd05RRWNHTEVjT3h1cTNUWk9GUG5qQ1ZRM25WaURmbHY5dEpDaUVIS1YxanpwNlR3bGh4cG1odngwLW9MM3Q1R3M2bmRaX2NySzZueWdTUG5JTGdlTDZvbTBiZUV1NGd2YUFHcnRvT0Judktsb0RxUjBfeXVRVkFOQm14VkE4TEk5bl9qeFBld1BQRkxEbFhBeWY3UnNPQ2tXYWhzbHJ5OVZQUzJfOVVFc0FwWTZ5U19PQW45b1U?oc=5"
     }
    ]
   },
   {
-   "titulo": "Dictan 18 meses de prisión preventiva contra ‘Gokú’, lugarteniente de alias 'Cuchillo' e investigado por matanza en Pataz",
-   "resumen": "Dictan 18 meses de prisión preventiva contra ‘Gokú’, lugarteniente de alias 'Cuchillo' e investigado por matanza en Pataz La República",
+   "titulo": "Apagada y sin operario: así encuentran motobomba del Estado en medio de inundaciones en Piura",
+   "resumen": "Apagada y sin operario: así encuentran motobomba del Estado en medio de inundaciones en Piura La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNlhNMEthRU5HNjFzUGN3ZTNveFBHWTd2YVF0RXhfWU50N0dtMG9LcTRoWktwU0NIN1UyelZsbGQ4WFNWVVVodF9sNW5aY2tRdXQtM0E2RGxPZlAwQjFIR1E4SWRRYnZJdWV1ZzlDb2ZKSzgzR0pZeWpfWjh0Vi05d1NqMnA2NDYtdUJHNklMLWlBemFOMVoyUkN0ejhkV0NEMWR6WWZ4YVZRcTdhbFNvSnZtZ3FPd24zdzlRanhidFVqMzQwNjFaUjFqUkFNVDlTU1N6TnNxWVJ0ekNmem0zUzE0R1poNUw0R29qY3c5d1V1Zk5FV09TOFFB0gH_AUFVX3lxTE84SFppTlNqX0pzeWQ5ZlpoS0VzTkpXTUx6bTFZNS1NYkVOSEdYUlc2aFZVZzIwWFgzQmRBY1BPYmowc1AxTlNyc0Q5dUhNeTJjWDFiZnltTWlmZFgyU0xHVld6SXBWYW5OWF9jV2lDZW1vQkN6ZnRydFRSMl94UFl3TlZuUTVXVXNfTDhjcm5fWFhGR3dudnJKSTNkcWJiRHR1ZjhRNVJob3hLWjkzMXc4Zkp1WTV4MlVDZENQOEVyVFI1dHJHd0VVNTg1RjRrWld2bkNSZFA2TkZPOWxfQnZMLWJyZ0lWV2YzbkotWlNIeGkzS3UwM1QweTBrODlwcw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcFRVaGtEYlN6TngwYjFSdDlqbnlXa2oyTWJVaTBucmZ6cXFHWXU3ZlR4RVVaVjdpeXhUeGxsWmJ0YThEeWRTUWo5SWZNUnhEMnpEaXZGYmdQbmR6VnhMYkhJOEF4OEtJa2g5SlFiT2ZWd1dpNE5LNVQ4b3NTM3RoWTgwVlllMHhPbW9UWGM0cGtEa0UzVkNXdU1yTC1jSjFnWWxSODNPSlhzZDRjaTRrTTB5ZV9EcGVVeWNjMzBNeE1sUnZiQm1NbWhmUGFyMlFiS2VSX2JEZ0FRd9IB3wFBVV95cUxPSTZnZ0VKeU9FaDdNODRqaGp1VnM4c1VsZGVsMk80S1piSlRSQXI4MThVOTcweGFSRTJVT3hXNXpzZ1Fldm1VOHdsT1ZuT1J6bFZ4cTlwemVHTDJrbG11YTNuTnhlVVBRWmMtM3NIQS1BejM4VWRWdVpIaUtqZnpwbGp5WWx4OUYzT2FTR09FSVJwcFl1MlphVU9IdzdkOVJNUkt4TGF4cTNicWxWZld2eS0tS2p6cU9vUTd1ZGVQY0x6cFpZTjl2S0V6SGRsR0hTWlVEaklQQUhPWFVBZ2o0?oc=5"
     }
    ]
   },
   {
-   "titulo": "Operativo en Las Malvinas: sujetos se encerraron con candado en sus puestos para evitar registro policial tras rastreo de 215 celulares robados",
-   "resumen": "Operativo en Las Malvinas: sujetos se encerraron con candado en sus puestos para evitar registro policial tras rastreo de 215 celulares robados La República",
+   "titulo": "Lluvias por El Niño continúan golpeando varias regiones: puentes destruidos, inundaciones y millones de personas en riesgo",
+   "resumen": "Lluvias por El Niño continúan golpeando varias regiones: puentes destruidos, inundaciones y millones de personas en riesgo La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPMmpLQU9jdENEWTVHeHhJcmY1UkhaZTBtRHgwSHlwcWxFazYxWTNHS0hSMzBWd3RnQl9NOXhSOGtpRy1oZHlwN3dtU0N0XzVYUlNJUnlFSVBxSEsxemhXdm5mVE1JMTJzR1hiZ2xiMm1JNFA4UHh3aVJ2R3U3T040cVI4Wkh2alUzUE8yeF84ZzEzdWh6VHZ1R0g0dTNERGkyYXRfLUtxUXhXNEJBenMwYXdwdHJoeUxYb3FTZ2pYNUFPREZrNF82X0txVUFqZ3F6dzExMS1XY1FuYi1neXVwYTN4TmZveGdnaWx6ZjRIaEEyaTJfT3RMT0ptSF8tajZ3NEdDWDVnb25WN2ozSDNwQTRTa0V3MWVKdngxU9IBogJBVV95cUxNb3pBVEVneHk0VEdvc01Sd3QtOElxcmR3dzhOcHhBcmw2NU1TNGd0bGgxZFdmQmhDM2lJZ0NScTJ3NFpWU0Q0Ukk0ejVYT2t0dW94Y29ZZFk3VTN1MGo4cVI4SGtKdDJUWnlSY193aHVvaVFtZGZNU0RSSmxac3o5b1dvWGlKbzkwbkNldk1weGhPdzZZWVFqNWctOUh1ZXFBODRfNEw2SUdLMVN5M0dxREVpU1dxOU5EYnJRZTNVSEtiUi13aExPX2tPUnIzbzRlQU84UzR1ekRDb0tVbllGa0VnY2dubU9vSEdTMEpGSl9hODBHajZHWFFUZ0Flbm5ScEU1Q1VkVGJuSEE2cEdVWVlaRXp6Zm9YU2VGelE4MmIydw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdkRNbDNWN0VmcTROdnVUOUFySW9ITGxNWmJKQXVYNzZKZkEyYmFYZndoSUNxci1sd1dkZEsxcUp2SW1yQ21hb3AyTERLMzNOWkdvMGxtemw3aEh3b0FRdFRhOVloNVBwZnVIZWhSWDc4NUpmX3VfZU14NDRuNjZQak5hMUNHMjNUaFJTSnotMzhrOGxwU0lNTTBaN1Y4OGY5c1Q4VFh2RXVkaHVCWElLZXRPdFZsNTBSRW9veXhxcENCSUZ2dmlYd2ZEeXhWNE9QOHdjUk9UUTlRT3MyNjJya0hUaE1VcExibGdlM3BLNEdSWlRLYTFNUWZONHdoeDjSAYQCQVVfeXFMTUZFdTRyUU1wQ3E2YmQ2RHhtNkdSdFJTX196d3N1dFFhdTdaYzVQXzJzeFBMblhSd0thNmt4VXl0MTBYbkh5TnVGTVpjekpxWWF4dWRZaHRFWm5DQUVoVFBYSUlMN0dab0JGQlRRZXFIb29vX2E1ekV6Z0M2MU1FQVZkY05FS282TlNNbzZDaGlTZ3BNMXlwMTNxNHAxMHBXcEI1QklFYkJVWFRTTDVYQ0l3ei0yM3pfWlBLZzB0cmRWeEpKVzZIcE01SnlIVWZOeDh2SV9RVmJHOGV0OFBWc3VRelY5WDhsV1hKNEpldHFyMjQxaGtWTFc1bFJUWWFXNXhsNjE?oc=5"
     }
    ]
   },
   {
-   "titulo": "¿No votaste el 6 de diciembre? Revisa los pasos, causales gratuitas y el pago en el Banco de la Nación para pedir dispensa ante el JNE",
-   "resumen": "¿No votaste el 6 de diciembre? Revisa los pasos, causales gratuitas y el pago en el Banco de la Nación para pedir dispensa ante el JNE La República",
+   "titulo": "Un sismo de magnitud 4,6 se registra en Venezuela, según el USGS: esto se sabe sobre los daños y las zonas afectadas",
+   "resumen": "Un sismo de magnitud 4,6 se registra en Venezuela, según el USGS: esto se sabe sobre los daños y las zonas afectadas La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZ0pzbmlralZTX0FYbHNLTkFkOUR1N3d5Wkg1cUlxaFQxXy1kcElRelQ2ZXJ6cXZhMXBFd25yOU1aTlZYVEdhc0EwdXUzZ2tBd3hKaVkwV0RUeVBrdlhwb0ZDMkxxa2xkR21KbnpvUXNTcGM3VmpXeXlCS0M1SjZBbk54dnE3X01lU3RaZW9GM2dqeE85TWdzTUIzOVp3aGFOQlNfSHI1RWp5SEJ3SEQ2dF8xYWNnWFQyNkxvWFFnM2NrdjFSeGt4R19PR2JOVFdFa2ltZUowT2lYV1JlSWRmcVY5VFhlX21McVMtWnQ0T2NBbklmU04wSTdTMTdab0Z3OWthdm5qSnFqLUpodjRr0gGUAkFVX3lxTE0wZUVhZng5aGxST2xHMF9MRGlIZTB3S3E3M0R0Z1Z3UlJvdDQyTTYzTjdTNmxrQzVQeTRSb2NMa0RWdkFhcnRHX090RTBDZjdJNDVSWG5wWUtpMjgtMEk4Ti1JSGNJa2s2Q1pnMzlfNlBSRDA1T1BOOFFBOEJUSTZuQlhRM1Qzd05WMmpseVR6dXdnNTM4VW1ZeWUwbXV0bjl1NE9ISW03N1MySm1UR0hfTjhCTGdkcjdiQmtSbmNFTnpKOGEwcU81cXl3Xzd1Zy1TT3VFdVJielZ0YWpEVE16VTVCY1dXMUtPODQ4VG5tUVJQeTE3bElGM0hESU9TTXBfdXdrTkxMS05KTTJ2Um8tYlZSMQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcnZQeWdTRlpRODBlUTZnUl9BVU1MRzNzNEVTcUJsdGpJaVhrTnNEdG5OdGRrYlFrVjM1NHBpd2MxZ2RNNS1VTG91eEhZLVlKSkhvbmhNcHBEQXNUMmN0NFFkYmZUMkg2ZDZlLVhhM0xPdVBqWXdHb3ZsYnNCMzQySml4U2pKaHZ6VW45eXFidU9WNThBUEVCS2Ftd2tiQTVRNVVETVFWUjJYVmF6S0JTWnp6UGs5RndGQW1JVXF1NFgxckZhM1lKYS11NzM3MjN1ZFp4dC1TUEs1MjNOckxLYzlPMUNRWVlETG5ONDNQSlVnUdIB9wFBVV95cUxNYkdtM3gyWHZFR2lmQkhLSjBkN0NGdVJfUW1Mb21zR1ZQNE9ISDRIYzU0YzQ4clp0bFZHWVFtWjcxS3F5dl84bWFmTTFUR21Oemh0T0RhTmFzMDRJM0h0MmZMaElmWVZZRXEweGxnY2lKTEtuU2kwZHV6UExjb2hncnkwNU9SdkY5Q2RJZFgteTVWR3ZhcnhTbG1xb1lqaGJUazl1b29FZ19vc19kQzlUMF9CUGFJWlQwMVJrdnk0NV9XS2VjWlBEeFdnbVhQMDBObWFrNDJjOXkwVFZ0cTBwY0xxbnNDUFdHVnRpV1k0aGpGcExCN0dz?oc=5"
     }
    ]
   },
   {
-   "titulo": "Encapuchados y en motos: sujetos asaltan a hombre a media cuadra de la plaza de Armas de Juliaca en Puno",
-   "resumen": "Encapuchados y en motos: sujetos asaltan a hombre a media cuadra de la plaza de Armas de Juliaca en Puno La República",
+   "titulo": "Pamela López denuncia a Christian Cueva por el tenso momento que hizo pasar a sus hijos",
+   "resumen": "Pamela López denuncia a Christian Cueva por el tenso momento que hizo pasar a sus hijos La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdEtMVUtzTEZtUU9laTdKUXlINjk5RldfbXBkdzcxbG5kN0o4MmpzRldvMzNLQm1jRWY4ZFp0NjktSjA4U2NoT3RQOXBfNFJuandnMkhMcERnTGdYMUloRDlxbXJRYjJkUEpabk45NEJCR1JQSG0zMmJQM1ZBbi15MmJQY0xZY3JiZm5qbTlKV2duM3FxOHExY3lPUkszM2hqWkZ3YUJWeS1IeW11LXJtV0hWNDNqdnRERXU0SFZZTGZmUGw1aDY1QVR6X1NqSnlzdWpzQy11aUdxTFlXMmfSAeMBQVVfeXFMTkRnVlgzOW11U1RnWEx4YzZtb2Eyamd1cXRleXI5MENnck5VNXZ6WklnYkk5YWhFdlBjUlkxYVNRa3BqdkFBRmZoazY0Y0U5cTB5Y01PUENqM1FyLUtUd2NibS1PSFh1N2NvYVhjcTBweHFxeFpWTi1sRGZMbDh6b243ZGQ3QVRJSWh3WlAyU1k5c3JDdVJweFZhajI5R3JWWmtmVG5OYWZZUk05VTRNQWlMRVZrQkR3OHNOS2lFNklRcVlJcEpRdXF3eE1ycEpyYktBcUNQUjRpNTExRlNhcTdjQms?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWl96cXNXSkVzdGRBUVk5MWtyTTltbm5PeDZ6TWZlUkJwSUktT3JuNmRjTjA2UnlfQS1iSnYwN0J0UDE3bmNUc25INUJadVVOM0hfTUVOMi1POG1DU2dPRTF0Tk4xVGNKakRKQWRYcUJYRlFlWFlqWTdPWHZkbUFMRUZCODhmUGZmbDRKX1p1Tnl5ZEFyMEIyYkZ3UkhhWU1LRnVScXktaW01eEVfdzNhNnZDSVplRFBsVFRMUDY1Q1Q5aEFPS3dmTXVGZnNxR2J0eGQ2bzMxcEHSAd4BQVVfeXFMUHlrUjlic2xqTklGSVNHUEhncWFxbVNJWDhRdVI3RW1ZV251Wkl5Q29Za0liM1l2bUVKRVpGTXpOMjF5UGlpcVF5VXBhWkszbklnR3VkVjYxNjhXdHI1ckxfSnE2VnhXZGdJVkxDT09XRk5LeWd2RV9uTkVXR1E2UEZaU09JdFM2VWdxMEkwekxtUXZFV1M1SG94Zi1kSFBZeEN1ckpSWGxXVnN3YnJuSG9RRHRUZHFvMUVUeDFvTlEyMVRoYXRkaVFPT25WN3hhVk9DNmtZTFVNVkJNb21B?oc=5"
     }
    ]
   },
   {
-   "titulo": "Resultados de la segunda vuelta en la región de Puno: conoce quién es el virtual gobernador de la región, según la ONPE",
-   "resumen": "Resultados de la segunda vuelta en la región de Puno: conoce quién es el virtual gobernador de la región, según la ONPE La República",
+   "titulo": "Inquilina se niega a abandonar departamento en La Victoria y exige indemnización a la propietaria pese a no pagar alquiler",
+   "resumen": "Inquilina se niega a abandonar departamento en La Victoria y exige indemnización a la propietaria pese a no pagar alquiler La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVjNLRlVmSmxhZGNoTnMzY05RaURHbFdZNFM5cXRFTjU1emZUMEliVUZDb3dUUTdENGFZNXF0ODNucHRwVTFELU5oOGxvUjdUc29DSUQxeDdGVU9sS010V3VEa3NLc3NVcUl3b0l2M2hILUF5eTdrNWlJRGluaDh2YTRiV2tTQmZwMWd1LVBJdUdSY2tMU2tMdGFvckVqa08tOUpod3R0ZldESTR2RF9xRm1VSURfZVhIVkRYUi1kdUZpc0JUWG4tenhfeHEzMDFFNDgyelZuNDZTdEdfUzJyNzh3cW9rcVN2WlZtd0lLOTkycHNid1A3Q09zbWc1MG5BQXZn0gGIAkFVX3lxTE5hUGljcUJnYV93anY1S2ViUUdwOXcxTm9qemZDQXlQbGZnQzhjMU8wcE55RVNGbXhNRmRUQmo2SGlEZGpjUEpwcUJHdkxTbGpranp3eXFkUGg2RVFqeW5pTEQ3TDViSnhEQW53SUVYZWVxcWxTbkdMbjFuV0FGYTFfNk93R0VrYWhnY1VqbWpRdDZ1WjhvRFpZeVJKdDVWRl83NjdLcXk1cEJpSWdIckhoU1JMVk11SnNpMlNuYW1IbVpLdURHUDFySzJJUHNEVTJtNklCSUFRVGl6aWNGNU1VaHNrS0hETy1NYjdnMjVfNTNMMGh5UjNfNTdMMmNwbExzSDFBY2Exbw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcjRPMk9iS2tIV0lGY3dRQ29OY19uVW9NMzN1SlVFeW4yV0wxa2xFQmlPc2twaTEzcWcyUWRQalE2M0pWX0c1akpmQm5EdG5ZcDZMWV9EZXdiSUw2X205OXduSFhWNUdnRHUzZHZMd1ZxRXFXclM2Z0dZeEZlODdVSXVOS25LVjVDMWhfMlloWTBGMVM0YWN5ZjZGRV95bFd4TmhYWGxQWEpSWF9BYVY1aTEyOWpKRnAtTElIc3V4RElKdzhTWW5Nc3hVY3Axbjl2bUxoZkludjZTT0lhVXRVZjJyaUtWeHFHWklKblBYRTY3QUthUFdFOXJKUlRqQTV6b1HSAYcCQVVfeXFMTjAtY29ZMjNISXBNX253VGlMNjhWdnAwc0pQeXAxUDh6eWZuMEZQejZab0xaNmI0QXVLMEQ4aUU2Ym5kVXVyaDU2YlRDV2gwMWdObTI1WERnUWZXZFllOHVscWpoOGJEN21UYUJxeGZaVi1IXzRLTzFVeGRpak41bWJHTTlxdHg2ODQwT2F5eFlOR0FtQkRjdGl5a1hQMDZVVm95WUsyX1VOY3BDVGxjQ2NkZFdWa1lKLUZELTkzUy0yaGFnRHcweVduSTh3SEw5OGlXalhRUHRYQjlEQUV3RHB6ZzJvVmxRbXI4ZlRxZUk5eHJUUExFU1VhNzFENXE2T1pVdnE4d1k?oc=5"
     }
    ]
   },
   {
-   "titulo": "Magaly Medina responde con todo a quienes criticaron su vestido en renovación de votos: “Yo me sentía bien con mi cintura de avispa”",
-   "resumen": "Magaly Medina responde con todo a quienes criticaron su vestido en renovación de votos: “Yo me sentía bien con mi cintura de avispa” La República",
+   "titulo": "Carlincatura del jueves 10 de diciembre de 2026",
+   "resumen": "Carlincatura del jueves 10 de diciembre de 2026 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUFEwMVJHbDI1U0l3YjFGRjNFeEhzSnFGZzJYTm5fSF9ZdEhFazRXU09HWlNBRTB4NXFidENEbkNmYWdNdHctT3BLa25ZSk1Ic0dHaWFLZ2tDVlNDZEkwemtObkV6ZEVycloxaER0Z0I1QTd4RU5NdDVTNVVjX3F6Y3ktU3ExSlM0NDhHdzFHbjZqcTItVUxvd1dTeU5maS1KTXlkcUVDNUZYUFdTaEljOW9UbGQ3WWsxSkRrMDdPbVZ4azRwWXBOTC1NZ202TXlYYmhnOU16YkNNOGhfZWhJSGptS1gxZ2RuOHh1Y2xJb2xJZjZrNUVrU1F0UEdtVHh5YkpDbWdTZFhWOTI0YjF6b9IBlgJBVV95cUxPeDBZRnJQbVdaMHluc0duQ3BwejNsMmh5NE52ZjdSQWxZZmFGNXhhdEk0Snh6SEFzMHliQ2trUmItOFJmNGFTNmx4MVRnNUk1WjVhQ3Bfay1lRFR5TXlfY2ZmUGFmb3c3XzZQSjNRajNkazAxeEpudTRNRHo4cExsYklLX3Y1YVFmZXlrYy1OQjdrQTN1VFRVUHRDRUprQVdRLXNuNkZWbEktNFRZNHhtSjhDWWw5NHNXN2lsV1JuZGVYcmNMSXRYRVJzY3k1WWlmbzRqMVZzNVFKVW1EeFozTEo5Vld0LS10cThQdFBOSmFyWEhYT25ZZHhaRm50NmwxVFJfT0pfc0p0ZktLaURKMWxYT29pdw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS2VVQzZPQURXU25UYUt0cG5lMXVDWW02TWo3T3h5VnRJVTlBS1M1dHlmVTlkY1JXQmtpQkNGVzhkZE1fakRvV0J6VDBLRVYxcTdxeVJUY3E0WFhvczNSQnJwbG1Idkw5TUxWaWhDNjNWVjNVVGpoSHVqU1ZfdHEwYU4zb09nX05YaWhkbU9rZG1vS2Jlc3Q1SXFCS1QwQmFqSzZB?oc=5"
     }
    ]
   },
   {
-   "titulo": "Tunantada Lima Fest 2027: fecha, lugar y entradas para el festival con Amanda Portales, Max Castro y Los Engreídos Olímpicos de Huancayo",
-   "resumen": "Tunantada Lima Fest 2027: fecha, lugar y entradas para el festival con Amanda Portales, Max Castro y Los Engreídos Olímpicos de Huancayo La República",
+   "titulo": "Premios Nobel 2026: quiénes son los ganadores y qué carreras estudiaron",
+   "resumen": "Premios Nobel 2026: quiénes son los ganadores y qué carreras estudiaron La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPc0x4d1BqZ3VOMmw1WEJkV3phUmxGZ1JLajFFRjJPTDFRa05VZEtDbUlMRjU5dlFsVjdQQnlRcnZxbmNqMmtUUlBYakhDS1RCU1dJa0hrZW1mNThESDlXbW02bHUwRU9vemxfTkxuNUF0WFo3Y2dNbjM4cUQyTDBsYmYteFJMS2RFNmg0LUVybDdqblhEV1A1M2hJbDVoYWlZSXc4alZfRGQwcWlNX2hHTlVvTnM0UzRNNnF5YVlaMmxaQ2dpTGNIdWtZaXFYOFREVTFoZnhtRjJOTmpNZTJkOUllMlpCN3NMbGstVHgyMExRRFpZN1dWeEVaVlpRS1JscjdMQW8yVk9WaWlPUHZtQnBNQkxneHM2RWfSAZ8CQVVfeXFMT210MFNzc2pCMENZOTdjSzRZTlp5Wk9mZjhadWItU3FEdGpiaFh4S0VIWTc4S01vTk1hUU5faXdLdEdsMnk2RVVmbmN2bVFIUGQyajFmYzBrdjg1bTFFbFpFR1lRZ0k5UjdkMjRvS3Y3TWI4QmZMNTNwTDFVazh3WmMxa2VMZlE5MTVjWGc4QThtNUxUYUFtV195Tm1LNVZoVS1DUHFKT1E4TlRxVFQ0VWFMUUZsQzBERHI3ZmlZXzlENUlPS3IwOGpBSXhmMzJRVTRTT0IwVEgxSmpEUDlaX3ZlamFtOGdIZ2VON3BUMllwckV1MUxmSTU4cFhEaDRwLW5xYW1PaHBNa2FBR1hBaFN3Uk93dUdoSXo0TGZMcG8?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFFDSXlKYkRMNktLclAyOXYyTHp4WUZmTllHZ3BLU3dEVlliVXJHT3BBNnptaURIMk9SNDE4MGRJNHZLa29wQ1ZZclhtUGVacm9JeDY4MHhralZQc0UyM2k4QVd4REZLWHNGQUMtY1FzREtMcnR0VVFsb2R0akpvVzhqWGVjTzZfVTlqRWZiOGUxTXBlUkpRcnJWMEt1NjQ4UUllZldKaVE0R1hHNnQtWWxsTi1JS2s0UXd3bzRwdUhtY3NSV0FUSUg3OHQ2eVNLUjJrN3lCSzc0TjJhak4tX1pfQ2V5dw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Películas de Navidad 2026 en streaming: guía completa con clásicos y estrenos en Disney+, Prime Video y HBO Max",
-   "resumen": "Películas de Navidad 2026 en streaming: guía completa con clásicos y estrenos en Disney+, Prime Video y HBO Max La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONTdRTmQ2ZjZUYWJPVW0yUTJZR1hDelZzc1dQZ25JTEdzMlhTWDRJbndlTklCWmlEeFJDT0hNQlNDMnI4MHdXR0NMN3RvOUFHVHlzOTZsV0lFZHN1X3Zxa3VSR3FoZ1AtQThvRmhPbHFWTDhwc09fckhvd3NZWDEtYXg1Q0p5dzcwREktUW9IOXd6elBQeXdJTWtmZE1NaWlRaENQMjZtbFhQYnhJekcxVFFjQmM4ZkRlN2U5b1NBWGJUOG51VXB3RjJGaC04am5OSVUzWGRaMUxBZHd6QXlsckJvNUtTM1VRU25uVkRJQzdnejNOa1VfSGRqTjIzTGdZdEHSAYcCQVVfeXFMT1o5d2hDWEd3UUlmeVpJbFFQZFFPN2Rhc0ItN2pVX0pQdTZUdEVLRFFGZkJMZmxNSEtzZVEtbU5OQ2hjNXpXOFh4V2xkdkZDMldFdGY3ZVJFVUlQaWVvZlNBQXI2S0s3N19mNW15RzJCWjFpZ1p4MmNORXhFcktxS0E1S2V0ZmhlUWxZTWsyM2Y2LUdMd1k1ZmFWOVhGc1pPdkJPLWF5Q0xMVWZiU3ZyMV85RXBlT01qNlJlVElqM2YyaEZmQVN0M041bTFPMXVVaW51a1VhejdSc2hObXkxOFQ5M1FIaU5PaWN1NHl4MklOZTcyYnY0dkQwcHJWTGh0ekNuZzhxb00?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Diputado de Renovación Popular solicita protección policial para tres bancadas del Senado ante movilización de mineros",
-   "resumen": "Diputado de Renovación Popular solicita protección policial para tres bancadas del Senado ante movilización de mineros La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQampsSER3LWxjdjAyeWxOXzI3SXFKUDJCTmVfWWZoQ1F1WVRXTVBmb2lIMGxyajAwUWNybERDa1VTRVlWZ1ZsYTJxTkJnZWNoN2M5Sm5BMnlHWnlsQ20wVWlmdGdnZjB2ZGE2bFpGRmpQMGdpVUt2ZUtjLWdTSDEyRFN5Y3lqWk9WZ2JYUEREUWF1cDdYRk9aaG1XZ2syTHU1MEtIbzVkbjdZTnVtV0FIUVA5WVdhemd5cm5RbmlyenJlYmVNTGpWX1BUZnE3eDNnYmZROE5ZR2tmellTcVc3R0w5M0hYR1Q0RnloRjJpZ9IB9AFBVV95cUxOMHN4VlpoVDYwT0hDdEoteTZKWWI1UEl0NDd1YXFMZUxaWXI2ZHloR05TUi1lTzZibnlnQXdiTDdSUGlEMTIzUDk2ZUNJUXV2RWtJUjRnYUxsREFiT0huS3VTc3E1Xzk5NHVUZmo4dDc4YjdXUFJXelZHa2NSSHFpajc5dkR0dVlseV9mdFhacjVnSi1DVFhsQnhLZ3NqeFRtOEJZZXFzN1o4M2lIaVZrTm1MU01VMllHa3djbDVFSTBaemFUTGJSeGd0UlJlOVQtQ3RWVEZKUmtObHhrMklJSU1XV2wxUGhia1FyM2tOT0JLYjNX?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Comas: dos jóvenes fueron hallados sin vida dentro de una piscina en Trapiche",
-   "resumen": "Según medio local, la familia señaló que los cuerpos presentaban moretones.",
+   "titulo": "Piura soporta \"por lejos\" su lluvia más intensa, alerta el ministro de Defensa",
+   "resumen": "Rafael Belaúnde informó que ya cayeron más de 100 milímetros de agua, cuestionó la falta de apoyo inmediato del municipio provincial y advirtió que se espera otra fuerte tormenta a la 01:00 a. m.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/lima/actualidad/comas-dos-jovenes-fueron-hallados-sin-vida-dentro-de-una-piscina-en-trapiche-noticia-1721916"
+     "url": "https://rpp.pe/peru/piura/lluvias-en-piura-ministro-de-defensa-alerta-tormenta-record-noticia-1722238"
     }
    ]
   },
   {
-   "titulo": "Partidos de HOY, miércoles 9 de diciembre: horarios y canales de TV para ver EN VIVO amistosos y Champions League",
-   "resumen": "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY miércols 9 de diciembre del 2026.",
+   "titulo": "Atención, Sporting Cristal: Conmebol anunció la fecha del sorteo de la fase preliminar de la Copa Sudamericana 2027",
+   "resumen": "Deportivo Garcilaso, Sporting Cristal, Cusco FC y Cienciano son los representantes peruanos a la Copa Sudamericana",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-miercoles-9-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-amistosos-y-champions-league-noticia-1721912"
+     "url": "https://rpp.pe/futbol/copa-sudamericana/sporting-cristal-conmebol-anuncio-la-fecha-del-sorteo-de-la-fase-preliminar-de-copa-sudamericana-2027-noticia-1722236"
     }
    ]
   },
   {
-   "titulo": "Paolo Guerrero recibe elogios de Jefferson Farfán y Carlos Zambrano: \"Te lo mereces, golazo\"",
-   "resumen": "Paolo Guerrero resultó clave en Alianza Lima tras anotar el gol del triunfo ante Universitario de Deportes.",
+   "titulo": "Lluvias intensas golpean a Piura con tormenta eléctrica y alertan nueva precipitación fuerte durante la madrugada",
+   "resumen": "Las lluvias de fuerte intensidad registradas en varios distritos de la región Piura provocaron inundaciones en calles de Sullana, Catacaos y la ciudad de Piura, donde también se reportaron truenos y relámpagos.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-paolo-guerrero-recibe-elogios-de-jefferson-farfan-y-carlos-zambrano-te-lo-mereces-golazo-universitario-noticia-1721906"
-    }
-   ]
-  },
-  {
-   "titulo": "Lily Collins deslumbra en la premier de 'Emily in Paris' en Nueva York junto al elenco de la serie",
-   "resumen": "Lily Collins y el elenco de 'Emily in Paris' desfilaron por la alfombra roja de la premier mundial de la sexta temporada de la serie de Netflix.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/tv/netflix/emily-in-paris-lily-collins-deslumbra-en-la-premier-en-nueva-york-noticia-1721913"
+     "url": "https://rpp.pe/peru/actualidad/intensas-lluvias-golpean-a-piura-y-provoca-inundaciones-sullana-y-catacaos-live-3754"
     }
    ]
   }
