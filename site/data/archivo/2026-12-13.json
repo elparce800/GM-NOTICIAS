@@ -1,0 +1,811 @@
+{
+ "actualizado": "2026-12-13T20:59-05:00",
+ "modo": "titulares",
+ "total_titulares": 265,
+ "medios": [
+  "BBC Mundo",
+  "Caretas",
+  "Correo",
+  "DW Español",
+  "El Comercio",
+  "El País",
+  "France 24",
+  "Gestión",
+  "Infobae América",
+  "Infobae Perú",
+  "La República",
+  "Ojo Público",
+  "Perú21",
+  "RPP"
+ ],
+ "noticias": [
+  {
+   "titulo": "✅ Telemundo Deportes Ahora EN VIVO: Transmisión del partido Chivas de Guadalajara vs. Cruz Azul GRATIS por TV online",
+   "resumen": "Mira Telemundo Deportes EN VIVO y sigue la final Chivas vs. Cruz Azul vuelta, por la definición del Torneo Apertura 2026 de la Liga MX, este domingo 13 de diciembre, en el Estadio Akron.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/usa/en-vivo-us/chivas-tv-en-vivo-por-internet-donde-ver-partido-guadalajara-vs-cruz-azul-por-futbol-tv-y-online-nnda-nnrt-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/mix/sports/telemundo-deportes-ahora-en-vivo-por-internet-mirar-partido-chivas-de-guadalajara-vs-cruz-azul-en-tv-abierta-y-futbol-online-nnda-nnrt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Paolo Guerrero tras salir campeón con Alianza Lima: “Es el título más importante de mi carrera” | VIDEO",
+   "resumen": "A sus casi 43 años, Paolo Guerrero cumplió su promesa y salió campeón nacional con Alianza Lima. El ‘Depredador’ no pudo contener las lágrimas y recordó a su tío ‘Caíco’ Gonzales.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/paolo-guerrero-tras-salir-campeon-con-alianza-lima-es-el-titulo-mas-importante-de-mi-carrera-video-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/paolo-guerrero-tras-coronarse-campeon-con-alianza-lima-es-el-titulo-mas-importante-de-mi-carrera-universitario-de-deportes-liga-1-noticia-1722661"
+    }
+   ]
+  },
+  {
+   "titulo": "Alejandro Duarte revela la premonición de Pablo Guede antes de la final: “Vamos a campeonar contigo atajando penales”",
+   "resumen": "El arquero de Alianza Lima, elegido como el jugador del partido, contó que el técnico argentino le anticipó que sería protagonista en una definición desde los doce pasos.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-alejandro-duarte-y-el-revelador-mensaje-de-pablo-guede-tres-semanas-antes-de-la-final-vamos-a-ganar-contigo-en-los-penales-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-campeon-de-la-liga1-alejandro-duarte-revela-la-premonicion-de-pablo-guede-vamos-a-campeonar-contigo-atajando-penales-noticia-1722660"
+    }
+   ]
+  },
+  {
+   "titulo": "▷ 10 imágenes bonitas de Navidad con frases de amor, esperanza y buenos deseos para compartir",
+   "resumen": "Descarga 10 imágenes bonitas de Navidad con frases de amor, esperanza y buenos deseos. Postales festivas listas para guardar y compartir por WhatsApp, Facebook e Instagram.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/respuestas/10-imagenes-bonitas-de-navidad-con-frases-de-amor-esperanza-y-buenos-deseos-para-compartir-nnda-nnrt-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/mix/respuestas/40-postales-de-feliz-navidad-con-imagenes-frases-bonitas-y-saludos-para-compartir-nnda-nnrt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "César Ritter se sincera sobre el vínculo que mantiene con Vanessa Jerí: Es inevitable no quererla",
+   "resumen": "El actor recordó con cariño la conexión que construyó con Vanessa Jerí, con quien protagonizó algunas de las duplas más recordadas de la televisión peruana en producciones como 'Así es la vida' y 'Mil oficios'.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTTFMZ1J5aWlsUy1IOWJqblpjUjBTdTY0VGI3MzVNaU9mU3paME5keUhMX0NTM184czd1dU5lYUhNb3lfLUlxRmtNNHJPM2p2cHptMGxCQklmWWEwekJsMGZGR2dqUFFqNFJmMmFpM3VwcmRabGZiaFlTbW1fRF8ycGZqaGduVV82RXBnOURzSHU3VVZQNU9GSkVlSUJhWVZJWVVNRTFNdEVtXzA3Z0ZHWFdKc0xjN2dnZE95TW1fZGxuQ1EwNzhBUk03S2JfOUduRng2NVVpT3ZKbUJDTWxwbV9KY1dHaW0yX1I5YTM5cGxYMlNycnhj0gH8AUFVX3lxTE85ckhHazFVakswbFlUU21JLUtIR0YtZFdkc2dwTDhXSmlIR3FFVlljMWJWSHJ5ZnFlR29jVUxlRjE1X21mblFYUUpMR3ZhS3liX3J3V0V1N01HekxTYy13OUpCNjB5ZGh2VXZJVWxxS2c2MTBMcUxuaU5ObFpPeVgxR0dYdlI4MzNUODhuN3BNeml0eW02TDBIb2JmaXAzalBaeW5VQXpXcS01QXlCSWE4WEpTREI4dHAzWklabEJyM2xSZDc5NHY1MlFnM2RleVhGU2dQU0wwcDJlWl9iM2tBNjBENWMyeUJSZUNmWl81aTFXVl9tYXhMN1gwag?oc=5"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/espectaculos/cesar-ritter-se-sincera-sobre-el-vinculo-que-mantiene-con-vanessa-jeri-es-inevitable-no-quererla-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Magaly Medina dice que famoso de la farándula casado le envió mensajes a Daniela Darcourt: “Se vende como fiel”",
+   "resumen": "La conductora quedó sorprendida al conocer los mensajes que recibió la cantante. De acuerdo con Medina, el hombre suele mostrarse públicamente muy enamorado de su esposa.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWTNxM09xUjdJcW5UeU5ZX01jclJKWTg4RHd6NUduTXNKcXdmb0wwcE96WGVGWkZzaDhLY05TUFVXbUhPTzFLRjl6MUJOWDFDWXk3NnQ1LU9WdUM2dm1NOEFfS0Y0NzEtLVRyUjZLMDdFSVhmTGF0UWNJa2tMVXlqbFN3OWlBenFLX1J0UzhTMUZmVHlQalhVeUx0VDU3eGc5WE10WnEtVnJIX0hqMy1hLXFyYWphcFA4Z2hEWjcxRTlRZDZERnYwZTNzQkkyODhjQUt6SHd5WjM5YjVQdko2OFJkZXZicnliMEQxc2V2azVmdmROc3BCamdB0gH_AUFVX3lxTE9HYkZqXy16b2NiY0R3N004RV9memZXQk1hWTA2OVRQSEhVV0JsZjFGeFNYUHdrcndpeExJenlqQmZXS1hVd0Y3S3Z6ckdwOGlOOV95RlNPdDdMZG9SaEl0cVk4Nk1hUWNaT19Hc3ZPeGFudlN6VF9qN0Zma3JSMHZMZlBERXBoNWhqdG16aldDSnpLUzc0eTRMWGVjNFZ1REsxVGhhZF9Ud1F4X190ZXU5YXA4bkV1OUxfMGt2VHVaYlFCbUtoYUVPNnRfd1BkcjFmc055NGVCX3g1NlFFUy1ob3Q3bXBpMkZlMDd1bWRqV21HbGFrc0tqRFZVUDdnbw?oc=5"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/espectaculos/magaly-medina-dice-que-famoso-de-la-farandula-casado-le-envio-mensajes-a-daniela-darcourt-se-vende-como-fiel-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy domingo 13 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1hOQU5ESmlLQ1d3V2lyVG9hWnhHNTVKNWZfdVZCUU9jVDdOVGxHYUViNVExbi1NTjBtWEpqUjRBVFM5TTEyd1oxaVo4T2RzbTZvYm9MbHE0eTJQZnJpRVR6QmJ4NEZFZExCajJRQVh3QTRkZTcxOXd5R2xvOGhlaGZvbEJnOXI5TDM4d1FXX2d2ekJEU0lmOXVMVDNEdHBTS0FRYzRCLXFVOFNO?oc=5"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-13-de-diciembre-2026-noticia-1722545"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Alianza Lima campeón de la Liga 1 2026! Derrotó en penales a Universitario en Matute y levantó el título nacional",
+   "resumen": "Los ‘blanquiazules’ se impusieron 6-5 en tanda de penales frente a los ‘cremas’ y se quedaron con el campeonato peruano. Alejandro Duarte fue la figura al atajar dos lanzamientos ante su gente. En el global habían quedado 1-1",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-alianza-lima-en-vivo-l1-max-como-ver-desde-celular-online-tv-gratis-final-vuelta-liga1-2026-en-matute-partidos-de-hoy-noticia-1722424"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/deportes/2026/12/13/alianza-lima-vs-universitario-en-vivo-hoy-minuto-a-minuto-partido-matute-final-vuelta-liga-1-2026-goles-resumen-resultado-campeon-nacional/"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno declara emergencia sanitaria nacional por 90 días ante aumento de casos de dengue y otras enfermedades",
+   "resumen": "Para la implementación de la emergencia sanitaria, el Ejecutivo ha previsto un presupuesto de más de S/300 millones para agilizar la contratación de personal de salud, la adquisición de insumos, el equipamiento de establecimientos y el despliegue de brigadas en el territorio nacional.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/gobierno/gobierno-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-de-casos-de-dengue-y-otras-enfermedades-noticia-1722650"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/13/peru-declara-emergencia-sanitaria-nacional-por-90-dias-ante-aumento-del-dengue-leptospirosis-y-sarampion-en-medio-del-fenomeno-el-nino/"
+    }
+   ]
+  },
+  {
+   "titulo": "Senamhi advierte sobre lluvias “de moderada a extrema intensidad” con descargas eléctricas en la costa y sierra norte y centro",
+   "resumen": "El evento meteorológico está previsto entre el martes 15 y el jueves 17 de diciembre.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-alerta-sobre-lluvias-de-moderada-a-extrema-intensidad-con-descargas-electricas-en-la-costa-y-sierra-norte-y-centro-noticia-1722634"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/peru/senamhi-advierte-sobre-lluvias-de-moderada-a-extrema-intensidad-con-descargas-electricas-en-la-costa-y-sierra-norte-y-centro-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Situación de Gaza es \"tragedia humana\", dice canciller israelí",
+   "resumen": "Yair Lapid señaló que la gestión de la diplomacia de su país ha sido “catastrófica” y que los colonos que atacan a palestinos en Cisjordania son “terroristas”.",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY09wWXUwTjNQS09WTC1fdjNORDVzcnhrODJvUjI5NnQ0TkpsMGI4OHQ4N1hOczB1RjBiREx1dnc1VEI0SUsxTWdxbU1DdzZZSzBEYkxkX2FHRjk4WXpVZHJLUkJhUjh5dkNQbGh3VkI5MHUtRk0wLWxVYjMxcFM1a1hsTXc0LWc3ZEdfNkZXTFpsQUhrQ0czZXFZbElIUHZpcGZWQXFpaUVUM3FVU1Y3RkFiWQ?oc=5"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/situación-de-gaza-es-tragedia-humana-dice-canciller-israelí/a-80212915?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno designa al nuevo jefe del Comando Conjunto de las FF.AA. ¿quién es?",
+   "resumen": "La presidenta de la República, Keiko Fujimori, designó al general de división Oswaldo Martín Calle Talledo como nuevo jefe del Comando Conjunto de las Fuerzas Armadas.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmt6a0g1WXd4TFczRzFINHlYS2JyUmdjVERtOHJkV0lWTVNkUWN0d3o3b2dTbjJkai1yUnpuN0tKempxajI1TVRvbmNlYUp3SzJPOWVwOXpfWUZlcVFIZFhIb0hieW1URGdxX29EV2RxRm5fZjZFZXFlMTAtVEUyNUpqRnBxa0ZZeml6am1wRTlaMFA5RndHdi1rZUluTmN2TXdqWWd2WFdlS0NhaTBNTml3?oc=5"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/gobierno-designa-al-nuevo-jefe-del-comando-conjunto-de-las-ffaa-quien-es-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Carlos A. Mannucci derrotó 2-0 a ADA Jaén y ascendió a la Liga 1",
+   "resumen": "El cuadro de Carlos A. Mannucci derrotó 2-0 a la Asociación Deportiva Agropecuaria (ADA) Jaén, en el Estadio Víctor Montoya Segura, y se quedó con el subcampeonato de la Liga 2 Caliente y aseguró el último boleto a la Liga 1 para la próxima temporada.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdmJyRjhQNXJ6czFwd0hWUnFDV0VOdWwxOEJ1RG0tUGV6NC1mMWRWZVlPSEFWWUF6UnNaVk1YZ1E1eDlkX2MxS3NRbjFZVUNsdk9SdEVTc0dhUklBcW5uSzBBUnF1X19lNWJINnZoMVZoWUJKWmUyRHhScVoxdFIyWmN2QVZucGNkVjFjZQ?oc=5"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/deportes/carlos-a-mannucci-derroto-2-0-a-ada-jaen-y-ascendio-a-la-liga-1-trujillo-peru-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "León XIV anuncia sus primeros siete cardenales de su pontificado",
+   "resumen": "El papa León XIV anunció a sus primeros cardenales y dijo que añadiría 7 nuevos “príncipes” de la Iglesia al grupo de eclesiásticos que eventualmente elegirá a su sucesor.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/leon-xiv-anuncia-sus-primeros-siete-cardenales-de-su-pontificado-noticia/"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/león-xiv-anuncia-a-los-primeros-siete-cardenales-de-su-pontificado/a-80214160?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Hasta las lágrimas! La emotiva reacción de Paolo Guerrero tras ganar la final de la Liga 1 2026 con Alianza Lima",
+   "resumen": "Paolo Guerrero protagonizó una de las escenas más emotivas de la celebración de Alianza Lima tras conquistar la Liga 1 2026. El… The post ¡Hasta las lágrimas! La emotiva reacción de Paolo Guerrero tras ganar la final de la Liga 1 2026 con Alianza Lima appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/deportes/hasta-las-lagrimas-la-emotiva-reaccion-de-paolo-guerrero-tras-ganar-la-final-de-la-liga-1-2026-con-alianza-lima-video/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/deportes/2026/12/14/las-lagrimas-de-paolo-guerrero-tras-coronarse-campeon-de-la-liga-1-2026-abrazos-y-homenajes-con-alianza-lima-en-matute/"
+    }
+   ]
+  },
+  {
+   "titulo": "Alianza Lima gana la final de la Liga 1 2026 tras derrotar a Universitario de Deportes en penales",
+   "resumen": "Alianza Lima se coronó campeón de la Liga 1 2026 tras derrotar 6-5 a Universitario de Deportes en la tanda de penales… The post Alianza Lima gana la final de la Liga 1 2026 tras derrotar a Universitario de Deportes en penales appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/deportes/alianza-lima-gana-la-final-de-la-liga-1-2026-tras-derrotar-a-universitario-de-deportes-en-penales/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/deportes/2026/12/13/el-golazo-de-hector-fertoli-para-el-1-0-de-universitario-ante-alianza-lima-en-matute-por-final-vuelta-de-liga-1-2026/"
+    }
+   ]
+  },
+  {
+   "titulo": "\"Es una catástrofe\": al menos 13 muertos y casi 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
+   "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html"
+    }
+   ]
+  },
+  {
+   "titulo": "📲 Canales tv que transmiten Chivas de Guadalajara vs. Cruz Azul EN VIVO GRATIS por la final Apertura de la Liga MX 2027",
+   "resumen": "Consulta los canales de TV para ver el partido Chivas de Guadalajara vs. Cruz Azul EN VIVO GRATIS ONLINE hoy por la vuelta de la final del Torneo Clausura 2026 de la Liga MX.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/usa/en-vivo-us/en-que-canal-ver-gratis-chivas-de-guadalajara-vs-cruz-azul-en-vivo-ahora-por-la-final-apertura-de-la-liga-mx-2027-por-futbol-tv-video-nnda-nnrt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Miss Perú 2027 EN VIVO: comenzó la gala final y la carrera por la corona",
+   "resumen": "Sigue los detalles de la gala del Miss Perú en la que esta noche Luren Márquez coronará a su sucesora en el Teatro Municipal del Callao.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/luces/vida-social/miss-peru-en-vivo-candidatas-sorpresas-y-el-minuto-a-minuto-de-la-eleccion-de-la-nueva-reina-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Especialistas coinciden sobre las personas que hablen fuerte: No son agresivas, en realidad sienten las emociones con más fuerza que el resto",
+   "resumen": "Hemos notado que hay personas que gritan cuando hablan cuando no entendemos las razones, sin embargo aquí se explica",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/que/especialistas-coinciden-sobre-las-personas-que-hablen-fuerte-no-son-agresivas-en-realidad-sienten-las-emociones-con-mas-fuerza-que-el-resto-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Venezuela hoy, domingo 13 de diciembre: reportes de los últimos sismos según el Funvisis",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-en-vivo-hoy-ultimo-sismo-13-y-14-de-diciembre-hora-exacta-epicentro-y-magnitud-segun-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias en Perú hoy: Senamhi alerta precipitaciones intensas, descargas eléctricas y riesgos en Piura y la sierra",
+   "resumen": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/lluvias-en-peru-hoy-en-vivo-alertas-de-inundaciones-tumbes-piura-sierra-y-avisos-via-el-senamhi-coen-indeci-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Psicoanalista explica las diferencias entre el amor maduro y el inmaduro: “Debe decirse ‘Te necesito porque te amo”",
+   "resumen": "Erich Fromm en su libro “El arte de amar” explica mucho sobre las relaciones con parejas maduras e inmaduras por lo que es importante reconocer",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/que/psicoanalista-explica-las-diferencias-entre-el-amor-maduro-y-el-inmaduro-debe-decirse-te-necesito-porque-te-amo-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar en Perú: cuál fue el tipo de cambio del domingo 13 de diciembre",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 13 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-domingo-13-de-diciembre-de-2026-tipo-de-cambio-sunat-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "La Tinka EN VIVO domingo 13 de diciembre: sigue aquí la transmisión del sorteo de hoy",
+   "resumen": "La Tinka EN VIVO: Conoce aquí los resultados y números del sorteo de La Tinka del domingo 13 de diciembre, que tiene un Pozo Millonario de S/13′329,424. Además, revisa los resultados y ganadores del Sí o Sí.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/loterias/resultados-de-la-tinka-en-vivo-ultimo-sorteo-hoy-domingo-13-de-diciembre-resultados-y-jugada-ganadora-pozo-millonario-resultado-si-o-si-boliyapa-intralot-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "VER Amazon Prime Video EN VIVO - Final de Chivas vs. Cruz Azul por streaming",
+   "resumen": "Transmisión oficial de Amazon Prime Video EN VIVO: ver partido ONLINE de Chivas vs. Cruz Azul por la final vuelta del Torneo Apertura, Liga MX 2026.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/mexico/video-amazon-prime-video-en-vivo-gratis-chivas-vs-cruz-azul-hoy-online-via-futbol-libre-tv-por-final-torneo-clausura-liga-mx-2026-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Dónde ver Chivas vs. Cruz Azul EN VIVO HOY por la final vuelta del Torneo Apertura 2026?",
+   "resumen": "Revisa qué canales transmiten el partido de Chivas de Guadalajara vs. Cruz Azul y los horarios para ver partido por la final vuelta del Torneo Apertura de la Liga MX 2026 en el Estadio Akron.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/mexico/a-que-hora-juegan-chivas-vs-cruz-azul-hoy-en-vivo-por-final-vuelta-de-liga-mx-y-en-que-canal-transmiten-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cuándo se publican los resultados de la primera fase del PUA 2027 a los COAR? Esto dice el Minedu",
+   "resumen": "Cientos de postulantes buscan alcanzar una vacante en estas instituciones educativas, pero en Piura se suspende por el FEN",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/tramites/cuando-se-publican-los-resultados-de-la-primera-fase-del-pua-2027-a-los-coar-esto-dice-el-minedu-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Perú recibe telescopio de US$1.5 millones para rastrear y catalogar satélites y desechos orbitales",
+   "resumen": "El telescopio forma parte de una donación de Estados Unidos, que incluye equipamiento complementario y capacitación especializada.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/tecnologia/ciencias/peru-recibe-telescopio-de-us15-millones-para-rastrear-y-catalogar-satelites-y-desechos-orbitales-astronomia-ciencias-fap-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "La psicología dice que quienes dudan de los elogios que reciben arrastran una larga búsqueda de validación ajena",
+   "resumen": "La psicología tiene una explicación interesante al respecto.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/respuestas/la-psicologia-dice-que-quienes-dudan-de-los-elogios-que-reciben-arrastran-una-larga-busqueda-de-validacion-ajena-nnda-nnrt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "México: Detienen en Michoacán a líder de facción del Cartel de Jalisco buscado por EE.UU.",
+   "resumen": "Autoridades mexicanas informaron este domingo de la detención de César, alias El Güero Loco o J3, presunto líder de una facción del Cartel Jalisco Nueva Generación (CJNG) y buscado por el Buró Federal de Investigaciones (FBI) en el estado de Michoacán (oeste de México).",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/mexico/mexico-detienen-en-michoacan-a-lider-de-faccion-del-cartel-de-jalisco-buscado-por-estados-unidos-el-guero-loco-fbi-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Agroexportaciones pierden impulso: envíos apenas crecen 0,5% hasta octubre por efectos de El Niño",
+   "resumen": "Agroexportaciones pierden impulso: envíos apenas crecen 0,5% hasta octubre por efectos de El Niño La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXpfUGZiUVE1Y1JET0Jfalh1UDlPb1VtSlh0ajFCYTlKN1dONTdLVHpzUTh3YW95ekFwMDdIUDlNSmg2bENGMDN2ZzhjQjBDaXBfa1FPT1poZ2JoLXR1VUF1NWpTZ0tzWi1jS1JEXzNRQ0RyOC1ZMmdJOFFSWVppRm0wNEV6bDh3QlVjaXNka1FLMDVGZlNxdHpZMDB0VEFTajhSWHBGalpyZ2c0SkRLTXVqbllEYU1XYWlveTI2N280MkRrSml3MFJhQzJWc0ZoOVdkbXNYQ1E5SlVWRWNQNS05TzgwQdIB6wFBVV95cUxNSDFyelJ2d1kxcHNzWG00MnNEN3ZyNFhDenVRT1ZMSnBrN1NXT2Z0Y212M0Jsb1ZJZktFYXI1RU9hcEJZa1NBeWx1aVVha1Q0QURSejVyekJlSjNGWDJrQm5jRWNibFlWODN1LVdmdmJaTG1PbGR3RVc5YTZZc2xDRy00aVJuNGJnTHdiTWhJNjlCUlpnWmxqQngtNE1EazlCQUlkZVRScGZtQktUNDNvdGRVSHVQcTlQSGN4d1hvdE9WM2FEdmRiVnE1WHMtdVZveGRoUlZaTWxDV3VpaDAwMTN1Mk85NGVFdnNV?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Presidenta ‘premia’ a general investigado y lo nombra jefe del Comando Conjunto",
+   "resumen": "Presidenta ‘premia’ a general investigado y lo nombra jefe del Comando Conjunto La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWXFBSnpxS2ZiandtV01qZDZXMTBhUDRmQXpJOEFZbG9EcHZVeUt5Q25lck5Cbk9hN3psQk5ueFlDeUhIbUh5eXFMeHFfeExzR2h3REh5VEFaZUJqNWhDOGFxVlRTQlVCS05KNEIwTnJyMy1qdWZxMnJ6dU9pNEZxbV8ta1owTlVrMU1hYkpCV0dubHlZRTRRck82bE9XNnVHbWZyWldGQnVRUjQ4VVdUelpEMnY4cDZLZExMOEpPbTdfVzlkS2N5clVWaWJEV1hPQXFSdEctMGhFUVhrV3hJWlZ5V2FnU21FQkJSaFFvVkg0NVVmQWfSAfsBQVVfeXFMTnJ5aGNORmNFTUVRWjBwYTN2TnRyTGJPZXlIU0hjUVlaTmRUZlRTSGdkMHQ0QzFJTXVxWDhONmxGdXJhOFdtQnpzdUlxdUlCN1hmWmJ1N09vSjUxTzNRbHZHcVI1T19ELTBYbUt0N1ZPWG1YUjU3T2JCZS15WlozYnphWW0zZ2NzQnQ0RHk1bnNPV1dxcFQ1THJqbGNjbUMyQm1mbm4xaklJRHNHZWVMb2ZrVktvN18ycFVnM0VvRjN6bEgtUE5CNjJWS2Mxalpkdks3RGNpS1FhaHM2V2RUWlltY3FNd3lCQVZFLVRlamNQRkRabG9VNlE5WnM?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Vitocho: “Hemos dejado de comprar oro hace mucho tiempo y lo tenemos a los pies”",
+   "resumen": "Vitocho: “Hemos dejado de comprar oro hace mucho tiempo y lo tenemos a los pies” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdXU3Q0VQZ0ZxMnZGMzUtdW43WXYxT3A4QUxTNnVub0p2TlI3aHdNY3EtTUxxaEswUGdYdGhQUmVVQ3RVTVJXR2Framx4ZV9pSVlRTFF6aWQ5aXh1aFdyWG5QQTVERHBHREF0dWlsa3FhQzNTN2x4OGNnZU53ajdYR21zWWdzT0dDOFNqX0l4cV9fRlB3dmpyTEZqMWUxbUg4N05xVGZYUmFPOFhPQzh3NmVRVXYzZVF6VGFDRU5ndUFnckRLVXo2elZ6MHhZVHE0Uk9BcEVIOC1yMTJiWTRneE5oc1JSZDZMLThpZlln0gHzAUFVX3lxTE9tNERuVHMwQW5neG1WMkc4aEhDcnRtN0NoYmFfWUFkYlgydF9PYzF1OFN4eUxpeUlJd016dUx1bGs2YVB2djRpRklRWUhhWEU5ZWxWQW5OZTJzcWh1TXpkek05ckotY0hibk50ZHJtNDg5eU5Kc0dldm1TV0ZzV3p2Z1BqNndOcXJHZzc5NnBXY2xQcVdnWlZlZHVrMmJqN0o5QUlCSWZEODR5SlFwcGpaa1ZqbC04bjdLbHdVZWNYelNyaXdDVzdhRkxpX3VfUzdMVmI3YlNOamVnMEZhMi1CMjYtMWV4Snl3dnRmbi1xRTg1Yw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Huánuco: Minería ilegal se consolida en Puerto Inca y amenaza a científicos",
+   "resumen": "Huánuco: Minería ilegal se consolida en Puerto Inca y amenaza a científicos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbVpJajVsaC1mVGFvMll1SFVYNEpXT3JrNkw5WTFzZURwekpLWUJuYXBESWhaUDllbGR2Z2VfTFZJdHBiLW5Ga0xxX3dmeVBiY1VXQ3ozREkwTktnYnBaWU9ON3ZIMmd5SDZsLU1wU3VQTktkQllzOWZmRlhMQ2wxSVJOUUx2d0x2MUtrUDVrcmZpWWY2eWYwRlJ0Z2RwWUo4a3E4Q1R5dzYyVWZEbU9Xd2dPRW9FQ0RGLXBXTm9kcGgxN3FxZ0pYNjZpbWpZN0Rydm9fRjNOTE5QV3UxSkHSAeMBQVVfeXFMUGxhTUwweG1uaVMtQzJTWE9xNmc0d0MtckxtUW5QZ21DdUFzekxkRkdoR2dtanpGZlBnX1gxc0NiVGlIS1pLVmFMSlVRa3hVNEFUeXdxdkxLMW9GRVlrTy0zN0FQMkVPdnd2Ukk3ZTZuRlhxUlZzS2tPdDI5SXVFZEdYT0FjbTdfUnFDMklKWm9EWkhrOFMwUlJ0WTZCendFX0RPX0w0RUliUjBZWmNnc2xOOTFmMHBsNVpkM1VzcjBqSjBFbnZJQmlhRVVMbG85djctREVXNjVKNDl1WDFFREtfNFU?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "ONPE concluyó de procesar el 100% de actas de la segunda vuelta regional: estos son los resultados",
+   "resumen": "ONPE concluyó de procesar el 100% de actas de la segunda vuelta regional: estos son los resultados La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd3gtM0VQdWJndHpEaVp3U2ZNR2RLczVlUlNqOG5IRkNxZnVKY1h5SHBkU2xxMzZOSTdSbF9lYTBwb2thZ0c4aDl0ZHl6YXdOS3JBd0lILUtHWm5tb3dsc1J5aW8wcnZEZXQ4NkVsenQ5clFZTE1rSzViWTdaWGl5TTQ2RTR1WmV4UjFCQmF5TXMxNTJHX0ZQU0hOdWd6OE93UllLaTRtbXJJY0lZSGx4X1hVS2ZiY1dlZlJlQmFQYzVTUGZhQjFxSFQ0N09WdUZhSkhpcGMwX2YtYmJveXpDeVRGNzRWUFHSAewBQVVfeXFMUGZIMi1KQnJjN0E3dE1Rb192cjNhaEJUNDRWQUFTTHdsYXY5S0o5Y0w0RXh4aU1qZVZjbFZFaW5FcTBTTGVkUEQtZ1pWT0dNbW4xTzdhQ3NSS2Ztbi12LTVsRFpUd3JiYVBQV2N2SmZ4TldXWmZYYmRTZGRLQ3Q3cmYtaFNkV1lILV8zU2k1bC1yRWhZOG1hQU9qU0lKR1F1MHlIUnRpT2JUSUFaUTB5ZkotVWxXZVFzRGpha3RMNk9wRnFheTBiWlEwUnI1NnlSMmUxTmc4ZjQwLWdtbHFrMzlsVzFjd01pOVZMMm4?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Los megaproyectos que Corea del Sur prepara en América Latina para 2027: un tren en Perú y un viaducto en El Salvador",
+   "resumen": "Los megaproyectos que Corea del Sur prepara en América Latina para 2027: un tren en Perú y un viaducto en El Salvador La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVHAxckU0Q3FFX1JNS1V6aDR6aW00MUh3Y0V3cVRVWkNRUjdLN0ZRdzlTZ1QyN0Z5TG9UM0FmQTVPdE1taDlmU2FPOGc0eW5TVVFPMU12d013aTFhR2tFVFRwSnR4NTM4bDdBX2FPS1ZqQjNEbjlBVkRNY29zY0pVbGxVaEUxM0JNYVRPaVVrN1JLWjFmclBTQ3c2Q01JT0pMSWx3VVBUNjVqSElBSzRTSWt6ejUxZEtnZjRIQ3FOSXlrYTlTTThJdkxEWDBUNTRYQXkxR1QyZm02QWhYMWtmNm0wbHBQeXhzT3QxcHhFVUZhMHc1Q2fSAfsBQVVfeXFMT2hTNkpzOWZEdk1OTl9pakpwczhvdTBHSXZPSWtTYUl1cHNkc0ZnV1FmbjJaZmZadUpJUGlGS2Vva2JFRWhyUFZ0S2NlQUZxdlp2S2NRSmlJclBqdE04TGV5c0RuczhrMGJ2Q1NIUEhhMVpiY041djlKbXhLNU1ZNWlFd0JWT0FuOVprazhOU2Z0d1dCMWxkdlMzaWlWc1ZnaE9SeHlVOVlpSEpoWFpGSzkwbkk1LTctbUw5dlpQUEl2bU11U3BuYzVfSm92OTY2ZVU4VG9weXp0T2hVSlpUNFRwUXF3Uk5maWZ2ZFhpYWRvRGhuLUUwMURjczA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Pedro Mo rompe su silencio tras salir en libertad: \"Ser un rapero crítico no es ser terrorista\"",
+   "resumen": "Pedro Mo rompe su silencio tras salir en libertad: \"Ser un rapero crítico no es ser terrorista\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMTZlMV9FUGp1cEw1bDJiYzNJUDdFdldvUnVxcUltQkJtcjJhaGtKNTJFaGxMWG1VSThCM0dTaG5pbFlvZkltekdfS25jUDk1RTZrNmxyeU1MaXhfLTZKQ3pkVnFIMjY3UHRwS19tMDhwTm45d3ZwcmNJdl9FQ2xvTENuNW9zbkViYWl3cmpVUldvVlNSbVNEMy1mYjc4LUxpVWNEckdEUVNFZnQ2bGtsQ2haVGlla1BXMGdXcVlQcWhoUU9oQ2E4ay0zWmZtTERvbmZBX0ZpWUM0WVh4eWctYTZR0gHnAUFVX3lxTFBOV28tc3J4eEVNMmQxYlg2T3Nzd20weUJra04wWEFVdEgydjd2QWNuY0FmcWMxYWdwZGs5Y3JLQkYxSnN5WlQzVXR2dFJmem9fYUNyLXU2U3UyTnZrVjN0U1VWT3N0bGdEY29HR05MbURCbWpYQVEzUkxxS1JqZkJtXzRXQnNOZ1BRS1NKNEJLbFp2NHprUmtVaHVJYTN1RlpxXzliZ3RuZFZxMHFZbGd0VDBMSzk1RXQyR2ZNaV9CY1BQaE82UkhIdXlqMjVKNjBLMGRzVzg0NXplNHhTcmNuMnBvdkNVZw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Muere el actor Lee Majors, estrella de la recordada serie 'El hombre nuclear', a los 87 años",
+   "resumen": "Muere el actor Lee Majors, estrella de la recordada serie 'El hombre nuclear', a los 87 años La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOENra0N2Y2dickxyQzNoMy1qbnh0OHlCZ0V3WkpJcUNjOHFWVTZBSVFxcnF0SXdqSnNTSUN3TUVYbVh0UEhadGxmRnRBMG5qWnhtbFVVNV9TOEdwNVhXclRGZzYzQnlOcE1vVkRLMzNCSkVjMGtZTlpaZGJ2ZlJGa1BEY3pMel9EOVp3NlJkYXFUNW1MV1dFMllzMzg4VFB0NkdtTXRnMGxTMDM1RUdSNjNTSFFxMDE4WFB0cTlXeGFITkhONGhoOFR6UDhuenFhX2x4cVJtT3pCdExqdkRV0gHkAUFVX3lxTE5GOVFyOEZSc3ZVVHdaSzhBbmFCNWJPODdhamQzbXBlM3ZGcGlsZ3AzZmpoRTdWTmJVRFN0YzBTS0pYSE1rb09aNDRYdUlQajJ4NFdLdnhPNHpRcWxVNGs4M3ZNU0VhM0JtMlRzbUxHQnF0Z3kwQkZWQ3NiSi1jNVZhNG9iRG4xQzJXWHpfWWFCWTlqSFZMT096QmRyZmg4dkV1bF9pUUg3SGN6OXd1ajdTN3I0QWNOTTNBckN1RWdzbWVBenpPRGZHWGpWaTFWXzQ2ekgyakFPSzdHc3ZaVUpSZFB3bw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Comisión de Ética evaluará denuncia contra Heber López tras ser detenido por manejar en presunto estado de ebriedad",
+   "resumen": "Comisión de Ética evaluará denuncia contra Heber López tras ser detenido por manejar en presunto estado de ebriedad La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHRRMmlXZVFmRVBIbG00dkFqOV94WFhPTnFCbkI2cExyMGNLd3lDR3FIVUxYS2hFUU1LcmpEbTN6MEU0amlrY2NrR1VILVlYU19PV3RrU3lFYjdyMGxscUxGcmQ1OGluQ3dIR2tnU3NULVlOR1Z4VHlUMEJYV1IyWFpyOUV4ZmdBOWxpTDM0TTZmWmt4STJmZmdDX1kzVGFsSjJkalYtbDdSc1hHdnRQbmN3WTRqRUlKVjdpSlhxWk9WbnNrS2VaWFdkcEYzdEMyNm5tYWFITktzMUtfSXFvdFNCd2F0RnUxczFVbDl4LTNPZUc5RzhXc3Fka0NNajRF0gGGAkFVX3lxTE5qbU9ocnF1d3V6aFhMbnhSemU4VDVGNGhaTm5KQURpUHNHeTdQa3JaUmg1S3gxcXJEWkEzUElPQzVOUVJ0a3VSLURsSWxyWFFDdDlLX1ZrUW04eVhtVHlvN2tiM3hyLVZOMk5ZSGxZXzVDUEVycnJIdkRabC14STNhUjRpY2VDSHpuNm1DdTJIckhubHIxcjF5QVcwcFUtcVdoOGdpX2NPYXdmV2VjVDQ5Ulhzc1F4UjZqRTJoVzcxMER2eG9fZHpKbHQtMDRVVWt4NjdIalBjWWRGdzB4ZGhRUkV5bGlXNlNoaEJDMVotS2JzV0cwSm5vV1M2a1EtX0VaY2dVVFE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Corte de agua de hasta 15 horas este lunes 14 de diciembre: revisa aquí las zonas afectadas según Sedapal",
+   "resumen": "Corte de agua de hasta 15 horas este lunes 14 de diciembre: revisa aquí las zonas afectadas según Sedapal La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdFhPU1BnVVQ1bFBqbGtVZjZWdnZYR2lpazhkRlhEZFZpcUtQX1hpMm9KcTNTanpNVGJMcVc0V01kUm1lcWdyUHlOV1hBTm5nQ3VEeUNWdl9ZRFVyRU5oNzRyUlZaUjlGTC1idVlINmZWTmtDVUZEeDFPOS1tRHMwVWR1ei1YRmxMSnJQUF9WMEJ1LVg5MTR6Y1poUG9MRnhBdlFobmVzUktOaVR1ZTRRN2JuU2h6ak9nVEYzU3RVSTAtZHJMZ0FWajUxZ1BHOHpOYmYtNHNjVmhNT3NOdUg0UmVYVi0wa0ZMTVBZ0gHwAUFVX3lxTE5ub1pnWW9HMDFLcXdJXzRBeHV1Y0ZCY2xnWjRTQ2UyNmhtNC1tWWVlVGpCSzhtSmZTMWFXZEVQSldkcnFnS2x5R2F0a2dLV1VKOWUtbW5hSi0wc0lKQnF0cmpvWnk1aEZuSS1XVkdrY0U3VmlFeTJLQjJJOTE4UlRXSDlCUjQtSTdrTnBrR0NBZjF6XzdGZ3hIRnFsRUI3c3RnSm5kZVJtZTUweU5JYjl4NFpLMnZobWZLUHkzWE1fWGxlYVJRbnhLRlV0T3F4Tjh5dHB1UlF1RmdPRDk1ZGxIcWhDdFVOal85eEZhUU42Ng?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Dónde invertir mi gratificación para obtener una rentabilidad de hasta 28% anual?",
+   "resumen": "¿Dónde invertir mi gratificación para obtener una rentabilidad de hasta 28% anual? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMFU0ZFIzQ3pMdlZaUkZRUHBtaUJ0NS1lSTlrR29qdWJpM2dpYkhLc0ZMVHUyT2FMWXgzQ0NBNWxzalh2Y2ptdEY5cF9fVGNRSEwtZS14MXZHNVZzS2pnT2txTzNDM3J0TThWT2ltUjRkUWN0bTcxVlNycmhiUTBOOFd4bnhkbGg1SEp1MnJhRG9UZFpHcmh3eW1tNnVoYzJ1aWF1M1A5OVlmTVZRQ25BWnpicjZqWE10VzdtYmV5YXVKYUZfTDlOeVdNMHFvRDg4MEFSUmJvZGfSAd4BQVVfeXFMTWp4QTh5X0g3Vko4V3ZET1pYWnZtMEZOcTdVaTE2cmpPMTVhdFNhQXF0ZGxsNEwwLWJnZlA2YVI2ZWNxMDdRYm1BUGdjMXh2WEEyRzZZVFBXMkRiSHZFaDU0Y0xaSXRaeEcyX3dGdnBtQ0x1U3h4Unl5a0JzdnQ2MzFQS3pzdDBqZnZ5V0dYZk1INHFBVlRPQTlvOWsxWk5vYUR3d2pncWJGUHVxd2s5RmpjZHJaVDNabjNUWTNnV3ZFS0xpa1VIamFTUXBGSnpuVVYwZGxjRFVyWkFKY1l3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Deyvis Paredes abandonó Lima tras ser suspendido de La Bella Luz por denuncia de la madre de su hija: “Gracias de corazón”",
+   "resumen": "Deyvis Paredes abandonó Lima tras ser suspendido de La Bella Luz por denuncia de la madre de su hija: “Gracias de corazón” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSGF3UkJ1OERIdE4ybDZOZVpTQllBbks4bDJLMzRjOWRxNzZvNEFCV0t1Z3NOVlNhY0RubFYyS081V0c2NjBUWkpRSXFxQ1JWc2xUV0poNGE4bEdmd29qRlJ5WDMxYW9oM2hmakxwU0tJZS1WOEtSYkFfRVR3TFViTEE0TkhpUExFS3pBWHRycjdiQlFKSVppa0NaNGhEb1pNMTJkdHc1MlhrSEZQeWoxWEExVEdYSHo0bEplWk4wcGRKeXVJSFZBSV95ZWY3Qk5NNEJlTmJ3UmRELTBMbVl0Z3FobFNZTlFHWjZoazRyRlozWUVWT0NiV0l3LXZxWURsSmsxZNIBigJBVV95cUxQYS0tYS1nSmJfSXY5bXBVSWl3QWxuMzd0SjNMU0VEZVdxYjFOb2hzMGRrdWhsdDBPS0ZrZC1md1lteWM1cXhnMHR6WmFJeEZRU0xPbEt2ckxVUEMwQWROQk13VEh3N2toaXU4YXhtaVZvcFp6OUE4el84a3FiXzhfQ244SU1GMFJkVXhmdENScFg4NnBOakhrS01wQkpUQ2JFd2JaVUo4cGloZjJxMzlXNjdwV1RGRk03YVdWZFpwN1JqLXZfcXdvTFVMeVRIaEVrRjlXd0p4bjVZZTVsekFqTXFwcVozQVV3YnJvRERxRmRtUDhIZGc0VHhKT05CbHJOMGlvTDhPdDM2UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Anely Dávila se queda dormida en plena entrevista tras debut en Corazón Serrano y genera reacciones: \"No está acostumbrada\"",
+   "resumen": "Anely Dávila se queda dormida en plena entrevista tras debut en Corazón Serrano y genera reacciones: \"No está acostumbrada\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRkhWUHNZMVo0VThKOXZLTkNtamx3Y3piRTA0Rjd6T253ZURMWWU1bmxJRkZnZml3dVFLQzRkclQ1VDdMUUU2SDBhUXBwcTZyaFMtRkVQRXMyOUdkRlNHalN3RXU1N3ZMRnQ2ZVZ3eVF3TDJzY2VpTGFsX3pIbFdkZHcwYlN4NURYOElOQjQ0N2s4R1BoNWhOQjdxY3lQVmIyZW1OamhnNVhIbEh2SEl5YkNydENnekJHUVE4VGFNN0k5VEZsNFFuUnlwUUhUeGtVZkY5Z0dCSWFHTHFDZXFNWFg4Uk1tM0V6MGltTFN2Zi05QjU0ZjRhMlRidURjLS1jazljQzJ30gGLAkFVX3lxTE4zNUlIY2t4SHZxS2cwSWtHc2dvMmhYT1ZPS3RwQjU5M1psdkh5a05KQnNYcml6T3ZLYlR0M044ZG5lMENsTXhPNFRZQXNFeVYyenlDcGNkc0NsRmJfaGxLaGJTZGRpN19ZUHpLMEZLTTQ0N21SVlRKdm5IUnJqZkZ3TmJxSUlTcWFvTFdhbklyXzZSNVVSNkFtTTF3TGxhaTJaTUdsQ3J5WGU4VENTMHZaRXJUMjZCLXgxaDFrc24zNkljZEh0NUZzS3d1Y2FENzVGckpQNUphdXdxcjA3SER2dWVlNzE0c0d4WU10U2hfZ0wzTm01MVpLWktERVpGTGhnNGhQVjVINHFRQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Yahaira Plasencia gasta fuerte suma de dinero en celebrar la colegiatura de su novio Luis Fernando: “Yo voy a pagar todo”",
+   "resumen": "Yahaira Plasencia gasta fuerte suma de dinero en celebrar la colegiatura de su novio Luis Fernando: “Yo voy a pagar todo” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZXhWLW1qYlpoVnducWxBeFBtTGR6SjlHUmRFTkNHUmpZd1UyQld0NjhHUlItbkVNZUp4WGZVaV93NlhvWmVIZ0ZxazFmVGdWWkJ0UTdXVEZWR2ZSUnRZSUpqNDRFR0U2SnozMFdmU2tSMkt2WjZGaFI4SjkxZUFsS1pxbU1fS0hTQ3c4YkxMZk12WkhfdFFYdEVTWDdjS21ncWpzS01PSFNkME9CU1lXWkpmTnAwbnpNNG1aNWt3ejZaZTl6eXJ0eHA4X1psOUxmOGZTWE5OaHVrSFl4UDRaRFB4OGdNZ2V5MDdCX0hNUlBkWk9SbGJHSWE3eHNzVHFMR1HSAYcCQVVfeXFMT3drem9RX0RaODNCbG5Gb0pLUkFWa1dpSW9hLXo2SV9WbXptSG9EVjFVaVhhTzg3S0RFdkNnd0pObWltZDE4WTlyOEZ2OGxqYjdYNDJRT2ZxQWN0aWR1QjFMOERMVUtuNEF3SXFxbGlxblJweVlMMVBqYThlNndxY3Y0MU5OMDlaWndma1RXcHVGcjQ1WUcyMnZMdjc1anl2ZkJnYjNmUWs2c2VadXJ1RmNMUElJaHJ0OFJzczZSZm9ybnh4U0tEUDZyOU44Qk90NFBQcUs0NHhYSmVyMkM0bGVlSGZIUzFjSWlWdmdpbTdnbXJxWmJQRjB5NEliU3REZVIwN3lLWUk?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "SBS interviene conocida entidad financiera en Perú por pérdida total de su capital social: ¿Qué pasará con sus socios?",
+   "resumen": "SBS interviene conocida entidad financiera en Perú por pérdida total de su capital social: ¿Qué pasará con sus socios? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUUxEd2hucDRkei1vcWtQRU5nT0FCU0IzbTJSVXRUdEZUX19XSUR5eEdPa1V4Mlc0RjJjUW9FREhqX0x6ZTM2R0Jwa2E3NnRGY01TLXA2dW03UnNGOFlLZ2x0VU4xTTVEby1MV3Y1RzRsMHlLNU4ybm5QdlJsMGR4Z2Q4WWc1MmFDX1cwMkhndmJLWTZiV0trRmlQX3huQ09ESXpDMEZrOWVlOGk2b0ZIdF9ReWhqM2plMUFuTzBfb2Y2cXc3VnhvQVRGcDFuX1BFRTlOWFpSWlVSRXBuUGFtUXg2M2TSAeoBQVVfeXFMUHZ6cDQ1WlpkWS0wOXFUa0Y2bHg2cmpLeGkxc1FOYVlmZGNydXJkWTVrV21oYjBBZWd4UkJTaVJZNUZ6NVdPV0NOMTVIY0RYQ1d4bFp4eG9sSndyUGlVSG95VHBDMGw3OTQyZXNjbk9QRFhLdTc3VG40QmR5d2tfYmNLWDl4YWFrWkNubjBaOXF6T05vRnFlRlpRRmtmVXBlOFRBT29VN0hrOXdzRWZ1NWFOZzM0X0JLRzEtRTd0cG9EZTAyV2EwbVhNaEQ0UWRaaVNGN1VobHJUbWNfWE5CV29rS01HeXlNclVB?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo",
+   "resumen": "Asesor de Keiko Fujimori hablaba en secreto con Fernando Cerimedo La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM3F5MFNvZE5OekktQklpdURZejRha2p2NjFwQnV3TlFDT1AwX1hla2Joc2o1bUthakRsV09adlotZHZhMWpGUEc0MUoyTXlzcktlclVuLUJjSmlwaXZSZ3JMcGlHdnljV1BGcUZBSjZ0YXhnaHBtcDI0cEdmODJSRDJET2NhREdZUDBqa3U0dWt0Yk1lRHhXc0l5OVVWYUtPaFhLOXh4X005V2dqTkxDY0FnS0ZTNkZobjV3b0RIZ1RyU0pkUmo1NEhSVl9PaTlPejdTVGFqV3JYSkZvWDZ6d0ZHZzjSAeoBQVVfeXFMT1R3VzlYYkctQmFUYmlZMjN1QW15OHZWSVotMWJobHFfbFlmcUdLakl0MlhOTXU4RWc0NFRlaWN3SnRqT1JabWlCVVIxa3YzVzZJTUYzb3VNY01CN0lNaGVvUHpOSFdSVHJzcWNmbXpIcGdURlZsNHZNNGVpZWdRRnNQU0RZc0EwTXl6SDBnaGJjVzA2bXBTQ0tkVVZUbWJ5a2hCMDZDa19sRmdmRnI4ZnRmSVdNbkxtNUlld2pWZXdGWWxhcWhLTWRBZUE5Nm1sRi0tMHBuTFBGYnQyU0VHOFNmVWs0R1lib3BR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Un nuevo nombre para el mismo problema",
+   "resumen": "Un nuevo nombre para el mismo problema La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFVmb1MxRE9LY1I0dnpQUThIY0FSdDhLZ2hxVVVsYmJaX1RsdWZNNURFQTVOb01WakxwVTd2cEI4MF9UUDFMTTJWTXFxM2NxaHZDX2E2dGMwYXpXcUk1WE5UbWxFMDlLX0Zib0FXelN1MlF1T21NallUUzg0OW5qX0RMdE41cFVRaE1WTWxjVUnSAZYBQVVfeXFMTU9qSDJKbE9fZVR2bFVqUmxRMnIwMGlrUFdzdkRsdUhLeDBsbjAzOExmSGZQd2J0YmdTcUJ6ZUo3cFNvT1psaGxpZXU0YnRQVTFiY0pGb200UkdLWFItTUpCcHc3Y3BfejU5bXFzWU92ai02MklYdVJYMmJSVnlEWG9CSklGeTl0SjRQdTZhRDkxUUVHRFd3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "El Niño: nuestra desgracia internacional, por Mirko Lauer",
+   "resumen": "El Niño: nuestra desgracia internacional, por Mirko Lauer La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbTBpUjA3ZW1tVnFGZ0h2MzhSckEzeXJ3WktfVFlSOFNvN21MbFFpVVluMUJBN0JyZDZYS0FxUlBmdEc4VlhvTzdnLV9zUEY4TG0tbTd6anVOa1g2YVhnd0g5bENCNUx2SGx6aTdsaFVmWU9nbW83dWtMenZ5MEpUNFlzVDlWTmVvMzNnelpVVFpUNE8wNGZGRi1nY3RuSktpTTVUMnh2Y9IBrAFBVV95cUxOTFhiSTA2U0hZXzZkVG5lb3dQcmFVVy1maUhMMlRxdm42YVpLejRwRndrclJ5alhJeExCdUk4QVl6bHZuM2QtSFFiOWtlUUJYd0ItZ2szc0JhdVItNWlLS0lmekZtTlo5c0FEVF91TXdfQjlzUUlqekVNclFHUlNGbi00c1JmUmJnemNaYWNBVU92VktyOHlJcXhHSko4a2dMUExwZGlwRUdrRUtP?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Todos y todas, por Julissa Mantilla",
+   "resumen": "Todos y todas, por Julissa Mantilla La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXpRWlRmVW1tdHN1ci1weGJsMnNzamdNcUZBdHpxc0t2S3FiaEExTGtCbkZEV21UQ05kQXlxa1hKSzU0Uk5jZFlZaEF2UV9vd2Nway1YajU3dlRFbmhCcjdxRVNIM0NKYTZsSzhobVcwdFFnOFhYNW1sMGhwWUFmVUZicjFQeVFrNWd30gGQAUFVX3lxTE1vZ1dPYUgzblBNWUlPVGJKd0hPc0c1aU50Zk15T1c5d3dJM1hwZlM1NWp6azlLZHJISHN3Z2pweUJjQW1WVkpURkJYMWNualdHUFRaaHJfRnpMMmMzOFJSZjlxeWVlR2tZZDIyM1Y1R1hCM3ZQM194YUVpb0tYdVlVLU5seEthOXdBeUR2ZzVIVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Recobrando los frutos del saqueo, por Mirko Lauer",
+   "resumen": "Recobrando los frutos del saqueo, por Mirko Lauer La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS1JfYnpURC0zUHRvZnF6U3pKU3VXSzlzM2tlLVlwb1FHanhoak1oMXFIT1kycjdvMXZKdFlTUXZuRnlzNURMSFZRUWlpYzdaNXVDck1UZ000b3dSUGxSSFpDTW9nbVpGZ2pZZ2E5ZWFnX0hHR1o1M18tMzlTcEpqWlBObG9aWTZqOFpXS0VRcElicGxLQ2Q1NGJyY0Y5Z9IBowFBVV95cUxNanB5bDJGanhkdTdkZmtncm1yMzRqc0FyeHpwVndpZHV2UzZxNjlDRzV6RW03ZURVMC1FY0hYUUkzYk8wR0pmSE00OVJRVmhmTW8wbFMyTmJXaFZSSGpEanhfUjVCZG9nQnBlN1FqM1pmYjREeFh6QnRrUnhrcGpwSTdWUkpSTXZRTUZNU0tiOG1COXdQaVFPV3kxbWJ3MzJtejBn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Llegaron las aguas, por Mirko Lauer",
+   "resumen": "Llegaron las aguas, por Mirko Lauer La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQmdfRTJIR1dkNlp1VFVZZ2NGbGdIa1ZnT0pMSXlpaW5zZ0FCelUyV3hDZ2lQSTZjRDV1dVJzbllhamVfc3NIMks2d3l3UEpWQVJ0b2RiZlpsVWZzTFQ4WndzMFF5RjQ1a0p2QWMxWTdZQVUtNFNfSWpNdFdFQ25WOFhxdUp1cjR3SURF0gGQAUFVX3lxTFBndHBLV1FnSzRiT0lZUFplX3lnV2Nqcll1aG5IWEF4bTV1LXNvUDRWVC1FMF9rckQ4Wkc4VlVxM1JneTFaaFBxNWJLMVpIcGVVLXl4YWxjNGFrbjE4UEJoZVdRZWV0V0xxbzJPRHktZV9tNW9DcnBiRVQyamQ3d2xjdDdZbFIyTmF0RzlwVVZvdg?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Cúal fue el último temblor en México hoy 13 de diciembre según SSN",
+   "resumen": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 13 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-12-de-diciembre-segun-ssn-live-3758"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Entre hombros! Paolo Guerrero fue alzado por sus compañeros tras consagrarse campeón de la Liga1",
+   "resumen": "Paolo Guerrero fue alzado entre hombros por sus compañeros de Alianza Lima tras el título nacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/ver-celebracion-paolo-guerrero-tras-consagrarse-campeon-de-la-liga-1-video-tras-victoria-en-penales-ante-universitario-noticia-1722656"
+    }
+   ]
+  },
+  {
+   "titulo": "Las lágrimas del campeón: el penal de Renzo Garcés que le dio el título a Alianza Lima [VIDEO]",
+   "resumen": "Renzo Garcés anotó el gol de penal que le dio el título a Alianza Lima.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/ver-penal-renzo-garces-para-el-titulo-de-alianza-lima-en-matute-video-5-4-para-derrotar-a-universitario-noticia-1722655"
+    }
+   ]
+  },
+  {
+   "titulo": "Robbie Williams en Lima: el guiño a Libido, su promesa de volver y el cierre de su gira mundial",
+   "resumen": "El cantante británico ofreció su segundo concierto en Perú el último sábado en el estadio San Marcos. Durante el espectáculo, su guitarrista interpretó un fragmento de Tres, mientras que Williams se disculpó por la presentación suspendida en septiembre y prometió regresar al país.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/musica/conciertos/robbie-williams-en-lima-guino-a-libido-promesa-de-volver-y-cierre-de-su-gira-mundial-noticia-1722659"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Chile hoy 13 de diciembre: Epicentro del sismo según CSN",
+   "resumen": "¿Cuál fue el último Temblor en Chile hoy 13 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-13-de-diciembre-epicentro-del-sismo-segun-csn-live-3759"
+    }
+   ]
+  },
+  {
+   "titulo": "Fernando Gaibor respondió a los críticos de Alianza Lima tras conquistar la Liga1: “Todo el año desmerecieron el trabajo de este equipo”",
+   "resumen": "El volante ecuatoriano celebró el título blanquiazul tras vencer a Universitario en la tanda de penales y dejó un mensaje para quienes cuestionaron al equipo durante la temporada.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-campeon-de-la-liga1-fernando-gaibor-respondio-a-los-criticos-ganar-el-campeonato-todo-el-ano-desmerecieron-el-trabajo-de-este-equipo-noticia-1722657"
+    }
+   ]
+  },
+  {
+   "titulo": "Decreto de urgencia autoriza otorgar bono de 200 soles a conductores de motos y mototaxis en tres regiones amazónicas",
+   "resumen": "Mediante un decreto de urgencia, el Gobierno otorgará un subsidio único de S/200 frente al encarecimiento y riesgo de desabastecimiento de combustibles en el contexto del fenómeno de El Niño.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/gobierno/bono-de-200-soles-para-mototaxistas-de-loreto-ucayali-y-madre-de-dios-noticia-1722654"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Que reflejos! Diego Romero salvó a Universitario con una doble intervención ante Alianza Lima [VIDEO]",
+   "resumen": "El arquero crema respondió primero ante un remate de Jairo Vélez y luego evitó el gol de Eryc Castillo con una impresionante reacción dentro del área.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/alianza-vs-universitario-doble-atajada-espectacular-de-diego-romero-contra-jairo-velez-y-eryc-castillo-noticia-1722652"
+    }
+   ]
+  }
+ ]
+}
