@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17T11:41-05:00",
+ "actualizado": "2026-12-18T11:21-05:00",
  "modo": "titulares",
- "total_titulares": 222,
+ "total_titulares": 298,
  "medios": [
   "BBC Mundo",
   "Caretas",
@@ -9,85 +9,65 @@
   "DW Español",
   "El Comercio",
   "El País",
+  "France 24",
   "Gestión",
+  "IDL-Reporteros",
   "Infobae América",
   "Infobae Perú",
+  "La República",
+  "Perú21",
   "RPP"
  ],
  "noticias": [
   {
-   "titulo": "Irán dice que tres petroleros chocaron con minas en Ormuz y que derribó un dron de EE.UU.",
-   "resumen": "Irán informó que tres petroleros sufrieron explosiones e incendios tras chocar con minas navales en el estrecho de Ormuz y aseguró haber derribado un dron estadounidense. Los incidentes se producen en medio de las tensiones entre Teherán y Washington por el control del tránsito marítimo y petrolero ",
+   "titulo": "Huancavelica: Gobierno declara estado de emergencia en Ascensión tras deslizamiento que dejó 19 muertos",
+   "resumen": "El Gobierno declaró el estado de emergencia en el distrito de Ascensión, en Huancavelica, por 60 días calendario, tras el deslizamiento de… The post Huancavelica: Gobierno declara estado de emergencia en Ascensión tras deslizamiento que dejó 19 muertos appeared first on Caretas .",
    "seccion": "Perú",
-   "importancia": 4,
+   "importancia": 5,
    "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/oriente-medio/iran-dice-que-tres-petroleros-chocaron-con-minas-en-ormuz-y-que-derribo-un-dron-de-eeuu-ultimas-noticia/"
-    },
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/mundo/medio-oriente/iran-dice-que-tres-petroleros-chocaron-con-minas-en-ormuz-y-que-derribo-un-dron-de-ee-uu-noticia-1723187"
-    }
-   ]
-  },
-  {
-   "titulo": "Municipalidad de Lima retira 260 toneladas de basura y desmonte en operativo de recuperación de la av. Nicolás Ayllón",
-   "resumen": "La Municipalidad de Lima inició la recuperación de siete cuadras de la avenida Nicolás Ayllón, en el límite de los distritos de… The post Municipalidad de Lima retira 260 toneladas de basura y desmonte en operativo de recuperación de la av. Nicolás Ayllón appeared first on Caretas .",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
+     "url": "https://rpp.pe/peru/huancavelica/huancavelica-gobierno-declaro-el-estado-de-emergencia-en-el-distrito-de-ascension-tras-fatal-deslizamiento-noticia-1723350"
+    },
     {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/lima/municipalidad-de-lima-retira-250-toneladas-de-basura-y-desmonte-de-la-avenida-nicolas-ayllon-en-la-victoria-ultimas-noticia/"
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/edicion/huancavelica/huancavelica-declaran-estado-de-emergencia-por-60-dias-en-distrito-de-ascension-tras-deslizamiento-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/huancavelica-gobierno-declara-estado-de-emergencia-en-ascension-por-deslizamiento-noticia/"
     },
     {
      "medio": "Caretas",
-     "url": "https://caretas.pe/sociedad/municipalidad-de-lima-retira-260-toneladas-de-basura-y-desmonte-en-operativo-de-recuperacion-de-la-av-nicolas-ayllon/"
+     "url": "https://caretas.pe/nacional/huancavelica-gobierno-declara-estado-de-emergencia-en-ascension-tras-deslizamiento-que-dejo-19-muertos/"
     }
    ]
   },
   {
-   "titulo": "Huaico en Huancavelica: al menos 10 muertos, 4 desaparecidos, 68 personas damnificadas y decenas de viviendas sepultadas",
-   "resumen": "Al menos 13 personas fallecidas, 23 viviendas sepultadas y el tránsito interrumpido en una vía vecinal es el saldo preliminar de un devastador huaico registrado esta noche en el cerro Potocchi, sector Quinta Boliviana, distrito de Ascensión, en Huancavelica, según el reporte oficial del Centro de Op",
+   "titulo": "Keiko Fujimori sobre las organizaciones criminales: “Así como derrotamos al terrorismo, vamos a derrotar a esta nueva versión”",
+   "resumen": "La presidenta de la república, Keiko Fujimori, resaltó la necesidad de llamar a las organizaciones criminales dedicadas a la extorsión y al homicidio como “terrorismo urbano”. Esto, en su discurso durante la ceremonia de clausura del año académico de la Escuela de Oficiales de la Policía Nacional de",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/peru/huancavelica/huaico-en-huancavelica-deja-al-menos-13-muertos-varios-desaparecidos-y-decenas-de-viviendas-sepultadas-coen-indeci-ascension-alud-ultimas-noticia/"
+     "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-hay-que-nombrar-a-las-organizaciones-criminales-como-lo-que-son-terrorismo-urbano-ultimas-noticia/"
     },
     {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/huancavelica/huaico-en-ascension-deja-13-muertos-desaparecidos-y-mas-de-una-veintena-de-viviendas-afectadas-noticia/"
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-sobre-organizaciones-criminales-asi-como-derrotamos-al-terrorismo-vamos-a-derrotar-a-esta-nueva-version-noticia-1723385"
     }
    ]
   },
   {
-   "titulo": "Comisión de Ética: Este viernes 18 se votará informe final sobre caso de diputado Heber López",
-   "resumen": "“Mi único pecado es conducir en estado de ebriedad y no lo vuelvo hacer”, dijo el diputado al pedir perdón a sus colegas y población, en especial de Cusco.",
+   "titulo": "Temblor en Chile hoy 18 de diciembre: Epicentro del sismo según CSN",
+   "resumen": "¿Cuál fue el último Temblor en Chile hoy 18 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/"
-    },
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/politica/comision-de-etica-en-vivo-diputado-heber-lopez-presenta-hoy-sus-descargos-congreso-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Temblor en Chile EN VIVO hoy, 17 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
-   "resumen": "En esta nota podrás conocer el reporte oficial del CSN acerca de los últimos temblores registrados en Chile este jueves 17 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otr",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-17-y-18-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-nnda-nnrt-noticia/"
+     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-17-y-18-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-socaire-ollague-lbposting-noticia/"
     },
     {
      "medio": "RPP",
@@ -96,334 +76,650 @@
    ]
   },
   {
-   "titulo": "Con Sporting Cristal: Así quedaron los cruces de los equipos peruanos en la fase preliminar de la Copa Sudamericana 2027",
-   "resumen": "Sorteo de la fase previa de la Copa Sudamericana 2027: descubre los enfrentamiento que definirán a los clasificados a la próxima edición del torneo continental.",
+   "titulo": "Miraflores: menor de 17 años muere tras ingresar en hotel con hombre de 31 años",
+   "resumen": "La Policía recopila videos de seguridad del hotel Duquesa de Villa y realiza diligencias para esclarecer la muerte de la adolescente.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/copa-sudamericana/sorteo-fase-previa-copa-sudamericana-2027-en-vivo-a-que-hora-inicia-y-donde-ver-por-tv-bombos-sporting-cristal-cienciano-cusco-fc-deportivo-garcilaso-noticia-1723070"
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/lima/miraflores-menor-de-17-anos-muere-tras-ingresar-en-hotel-con-hombre-de-31-anos-ultimas-noticia/"
     },
     {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/deportes/2026/12/17/sporting-cristal-vs-cienciano-fechas-confirmadas-de-los-duelos-de-la-fase-preliminar-de-la-copa-sudamericana-2027/"
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZktyYmdKaVZqZXdaR29wZ21RbHp2d25nZnMtd205Qm9mbF9hbTNVN25LQ0RGUVhjV1RzVUQ4RlhEM001eTIzcnZLOWlKTU1UdmN6V05IWVAxcHYxZVNKR2Z1Ukd5NTEtTmVDa2N3X1N6bEZFeU1OcDZXc3MtVERTaFJwdkFnVHlNZXU0RGxQTllxVks0UXktR2UxTVByc2Vxemp6Q2o5Z0NfbERfX3p4X3Q1aGp3Z0piOExVODVBY0ZRT00w?oc=5"
     }
    ]
   },
   {
-   "titulo": "Multa multimillonaria: la UE castiga a TikTok por su diseño adictivo",
-   "resumen": "La Comisión Europea multó a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales (DSA) al no evaluar ni mitigar el impacto de su diseño adictivo en el bienestar físico y mental de los usuarios.",
-   "seccion": "Mundo",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Gestión",
-     "url": "https://gestion.pe/mundo/internacional/ue-impone-a-tiktok-multa-record-de-us-2100-millones-por-su-diseno-adictivo-noticia/"
-    },
-    {
-     "medio": "DW Español",
-     "url": "https://www.dw.com/es/multa-multimillonaria-la-ue-castiga-a-tiktok-por-su-diseño-adictivo/a-80251435?maca=spa-rss-sp-all-1122-rdf"
-    }
-   ]
-  },
-  {
-   "titulo": "Huancavelica: deslizamiento de cerro deja 13 fallecidos y sepulta más de 20 viviendas",
-   "resumen": "El número de víctimas mortales por el deslizamiento del cerro Aparinacu, en la región Huancavelica, se elevó a 13, según el último reporte del Centro de Operaciones de Emergencia Nacional (COEN) del Instituto Nacional de Defensa Civil (Indeci). La emergencia, que sepultó viviendas en el sector de Qu",
+   "titulo": "Roberto Sánchez inicia juicio oral este viernes por presunta falsa declaración de aportes ante la ONPE: Fiscalía pide cinco años de prisión",
+   "resumen": "Roberto Sánchez Palomino afrontará desde este viernes 18 de diciembre el inicio del juicio oral por la presunta presentación de información falsa… The post Roberto Sánchez inicia juicio oral este viernes por presunta falsa declaración de aportes ante la ONPE: Fiscalía pide cinco años de prisión appe",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
-     "medio": "Gestión",
-     "url": "https://gestion.pe/peru/huancavelica-deslizamiento-de-cerro-deja-fallecidos-y-sepulta-mas-de-20-viviendas-noticia/"
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRDRNVk9jOGhxcVFQdkN6TkcwcXB5NVZDdjBNekt5eEJoSlU2alJGSEZJRTlrdXZ3Qldrb3VTb0lkc0NKRUNTWGRQN3JCa3B6YTR2NmZQaGstXy11SVR3UDFfNk43V0NJd3h6SzFWUnRiRnBLU0lWU2RqbUVZb0x5b1F5QWN4NmY2ZGtFaVpJQ3V0Yk0yZ3J5aXRvX0RnOTJMaG9RMXprTU83Vk05ZGhrYmJubW9JY0o3ZVE?oc=5"
     },
     {
      "medio": "Caretas",
-     "url": "https://caretas.pe/nacional/tragedia-en-huancavelica-deslizamiento-en-el-cerro-aparinacu-destruye-23-viviendas-y-deja-13-muertos-video/"
+     "url": "https://caretas.pe/politica/roberto-sanchez-inicia-juicio-oral-este-viernes-por-presunta-falsa-declaracion-de-aportes-ante-la-onpe-fiscalia-pide-cinco-anos-de-prision/"
     }
    ]
   },
   {
-   "titulo": "Universidad peruana se convierte en centro autorizado para administrar examen de inglés de Oxford",
-   "resumen": "La Universidad César Vallejo recibió la autorización para aplicar el Oxford Test of English, una evaluación internacional que estará disponible para estudiantes y público general",
+   "titulo": "¿Cuándo se pagará el Bono FEN de S/200? MEF transfiere más de S/538 millones para apoyo económico",
+   "resumen": "El pago del Bono FEN de S/200 está cada vez más cerca. Este viernes 18 de diciembre, el Ministerio de Economía y… The post ¿Cuándo se pagará el Bono FEN de S/200? MEF transfiere más de S/538 millones para apoyo económico appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/nacional/bono-fen-200-soles-fecha-pago-requisitos/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/18/bono-fen-de-s200-casi-listo-para-pagarse-mef-transfiere-mas-de-s538-millones-para-apoyo/"
+    }
+   ]
+  },
+  {
+   "titulo": "El Niño: un muro de 3.800 años aporta pistas sobre cómo los antiguos pobladores se protegían de lluvias e inundaciones",
+   "resumen": "En el sitio arqueológico Salinas de Chao, en Perú, un equipo interdisciplinario analiza un sistema ancestral de contención de aluviones. Las estructuras muestran cómo las comunidades prehispánicas enfrentaban los riesgos climáticos",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/america/inhouse/2026/12/15/universidad-peruana-se-convierte-en-centro-autorizado-para-administrar-examen-de-ingles-de-oxford/"
+     "url": "https://www.infobae.com/america/ciencia-america/2026/12/18/el-nino-un-muro-de-3800-anos-aporta-pistas-sobre-como-los-antiguos-pobladores-se-protegian-de-lluvias-e-inundaciones/"
     },
     {
      "medio": "Infobae América",
-     "url": "https://www.infobae.com/america/inhouse/2026/12/15/universidad-peruana-se-convierte-en-centro-autorizado-para-administrar-examen-de-ingles-de-oxford/"
+     "url": "https://www.infobae.com/america/ciencia-america/2026/12/18/el-nino-un-muro-de-3800-anos-aporta-pistas-sobre-como-los-antiguos-pobladores-se-protegian-de-lluvias-e-inundaciones/"
     }
    ]
   },
   {
-   "titulo": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
-   "resumen": "La hija del expresidente Rodrigo Duterte está acusada de enriquecimiento ilícito y fraude. Era la favorita para suceder en la presidencia a Ferdinand Marcos Júnior, hijo a su vez del dictador Ferdinand Marcos",
+   "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+   "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.",
    "seccion": "Mundo",
    "importancia": 4,
    "enlaces": [
     {
-     "medio": "El País",
-     "url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html"
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump"
+    }
+   ]
+  },
+  {
+   "titulo": "Informe desde Roma: al menos 15 migrantes mueren en naufragio frente a Lampedusa",
+   "resumen": "Al menos 15 migrantes murieron este viernes tras el naufragio de una lancha neumática que se dirigía a las costas de la isla italiana de Lampedusa y chocó contra un acantilado, según informaron las autoridades italianas. La mayoría de las víctimas son mujeres y niños. Informe de nuestra corresponsal",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
      "medio": "DW Español",
-     "url": "https://www.dw.com/es/filipinas-senado-destituye-e-inhabilita-a-vicepresidenta-sara-duterte/a-80248008?maca=spa-rss-sp-all-1122-rdf"
+     "url": "https://www.dw.com/es/al-menos-15-migrantes-mueren-ahogados-frente-a-isla-de-lampedusa/a-80263132?maca=spa-rss-sp-all-1122-rdf"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/video/20261218-informe-desde-roma-al-menos-15-migrantes-mueren-en-naufragio-frente-a-lampedusa"
     }
    ]
   },
   {
-   "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
-   "resumen": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
+   "titulo": "Revista Nature cita reportaje de ECData sobre muerte de fauna marina en el Perú",
+   "resumen": "La prestigiosa publicación científica británica recogió las cifras obtenidas por la Unidad de Periodismo de Datos de El Comercio: entre enero y octubre de 2026 murieron 10.877 lobos marinos chuscos y más de 7.000 aves costeras en el litoral peruano.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/bbc-news-mundo/el-cofundador-de-anthropic-asegura-que-comenzo-la-singularidad-la-etapa-en-la-que-los-seres-humanos-ya-no-pueden-seguir-el-ritmo-de-la-ia-noticia/"
+     "url": "https://elcomercio.pe/tecnologia/fenomeno-el-nino-revista-nature-cita-reportaje-de-ecdata-sobre-muerte-de-fauna-marina-en-el-peru-noticia/"
     }
    ]
   },
   {
-   "titulo": "Estados Unidos registra por primera vez en décadas más salidas de migrantes que llegadas",
-   "resumen": "El saldo migratorio negativo, de 28.344 personas entre julio de 2025 y julio de 2026, contribuyó a desacelerar el crecimiento poblacional de Estados Unidos, que pasó del 0,52 % al 0,15 % en comparación con el año anterior",
+   "titulo": "ELSA 2026: Se redujo el acoso sexual laboral, pero menos personas denuncian",
+   "resumen": "De las 1.236 personas que reconocieron haber sufrido acoso en la encuesta ELSA 2026, solo 98 denunciaron y siguieron con la investigación. Entre quienes no denunciaron, la razón más común fue el miedo a que en el trabajo pensaran que causaban problemas.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-registra-por-primera-vez-en-decadas-mas-salidas-de-migrantes-que-llegadas-donald-trump-noticia/"
+     "url": "https://elcomercio.pe/ecdata/mimp-acoso-sexual-laboral-en-el-peru-la-incidencia-baja-por-tercer-ano-consecutivo-en-las-empresas-encuestadas-keiko-fujimori-noticia/"
     }
    ]
   },
   {
-   "titulo": "EN VIVO: Keiko Fujimori se reúne con presidente de la República de Corea en Palacio de Gobierno",
-   "resumen": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su visita oficial al Perú.",
+   "titulo": "Del campo al mercado: ¿cómo afecta El Niño a las cosechas y al precio de los alimentos en las regiones del Perú",
+   "resumen": "Los alimentos y las bebidas no alcohólicas fueron el grupo con la mayor subida en el nivel de precios a nivel de Lima Metropolitana en noviembre, según el INEI. Solo ese mes, aumentaron 3,69%, la variación más alta entre todos los componentes del Índice de Precios al Consumidor (IPC) en la capital. ",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/"
+     "url": "https://elcomercio.pe/ecdata/fenomeno-el-nino-en-que-regiones-ha-disminuido-la-produccion-agropecuaria-en-lo-que-va-del-ano-inflacion-canasta-basica-midagri-noticia/"
     }
    ]
   },
   {
-   "titulo": "Resultados de la Tinka: cotejar números ganadores del miércoles 16 de diciembre",
-   "resumen": "Resultados de La Tinka EN VIVO: Conoce aquí los resultados del sorteo que juega el miércoles 16 de diciembre que tiene un Pozo Millonario de S/13′723,592.",
+   "titulo": "Minería ilegal en Pataz: Poderosa detecta 455 bocaminas ilegales en sus unidades de producción",
+   "resumen": "La compañía registra 44 asesinatos vinculados a la minería ilegal desde 2022, entre ellos 15 agentes de seguridad, dos supervisores y 27 mineros artesanales. Además, advierte sobre el avance de grupos criminales que amenazan sus operaciones y a las comunidades de Pataz.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/loterias/resultados-de-la-tinka-hoy-16-de-diciembre-en-vivo-ultimo-sorteo-del-miercoles-numeros-y-jugada-ganadora-pozo-millonario-resultado-si-o-si-boliyapa-intralot-lbposting-noticia/"
+     "url": "https://elcomercio.pe/peru/la-libertad/mineria-ilegal-en-pataz-poderosa-detecta-455-bocaminas-ilegales-en-sus-unidades-de-produccion-noticia/"
     }
    ]
   },
   {
-   "titulo": "Melcochita confirma que será padre de gemelos con su pareja Heydi Amado: “No es una broma”",
-   "resumen": "El humorista reveló que su pareja, de 22 años, tiene tres meses de embarazo y que ambos recibieron la noticia después de una ecografía.",
+   "titulo": "Lluvias en Tumbes y Piura por El Niño EN VIVO: Senamhi alerta fuertes precipitaciones e inundaciones",
+   "resumen": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tvmas/farandula/melcochita-confirma-que-sera-padre-de-gemelos-con-su-pareja-heydi-amado-no-es-una-broma-ultimas-noticia/"
+     "url": "https://elcomercio.pe/peru/lluvias-en-piura-y-tumbes-por-el-nino-en-vivo-hoy-ultimas-noticias-intensidad-inundaciones-huaicos-y-pronosticos-del-senamhi-noticia/"
     }
    ]
   },
   {
-   "titulo": "¿Tu cuerpo pide descanso o dormir? La señal que los neurólogos recomiendan reconocer",
-   "resumen": "¿Tu cuerpo pide descanso o dormir? La señal que los neurólogos recomiendan reconocer",
+   "titulo": "Unos 92 productos alimenticios subieron de precio la última semana: ¿Cuáles tuvieron mayor variación?",
+   "resumen": "El precio de la cebolla china subió 47,3%, y la papa blanca y la yungay 41,3% cada una, de acuerdo con el Observatorio de Precios de Alimentos de EC Data y Economía.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/cual/tu-cuerpo-pide-descanso-o-dormir-la-senal-que-los-neurologos-recomiendan-reconocer-tdpe-noticia/"
+     "url": "https://elcomercio.pe/economia/unos-92-productos-alimenticios-subieron-de-precio-la-ultima-semana-cuales-tuvieron-mayor-variacion-noticia/"
     }
    ]
   },
   {
-   "titulo": "De héroe mundialista a una incómoda realidad: Vozinha revela lo que vivió tras alcanzar la fama",
-   "resumen": "De héroe mundialista a una incómoda realidad: Vozinha revela lo que vivió tras alcanzar la fama",
+   "titulo": "Fenómeno El Niño: ¿qué hay detrás del alza del cacao, el café y el azúcar y a quién afecta?",
+   "resumen": "La cotización de dos de las exportaciones agrícolas más importantes del Perú aún se mantienen en niveles inusualmente altos en medio de los efectos climáticos.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/deportes/de-heroe-mundialista-a-una-incomoda-realidad-vozinha-revela-lo-que-vivio-tras-alcanzar-la-fama-tdpe-noticia/"
+     "url": "https://elcomercio.pe/ecdata/canasta-basica-precios-del-cacao-cafe-y-azucar-en-alza-los-factores-detras-de-la-subida-quien-gana-y-quien-pierde-bcr-keiko-fujimori-noticia/"
     }
    ]
   },
   {
-   "titulo": "No confundas sus síntomas: así puedes diferenciar el dengue de un virus respiratorio",
-   "resumen": "No confundas sus síntomas: así puedes diferenciar el dengue de un virus respiratorio",
+   "titulo": "En menos de un año, en el Perú han muerto casi 11 mil lobos marinos y más de 7.000 aves costeras",
+   "resumen": "La falta de alimento para aves y mamíferos marinos ocasionada por El Niño es una de las principales causas, coinciden los especialistas. La especie más afectada es el lobo chusco.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/como/no-confundas-sus-sintomas-asi-puedes-diferenciar-el-dengue-de-un-virus-respiratorio-tdpe-noticia/"
+     "url": "https://elcomercio.pe/ecdata/fenomeno-el-nino-mas-de-18-mil-animales-costeros-han-muerto-en-lo-que-va-del-ano-en-el-peru-apuesplan-noticia/"
     }
    ]
   },
   {
-   "titulo": "“Ser hermano de Carlos Carlín es un orgullo inmenso: Antonio Carlín presenta cómic de superhéroes inspirado en la cultura Chavín",
-   "resumen": "Los hermanos comparten recuerdos y proyectos. Carlos presentará “Jaguar”, el cómic de Antonio, este 19 de diciembre en la Feria del Libro de San Borja.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/comic/ser-hermano-de-carlos-carlin-es-un-orgullo-inmenso-antonio-carlin-presenta-comic-de-superheroes-inspirado-en-la-cultura-chavin-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Huaico en Huancavelica: alcalde de Ascensión pide apoyo del Gobierno central porque “ha sobrepasado nuestra capacidad”",
-   "resumen": "El alcalde distrital de Ascensión, Óscar Ramírez, pidió a la autoridades del gobierno central, encabezadas por la presidenta Keiko Fujimori, visiten su localidad donde un huaico dejó al menos 13 muertos. La autoridad explicó que la gravedad del incidente ha sobrepasado las capacidades de su comuna y",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/peru/huancavelica/huaico-en-huancavelica-alcalde-de-ascension-pide-apoyo-del-gobierno-central-porque-ha-sobrepasado-nuestra-capacidad-ultimas-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Cámara de Representantes de Estados Unidos anula el veto de Trump a ley sobre los archivos Epstein",
-   "resumen": "La decisión de la Cámara de Representantes busca dejar sin efecto el veto de Trump a la iniciativa que exige al Departamento de Justicia divulgar más archivos relacionados con la red de explotación sexual de Jeffrey Epstein",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/eeuu/camara-de-representantes-de-estados-unidos-anula-el-veto-de-trump-a-ley-sobre-los-archivos-epstein-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Quieres certificar tu nivel de inglés? Ahora puedes rendir un examen internacional de Oxford en el Perú",
+   "titulo": "Cinco testigos acusan a Heber López de darse a la fuga durante intervención policial: Los detalles que dieron a la Comisión de Ética",
    "resumen": "",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/publirreportaje/quieres-certificar-tu-nivel-de-ingles-ahora-puedes-rendir-un-examen-internacional-de-oxford-en-el-peru-noticia/"
+     "url": "https://elcomercio.pe/politica/cinco-testigos-acusan-a-heber-lopez-de-darse-a-la-fuga-durante-intervencion-policial-los-detalles-que-dieron-a-la-comision-de-etica-noticia/"
     }
    ]
   },
   {
-   "titulo": "Horóscopo de hoy, jueves 17 de diciembre: predicciones para tu signo",
-   "resumen": "Consulta tu horóscopo de hoy, jueves 17 de diciembre del 2026. Predicciones para tu signo zodiacal.",
+   "titulo": "Observatorio de precios de alimentos: consulta cuánto cuesta hoy la canasta básica en Lima",
+   "resumen": "En el observatorio de precio de alimentos del diario El Comercio elaborado por EC Data y la sección de economía revisa cuánto cuesta la canasta básica hoy en Lima y los precios de los alimentos que más consumes, con la información del Midagri actualizada cada mañana.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-jueves-17-de-diciembre-lee-aqui-las-predicciones-para-tu-signo-zodiacal-noticia/"
+     "url": "https://elcomercio.pe/ecdata/mercado-mayorista-canasta-basica-observatorio-de-precios-de-alimentos-mef-midagri-keiko-fujimori-noticia/"
     }
    ]
   },
   {
-   "titulo": "“Avengers: Doomsday”: ¿tiene escenas post créditos?",
-   "resumen": "Hoy se estrena “Avengers: Doomsday”, la película de Marvel Studios más esperada de 2027 y como toda película de la franquicia, tiene una gran posibilidad de tener escena post créditos. ¿Realmente tiene? Aquí te lo contamos.",
+   "titulo": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
+   "resumen": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/que/avengers-doomsday-tiene-escenas-post-creditos-marvel-disney-tdpe-noticia/"
+     "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/"
     }
    ]
   },
   {
-   "titulo": "¿Mudarse por las inundaciones? Miles en la costa este dicen sí, pero no hay adónde ir",
-   "resumen": "Un nuevo estudio revela que muchos vecinos de Nueva York, Miami o Norfolk están dispuestos a irse. El problema: la vivienda asequible y los programas de compra escasean.",
+   "titulo": "Antes de dormir en Nochebuena, no olvides esto: es una de las tradiciones más importantes en Navidad",
+   "resumen": "Es una costumbre que despierta la ilusión de grandes y pequeños. Aunque hoy se utiliza para recibir dulces y regalos, esta tradición tiene un origen medieval ligado a una conmovedora leyenda sobre San Nicolás y un inesperado gesto de generosidad.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/usa/local-us/mudarse-por-las-inundaciones-miles-en-la-costa-este-dicen-si-pero-no-hay-adonde-ir-nnda-nnni-noticia/"
+     "url": "https://elcomercio.pe/respuestas/que/antes-de-dormir-en-nochebuena-no-olvides-esto-es-una-de-las-tradiciones-mas-importantes-en-navidad-tdpe-noticia/"
     }
    ]
   },
   {
-   "titulo": "F-35, el caza furtivo que Estados Unidos venderá a Turquía y por qué preocupa a Israel",
-   "resumen": "La eventual compra de cazas furtivos F-35 fortalecería la capacidad militar y de disuasión de Turquía, pero no garantizaría que alcance la superioridad aérea de Israel: la verdadera ventaja estará en quién consiga integrar mejor tecnología, inteligencia y estrategia, señalan analistas consultados po",
+   "titulo": "¿Cómo hidratar a tu mascota en verano? Cuidados a seguir según cada especie",
+   "resumen": "",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-vendera-cazas-f-35-a-turquia-como-cambiaria-el-equilibrio-de-poder-militar-con-israel-en-medio-oriente-donald-trump-noticia/"
+     "url": "https://elcomercio.pe/respuestas/como/como-hidratar-a-tu-mascota-en-verano-cuidados-a-seguir-segun-cada-especie-noticia/"
     }
    ]
   },
   {
-   "titulo": "La Kábala EN VIVO jueves 17 de diciembre: conoce cuál es el pozo acumulado del sorteo",
-   "resumen": "Kábala EN VIVO: Conoce aquí los resultados de la Kábala del jueves 17 de diciembre, que tiene un pozo acumulado de S/2′737,005. Además, puedes seguir el sorteo de Chau Chamba.",
+   "titulo": "Deslizamiento en Huancavelica: Gobierno Regional confirma 19 muertos, 8 de ellos menores de edad y 4 desaparecidos",
+   "resumen": "Al menos 19 personas fallecidas, 23 viviendas sepultadas y el tránsito interrumpido en una vía vecinal es el saldo preliminar de un devastador huaico registrado la noche del último miércoles 16 de diciembre en el cerro Potocchi, sector Quinta Boliviana, distrito de Ascensión, en Huancavelica, según ",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/loterias/kabala-ultimo-sorteo-en-vivo-hoy-jueves-17-de-diciembre-ver-resultados-numeros-y-jugada-ganadora-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia/"
+     "url": "https://elcomercio.pe/peru/huancavelica/huaico-en-huancavelica-deja-al-menos-13-muertos-varios-desaparecidos-y-decenas-de-viviendas-sepultadas-coen-indeci-ascension-alud-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Último feriado del año en Perú: ¿cuándo cae y qué beneficios tendrán los trabajadores?",
-   "resumen": "El calendario laboral se despide con una fecha clave para los trabajadores. Conoce qué derechos te corresponden si debes cumplir funciones ese día y cómo se aplica el descanso compensatorio.",
+   "titulo": "Gaspar Gentile se ilusiona con jugar en la Selección peruana tras ser campeón con Alianza Lima: “Es algo que me gustaría”",
+   "resumen": "El futbolista de 31 años tiene contrato con Alianza Lima hasta 2027 y aseguró que seguirá trabajando para llegar a la Bicolor.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/cuando/ultimo-feriado-del-ano-en-peru-cuando-cae-y-que-beneficios-tendran-los-trabajadores-tdpe-noticia/"
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/gaspar-gentile-se-ilusiona-con-jugar-en-la-seleccion-peruana-tras-ser-campeon-con-alianza-lima-es-algo-que-me-gustaria-ultimas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Lotería Nacional de España EN DIRECTO jueves 17 de diciembre: comprobar números y décimos",
-   "resumen": "Lotería Nacional EN DIRECTO: Comprueba aquí los números ganadores de la Lotería Nacional del jueves 17 de diciembre. También revisa los resultados de Bonoloto, La Primitiva y Joker.",
+   "titulo": "¿Quién empezó a comer pavo en Navidad? La historia detrás de esta tradición mundial",
+   "resumen": "Aunque hoy es uno de los platos infaltables en la cena de Nochebuena en países como el Perú, el consumo de pavo tiene una historia que se remonta a las antiguas culturas de América. Conoce cómo esta ave cruzó el océano, llegó a Europa y terminó convirtiéndose en protagonista de las celebraciones nav",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/espana/loteria-nacional-de-espana-en-vivo-resultados-de-hoy-jueves-17-de-diciembre-de-2026-comprobar-numeros-y-decimos-primer-premio-loterias-y-apuestas-del-estado-joker-primitiva-espana-madrid-es-lbposting-noticia/"
+     "url": "https://elcomercio.pe/respuestas/quien/quien-empezo-a-comer-pavo-en-navidad-la-historia-detras-de-esta-tradicion-mundial-tdpe-noticia/"
     }
    ]
   },
   {
-   "titulo": "Perú tendrá 160 mil menos pavos para Navidad y Año Nuevo 2027 que en las fiestas del año pasado: oferta caerá 7,5%",
-   "resumen": "El Midagri estima que habrá 160 mil pavos menos que en las fiestas de diciembre de 2025. Sin embargo, la producción nacional durante todo el año crecerá 1,2% y el consumo por persona alcanzará los 1,46 kilos.",
+   "titulo": "Asta y Yami enfrentan a Lucifero: fecha de estreno, hora y link para ver el Episodio 12 de “Black Clover” - Temporada 2",
+   "resumen": "Consulta cuándo se estrena el episodio 12 de la segunda temporada del anime \"Black Clover\", a qué hora verlo y qué pasa en la batalla de Asta y Yami contra Lucifero.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/fama/que-ver/black-clover-temporada-2-episodio-12-fecha-hora-y-link-para-ver-el-anime-de-crunchyroll-nnda-nnlt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Emilram Cossío y el precio de ser actor: “Te contratan y te despiden. Es jodido quedarse sin trabajo. Para nosotros es pan de cada día”",
+   "resumen": "Emilram Cossío revela cómo construyó el dolor de su personaje en “La vida que me robaste”, la experiencia personal que lo conmovió y el precio de ser artista en el Perú.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/luces/emilram-cossio-actor-con-30-anos-de-carrera-te-contratan-y-te-despiden-es-jodido-quedarse-sin-trabajo-para-nosotros-es-pan-de-cada-dia-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Wall Street abre al alza pese a las caídas de fabricantes de chips",
+   "resumen": "Wall Street abrió en verde este viernes y su principal indicador, el Dow Jones de Industriales, subía un 0,44%, tras dos jornadas de ganancias y pese a las caídas de algunos fabricantes de semiconductores.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/wall-street-abre-al-alza-pese-a-las-caidas-de-fabricantes-de-chips-l-mercados-l-wall-street-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Jorge Luna lo hizo otra vez! La impresionante canasta navideña que entregará a sus trabajadores y sorteará",
+   "resumen": "El conductor de ‘Hablando Huevadas’ sorprendió al revelar el contenido de la canasta que preparó para sus 17 colaboradores, con regalos que incluyen un iPhone 18 Pro Max, un televisor de 70 pulgadas y otros beneficios. Además, anunció que dos de sus seguidores podrán llevarse una canasta idéntica me",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/farandula/jorge-luna-lo-hizo-otra-vez-la-impresionante-canasta-navidena-que-entregara-a-sus-trabajadores-y-sorteara-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "El suelo de España se hunde en más de 550 zonas: científicos detectan desde el espacio descensos de hasta 11 cm al año",
+   "resumen": "El suelo de España se hunde en más de 550 zonas: científicos detectan desde el espacio descensos de hasta 11 cm al año La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVmxNTVZVMHl0OEZSc090ZkcxUXRFWXd0a2hlWUhHZ3QzRHB5UXJ5Zm1wRmNEeEc1bUJZNkJqOFlEd3BmYXN5Yk83S282N2pHUWpxb2o4aDFYZVZTMUdOYWJyYmFsdXdBbG9OZ2oyYU1ickZ6MnFDRnJCc1ZtbnN5c0Z6SExlR0VZVnJYbkRvd2d2Vk9jcHVBcFhrU25acVJnWHU5NlNtR2FYc0RDWWh5N0FuUW44cW1JbXUtZk52ckFQcC1qRnliZGFRbHFDUjVpV251aDlSakI0VlJ2LUdlN3R0Q3FWcGRMT2dJVkY5VEp4eHpRRkxDb25n0gH_AUFVX3lxTE9OdUVNYjViMkJVWnJVOWljWXZTM1EtVVFxTzR1aWx6NE04WmdkVE56aWNpRWxOb0pQMFQ5MURGVnhONm5HdUMwUk4wVGdwbTBlemFfS0toTlNCeGVRbUVoTzk3XzNXZVFNTzlfcWlKVE9XanlzbkdNTmpINHp0OW5SWFJiYnZ2WjQ4VGwtbjFlb3NyUmVQZlJ6bUFCZUxDWkJKZU1qLXlhelNoZTFpNWNOZ1RLLTdId29qZXk1NkNOc0VhUWhINlFEalVNc0sxX0R4UTh4M0pSc2Z1Sk84OGF5aE9FMTd1OC1xTW80bjQ1V0hrbzFhSjdPaVZTMWNJVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Grupo 5 suma su fecha 14 en Lima 2027: cuándo y a qué hora salen las entradas",
+   "resumen": "Grupo 5 suma su fecha 14 en Lima 2027: cuándo y a qué hora salen las entradas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVktb25XLV9PWUs3WDdrWWhFY2xDVW5SdHZ4bkh5dkdQZEgzSTB2MkRTczU1Z0dWY0Vwb0Jpc1dRUTNkVDJhSV9mZzVqYnByVUdReU5YWF9fMHNEQTVFZjAwUkZWc05KNDBJX0hkeENYejFmRUltMmJxLThZeGQwbGxqdFdzZkJMQ0ZxWmw1aE9PWm9XVDRoZkN6RU5zSl9QNkRsZUQ4ZHNMTkpqaVVQUHVCSTUycXF4amdDMWdWTm9HdVRCak9GbjRUcFZzRU3SAdQBQVVfeXFMT3ZjUkdPSVBGaVBkRURBTF9ZSUxkcG40dTdrdEstTTgtMkh2RFhFRTNGNU1rTEJBUEpfOURHT1EtcEhPYzJpU2ZiM0ZmXzhENnZjcVRlRGZMZ1lrcEZpVWRhYUswU3A3N29EeDhDVVR6ajBvSVE1bHJSQjZJUjdPSll0aFpQZmk5VkRuUXlmTHl1a05sblQzcmdCbm5udUVHOWp2TGZjTmNnMktDcXpRQ1BZYzUzbFZycGFXX3FEZUhpblRXazBVdWVXaXB4ZXlxemJNRV8?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Reclaman al ministro de Salud Luis Dyer por crisis del dengue durante visita a hospital en Madre de Dios: ''Nos da la espalda''",
+   "resumen": "Reclaman al ministro de Salud Luis Dyer por crisis del dengue durante visita a hospital en Madre de Dios: ''Nos da la espalda'' La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdWdWMzNsUzZ4NGNMQVlCa2ZzX19rbHk1SnQ2N05Hd2g4Z1NDYW0tYnBDWS13anY5a2NPV0ZINllxbWw3eTQ0VFIyZ3QzS0xLcVRCQTVfbVRUZ3hTV1FSSXc3NmRyd0luOXFMTVZweDBjaXJ0U3JrOGRVNEp5ZE9uOTJsa2h6RXBBc0pLTG01WnlyTlFtY0k0ZFp4SHlFN05DLUt2ZzQxTldncDlETE0xM1I2dl9tM3IxS0RULWd6TzdKZVd2dlQzazFocjVEWWVGNjI2dFlNU3ZXWmZKVDhreVA2R3dvM3pZcUJJOFNSUdIB9AFBVV95cUxPQm5heTVzc1dNNWh2Ym1pdGs2UTZrLW95SWp2cmp3US1ZZl9pYmc4NVN5SDVORXJvcjBVZ0VMcWxVWFFsZ3Nqdm43VnhQa016N2hRODNZM0NnWnRJVlQxaDNkUHk3UFBoNE9VN21vZkRWWF9NRndBRktkMHRxSVh1LUFLRFAyMThIY29mUUtfaFhOZ01sNERmV2R4RkZVZXBmaWN1M1J3VWdSZGJQWURKYlhVTUZTQTN6b040S254OTFFQWFXdVRYMTNpT19BbUJjUVdiZzVEOWJJWk1tdHV6eW9iTEdRWFZCYWExM1pmZnpMbXNE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
+   "resumen": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM3NNVEVYbFl1dTFPQ2JHd3EyTEZfb0VPVjlQaGMxOW9MaVNIcFpEQU5xUjQwdnA0emppZHJ1d1RncHlsSHh1b1FVSHV5aHBlTEE1ZmlkWlF6SlFvNUEyeDMtTWEzcGZEM3NpRG1hdjZIWWcwRHJMMXVKellpYlRTYmhhX0pOSG1YQ096YUwtS21neUd5UlEwNVRfelh2d1dacThmUG51VVE5WjhyLVhDREw3anVubUNwOXRiQ0Fta21sNktmdkHSAcsBQVVfeXFMUFIydmlEX2tkVTZGTC1ZZndaVlRNTVZJUDM1VU9qMUllX0tycFFLRldSRVpTdTVwZDF4a05CbWtxbHNuWV9XYzV3cGFuUWR3R1k5NnF6WlhIZ0xOTzZJTXo2RlFORGNfT2NLUmFMajVfODV5ejhYVWpJdG5wUWNKV09KT19jM2FadHNoVUpsU1lDQlM0N1NOS1pocUV3cElwamhXZU1aTmh0V3E5eXVCNlFjaHhBZEZJME9hdDkzUEpHUGQwbklQRVFJdzA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Revelan que Melcochita enfrentó a su propio nieto por presunto encuentro con Heidy Amado días antes de saber que tendrá mellizos",
+   "resumen": "Revelan que Melcochita enfrentó a su propio nieto por presunto encuentro con Heidy Amado días antes de saber que tendrá mellizos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObF9meFlkbTRvRGJ1UTllSzFJZWZWeldUMVFZQ0kzY0hoTWZkc0pfV3pfc3EyOGRPMXFSeUJneDl2eUlTMDU5TTVzbFFuTEFvTTBtWUtISlVCZGxRMWtTOHdpcXMxSHl2MmdCb2Zrdno4TzB2Yk9odXBYdFRjbzBWX1dXUUUzZldaZTZvQVN5UmhEMXZfU3JPMldxWWlHS1Y5UFdTelViT05VNEp6T2JpUnl6OEZwNWYyS2s4eHQxaG9SYmNwb0RURXBFQ2hIMDF2QnhVdFV5TGxMQ251Mm5OanF5eWdWUFdmbzF1clVnWVphbUQ2V0JLRktSZFBIUzMxRHdlQTFPaEZjUlpWcTIw0gGUAkFVX3lxTE1uTkttWExkSDNtVURGWU1IdXVSNmtlVkF5bE1IUFdBTWIyOVhraUFYd2tQdG5qMkZUTUdwdm1CU1RjcVR4LXpINUlkc2xEMlQ0NGJlUUpEMlJWSlNfcExObDZsN1pUYjVoZnhId2tmVEE5MVMzVHNVNEFOYkhNWUZPSUVMQ2Z2SDBMQ0w0bC1WUlpfMVNCcF9RYVNoZDA2bWRuU2thc29DMlg0UkxqcXZGbTFLZ01LRVFZcDlGRWdkMDVINjdTZFE2SkJEMG5mZDFuZHVTOXF5WmdJQkI5MWhieWxwR21Ucm5LX0EwdlV4QVUyTE5jVzNYOFZ3SVFZXzlDOGtiTjJVY3I3clIwdlR4XzItMA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Edwin Guerrero se pronuncia sobre grave acusación contra Yrma y lanza contundente mensaje: “Tienen que aclarar ese asunto”",
+   "resumen": "Edwin Guerrero se pronuncia sobre grave acusación contra Yrma y lanza contundente mensaje: “Tienen que aclarar ese asunto” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYTN0ZTFpdDROSHBoX2pqRTBadk55YjNIQUQwQmhzVWFPekhHWGVRYnltYXNlX2FJOEJXQThONktfcmpqWUY1Q3NFZU8wdVI4ZWh3eHA0YWN6OUpyYkxRMzRaRUduLWJ1T2g5amdIZ2dSOW91R2pFNUdCOXZ0LTVHQ1dIZjNGUXpsdDlqZnZueTdmakRFMzhWUlF6QUw2S24yNTZmMWJtZFh1b0o1NjNSUkJ2V1FOVzJUUmJpbU82VEExOFp1R09Mb3ZjUUdqWDJRdE0ydDI1WGQ3Z9IB3wFBVV95cUxNQTl6M3dlTWZfSzFwNzFoSFFHTFRaV1ZoT2NPQURfU3J2SmluTk1MUUJUYXZnTWwxUnFRUFdfWXBYX1ljZkpBZGxCQjd4U3A1czFkOWF1bHlmd3paZThPeDdpd0J0RlUwdUdtek9sS3NEbjFxZXRnamp6d2kxam50blFPTmtfVkRfMVU0OExyeTY5VnhFY2xXNzdIdEh4X3M2bXIydnZnclZMTjJfdkNvd3hORl96bUlBdzczRUw1eXRrOHNQZ2hldm5INFdFZHNxMnp6M0xfV3oyQ2ZSQ3Fj?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "María Pía Copello deja en shock al revelar que casi queda embarazada por cuarta vez a puertas de cumplir 50 años: \"Fue muy difícil\"",
+   "resumen": "María Pía Copello deja en shock al revelar que casi queda embarazada por cuarta vez a puertas de cumplir 50 años: \"Fue muy difícil\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNT21ILUF6dmJHRVlqNjctd0IwWmVLQ1JmSnVGLWtoRDJlN05FT3pJSHlqQURpaHJJZlQxWnRodFU4cUdNNWhJd1J4enRnRTVmOXhJcWdsdW9QSzBicUtEc19oOTZWOGtSc2oxenA0QXN3UHdFTjZjYTN2SUVBaS12VG1obUVURXVBMUp3OGViVEhXVl9hckVqR3hUOTBoOW13Z1pKMzJGV3hmVjQ4aXQwZ3RxdlkyelZwbzczX3YzREIxN0hpREl6S2R3eUNTREF1ZHRFQ2pfZ0tLdGp1T0l1MWJpdW9TaEhUR3ZESmFfbHlhb212MmhnVURVVWV1R190NkJ0MFhtRzRIZFlYR3pZ0gGUAkFVX3lxTE1sc2l6MHJ0MUhIMDZXcExnenRMd3pKMWdSbFQtRldqVjR3ZDJGc0VtYjRHb2R0TUtKRkJlRnZuTGpDUHhhZmxjbmJOMFN6T040cERPeGN2RHNpTXh5bmlIU0ZjWFd1bk9CWlFfU1hXR1RKTVFQRmlWazBhR1owZUhpNmtNN1E3VC1tZFh3SVBwaWxxaDl3cUcwVDBPanBTczQ1bVIzVUZzYVJrbW9LaHVFMnpWT2pnT1M5S0dTRXZYMDcwN3l1X0pWTEVyaUl1X2NHbVQzRkx5VFd0aFNxZ0t2elJNOEx0c2NkNFBEZnBlbHRFcll0U1hpelB1RFBhRDhyYl9VRk5SVTRPak54Zk01WEl1cg?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Querida actriz peruana anuncia que será madre por primera vez a sus 39 años pese al temor de su pareja: “Aprenderemos”",
+   "resumen": "Querida actriz peruana anuncia que será madre por primera vez a sus 39 años pese al temor de su pareja: “Aprenderemos” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOalVXQm52bVI3bjJkbXhjUjhaMVpBU240cDAzT1RWZkRxVnV6LVZWVVF3ZEpkY3VnRXcyaUNXaExwUnpSM3h3WkRfZmprYWxnSnBmem14VVRfNXdMOUhDNExCV2R0NUFRMkUtd00ydE1RNkRwR2VYNWdJRDI2OF9PN2d1Y0tkZi04MktSdWFsS1B5Z0UwYTdvam5SVUNEbTVYSzRhLUFHNmZHVGVYUXh4NUtUQ0NGVkowMVFvdjFfRU9wTjU3NVNhZFVzMXJ2bm5venRRcFhILVFZSk1EelZHVl83eTc5VWNxNklOUEFqd0EySG94d05yZVhUUDdad9IBgwJBVV95cUxQazRtR1RLcWJsbWRETWFmc2JGTC1pMnVpamRhOFdSb0V3MWZuUHFBMDcyTWdNckxOckRIbzIzTnVkTzFIaENTMFNpeXhrWVFQSG5fbGZveEQ2RGZZV1BFUjNkemlsRjl6WXdGVzNvck5BdGFPbGJVOXdSd3JDTWI0Ri1TdjRSRUlYQjZBaVJIVlNURjNDcHg1d0FaUEdWa0NJejZEUXhQbFFQRXdaZHpjdHZnQTBZS2x1c3REd0Z3Y1lpQ25HZUVhZFZ0bEYzbWxhWkJVY1VJUlMxSXBoVXd0Q2FCWXVOUnZxQ1ozcGJXNF9NQl9Ua0IzdDJQSXctMElqTkZn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Muere Raoni Metuktire, histórico defensor de la Amazonía",
+   "resumen": "Muere Raoni Metuktire, histórico defensor de la Amazonía La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeGZta0trSHhnZW9hd1Y3MHhNQVdWZEdzTUtEUElUem1vMzU2TWgwOXZlTkdaR0pibDlXRy1aWHJuZkZuVDcwb0QycXpQOWdxVXRvRkJ0cWhhYUE4ckRVeVNoNGFNU2J4R1I3NVJFTy1xLXhUcU1oZy04aUlDdkZqWG0tcDd4bkdETXdyaXFpcU52ZExLd3ljUjVhdmNzWmtYbGRIUTZIdDloWGVmeGROakNyb2JDSDBlQ1dFemJldmlLX2VWdy05TWJKV0Rya044eFI5dWEtOEJXSlU?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Carlincatura del viernes 18 de diciembre de 2026",
+   "resumen": "Carlincatura del viernes 18 de diciembre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTlRHV3ZCZ3FCUXkwTkR1cV9wUW5sTW9IT1kzYndkUmx4UktVeFpPMWlKTTZORGJRQTYtVVB4YXJXQjN0QzE1Z0JQNGFkbEloMWpDR0VCTFZULWdSRktZVWZuRUdEbmlLQmNmYjI4cU1kSWc1bi1TTXF3VTlCdGVWUmNWSzdoUzJWRkVxZmtGejd2U0tNOW9BSmpJSGxMckU2Y09QUA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Concesiones mineras crecen en 3 millones de hectáreas en un año y ya abarcan el 18,47% del Perú",
+   "resumen": "Concesiones mineras crecen en 3 millones de hectáreas en un año y ya abarcan el 18,47% del Perú La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUnBPV1Z2cTdVTkF0Y0JvbmNqVDRMdkpTYUxOMDVYWV9SQndqSzdUY1hDZTN1Z2h1blQ1MHEzS25kOXJ4MnpxZVJOT3JENFZkMElxbVZvTW9DOHpWa3FVMEpBVmUzT21McXZXTVhwaGU3MDB3S1ZteGl3WFptSTA5Y2JZOWs5NnktRnhzYmZyb0tTaEJud20wRmpXSjZnOHRySktYUGlkSllCSVFJdmc4aUFPV1VtNzVSRlVoMUstRmQ1Nmczd01fMEZ1ekd1MEpjSTFTX1J6Y0daRFlsVThkX2J3SnPSAeoBQVVfeXFMTVJaWXpMeVhuNEszelotX3c1TGdpZWdTdC14RVVVcXVxamlYa3g4ZlZVak9KOFRDb3N2cGc5akpVSE1SRGowTmdkYUMtY1FibV9QZnFTQ0Rzd21ybkNtdXgxQkRIQmstMVZ1cnJlcGF1V0FnUUxrbVlFOHRzeXVxT3hROERmUVF3VmpySTFPR0I4dkZsbzh6RGstY2ZRS3ZoXzZCM3JIWlpPTnZHX0hLS1h0N1pRb0w1MWFEdi1MaXFVNldnRGJZS1E2ODlicEVLMDBLZG85QVV4ckJyQkNvLXVMZWFSUm56bGx3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Buenas noticias para inmigrantes? ICE está entregando un bono de US$3000 a extranjeros que se autodeporten en diciembre 2026",
+   "resumen": "¿Buenas noticias para inmigrantes? ICE está entregando un bono de US$3000 a extranjeros que se autodeporten en diciembre 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ1ZCYnJPYVlVZjR3MDNWUGNkM0dJVUlIb2Nka1hhS3ZyVWVhUWZZLThzRW1KNEItQkdySGhWcGVZSnVhV3BjUzk3X2VmQXNwel9ISkdpbWJNN2xaWDktb0hvNG5TX0ZSclRDcDJXQjNMVDFxVEdyMDlQeGY0SlhNUW5WdjBPRnI0MEdaUXdFc0xyWjJOQnlVZ1dLRHFZZ2pyMU5INkhzenFTUUM5Vmpqb09zLVRXTjhrVGt1UGE0dnU2UHIwalJSbDZxZWlWa0NJV3oyVmI5RUhnVEd3S1NscTE0ZG5sY3FjSnFqU1BoMzZQMG50XzVrVjJGcmg3d2RVeno3NXlOR3ZGRk3SAZACQVVfeXFMTzE2ZzJTVi1YdHFwOVJwYUM4d284NjBxXzFZVlg4R05DVUZGdE85YmI0SzNZY3ZRc29LWWtXT2VOMG8yQ3l0QS05eE1MU0U0T1Bvd2hhalF5YW5rLXdxUW1PUDQ3eWhOd0wyR3YwTkVlcHBxRlluZG9vT1g0dFJoSDFEclg3czNVNGRFc0pnT1FQOGNqQ0RTWVNQc2huTlpzcE9uODM5T0tBVEQ3LWJiVGl2TG1WVnQydmRLdjRyM0VSeVhZR01MdEZjalQ2YWlZUHJUcmplVTBFaURUSXZseGdpVEg2ejFFTjJXNW1tVkc1SnNBaTdqeFNSMGZ0X1A0OC1pd1htSDdsU3l1ZV9UN0E?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Alberto Quintanilla: Juntos por el Perú tiene que solucionar sus problemas internos para no ser captado por el fujimorismo",
+   "resumen": "Alberto Quintanilla: Juntos por el Perú tiene que solucionar sus problemas internos para no ser captado por el fujimorismo La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWU1uU2swN1FMWmk1ZXVROFVHeG5kSU1kN0I5SUhCQktRMDREZ0lTdXBPMW9MZFNja190SE9MRDI4MTQ1eUQ0dnpQcTZmeUk3ZE52WGs5VmZrQ1lsVDJCX3FKeHlxYTZVUlJRaGxDemkzTEc0NVZyYXNTS2pYRHBfR05WeVl4b1VERjBEVVg4VVY5QU9VOGtGck5Damh5YlZuS1VDYUlKck1iUGhfVkw1NGo0cUVSOWhzTThwZmNuMzl3MG5QbEFhQm1qbVVBZFgxbm41Ymtld1lrSnIyRDBlNFprU0RxZ0ZPQ3htRmZaSFlkRDlaa0VMRDNzMmtwM2tKUFdWbWRCMErSAY4CQVVfeXFMTWxHWC0ycGtfSEhkbEd0NFFFaDJTdFZqcVNDOXRMdmNZT2EzRDFYcTRwQUJTdzI2SG80cGswUEtSM0FNd1Jqa0V2cXR3WnRLdGt1VEdQZGdURV93MkFMYlBLTEV3c2cyb3B5T21SSUtZNjFZNFZGTzVVaDJTTWNpTU0wTjBjV1pRTzNBUzk1ckpkMzJ5d0RGNGxzbFNXcGhCc21UVi1qOTlBLWlCUGZkampFZ0JfZTdoSkI3MWVjSVpsbkVSbThCcE05ZGcyWDNKc1c3Umo0UnF5UkpqS2lYajBKQnlNQjVicXkwckNJcjFJREFWUGZGbFVuZG5ETDIyU0d4VDhpQmlSQWRlc25B?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
+   "resumen": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVjMtR3AxbGp4Q0N0YzRmeERNNjVPQm9NRVY3V2xxZlAtem1RQ1otSGVzNVJYa2FBcUlKYjdXVnJMZWZya2NIS2hLUzl5N09tN0dvb3JlLWdTZGxwYnotRkpITWE3Qk45QkgtSGlQdVNCUmpiTFM4RWEzN1NyQUtla0dSaEpzRVlQRVNjazB6OWdFMTd6dzNxdWZlRk5qY2czeERHTE03bko2aFpNRXVxNzJEWVFCd1dzak5hV0JpaTY3d3V1V1lVeXk1WmdDNHpOTVpSa1IwLXkwSEZtSkh4a25qSmJEOE9JcW4wV2N6X3dYX1BmcGJiSHhZRTFxbXkyTlk40gGIAkFVX3lxTFBrSGN0OVJfVTdDRDZnMGJYT29KcGx6WmFCT2ZKd1NKSU9jRktKUDk5VzNKcmRoSHJqVDM3YTZEX2Q3d3lVNnVXdktha29FS2UtSDVvMVBKemVNQlVBbDROYkpkWXQ5RXhWN2JuUW05eUl4Y1pEbjI3ZVFPakh6dEpyNG5hTVFJRnlQRGd6azF2V2ZVb0E3dFBzQVdJblFleS1GNnNtQ1Q2SnBraUpYQkNDWWxIeUVfcENyNnVIOFZXdnd1NlVCSkRRRFBETWxMMmJ1ZlRIbm9nak1JcDB2emdXVWNYRTVQWWoyY3YtRzVVeWFfcFhTVTg5Sy1qRlZ4Y2hGSWlyQXN3Qw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "El DL 1757 pone en riesgo las pruebas contra la extorsión",
+   "resumen": "El DL 1757 pone en riesgo las pruebas contra la extorsión La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlNER2dJaW4wdVpDZ0ZZazRaekVONU9NRF9tQ1RaQ3JGaGhId2IwaTRHMVZxM3N4aHg2UUVUdDhRT0NDQ190NHF2enIxYW53Ui0wbllndG9xZldHSzM5NnR5dmxja3FzWmlTVndYdHhDQ0ZaWGx1emdNRlZoTmplZU9Cc3Fvdks4RmNWOV9OMGNWS2w1ZXlRSUtuVWJKcWNleXVxc0ZCQW1waUkyRnp1clgxWGIyenJ20gG-AUFVX3lxTE81QjFrTkpqU3k3cXVObGpZVkFlMDc2cUF0Vmoyc3dpRGhvR0Fhc0NTdkZJSVgwLUluWWFlSTVSZzR4QzhDUXhpR0ZjSk1PWGphNVFBenhHMVRXX1ZwbDBMOGJ5WktaUEllNTcyYUNGY1JueDFtWnlYcGhJeFZaZmJMci1NM0ZnWHNpRm5iVXhzNDhpTGpJWjlPUFUtZUE0X0g1OXpkQ2MweUlWZ2hVOEprdUYtdlhJcEZGcXZaT2c?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Del posgrado en Columbia al Nobel: la formación que llevó a Carlo Angeles a defender la Amazonía",
+   "resumen": "Del posgrado en Columbia al Nobel: la formación que llevó a Carlo Angeles a defender la Amazonía La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLVZORnpia2JIMTk0Q0xWVHYzZWNEOGVpaC04b2xjYV9ZNmxMQ0dvb29qOEpfQi10U0h3OXhrd1R1bjdDbUNPRjlZdzlnM0RlenM2ZzdIai0tQ2dyWGdXVXp2U2lxY2pQRjBZMjhtN24tdnpkVWw0a29NbU5HTXpEZGxJQ0o2ampScU1fWWQ0QVp3dEExNWg4X3R5eU9BUjR5U0Y4NXVzdVpDU28zOERkcXhYLVo5LUpLYUdrR2JTcngwWU9vb0gzeDJ0eHBJZWhfbHRF?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Año escolar 2027: lo que la nueva norma del Minedu exige a los docentes",
+   "resumen": "Año escolar 2027: lo que la nueva norma del Minedu exige a los docentes La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVdZVnJXcVc0SDFFYUtZVHNjMFo1Z2d0TXA3dXB1SGVfV0dBWWpnQkx6Si03OVlyNlJmYjJ5NlluRU9mM0pBdjdtdFQxSkNvMlpPWEhxSmc5V0o2bjdZZHpRLVBJLUUwZXRaTDhaYnZrbVBtc0s3RDkxdkJRZTlBREp2MjhuakZldUxzalVCUUFjZ0xUVU9RQmRIcnQ3LTdVUVpUeEZKLVdUaEpJa2ltTlNVTFVTNGpfbXc?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Terror en EE.UU. | Trump inauguró centro de detención del ICE para menores de edad no acompañados",
+   "resumen": "Terror en EE.UU. | Trump inauguró centro de detención del ICE para menores de edad no acompañados La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQnpqX3VlNmphS2tmamxyc3JSRnJRaHpKZlZucEI4a2tmcnBJUDMwdkp0UUFad3NOZ3Fwa0NFZF84dGwxOVRfWWFfLW5Fdk1TUUkzVUU2VkRGUURmNkppNDQtTVlGZEtvQXQ2YU0yd3NFSUNHcmhiNHFBQ3JDZnFjSjJXWHpWc0tWUWpJMy1RQ3dhQnIxRGpPcHVKTmhIbVpUUXFVdjladkpZeHdhWEliV2xMbE9IcmlBTWp2Q0d4SUIxc2YySHlOWExjNmJyTE9wd2hkRGprNGUyY2lKekRTbTd3UdIB6AFBVV95cUxONVRldy1SdlFWa3lmSTMzbGU2a2NvYUpEVGZiNTE4YWxkemh1YUpxV0p6bkExMHFDanhxOXhFNjVqdEtpaVIyMk5QeWpiZHVQU25HN1FNYzE4SVFiX3N6cWNDN1d5d1RVVTY5Tm9wMkQ4ZG8wWE11WUhLUFRhbDhuc3p5a20yM0VmRnBoU0dzOVJneHM1M19MWlEzV1ctZDAwbEJFdjYwdjBFSEFlalQ1dVZfMDQwNHdpb3dWWEtwZ1gyaEJXUFJUamhCbklISGo0MjNiNHUzTDl4ZE8xQ0liLVAxelZ4WUJ5?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "El traslado, punto débil del oro ilegal, por Nicolás Zevallos Trigoso",
+   "resumen": "El traslado, punto débil del oro ilegal, por Nicolás Zevallos Trigoso La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGFfSzRNRjNZWGVTTEs3aE1uV0VrY3psRkw4cS0zdTNuV2t5RjVSUkRCTFVNZjdFbFZxWXl0SjRYVFFUVDQ3MEs2d2NJYmlyMlVBMzFqRmZVSVBxVGdWVW9xUVozb2NXOXkyQUdsT20yWUJGeFYyLWlGQ3QyZjZrc3kyaWdVSnZ6U0c0Tk9HazJwNHdieGJsNDRCdlJpN0pYYWpyNFQ5Z0tESG9XV3Ffdmdn0gG3AUFVX3lxTE1SVDhKeUYzYjN4UF9vb2V3VVVTU0dYcnFBaW16aXpMVWVFRG9WMUJEakhicnZobGZjMWxGWmtIa0pvRWFXM2J6eHluR3NmY1BhODVpcmpKMkpveXJGUXdMQy1GdFBQRkxQdTBVOTJsakVvQjBLZzN6RUJGenhGcXRFUXI5QVpXZWlVaHBWYmJEMVNhTHBabXV0MjItUTZpV01RWnRHSmlTb29fNWpsR0VKQU1LS0dFTQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Mastergrama del jueves, 17 de diciembre de 2026",
+   "resumen": "Mastergrama del jueves, 17 de diciembre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1M29sWFRzVl94YVpyMklIbi1ZQXE0eWdTSVVjSDlVV1daZjlnSEVWSHNhYkUzQXZCdklsWGlnb1h0NFdyUF9INlRkRDJ5M0Z2RzdXckNxekFqWWMzT1hKVHdn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "FEN: \"Mi casa nunca se ha inundado, así que estoy a salvo\". Lo que un especialista en construcción quiere que sepas",
+   "resumen": "FEN: \"Mi casa nunca se ha inundado, así que estoy a salvo\". Lo que un especialista en construcción quiere que sepas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYkhqTUZXdWpnV3RCUzh2b2tUQXQ4QzNjYlZGZEx5WkVhTVMtOHJLbmdYbFZ1Z1dPMjl4VmFNbTNfNTU5bFBGRmFseDdqV0w3MEloRGxzdFZyUlE0WU1Da0JUa2ZuRjk5aTN2UFdiQy1lYldvM2d0cE9ZSVNRRnM4YTEtWGRaTWZOQktfM2tDZkRSUC1WdF9DaUtCUHQwZjUwVmRfUjM2WXFaWjlKXzVqcWstRXBIeFBkRUc2WlhLdmtob2xUZjlETDlXVWVPQ3cxVkcxZXhtN1BMQTZsRkxwTjF5N2RNVTB3S1ZrOEt5Ty1nWG9tVWlBVkRfUDIxd9IBgwJBVV95cUxNYVdOZ1hwR1FfeHItNV9LckNPekR2WGhkb2cwUTZxSWo2Q1Z6MlhWZG1JUk5nVG1PR0xrN21sTzI5QzhmY2Z2bXRZS1VURTU1cXhMQTRRQXFFVm56VllnaGpBZXZGNjFCQUFqLUxPQTlWZndNYTl4ZHcySkZabVN0S2NEaDYzRHZLbzhPamdSTEFqVXpjLW1Ldk83N0VwVWRQYkN2Nml4MTVPeFI2QU5nN2x2S2hDVTZUNmdjekRWRnJ1YVNNR0FaT09sdVU5b0p5cWFmX1VSbExSbTJsNm5mSlZpMmd3UkQ2VVpaX19EaklMLUNobHd5c0ZrTXBEN1pxekhz?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "La herida y el instante en “Al atardecer, las libélulas” de Mónica Quintana",
+   "resumen": "La herida y el instante en “Al atardecer, las libélulas” de Mónica Quintana La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnNKejFJRmVzZ0tGLVdQa3BlVXpzZ2ZIQ3Fwd3dmaHQ5VFB3bkdxcVREbmc0S0ZoRFdVdmJ0NGlVV2VXekdIQVZrZnlmUDRJSmd4NEZfWTNoWWdQUFpuOUxuak9YcjJjRXhjZWQ3ZFNydlNTa29QQkZ0b05Eb3dlcWRHNkJSNW1jZDVqVUZfT2lKcHBEUDVMcnpSNHpmWXc2OWRhT0FjVEpJWjEwRHFEUFA2TnA3QV83dFdCV0dEUFowYUJvUDlqadIBzgFBVV95cUxQTi1fY0FPWWtLVERmM2hBTXctMDJCWDNWZ21TZUU1NHB6OWN6XzFpaWEtWlNsSzJpRVVqcWVMNXZBY3ctZTVyR2pYZ0tfaHBZRElqVDBGa09lbi1DaWVzREc3NjlLaThMb0RjNkxJMUh5UVd6dk5BcXhJUVJTcm1JaWVSaWw4dkFrVzhsbXlUaFpnV1REeTVXRGRWbl9tZ0lrNXN5SGQ5by1GMGt6clhqMXZCcVhvS09mcUd5bGpQa205aVR2VC1IZEN0Y3ZXQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cuántos peruanos asistieron al estreno de Avengers: Doomsday’ en cines? Especialista revela cifra histórica",
+   "resumen": "¿Cuántos peruanos asistieron al estreno de Avengers: Doomsday’ en cines? Especialista revela cifra histórica La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcU9MWFRmRWlsVncwWDdUaUxTczMwanFYdEpZSXlFNzVKc1VhSFdaOWNUSkU4d3RkSk1Xckk0UG85dEw2OTB6c1RlcU1PMERfdlZCVDAwWThiaENHQTRobHEzNVVDeUFraGR3R3NIOVlOcnRRalFRZlczR3ZpNlpCRnRjclR6OGt0eXMxTFRUWm1zNmRwZm9JcXRuakF3dXlmcVdQUkgyd1M2eFdQUndDRUlEcGdFM2Z0TDlfdWJqdXRZNFFQQWhXMTJ3M09IaGJXV19DT3Y4eGpJX1VkLTI5T1FSRUJ6NUs0ekpFT0ZRONIB9AFBVV95cUxOcnAySTZIV01SdUNTNlNnMEhNV29ueVJJTjFadjFjZVVIYml0NHdNSkY2MUdlSi11aldYcW0tV05UV1RBbXVZZVI3enhmQ3MwRUpVVkJqeGJjbGxQV0s2bnJvVlN2YUhGdlVIQmFNWE5GbU54YjFoOVB6MnNPaS11Vld4NWNKSHdtNWJXa2JkMVgtUzBzRnFyUHBLeUN0RTNQTDFJUUpNelh5S1ZkZUlzUDU4dUdoSFdKZFRhZEU2WjlNLVRKZV8xa3hvTTEzUzZ2MmlEYVUyV1JuMWRtWGZ3ak5JLTVZelgxc3RVeC1KVWx4NHRM?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Gerald Martin y la biografía de Mario Vargas Llosa: la polémica que divide al mundo literario",
+   "resumen": "Gerald Martin y la biografía de Mario Vargas Llosa: la polémica que divide al mundo literario La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFR6VjJVWkxNWFNlSUIzV2dwQy1ZWmlBb3hVLU9MZFZURVdMMEJ2U2U0c19xMk00OXlkaGcwSkpxZHAyX1RIcGFpamxuTl9ZcFluUGFkdXlfemp6dVVvY09sZ2FXQVRJVGVpaGVCUXNDSjREcVZzWDJoeEJKc0VCSjRJc2p4ZW9zYzVmWFVjUWNqUFZja2tRMXpWOWpIMGpYdDdZNFZ0aXRodzlnREowZlFab2VlQVNPeTdURm5OZWtzSkNHNXZBSlRibE9zQ3BRMG4zSFo2eHJGRnBSbE5TRzlld9IB6AFBVV95cUxQT3NxcXh3eEszVlBWelJ0a3dVb1lzUEhNamRVcVJVWG1TeF9GdTdUZjBNcHU0Y2RJcWh1T3Z6MkY1dUtXODFCcEpYNGFHdzdwRzNpQ3hiQ1lGbmlLbmphSDhjODZQcWFMSllSSWJzb2ZEZEkwWDFiQVVTY2JTanBHOWhMaTE0S2xoeDl6SjI5YllSMi13ZmptNmpiSXpVUEJucVN4OENGZ2hleV9ybnF6cjctVXNwdXpmUWxobUYxMUtZSS1QVmVrQnZtRTNqN3E2RUZScnE4RFd5OXk5U09VdEJzd3F3cGJW?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Petroperú consigue financiamiento de hasta US$2.000 millones: ¿cómo se utilizará el dinero?",
+   "resumen": "Petroperú consigue financiamiento de hasta US$2.000 millones: ¿cómo se utilizará el dinero? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTnNnRkdzN1ZGSjRiWHpGMEVEclEzWFhOaFVMc1p5Y1lrc0t4LXpWYXpxWk1NVVhHWTJWSTUzZFdGa003MmpuN1FNcVQ1ZlhiQm0wWk1pdHgtSjN5UVBLRU13cDRreGJONDlmM0N0V2xTWm91WDNScVVDUzVOTmtjMks1dVVNajBsbkp6RTlqNmd1NkhLNVY1VVcyTzhsS19XRU8yc192UHJkRk52Vld1ZWxnMWZVQllYejd4emgyN3Z5dnZDV2FaamQ3RFJMcDFadDlpYk40NlFWZFB4d280SExBM2JReXExOVdR0gHwAUFVX3lxTE9zb3ZhNUEtOFFKcUNhX2lWdk9ZbUQyQmV3Qk5qRVR3R20tekpKaHNKUDBjanAxOExiZHQxcWxLbm9NSTJWOUM5TjZkdkVRX1ZvNEhmY1A3dkJHLVIxazhxQVB4UkZYbXFjVUpVbmsxUzlSbmxQVXNpQ05TdEstTDd6cWhaRXdCZ01PUy1NR2gtNS1kMWpFa3RTUEhRSDRoOXNQWm9LcklVdlJRX3dZRFMzZi1Vb2tBaFozemZlYlFQRDd1akd2YThuZFpkdGU0bGlqTDdON1dlS2piOE1CaWR6SnZiTm1LWTF6R1dtX0pTeA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Electroperú proyecta invertir más de S/2.400 millones en modernización del complejo hidroeléctrico del Mantaro",
+   "resumen": "La intervención busca extender por al menos 50 años la vida útil de esta infraestructura, que aporta el 11,5% de la energía eléctrica del país. Los trabajos incluyen la renovación de equipos, sistemas de control y mejoras en la infraestructura hidráulica.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/economia/economia/peru-tendra-160-mil-menos-pavos-para-navidad-y-ano-nuevo-2027-que-en-las-fiestas-del-ano-pasado-oferta-caera-75-noticia-1723202"
-    }
-   ]
-  },
-  {
-   "titulo": "UCV es reconocida por Oxford como centro autorizado de evaluación del inglés",
-   "resumen": "Estudiantes y público general podrán acceder a una evaluación internacional que les permitirá acreditar sus competencias lingüísticas con fines académicos y profesionales.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/campanas/publirreportaje/ucv-es-reconocida-por-oxford-como-centro-autorizado-de-evaluacion-del-ingles-noticia-1723216"
+     "url": "https://rpp.pe/economia/economia/electroperu-proyecta-invertir-mas-de-s-2400-millones-en-modernizacion-del-complejo-hidroelectrico-del-mantaro-noticia-1723395"
     }
    ]
   },
@@ -440,338 +736,50 @@
    ]
   },
   {
-   "titulo": "Deportivo Wanka perdió la categoria de la Liga Peruana de Vóley: cayó 3-0 ante Géminis",
-   "resumen": "Deportivo Wanka perdió por tres sets corridos en la fecha 9 de la Liga Peruana de Vóley.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/voley/mas-voley/deportivo-wanka-vs-geminis-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-9-fase-1-de-la-liga-peruana-de-voley-2026-via-latina-partidos-de-hoy-noticia-1722986"
-    }
-   ]
-  },
-  {
-   "titulo": "SENAMHI: Pronóstico del clima hoy jueves 17 de diciembre 2026",
+   "titulo": "SENAMHI: Pronóstico del clima hoy viernes 18 de diciembre 2026",
    "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-jueves-17-de-diciembre-2026-noticia-1723147"
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-viernes-18-de-diciembre-2026-noticia-1723336"
     }
    ]
   },
   {
-   "titulo": "Duro panorama para Melgar y Huancayo: revisa aquí los cruces en las Fases 1 y 2 de la Copa Libertadores 2027",
-   "resumen": "Se sorteó la Fase 1 y 2 de la Copa Libertadores 2027, con la participación de los peruanos Sport Huancayo y FBC Melgar.",
+   "titulo": "Hospital Rebagliati: paciente con cáncer que esperaba resultados de junta médica reporta que su cita fue postergada para el próximo año",
+   "resumen": "Rotafono de RPP | César Aguirre dijo que desde julio no recibe medicación alguna porque necesitaba los resultados de la junta y saber cuál sería su nueva forma de tratamiento médico en el Hospital Edgardo Rebagliati de EsSalud, en Lima.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/copa-libertadores/sorteo-fase-previa-copa-libertadores-2027-en-vivo-a-que-hora-y-donde-ver-evento-de-conmebol-fbc-melgar-sport-huancayo-noticia-1723055"
+     "url": "https://rpp.pe/rotafono/servicios-publicos/paciente-con-cancer-que-esperaba-resultados-de-junta-medica-reporta-que-su-cita-fue-postergada-para-el-proximo-ano-noticia-1723383"
     }
    ]
   },
   {
-   "titulo": "“Cometí un error”: Heber López se disculpa por conducir en estado de ebriedad y anuncia que se someterá a la Comisión de Ética",
-   "resumen": "En su pronunciamiento, el legislador Heber López ofreció disculpas a su familia y a la región del Cusco, enfatizando que ha colaborado con todas las investigaciones.",
+   "titulo": "Miguel López Aybar propone combatir incendios forestales con agua subterránea: “No se apagan desde arriba, se apagan desde abajo”",
+   "resumen": "En Ampliación de Noticias, el promotor ecologista planteó instalar bombas solares sumergibles para extraer agua de ríos subterráneos y proteger la Amazonía ante siniestros en zonas alejadas donde los bomberos llegan tarde.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/politica/congreso/heber-lopez-se-disculpa-por-conducir-en-estado-de-ebriedad-y-anuncia-que-se-sometera-a-la-comision-de-etica-noticia-1723155"
+     "url": "https://rpp.pe/peru/actualidad/miguel-lopez-aybar-propone-combatir-incendios-forestales-con-agua-subterranea-no-se-apagan-desde-arriba-se-apagan-desde-abajo-noticia-1723387"
     }
    ]
   },
   {
-   "titulo": "A los 90 años, Melcochita anuncia que será padre de gemelos: \"Es una bendición\"",
-   "resumen": "El humorista y sonero Pablo Villanueva contó que Heydi Amado tiene tres meses de embarazo. Según declaró, ambos esperan la llegada de gemelos.",
+   "titulo": "Julio Rau Rau pide a Keiko Fujimori poner \"mano dura\" contra los criminales que atentan contra la ciudadanía",
+   "resumen": "El presidente de la Corporación Nacional de Empresas de Transporte del Perú instó a las autoridades a volver a diseñar el servicio de inteligencia de la Policía Nacional del Perú, para enfrentar la inseguridad ciudadana.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/famosos/farandula/melcochita-sera-padre-de-gemelos-a-los-90-anos-es-una-bendicion-noticia-1723200"
-    }
-   ]
-  },
-  {
-   "titulo": "Rodrigo Ureña y lo que se sabe de su posible regreso a Universitario para el 2027, ¿qué dicen en Colombia?",
-   "resumen": "La prensa colombiana reporta respecto a una respuesta de Millonarios a Universitario por el fichaje de Rodrigo Ureña.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/descentralizado/rodrigo-urena-a-universitario-que-dice-prensa-colombiana-de-primera-oferta-crema-para-su-regreso-a-liga1-2027-noticia-1723197"
-    }
-   ]
-  },
-  {
-   "titulo": "Decano del Colegio Médico pide evacuar por vía aérea a serumista tras accidente de bus en Andahuaylas",
-   "resumen": "Según el funcionario, la médico seruminsta herida necesita ser trasladada con urgencia del Hospital de Andahuaylas al Hospital Regabliati en Lima.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/peru/actualidad/decano-del-colegio-medico-pide-evacuar-por-via-aerea-a-serumista-tras-accidente-de-bus-en-andahuaylas-noticia-1723189"
-    }
-   ]
-  },
-  {
-   "titulo": "Encuesta CPI: ¿cuál es la aprobación de los senadores y diputados a casi cinco meses del inicio de su gestión?",
-   "resumen": "La más reciente encuesta de CPI, presentada en exclusiva por RPP, revela el nivel de aprobación entre los peruanos sobre la gestión de los senadores y diputados; así como una evaluación al desempeño de las distintas bancadas congresales.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/politica/gobierno/cual-es-el-nivel-de-aprobacion-de-keiko-fujimori-a-casi-cinco-meses-de-iniciada-su-gestion-esto-dice-la-encuesta-cpi-noticia-1723173"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Principalmente a quiénes culpan los peruanos de los problemas derivados del Fenómeno de El Niño? Esto dice la encuesta CPI",
-   "resumen": "La más reciente encuesta de CPI, presentada en exclusiva por RPP, revela lo que opinan los peruanos sobre los responsables detrás de los daños causados por el Fenómeno El Niño.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/politica/gobierno/principalmente-a-quienes-culpan-los-peruanos-de-los-problemas-derivados-del-fenomeno-de-el-nino-esto-dice-la-encuesta-cpi-noticia-1723185"
-    }
-   ]
-  },
-  {
-   "titulo": "Equipo USAR se trasladará a Huancavelica para apoyar en labores de búsqueda y rescate de desaparecidos por deslizamiento de tierra",
-   "resumen": "El Ministerio de Defensa también informó que un helicóptero del Ejército se desplazará hasta la zona para trasladar a Lima a los heridos graves producto de esta tragedia, ocurrida la tarde del último miércoles.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/politica/gobierno/equipo-usar-se-trasladara-a-huancavelica-para-apoyar-en-labores-de-busqueda-y-rescate-de-desaparecidos-por-deslizamiento-de-tierra-noticia-1723193"
-    }
-   ]
-  },
-  {
-   "titulo": "Harry Potter en HBO Max: las estrellas de la nueva serie se reúnen en su premier en Londres [FOTOS]",
-   "resumen": "Dominic McLaughlin, Arabella Stanton y Alastair Stout, junto al resto del elenco de la nueva serie de Harry Potter, desfilaron por la alfombra roja durante la premier en Londres, a pocos días del estreno de sus primeros capítulos en HBO Max.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/famosos/celebridades/harry-potter-en-hbo-max-elenco-de-la-nueva-serie-se-reune-en-londres-fotos-noticia-1723183"
-    }
-   ]
-  },
-  {
-   "titulo": "No estamos preparados en Lima ni el Callao para las fuertes lluvias, advierte decana del Colegio de Arquitectos",
-   "resumen": "Lucía Ledesma advirtió que Lima y Callao no están preparados para enfrentar lluvias intensas y alertó sobre el riesgo de deslizamientos en zonas vulnerables. Asimismo, pidió a los municipios habilitar refugios ante posibles emergencias.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/lima/actualidad/no-estamos-preparados-en-lima-ni-el-callao-para-las-fuertes-lluvias-advierte-decana-del-colegio-de-arquitectos-noticia-1723191"
-    }
-   ]
-  },
-  {
-   "titulo": "El Niño, el dengue y el eterno empezar de cero",
-   "resumen": "Prevenir no es únicamente una responsabilidad ambiental: es una obligación sanitaria, económica, social y política. El costo de la inacción no se mide solamente en pérdidas económicas, sino en vidas humanas, pobreza, inseguridad alimentaria y oportunidades de desarrollo perdidas",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/columnistas/silvanabaldovino/el-nino-el-dengue-y-el-eterno-empezar-de-cero-noticia-1723198"
-    }
-   ]
-  },
-  {
-   "titulo": "Serie A: Lecce se enfrentará ante Inter por la fecha 16",
-   "resumen": "Inter se mide ante Lecce en el estadio Comunale Via del Mare mañana a las 14:45 horas. El partido será supervisado por Juan Sacchi.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-lecce-se-enfrentara-ante-inter-por-la-fecha-16-noticia-1723196"
-    }
-   ]
-  },
-  {
-   "titulo": "Buena noticia en el Barcelona: Pedri vuelve a entrenarse con el equipo azulgrana",
-   "resumen": "Pedri apunta a estar disponible en el FC Barcelona, que este sábado juega contra la Real Sociedad por LaLiga.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/futbol/futbol-mundial/fc-barcelona-pedri-supero-lesion-y-apunta-a-regresar-en-partido-ante-real-sociedad-por-laliga-2026-noticia-1723186"
-    }
-   ]
-  },
-  {
-   "titulo": "FBC Melgar enfrentará a Real Potosí en la Fase 1 de la Copa Libertadores 2027",
-   "resumen": "El FBC Melgar ya conoce a su primer rival en la Copa Libertadores 2027.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/deportes/fbc-melgar-enfrentara-a-real-potosi-en-la-fase-1-de-la-copa-libertadores-2027-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Tarjetas de crédito: cinco reglas para reducir tus deudas y ordenar tus finanzas en 2027",
-   "resumen": "Conoce cinco recomendaciones para controlar tus tarjetas de crédito, reducir el pago de intereses y organizar tus finanzas personales para el inicio de 2027.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/economia/tarjetas-de-credito-cinco-reglas-para-reducir-tus-deudas-y-ordenar-tus-finanzas-en-2027-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Junta Nacional de Justicia destituye a Delia Espinoza por cambio de fiscal",
-   "resumen": "El organismo concluyó que la exfiscal de la Nación cambió de despacho a Juan Bautista Mendoza sin acreditar una necesidad objetiva del servicio",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/politica/junta-nacional-de-justicia-destituye-a-delia-espinoza-por-cambio-de-fiscal-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Deportistas varados en Arequipa pierden exámenes y no hay fecha confirmada para regresar a Lima (VIDEO)",
-   "resumen": "La incertidumbre continúa para más de 40 integrantes del Dinosaurios Basketball Club de Lima, debido a que permanecen varados en Arequipa desde el miércoles 16 de diciembre debido a la cancelación de un vuelo de JetSMART.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/arequipa/deportistas-varados-en-arequipa-pierden-examenes-y-no-hay-fecha-confirmada-para-regresar-a-lima-video-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Banco de la Nación suspende Págalo.pe por incidente de ciberseguridad: ¿dónde realizar pagos?",
-   "resumen": "El Banco de la Nación suspendió temporalmente Págalo.pe tras detectar un incidente de ciberseguridad. Conoce los canales alternativos para pagar tus trámites.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/peru/banco-de-la-nacion-suspende-pagalope-por-incidente-de-ciberseguridad-donde-realizar-pagos-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Arequipa: Nueve comunidades campesinas participan en taller para proteger al guanaco",
-   "resumen": "Representantes de nueve comunidades campesinas de Arequipa y Moquegua participaron en la elaboración del Plan Nacional de Conservación del Guanaco, iniciativa que busca establecer estrategias para proteger a esta especie silvestre en el país.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-nueve-comunidades-campesinas-participan-en-taller-para-proteger-al-guanaco-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Huancavelica: Grupo USAR Miguel Grau reforzará labores de búsqueda y rescate",
-   "resumen": "El Ministerio de Defensa enviará al Grupo USAR Miguel Grau a Huancavelica para buscar a cuatro desaparecidos tras el deslizamiento que dejó 13 fallecidos.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/huancavelica/huancavelica-grupo-usar-miguel-grau-reforzara-labores-de-busqueda-y-rescate-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Navidad 2026: ¿qué juguetes regalar a los niños según su edad? Guía para padres",
-   "resumen": "El Inacal brinda recomendaciones para elegir juguetes seguros según la edad y las habilidades de los niños, desde recién nacidos hasta los 14 años.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/miscelanea/navidad-2026-que-juguetes-regalar-a-los-ninos-segun-su-edad-guia-para-padres-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Tacna: Detectan octavo caso importado de dengue y redoblan prevención",
-   "resumen": "",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/tacna/tacna-detectan-octavo-caso-importado-de-dengue-y-redoblan-prevencion-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Arequipa: Tráiler cae a barranco en Vítor y conductor sobrevive al accidente (VIDEO)",
-   "resumen": "Un conductor salvó de morir luego de que el tráiler que manejaba cayera un barranco de cerca de 100 metros de profundidad en la carretera Panamericana Sur, pasando el túnel del distrito de Vítor, en la región Arequipa.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-trailer-cae-a-barranco-en-vitor-y-conductor-sobrevive-al-accidente-video-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Arequipa: Capturan a joven de 21 años con S/50 mil en efectivo y un vehículo",
-   "resumen": "Un joven de 21 años fue detenido por agentes de la Policía luego de que presuntamente intentara escapar de una intervención policial. Durante el operativo, los efectivos incautaron S/50 mil en efectivo y un vehículo en el sector de Achanizo, distrito de Chaparra, provincia de Caravelí.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-capturan-a-joven-de-21-anos-con-s50-mil-en-efectivo-y-un-vehiculo-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Navidad: ¿qué decirle a tu hijo si pide un regalo que no puedes pagar?",
-   "resumen": "Especialista explica cómo hablar con los niños sobre el presupuesto familiar, gestionar su frustración y qué frases evitar al elegir los regalos de Navidad.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/miscelanea/navidad-que-decirle-a-tu-hijo-si-pide-un-regalo-que-no-puedes-pagar-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "El Agustino: megaoperativo recupera espacios públicos y vías permanecerán cerradas 15 días",
-   "resumen": "Municipalidad de El Agustino y Policía recuperaron espacios públicos ocupados por recicladores informales. La zona permanecerá cerrada durante 15 días por obras.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/edicion/lima/el-agustino-megaoperativo-recupera-espacios-publicos-y-vias-permaneceran-cerradas-15-dias-noticia/"
+     "url": "https://rpp.pe/lima/actualidad/julio-rau-rau-pide-a-keiko-fujimori-poner-mano-dura-contra-los-criminales-que-atentan-contra-la-ciudadania-noticia-1723377"
     }
    ]
   }
