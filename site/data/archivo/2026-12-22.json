@@ -1,0 +1,823 @@
+{
+ "actualizado": "2026-12-22T12:36-05:00",
+ "modo": "titulares",
+ "total_titulares": 291,
+ "medios": [
+  "BBC Mundo",
+  "Caretas",
+  "Correo",
+  "DW Español",
+  "El Comercio",
+  "El País",
+  "France 24",
+  "Gestión",
+  "Infobae América",
+  "Infobae Perú",
+  "La República",
+  "Ojo Público",
+  "Perú21",
+  "RPP"
+ ],
+ "noticias": [
+  {
+   "titulo": "Seguidores de Diego Maradona celebraron las condenas en el juicio por la muerte del astro argentino [FOTOS]",
+   "resumen": "Entre aplausos, abrazos y lágrimas, decenas de seguidores de Diego Armando Maradona celebraron las condenas a los seis profesionales de la salud juzgados por la muerte del astro argentino, mientras sus familiares vivieron con emoción la lectura del veredicto.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/seguidores-de-diego-maradona-celebran-las-condenas-en-el-juicio-por-la-muerte-del-astro-argentina-ultimas-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/argentina/diego-maradona-seguidores-celebraron-las-condenas-en-el-juicio-por-la-muerte-del-astro-argentino-fotos-noticia-1723919"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Chile hoy 22 de diciembre: Epicentro del sismo según CSN",
+   "resumen": "¿Cuál fue el último Temblor en Chile hoy 22 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimo-sismo-de-diciembre-hoy-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-el-reporte-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-21-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3768"
+    }
+   ]
+  },
+  {
+   "titulo": "Miguel Torres: “El Congreso no tiene vacaciones. Ni diputados, ni senadores. Lo único que se suspende es el pleno”",
+   "resumen": "El presidente del Senado, Miguel Torres, sostuvo que el Congreso de la República no entra en un periodo de vacaciones, aclarando que la única medida que se aplica durante este lapso es la suspensión de las sesiones del pleno. En ese sentido, el titular del Legislativo remarcó que tanto los diputados",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/congreso/miguel-torres-el-congreso-no-tiene-vacaciones-ni-diputados-ni-senadores-lo-unico-que-se-suspende-es-el-pleno-ultimas-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/miguel-torres-congreso-no-tiene-vacaciones-solo-se-suspenden-las-sesiones-del-pleno-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Muerte de Diego Maradona: condenan a seis profesionales de la salud a entre 3 y 10 años de prisión",
+   "resumen": "La justicia argentina condenó a seis profesionales de la salud por la muerte de Diego Maradona. El neurocirujano Leopoldo Luque recibió diez años de prisión.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/condenan-a-8-anos-de-prision-a-la-coordinadora-medica-de-diego-maradona-y-a-9-a-su-psicologa-nancy-forlini-agustina-cosachov-ultimas-noticia/"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/muerte-de-diego-maradona-condenan-a-10-9-y-8-anos-de-prision-a-principales-acusados-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Corte de agua en Lima hoy 22 de diciembre: Distritos y horarios afectados",
+   "resumen": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONEl1c1JTNndQckxuZ09RSnNPTzZjZDVSSFE5dHBfN09vNGlSczJCaEQ4Sk5xdUlPZXlUcUJKOWttcEFmb2pfWWpBUXA1b1BkVmZkdnZ1OEl2UmkzdWloNUNaQmU2T3dLM0JzWG85ZHJyckFJa0FXNDY1TVVCMGJLcmYyUHVHcGhUdWd4amE4NFBqTTVpRVRFdlhUclR5M2MxU2Z4ZW16enYwaFZDektHRHJGQXVxX3RadDZXbzNOQmtQaTBPUHdJWWhJc3FXaGxyMmg0WTZVeXdaUV9CLTJIbUZNbGZubkg4VTU1aEM0S3Y2cW1USi1B0gH8AUFVX3lxTE9mQnIwUWo0dVdZMGVRWGlySVpYQ0o3YUZSVUw5S3VhT3Y1WHc2Vy01TDdPdFRHOVI0VUFncTZWNmw3bENaR0dfakFZOFF5dGgtVkdrV29oRVYxdFg3N05TSkpmVTFrOG5aMVpxaUZJcldRbkpTVFRjVWN1WFh2VExtODlNTExEUTVVVmExTGVEeldOcGl3Y3ZPSGR6blR4S1FzYWJscTJLeWVzaG53VDdOR1Y5Sm1OajB2S1ZSX1A2VVFveHZYNzBGRFRiSUEwcjY5a0VTZ3dvV0NkZ25YOG9EX2VTelM2QkNLNmFXUi1uRENRZXRLZDB5M010dA?oc=5"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-22-de-diciembre-distritos-y-horarios-afectados-noticia-1723859"
+    }
+   ]
+  },
+  {
+   "titulo": "Puno: huaico arrastra buses y vehículos en la Interoceánica, deja 23 fallecidos y más de 100 heridos",
+   "resumen": "Un huaico de grandes proporciones afectó la noche del lunes 21 de diciembre un tramo de la carretera Interoceánica, en la región Puno, y arrastró varios vehículos, entre ellos dos buses interprovinciales de las empresas Mendívil y Reyna. La emergencia dejó personas fallecidas, heridas y desaparecida",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/puno/puno-al-menos-23-personas-murieron-y-mas-de-30-resultaron-heridas-por-huaico-en-via-interoceanica-noticia-1723902"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/puno-huaico-arrastra-buses-y-otros-vehiculos-en-la-interoceanica-y-deja-fallecidos-y-desaparecidos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy martes 22 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-martes-22-de-diciembre-2026-noticia-1723857"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckNFWWptbGRTcERGV3c1bk1uSm9PQ1VuTFZCUU02cjhIRmE5Q0gyY1BZZ3llTlNza0k1OTdyYVRicTl0NkNST1dZMEs5eGJPUUZlQnFKUVRjUnJrdVlXX3hDZ1NvR2VDWW5TWlRadHBsQkU1Nk5PMHRtem81OWdXMTZYYWpiNjRMSW51ZlNvdGRDQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "\"Gracias por tu garra\": Universitario anunció la salida de Caín Fara",
+   "resumen": "Universitario agradeció los servicios prestados del defensor central, quien fue titular en el cuadro Crema en el 2026.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/universitario-de-deportes-anuncio-la-no-continuida-de-cain-fara-liga-1-fichajes-noticia-1723910"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/deportes/2026/12/22/universitario-anuncio-la-salida-de-cain-fara-las-5-bajas-confirmadas-para-el-2027/"
+    }
+   ]
+  },
+  {
+   "titulo": "Huaico en Puno: esta es la lista de los 42 heridos tras tragedia en San Gabán",
+   "resumen": "Entre los pacientes figuran siete menores de edad. Todos ingresaron al Centro de Salud de San Gabán con diagnóstico de traumatismo múltiple.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/rotafono/emergencias/tragedia-en-puno-piden-helicoptero-medicinas-y-maquinarias-tras-huaico-en-san-gaban-noticia-1723912"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/edicion/puno/huaico-en-puno-esta-es-la-lista-de-los-42-heridos-tras-tragedia-en-san-gaban-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Médico de cabecera de Diego Maradona fue condenado a diez años de prisión por la muerte del astro argentino",
+   "resumen": "Leopoldo Luque fue sentenciado por el delito de homicidio simple con dolo eventual en el juicio por el fallecimiento de Diego Armando Maradona. Otros cinco profesionales de la salud recibieron penas de entre 3 y 9 años de cárcel.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/argentina/medico-de-cabecera-de-diego-maradona-fue-condenado-a-diez-anos-de-prision-por-la-muerte-del-astro-argentino-noticia-1723913"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/el-médico-de-cabecera-de-maradona-condenado-a-10-años-de-prisión/a-80280498?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Franco Velazco cuestionó obra inconclusa de la gestión de Jean Ferrari: \"Generó un perjuicio de 500 mil dólares\"",
+   "resumen": "El administrador temporal de Universitario señaló que el proyecto del Mini Estadio VIDU se inició sin estudios técnicos completos y aseguró que su gestión trabaja para recuperar el espacio durante 2027.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/franco-velazco-denuncia-perjuicio-de-500-mil-dolares-por-obra-inconclusa-del-mini-estadio-vidu-peru-universitario-jean-ferrari-noticia-1723900"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/deportes/2026/12/22/franco-velazco-apunto-contra-la-gestion-de-jean-ferrari-en-universitario-la-improvisacion-ha-generado-un-perjuicio-de-500-mil-dolares/"
+    }
+   ]
+  },
+  {
+   "titulo": "Rodrigo Cuba le pide matrimonio a Ale Venturo y ella acepta emocionada: así fue la romántica propuesta",
+   "resumen": "La Navidad llegó con una noticia especial para Rodrigo Cuba y Ale Venturo. El futbolista le pidió matrimonio a la empresaria durante… The post Rodrigo Cuba le pide matrimonio a Ale Venturo y ella acepta emocionada: así fue la romántica propuesta appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/famosos/farandula/rodrigo-cuba-sorprende-a-ale-venturo-con-romantica-propuesta-de-matrimonio-en-miami-noticia-1723908"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/ellosellas/rodrigo-cuba-le-pide-matrimonio-a-ale-venturo-y-ella-acepta-emocionada-asi-fue-la-romantica-propuesta/"
+    }
+   ]
+  },
+  {
+   "titulo": "¡La crema de siempre! Universitario apuesta por su historia en la nueva camiseta para el 2027",
+   "resumen": "Universitario ya tiene la camiseta con la que buscará escribir una nueva historia en el 2027. El club crema presentó su nueva… The post ¡La crema de siempre! Universitario apuesta por su historia en la nueva camiseta para el 2027 appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/descentralizado/univesitario-de-deportes-presento-su-camiseta-para-la-temporada-2027-noticia-1723901"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/deportes/la-crema-de-siempre-universitario-apuesta-por-su-historia-en-la-nueva-camiseta-para-el-2027/"
+    }
+   ]
+  },
+  {
+   "titulo": "Fenómeno El Niño seguirá siendo “muy intenso” de enero a marzo, según la ONU",
+   "resumen": "El actual episodio El Niño, que se acerca a su máximo, seguirá siendo “muy intenso” de enero a marzo, aunque se irá atenuando progresivamente, indicó la ONU este martes.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/onu-advierte-que-el-nino-seguira-siendo-muy-intenso-hasta-marzo-de-2027-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/fenomeno-el-nino-seguira-siendo-muy-intenso-de-enero-a-marzo-segun-la-onu-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "1win organiza vuelos chárter privados para clientes VIP que abandonan los EAU en medio de interrupciones en la aviación",
+   "resumen": "“Nuestra prioridad siempre es la seguridad y confort de nuestra comunidad. En circunstancias inciertas, intervenimos y buscamos soluciones”, afirmó portavoz de 1win",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/america/inhouse/2026/03/09/1win-organiza-vuelos-charter-privados-para-clientes-vip-que-abandonan-los-eau-en-medio-de-interrupciones-en-la-aviacion/"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/inhouse/2026/03/09/1win-organiza-vuelos-charter-privados-para-clientes-vip-que-abandonan-los-eau-en-medio-de-interrupciones-en-la-aviacion/"
+    }
+   ]
+  },
+  {
+   "titulo": "Panel interactivo en la Panamericana Sur convierte el viento en mensaje sobre dominar los cambios constantes de la vida",
+   "resumen": "La iniciativa de la UTP, ubicada en el kilómetro 29, busca evidenciar cómo sus estudiantes enfrentan los cambios y plantea una reflexión sobre cómo la adaptación a entornos externos puede convertirse en una oportunidad para innovar y avanzar",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/america/inhouse/2026/03/25/panel-interactivo-en-la-panamericana-sur-convierte-el-viento-en-mensaje-sobre-dominar-los-cambios-constantes-de-la-vida/"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/inhouse/2026/03/25/panel-interactivo-en-la-panamericana-sur-convierte-el-viento-en-mensaje-sobre-dominar-los-cambios-constantes-de-la-vida/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cyber Wow 2026: Promociones y precios bajos en productos para cuidar a tu familia",
+   "resumen": "Inkafarma anunció que será parte del importante evento de compras online que se celebrará del lunes 20 al jueves 23 de abril",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/america/inhouse/2026/04/17/cyber-wow-2026-promociones-y-precios-bajos-en-productos-para-cuidar-a-tu-familia/"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/inhouse/2026/04/17/cyber-wow-2026-promociones-y-precios-bajos-en-productos-para-cuidar-a-tu-familia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cyber Wow 2026: Descuentos especiales en skincare, maquillaje, fragancias y cuidado capilar en tendencia",
+   "resumen": "miabeautybar.pe anunció su participación en el evento de comercio electrónico que se realizará del 20 al 23 de abril",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/america/inhouse/2026/04/17/cyber-wow-2026-descuentos-especiales-en-skincare-maquillaje-fragancias-y-cuidado-capilar-en-tendencia/"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/inhouse/2026/04/17/cyber-wow-2026-descuentos-especiales-en-skincare-maquillaje-fragancias-y-cuidado-capilar-en-tendencia/"
+    }
+   ]
+  },
+  {
+   "titulo": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
+   "resumen": "Pekín acusa a Washington de “coaccionar” a terceros países para que acepten una legislación “arbitraria”, mientras los republicanos avisan: “No permitiremos que China robe nuestra tecnología”",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html"
+    }
+   ]
+  },
+  {
+   "titulo": "El excepcional mosaico milenario hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno",
+   "resumen": "Una excavación en el Gimnasio Real de Mieza, cerca de la localidad de Naousa, sacó a la luz un elaborado diseño en el suelo compuesto por miles de pequeñas piedras, informó el lunes el Ministerio de Cultura de Grecia.",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cmrrrlg7n4x0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/excepcional-hallazgo-donde-aristóteles-enseñó-a-alejandro-magno/a-80274929?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "¿En qué canales transmiten el partido de Inter vs. Lazio hoy y a qué hora juegan la final de la Supercopa de Italia?",
+   "resumen": "Consulta los canales de TV y plataformas online para ver el partido entre Inter vs. Lazio este martes 22 de diciembre por la final de la Supercopa de Italia desde el Estadio San Siro.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/deporte-total/futbol-mundial/donde-ver-inter-de-milan-vs-lazio-en-vivo-gratis-por-la-supercopa-de-italia-a-que-hora-juegan-y-en-que-canales-transmiten-partido-online-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Desde provincia para verlo triunfar! La emotiva sorpresa que recibió Pol Deportes tras graduarse",
+   "resumen": "El joven influencer cerró una importante etapa de su vida al culminar sus estudios secundarios en Lima. Sus padres y hermano viajaron desde Andahuaylas para acompañarlo en la ceremonia y celebrar este logro que marca el inicio de nuevos desafíos.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/deportes/desde-provincia-para-verlo-triunfar-la-emotiva-sorpresa-que-recibio-pol-deportes-tras-graduarse-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Ale Venturo muestra el lujoso anillo que recibió del ‘Gato’ Cuba tras inesperada pedida de mano",
+   "resumen": "Tras una relación marcada por una polémica separación y una inesperada reconciliación, el futbolista y la empresaria sorprendieron al anunciar su compromiso. Ale Venturo compartió su felicidad en redes sociales y dedicó románticas palabras al ‘Gato’ Cuba.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/farandula/ale-venturo-muestra-el-lujoso-anillo-que-recibio-del-gato-cuba-tras-inesperada-pedida-de-mano-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Que nos sobre tranquilidad",
+   "resumen": "",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/opinion/columnistas/que-nos-sobre-tranquilidad-por-janice-seinfeld-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "IPE: inflación cerraría el 2026 en 6,9%, su nivel más alto desde 2023",
+   "resumen": "El Instituto Peruano de Economía (IPE) estima que la inflación cerraría el 2026 en alrededor de 6,9% interanual, su mayor nivel desde mayo de 2023, ante la fuerte alza de los precios de alimentos y de pasajes aéreos y terrestres durante diciembre. La caída de los combustibles en el mes atenuaría est",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/ipe-inflacion-cerraria-el-2026-en-69-su-nivel-mas-alto-desde-2023-l-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuál es el peligro invisible de dejar el árbol de Navidad y las luces encendidas toda la noche mientras duermes",
+   "resumen": "Aunque la sala iluminada a oscuras parezca parte de la magia de fin de año, mantener el árbol conectado mientras duermes expone tu casa a un peligro silencioso que puede escalar en segundos. Entre árboles resecos, plásticos inflamables y series de luces guardadas durante meses, el sobrecalentamiento",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/cual/cual-es-el-peligro-invisible-de-dejar-el-arbol-de-navidad-y-las-luces-encendidas-toda-la-noche-mientras-duermes-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Verano en Perú EN VIVO: El Niño, clima, temperaturas extremas, olas de calor y lluvias",
+   "resumen": "",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/inicio-de-verano-20262027-en-peru-hoy-en-vivo-fenomeno-el-nino-clima-temperaturas-extremas-olas-de-calor-y-lluvias-regiones-y-pronostico-de-senamhi-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "¿A qué hora juega y en qué canal transmiten América vs. Rayadas de Monterrey EN VIVO hoy por Final Liga MX Femenil 2026?",
+   "resumen": "Conoce a qué hora juega y qué canal transmite hoy América vs. Rayadas de Monterrey por la Final Liga MX Femenil 2026. Guía de horarios, TV y streaming online.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/usa/en-vivo-us/a-que-hora-juega-y-en-que-canal-transmiten-america-vs-rayadas-de-monterrey-en-vivo-hoy-por-final-liga-mx-femenil-2026-canales-tv-online-nnda-nnrt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar en Perú hoy, martes 22 de diciembre: cuál es el tipo de cambio del día",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, martes 22 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-peru-hoy-martes-22-de-diciembre-tipo-de-cambio-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Lluvias en Perú hoy, en vivo 22 de diciembre: pronóstico y alertas del Senamhi",
+   "resumen": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/lluvias-en-peru-en-vivo-pronosticos-del-senamhi-hoy-alerta-roja-en-tumbes-piura-y-lambayeque-y-zonas-afectadas-emergencia-reportes-coen-indeci-regiones-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "MEF: “Unos 16.000 puestos de trabajo se han perdido entre pesca y agricultura por el fenómeno de El Niño”",
+   "resumen": "",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mef-unos-16000-puestos-de-trabajo-se-han-perdido-entre-pesca-y-agricultura-por-el-fenomeno-de-el-nino-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Diputado Aldo Bravo pide retirar las Palmas Magisteriales a Martín Vizcarra: “No merece esta distinción”",
+   "resumen": "El diputado Aldo Bravo solicitó al Ministerio de Educación retirar las Palmas Magisteriales concedidas al expresidente Martín Vizcarra, tras la confirmación de su condena a 14 años de prisión. El legislador sustentó su pedido en el reglamento que establece las causales para perder esta condecoración",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/congreso/diputado-aldo-bravo-pide-retirar-las-palmas-magisteriales-a-martin-vizcarra-no-merece-esta-distincion-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Leopoldo Luque condenado por la justicia argentina: por qué se le aplicó al neurocirujano la pena de 10 años de prisión tras muerte de Maradona",
+   "resumen": "También se le impuso 10 años de inhabilitación profesional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/respuestas/leopoldo-luque-condenado-por-la-justicia-argentina-por-que-se-le-aplico-al-neurocirujano-la-pena-de-10-anos-de-prision-tras-muerte-de-diego-maradona-nnda-nnni-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Administración de Trump propone pagar a los padres que se quedan en casa cuidando a sus hijos en EE. UU.: quiénes calificarían y cómo",
+   "resumen": "Trump presentó un plan para ayudar a los padres que cuidan a sus hijos en casa. Conoce cómo funcionaría, quiénes podrían beneficiarse y qué se sabe hasta ahora.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mag/usa/local-us/administracion-de-donald-trump-propone-pagar-a-los-padres-que-se-quedan-en-casa-cuidando-a-sus-hijos-en-ee-uu-quienes-calificarian-y-como-estados-unidos-nnda-nnlt-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "San Fernando proyecta vender más de 1,5 millones de pavos en Navidad y Año Nuevo: ¿qué está cambiando en la campaña?",
+   "resumen": "La compañía estima que sus ventas navideñas crecerán alrededor de 10% frente al año pasado y que esta temporada representará entre 12% y 15% de su facturación anual. San Fernando explica el adelanto de la campaña corporativa, el avance del canal digital y la mayor demanda de presentaciones prácticas",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/dia-1/san-fernando-proyecta-vender-mas-de-15-millones-de-pavos-en-navidad-y-ano-nuevo-que-esta-cambiando-en-la-campana-navidad-2026-campana-navidena-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile denuncia penalmente a ejecutivos de Anglo American por contaminación del río Mapocho en Santiago",
+   "resumen": "El Consejo de Defensa del Estado acusa a la minera Anglo American de realizar vertidos de aguas ácidas y residuos mineros al río Mapocho entre noviembre y diciembre, una emergencia que obligó a suspender la captación de agua potable para unos 500.000 habitantes de Santiago de Chile. Los ejecutivos i",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-denuncia-penalmente-a-ejecutivos-de-anglo-american-por-contaminacion-del-rio-mapocho-en-santiago-los-bronces-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Desde el desempleo a la contaminación del río Mapocho: los desafíos que complican este fin de año a Kast en Chile",
+   "resumen": "El presidente del vecino del sur enfrenta un escenario marcado por la contracción económica, una tasa de desocupación del 10% y los derrames contaminantes en el río Mapocho. Mientras reorganiza su equipo ministerial por cuarta vez, analistas advierten sobre el desgaste de su gestión en menos de un a",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/actualidad/desde-el-desempleo-hasta-la-contaminacion-del-rio-mapocho-los-desafios-que-complican-este-fin-de-ano-a-kast-en-chile-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Exportaciones de panetón peruano crecieron 12% y alcanzaron los US$7,96 millones hasta octubre de 2026",
+   "resumen": "Exportaciones de panetón peruano crecieron 12% y alcanzaron los US$7,96 millones hasta octubre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTERZWk9KeUFXN3d2Zi1QRHhQNlNJM1pJYnVhRFBXYjNhVEhpaGt6dEV0a2VsWWlFeVZZT0NhaTIxZXFnSm5vR0FZdU1WcG1fbEM3YU13UGtYSjdSbHdCRE9VWEtUNEJ3ZjYxT2VCc0NwbHQxdVdHR29YRkk1cHlFSzdGNVJTdVZZYzc2R2VwT1FZM0t1eEtXUGYzUUt2NDRHV1lnWmxlY2gzUjJwaTQ4aW9PNF9hLWI4Wng1cFE0bEZjVUNrbUVKMzVoMlRObHdXVXM0cHNBM1lTZmQ4TGlFX3J1LTE3MDBCY0F5b9IB8gFBVV95cUxQcHhqcnBUZlFOQk0zTHVHNVk2aklPMExGTjVCMVl6d0hSclptRGp5QlFwYTlMWllZQjVYZEVzSjhYM2hsMFN0VklqRUtZdllsSnJfRUctRldJTF80TzZBT3FGT1FxSTJPcWZhY2l5Ymt0a3VydXl0U3l0aXRTU19LY3RDUnpoRVNlcEg0RllQZkxpTjdLNnBfc0JYZ1dQQmYwdlB6bm9tSnVDdm12R013cGZfYWtsV1NKOFZIQVFXMlRwaDZnOXFLV2wtU3l0R0VHa2FJOEZ1V1Z3UzRFbkp6V2dpYnowS2NJX2FIcjNaMDR5Zw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "El Niño: mar peruano supera el récord de 1997-1998 y amenaza con lluvias extraordinarias",
+   "resumen": "El Niño: mar peruano supera el récord de 1997-1998 y amenaza con lluvias extraordinarias La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3RwbXFBckZfTkdKLWtDX0t1aVRGSHF0a1RPenBKNVNIckcxZEU5MjFCUG9Xc3ZnMXJPX3pNQ0MyVnlvTV9vNkpxMngyMEFfc2NESHR1MzZ3ZHpYbjZwblRGTlplcGVIdlUyT3B4Mk5vbTFFRGRqX3gxSUxfbVN3ZE5VMkc3NlBnSkNER19pRGJDcHZIMDZHNzViRnpxUEJxLVdCWl9vZmMzX0tNN0V1cVRQckpjNXpYWnoyV2JZODFqTzdGV29tM2ItV2RGenZQa3fSAdcBQVVfeXFMUGt0WmhRaWowQlBTaXZ1ejZhclk4eEVkZWdYakxlWlVZMmxpaEhyUWt6ZDJKTkF4dTk3cHI1VWpuQ1VmUWdQVHVLOUV5Q3lKVk9TSHNEYXFwcWdfWVpJTWRDenROY2xucjN2WjVCa3ZCYUh1OTY2Z3l5S1lNSm9JLVZEMGM4c19Za2NGQ2I4alNocldpYkZuRlNRQ2t5T0hUY3pVbnlYVUVMejFDaWVlTkItMEZfLXFKWGNjQmRMVS12cVRmbXpsaUpqNC1aWVFNbEJJbTZVQUk?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ciberataques con inteligencia artificial: ¿qué tan preparado está Perú para enfrentar estas amenazas?",
+   "resumen": "Ciberataques con inteligencia artificial: ¿qué tan preparado está Perú para enfrentar estas amenazas? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS0tGbjJxRmpCdGJhV0tkTUQwVlgzUVI5ZmxvcDVJWC1ZVUlZUG1oUHZJVHppa3lBRndJWVp0TUdOaE1XbTN1RzluSG5wZWpMX21yeTVnUFNuSU9NMkFFbl9rbFZUU3RybngzVVVBUV9iS2hpQ0k1ZktoN1hJQnZGZ05qM0NsUDFja3NzQkRldFBiOE1WNkE0U1JHaW4zVGN0V3VaZ2RiWi1pWjd3N000dldHb1ZzS19yOGEwc0RLbDBqaV9FNUUtNUp0OEg2STA1Nl9QMUwwY3FMdjYwd3Y1Nzg0eHpnVkNZQ3ow0gHwAUFVX3lxTE9GQjlfVWo3UWtwUHpoSDVBNDgzVTZtb1ZfVS1TbkdFNG1CUklPbDZUN0hhdGUwQnNfbGZ0V3I3UUx6dDJVa2lOemZJdk5PbDBtOU45eWNma0ticXZXbU8ybEphNE1GN3FTR0xDRS1vdXUtV1BGRFlLaE1OdlRWdkxlR2c3YXhBelhvWnQzZXRIazFDLTdWSGxGR2RIZkloMjFWMDZWX0NXQ0NuNlZrV2hpR0h2SEt6b0s2aFlYeFNUQ20zXzZBSENSZkVfUy1xN0FpbUs3RmpvYmIzTU1RMGRlV2s3ZENNeGttOUNKVTE3Vg?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Provías Nacional del MTC adjudicó carretera en Puno por S/217 millones a empresa investigada del Club de la Construcción",
+   "resumen": "Provías Nacional del MTC adjudicó carretera en Puno por S/217 millones a empresa investigada del Club de la Construcción La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVUFNbW1xX0picF9ERGxtaDhXYXludDhCMHoyZzl0SFhKYmtpQkNoTnl0aFBwQVZ4SllFUDBmQ1dmNE92QzhFRlpQWVlwbVg0M2xfXzlHQ3YxWlN3VmRkN1BzSll0N3dpWTB1OHUtSVdkSmdXNDZ2N1BSQ21HTGk0WnVjdW12Z25NYmRNakpsc3pxRFV3eUVNV0V3eW9tcTZlSzBGQlRTUjNfb0Q4NWNtdmZyRmFjYzMyRG5tVm4tSm45ZHZNNVBucl9fZ0JOZ1RZZ2pOMmNjVEpXampybzF6Njloem9oZk5uNmVkZ1ZOcTFHdk0tcHFPcjBtbl8wdnYteXcycDdEWdIBjAJBVV95cUxNUFNlV3NZUEx6ZFJqazdmVXlEVjNoLWI1MU82dm02MzNmV3RQaTJLM0hBYTJMV3dFN3FZSFdweTVDazk4XzY4ZW02ZHZwNXRoZnBweTh0a2hFZl9fcmsxaUhDaXVMc3VWN2U3b0dMQXNxakdjbGFjMWlsR2NmNVdJX1ZoV0dxdk94RVhZRVNELUNpRFpDTnlWQnZtbGN2em0xM0paR18tYXFQV1JnY0Q2cVlXVkpHWTBNZFZkSC1RY1pDeVg3aTNMbGp6THc0R1k3YVZRa2FVbnluX3VBN2tVVUdNcmJ0Zks4cC1MQnQ1ZjJwa3FKaElVZnRteXlYNXIzcXE3NEhXMGVFcHBy?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Keiko Fujimori viajaría a Estados Unidos para reunirse con el bloque del Escudo de las Américas",
+   "resumen": "Keiko Fujimori viajaría a Estados Unidos para reunirse con el bloque del Escudo de las Américas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRUOXFldk50NHRwem9SZ2VMaVVBZmxxTFRCbFZlXzVkNDBjZXRMeEM0VFFKMUdmMlA3VEtKQ0p3OU81X0tUb3F5NkRtWmJaYkRQcEY0dWRwNnNtcV9DcUx6UEVhbThoQ3VvcU1mLUR2N2tDWEFVSTVJeV8yRFdxRFR3UHQ3ODRhZDE4d0lhTk12ejcwZ3FCRHU1enc3dzZHZnIySTVwa0N1ZzNldklfOFBQaWxUOXFpVW4zTmtXN29FLV9fMkp4NWVSQW55djN6aGc1NDBBRnFCWFRCU0JxSnVHNnVxWXPSAewBQVVfeXFMTWs5ZWFDMWQ3VUVyV1g2U1lxaWF0aVNFNnptM0hjTDRVeUkyUUxBNzI0ZTRVVFdkdVIxMzJCdWpORWlIeEVCVkNTbUEzeDFqYUl2VmpwLVU0cFlMY25LaEdNSDdMY0FHT3VuR2tSSDFSak1BUTRYdmtXWTczWHhXUDlLRDhaTzNyS0N0WHg1dkFmRUNzUnBISUJOd1lERjB4XzNtSHZQYl9xdDR0c1JoS200OTlna3dKM05CdjNmTW1nWkczWnJ3MkRUcmtDcGJoWTBfajZCaURQZWphVEZ5R3dycWVqdGliUDVONVo?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Carlincatura del martes 22 de diciembre de 2026",
+   "resumen": "Carlincatura del martes 22 de diciembre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXhoSlU3RWtNYXFHR2hIaGFyOFR5cWJObTdCYWFZeUUzUWFGM3laZW81R1NTcDZsc2szNWxUU3liWGJSNTNTck93TTRvOTlxY0ZyYVVrTDFHYi1yYlJLLUJNNUdFNDFEY1U5Zk85alExbnNZekZEYmI3dWhQSUtqUUJtbFd3ZUZ1X0ViOHRxMVdERy1NdXBnaTFwQkJ0d3loZmkxcw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "SUTEP sobre clases de terrorismo: “Si es para levantar como héroe a Fujimori, la historia no estaría completa”",
+   "resumen": "SUTEP sobre clases de terrorismo: “Si es para levantar como héroe a Fujimori, la historia no estaría completa” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTV91NWZqQVctWENKTzRCekdUX0RULW1wQ19fd1JidGoyRlBTUW0yRnBuN3FKWi12aUdtSEY4Q2tWWTA5YU5GdVd5STBhMW1wTHpYcmstbWJPZDFvMHg4N0M0NVVDMEdNdFN0STFFdG56aGdxbGJoWXZHRENUbldZZ0ZaaGNOeEsxY2dfU3dsMWpwWVZfQ00tME1ka01MWHNCM0psVGN5YmFzcnlnQXM5QU8yQXN4ZjNsSE96VWFEX0EzelJUdkJZY2dDTHgtZWdlZjlWaFBva3lFLUtSWFd6ZFNMRGtrbnNRSDAyTV9iRzdZN0I5VHfSAfsBQVVfeXFMT3hpbnNiWXF4TnpIUU0tLTdRR2hvbVpKU2FPT0cyOEt4Zk9LeWJGMkZfWS1OWGdyc0VXbWJDRTQ5RlE3SzZnM1VPdGlWUXFjV0hETnFSeVpMc1l2ZXRyNlp0eGRpR3hFX2JKWG9DMWY4UGtIVkFMMk0yWlVWWGFKMFBRM1gtNWdZVGZBSzVUX0NWR3BCbzUxRTlDUEJScXdBRE9yU3JXal9DdlpuR3A2SUg5ZDFpUGI1eWdNb05mR2VYcUNhcTNSczBnc3FfQVAzTTVpRHlHdzIwQXBPUjBIVUFDbmJlYkRyejc1dG1VcVpMVWd4TkgxcVBzU0U?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Kevin Díaz enfrenta a Katia Palma en ‘Esto es guerra’ tras sufrir golpe en la cabeza: “Pareciera que te gustara”",
+   "resumen": "Kevin Díaz enfrenta a Katia Palma en ‘Esto es guerra’ tras sufrir golpe en la cabeza: “Pareciera que te gustara” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM19wX2dKU0I2MVYzM2hjc1UxVnN6alVjTUpzdHJRdXNCSS1zN3VRUnFkbkFIYm5QdUFfakdFbnBRV2VmenJ6SHdCTXAwb0V5cXp3QmxuT2xYZmdicFBrVnFvRC1nQ25XVGpuaHBZbEpqNWNacDlGUWRpcXI2MHp6UV9IeEZTZGRmNnREQTE1WkF4WHR4MGFLcGstdkZrRTNOYVQ2RkZ3TFU3MjBVOE84elpnN1VMYUdjZ3JWNnJNWFBrVHZMd0JfTjBscDV2aXY5U3BFNmxIamd0OVN2dGFQdFdEMFpFNU1vWVNZSE5qRkhoLXIx0gH6AUFVX3lxTE5CekdSNjJGbUl0eC1UTXhFd1RVYWdnT1cxQ3JYOXhUX1BZNUpqeHhqcU9QTW0xZzN0Y0NyVmhtWG1XcU5YMkttakEtMU9GNHZUdG9jdGxpajFpWkFfU2pCNEZ2c2lIX3FGa3FkUUFpbjZaVUx2bjRjTmtCNlB0RWlnR2Z5YUVBaXR5NnYzZXVrZ3U0Zk5vRF9vNC02cEZiNS1sU1JaOHVQZzRaV3hhOVRvQXl3NnlRcUwtSG5fb3htZVMxQ1VoZ0ZJdnFtdEJjTmF4MUJESUZHdGYxUGlPVU1DRUticmR3cU5iRzhyamlOYjR3RUdkWGthZUE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Universitario iniciará acciones legales contra L1 Max por polémico comentario: \"Una conducta que no es nueva\"",
+   "resumen": "Universitario iniciará acciones legales contra L1 Max por polémico comentario: \"Una conducta que no es nueva\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMVk4VWRXNnJmdFRqNEllbWhJWUFwWUdkU0J4anhZM2ItWExMZDI3YmJRVndYMlNEb01UWThBMjFSV1NBVmROVS1SZVFQSUpOZW9sMnRUZlRQMnZ3SlFseFFDR0FSZDlYUHBnRFpnNmxNcXpJREdQWjA4Z2kxdU5KMl9Na0N3dTlpeFNRQk1zcEtlOFlYT1JpVWZpZ0dOcXRJbzlUcHJzaGVrcEhrNjRDQjdFSVJCVHNvWldUamtsdUR6NjBFaWxGa0dYRXc5b2txejFGWllJLW9QYVVDUDBidGpETXA2dWdRMnNWb0d30gHzAUFVX3lxTE9ubTBwckFya201X0EzNEtlcXBSbmk1RU42Um5yelRVTmpyN3FFckVwMEd6alJEV0tseC1Calc3X3NmX0s0NS1wWnBjUDkxbHNRNndMYm5WNjFqellZbFdwdTJDSFJwNWdiamNDSnV3YUZzaS1UZHRWSTdzYUIwU2MxYmQ3ejhaYVNIMkpRRWMtVm5UazJEeU5qUFpTSXJsOXowaG51ajdNeDFRaWVLUkFHUWUyc1BzY21DcElVSHAtVmVzN1QzUjVPeWMxRExOWVdsZ1NGTm9hcDFIS1dIQnlWS3FwT05LWC1qemJlOWlGcHQ0MA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Heber López: Pleno de Diputados lo suspende por 120 días por manejar ebrio en Miraflores",
+   "resumen": "Heber López: Pleno de Diputados lo suspende por 120 días por manejar ebrio en Miraflores La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFlyZlhtYUNFWHJZQWlhUVREdkh4dUV6V3ZjcFlwWWhFNlpRejdNc05kbS1MWjg0bWRtWko4OGJpTTZRSFphSjI2OG1jZ0F2QXhWZlVpNjM5djh1Wkx6V3QwSHNTNUtIR2dkd2FWeG9xamtHdXdtUWV2SEVFMVJOeEJyWDdTSU5aek8tSEEzdVlKQ3FvVnRpcGM2WkpHSHNpQjJRdDlqUWxwbTdRdXp3UlI2WnBISXd3LThBZnZZQkRZVzNKbGszSHh1amtnV1ZIQkxuSVFJNDVyZzFw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Magaly Medina abandona Perú tras anuncio del final de su programa 2026 y confiesa: \"Ha sido desgastante\"",
+   "resumen": "Magaly Medina abandona Perú tras anuncio del final de su programa 2026 y confiesa: \"Ha sido desgastante\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNajNSMHVCSmV2Q3pVcnJBVml6QTFnd3o4Q2d2bnZOUno5N1c0V1NJTmw3WktSdk44Qlpub09mTVVRbEx3WUlVTHpMbXItcUhPTkhXUVZEdlRGcGtoUDBXWjFaQWZqVXFzd1Q1c0dwLXhvZ0RzbEZuZUQtaDFYVk43ZzhsTmZSWDF0WVd4LXZZQ0xSUklVRlB3MFo0QmhsSU1pQzFodU1uX0hjMkl2U0VzOFIxeWh1TXJ6QnhYNHJXMmdycjFwdkZFX0ZjQnZkMkFSb1Y4SWI5X0Nic3lMeFFxNlA1VGNNRFprdXlHYzN2UWhncHdo0gH6AUFVX3lxTE9aOXZnYnlMS2VHVEtka2tZMGxwVnN4RU5wY09qdHZUaFYwVkxqRWpVRGxkQll5eG5WTUFHaTJIbGJwa0Y2Yy1VTTR3dnhkdzQ2T2VzUk80d3BwQmZ0bk1ZSENGcDdxVEVSdF9kVFhmbXphS3RBUmNRdFR3VVlIVlA2c1AtNmRhNmQtY1VqMFlKSHFzMzZKSkVrSnZsOE03S0MyS3NhdEh2ZUh0UkMwcUlfRXN5aVQ0V3d5UWlmd0xuRFVvMXVXRndRam1Xd1J3VExSUk9BcUpSeFlpUHRwV21QcWl6RU5mRDRHa3BraVVMMmNzODJOX0FuX2c?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ministro de Cultura no descarta eventual cierre del LUM por peligro de derrumbe: \"Primero es la seguridad de la gente\"",
+   "resumen": "Ministro de Cultura no descarta eventual cierre del LUM por peligro de derrumbe: \"Primero es la seguridad de la gente\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQVdnR2NjaUVVT0dpa2s5T2R2X3BLUXVLcEZsRDZ1RnFFdHNSajdLM2w4ODVRYWdJbmZfbGREWE40czhUc2hpUzMwT09DRjluVzJScHQ2b0lsTWxmLWNjWExsLS1iR1lvdlJHRzBDWTJzNVg1SE94ZmZ0WllKZ0JyZl8xSU05UnBWUEFvaDd5V2pqbUtDYkhzNG1aa3hIZ0xUZjZLM2JZY2hNdkV2d1ZFbHBRUXpObUFTVV9yZXFtLW52ZWRubVg3ZVNsQjlyY2lxdXFVYjJLdVNGOElJM04xbEhEdjBMNElHMEpIUWlfYWUxbFByOE85TE1n0gH_AUFVX3lxTE1pdUwyTzdXT1ZOcW5UQ1owMUhOdHBNRmExQk5CeFRvWjBmQUozWHlsSFFwV1hqZUZyN0dZZWtibGtvU3BjNTN3UEJ1MVo1dGdRRGFiWmQxRENxQlFyTEVWYVdTWEllMGRyY29OSTdNSHNON2Z1SVh2R2QxSWZmNkpneFRrQW9YbTZqVFVNbTlqenMwTjdnQVltdTVLOGxrbzU4SGM4WHkzdVBtdkZQcXpfWnR1WlExeEc4ZW9VQ05fZTN3d0JIRTJuX0ppdVN5anptVGVpZExMU1EzTnN3alJZcWFVU3ZMTG5KNnVycGR5VkFEQWdrVm13aGRyZkNCTQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Rodrigo ‘Gato’ Cuba sorprende al pedirle matrimonio a Ale Venturo y ella presume costoso anillo: “Gracias por hacerme sentir tan amada”",
+   "resumen": "Rodrigo ‘Gato’ Cuba sorprende al pedirle matrimonio a Ale Venturo y ella presume costoso anillo: “Gracias por hacerme sentir tan amada” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQjk1OGZTaFZtekVZUVowd1VmUUkyU2t3V2JPeXVQTmgyUHRwNjVMMlZNd3Bkelp3Y2VHMEt3WVlvRURlX2EwMjIzVHBDbi1SOVVpZEJhbzNESDN4TE5wWXJfSTVobnhFbXNwdmFtX3hjMzFsZjFISF9TbGJIbWFsU0RtQjU3bng0c3lfV2F1V3JfdDNBa1I2QlhfN1RqN3Z2bVpySTBCa3JZQlBseWZGa2dBVzh0R2cteUliTHpXdjZRenhrREVOX0g4SHVHZjRrTHJRQWhpNzlfQXRwZTltb1VFY21wZjZwbTRQRDVWQ3VnWXcyeGZ3MzRLQWc2NTZSX3dPMWpvLVJFZHVYSnR4SzZR0gGXAkFVX3lxTE12S0VWMFhhOGZBQ2duSURtM1BnX0lBTnNBMWZMZnFHcXRUUDBSdlhkOTlJWTFYOXkzTDUwQnV3X0h2M0doWTdqMHZjYzU3bFBSMFEtRkRnWWktNmh4UWlSeW9odmh4VDU0dERmcDlpdHZoQTNRMkk1QmlNTnFNeHhObDBJUE9SWWVSS0NrWHpwM2huOGZkN1JvMlFqMlpySmVJSVM0eU1xMlBVNnN4ZEs2dUdHSjZ5UHNLSXVqSFFSSW15Q2xOX2NTYlIxSXRoSU05WVhpQklGUERHcEZOVDNnSnYwSlhiMHFmU0c4Y0xlS2RrUU1fVW91SUVKSE9zdEhRaFBFLVFPY3E2MjlSc2pqQ3NBaGlaZw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Pol Deportes se gradúa de exclusivo centro de estudios y su familia llegó de provincia a felicitarlo",
+   "resumen": "Pol Deportes se gradúa de exclusivo centro de estudios y su familia llegó de provincia a felicitarlo La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWkxkNlp0RkNoc1E2am1xei1CVjc0LTFzT05fYms3MTRrUmdNLTBNZGVCZmEtamoxbnExc3hROWtLR25xN0dSWEQ4Nm1FM0VXT1dxZjFnVmNDdFRLZ25MZUYzMmtrdkRLTnpaMmFySXh3dEZKZFlpQkw3Nm5BSTZUaVpQOVdTSUFnR1pYY3Y1dGZIUDZ4aTNBNlNyQWoyN0lHV0d0eDBxUHBoakhYOXZ3dUdLbzlIUlNSRGpfb3dxclRYcnEtM0d2QjZKWmVoSFU4QVBfUHNwaVItZVZUdmpMZTF4c2RFbHZuQnRR0gHwAUFVX3lxTFA0czJwZWZPYm02NmhkVUhrQzNnaE54c0F3SG5ma2dMMlZ6TXZFT2NKZ05OaEtRT3pnQ1k3bTRfWFM4LXVGRVl6VHBwcy1vYWZPNjFTVGJDbXJiUFN3YjBIeWtXRDQwajA0LXZDQXpOUDVNc2Z3TWFMNmktc1hBdmFZQWFHRG5xUWN4REhDd0tQNWEwb3E2UmNsMmN1aWJvX2pqYmZocVFxMUZNYkNJaHgyOWZoTmpLN1JRNFN5aWkzRU9VdFd2UmpvT1ctcnpjY1ppSVE4U1YycFhqN3p5VTNZZHFLQkZpS2VKQ21wM280Nw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ayacucho: exfiscal denunciado por presunta violación a abogada de 26 años ya acumulaba cuatro quejas en el Ministerio Público",
+   "resumen": "Ayacucho: exfiscal denunciado por presunta violación a abogada de 26 años ya acumulaba cuatro quejas en el Ministerio Público La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdDB4dDBuTzhuWkRuZ2F6SmRSMGt4RHpxQmxRNm1YRmZ0X013cy1QdVhqQWNMWE0wYWJBYWI3dE1odXItZm1MTnJQdXh1TU9wcTRRQ3A1eWZkeVdXNk5adDBJWF83eUNRUVJ1a3ZvVVo1RzNjVWFaYmRob3o2ZWhEODFhRzBUVENMNzlVQkxIX2s2NkszT2JKSnctaHdiQ0pCY1hmYXUwQi1kNXNpTjR5NE5GMjk1S1JBMUhfSzJQUjAtdGhBdWoweUNsaVloLTlwZGtERU5FZ1c4MWV0YWRNU1RFYm9DVlRBUGhnTFE0b0JEUEs5aG5uV2gwSlFzaHI1OWVhUNIBigJBVV95cUxQdEcxN0k1S21ia0pXM2VOUXJFeVRzNm1kTGV0R0NNMGc5MDYyVjFvS1FTczlkbVVVanZLbVIzVHQtcnB3c21CSUI5VGJ1dEVxZnBKWllNM1lHMlZXeWY2MU5Ic0VuSDRvWC1oUEsyVTVoLVZFRnV1blI2NGZ0ZUZrRUFZeFVxbFQ3QU9zakRYX1lieC1ZRWdjMll2MEJBc3RLYXI4alBRZDRTNktyLTMxYkJVVFY1dGdTb1FSM21XOU5ocmdpRXBZTGR5QWQwLS14Sk1QOXdtaV9oNVhibDdLWVl2ZUxfTUhsQkl2eDFRNklCbnBLT2JqQjJ3am03NUNGVDlwR0lQZi0tUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Briela Cirilo denuncia que miembros de famoso grupo habrían pinchado las llantas de un carro familiar: “Es gente conocida”",
+   "resumen": "Briela Cirilo denuncia que miembros de famoso grupo habrían pinchado las llantas de un carro familiar: “Es gente conocida” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTmgtX0hlS3RJMTRBNkpCTGpuRmVjdjB4dnM4bWFpY3A2Zlp3SVVmdmJiZDZ6ejR1TXk0TnFLNjRnQUh4OHpBLUpTRk5aWEpSNl83aVdkV2pXUHVqRDdqTEh2THl0LTVxVHVGaDVicXZpTEFIWHAxVkYycVppT0N4SHhaVDBRZjlYXzhRaXJTVlhVN2o4QUNhX1lWY0w4NFFick0tNE1PbGZ4OWhVRE1FN2M5dzlfeHczNXJSWXo2TUhSaVdZaTdjVkQ0Y3U2NkZOWTdNOTZFdkdtWjVVZGZTV2xOd2FHNldHRkdmVGxkSDM0UjZ1cGtkX2Zqa0huNk5ueF9r0gGIAkFVX3lxTFBNckVqSVQyZHhfNXF3RjJOUG1mMTZCbm43X0RDOF9rblkwREUxSVdqSFE5dXgzemdUdmU1VndyUUxYNkY3bzluMjhwMmYyRGJ1RlVaZEVaRFYtS0VfN1pqNFpFc0I0N1Y4TkktU1lGQ1JuX0VUb0tMLWpkSlpHci1ORjF5VEkzakxKSU1mTFI2b0F2aGw4QmVCNnEzOHlPNWV1eXduSXgxVnlVTGxwbFZGS1VJd3paS0UwbUg0QXB6TGg1X0hzZG1lZlo5U2ttVFJjaW0xSThwZFJ2MmpzTm02N29JWVlkQjl2MmhrYVllaFVKRDBIWk1YOHpDcTJidk51ai1RQTNUdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Imitador chileno de Luis Miguel, Bray On, toma radical decisión tras perder la final de ‘Yo soy’: “Ya soltemos…”",
+   "resumen": "Imitador chileno de Luis Miguel, Bray On, toma radical decisión tras perder la final de ‘Yo soy’: “Ya soltemos…” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM1hVU19FOFlfcDVrcXYtUTR0Ml9zMUFxVGhmc042VkdCaWpiUVhfSmhhcDE0UXgzc19GMm16NVlNNUZkdi1UUVJneWxRZnNFOXBRWFdHbTBHcS1iMmR3Ul8wRmRYVG5fUWQ4Xzk2Mm5uWS1KYVc2NFp5WDJQanlIN0g5LVBVMFFORHA0UWhLNUc3VDRlX2ltU01aeGh2eVI2emFkcHpFUUxTOUJ3alZGY0ZXQUpqcW5YTHgxZnRxeHdXNTUwakxSZkwyY25ObjBmckdoYV9BRDQ5clV4Q05LcnMzajEzcVBZRU5vb21LWkPSAfYBQVVfeXFMT3JYUUltTk4xNUhqSnd1T01IbTY0S1pGdFJJT3dJV3R6eUZBRERTZDlBc3hGc2RYcmg1SmRkS2F4Z0Z4U3JaQUI2eFRUOVBkODJrUUlEVG9vVnZ6RTF0TE0tWmY5dmVqRE5rZTZRd2QtTFA0VF9hLW5qZmozTFNNQUF4WWd2VUlQelNZWWVrNDIxanpXcFZFODBsd2ctaGFwdjd2NVRWcTMyRW92eGhEeUx4NFMtRV8yeklDRE5UYXZ4Y0xuV01JZERJUXBKWmFZZGlZTzdkTDRQcV92cGowVDAwdmpMUFpSTTF3MnRjWllUQkI0dnF3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Destapan cómo se repartiría la herencia de Melcochita entre sus hijos tras anuncio de gemelos: “Vamos a tener que pasarles pensión”",
+   "resumen": "Destapan cómo se repartiría la herencia de Melcochita entre sus hijos tras anuncio de gemelos: “Vamos a tener que pasarles pensión” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeTdjQk5FaXZZZW1ZNS02dENfT2RXUUhMYW9aQzIwdjZkX3RJbGxLenY3OTNCNm92c0luZUIzRTBKZ084VUVXWnBtUURuXzNqUGhDQnp6UG9nYmF3bTZtRFg5bk9MeUx3ZlVXMlQ0WU5vTFRRTG1zelhZTUZlbl9qTHdKX0lCa2RGVExlbDBCam8wUXpOV1JNVE9qWnFtdjdCLVp4bnZYOWRtbnFrQ0JNN3RLckdUSUdwQ1JvemxqS2hteHRVRG5ET2t5SzA3bmtLbTU1bVVrdUpDM0w1Nzl5VmlIVEJOdUN6TUltRWZaMTI0UzMwdzY1elJGb2ZlZWF5Q3FVRWk2d2hYR2lTUUJz0gGUAkFVX3lxTE9GV3drZWZyRE8tbXRoV21mVGM5ZkQ0anRUVHN2SlFEWjhOUkRYekFZNkFxWTR1MjBCQUMwMUZKSWZZU0NmM1B3RzBuYS1NTndtVzVzMi14eEJCVlJ1UFJDTWJYMl96OVdpRG80Tkh1RExsYkNHeFR6Q0gzWXlEcVFxdjlBYlh0TW9kUWo1S3g5ZHRGekN6dTkyQWhsTklQQ3U1V3Q0cThsMVNud2U2ajY1dWw1X1dwYzBSOEdMblBBXzVXczQ3aWtHWU42Mk9IMW5xYVZ5eHptTWJTN1Q1Sk90RkIxdERQOFJvdHBwcURUUktuZFgtUEpvM25qdGx3LXpwaF82Nk5KZG9xb3lSVS1NOEcwSw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "El socio de Fernando Cerimedo, Brad Parscale, hizo visitas secretas al Perú",
+   "resumen": "El socio de Fernando Cerimedo, Brad Parscale, hizo visitas secretas al Perú La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeUc4akdBY05hSDZiX0RqNTZEczhfd2tiN01kMEEtWWpYVU03clZOYndhSFB3WWFBUVNMYVNzZ2Zma1ZzQ1dJbjZrRnVWX1Y4Uy1wRjFLR3NQeWJGdjh5YmtwTWJKN29RelZMS29TN1IzcWVhTUFoQnRJZlFySXpwcDJRMTF4ZHA5TXhCcENWVWl2V0JPRXUxRmgtOUhSdHZYR2lzQ3FKbmQxZzM0U1VsbFNxeHlkLV9mQW1ablpBOUhueGNpRm8xZF92LW1jRmh6OGdIM1FYdXhtQUNJcHFVNkd2Q1dZWWJvZlNjMUlHc9IB9AFBVV95cUxOMEVGYmFnMGpmZU01U0tQcFdCdm9wLUJwV0VwS1BYN2hIN05iVm9XS2ZsWmlIMGp0WGREbTdQU0RqOHNVNEVMeGpaTWxKZkd5RlBDR2R4SXpXRjNpM3dzUURoNzFBU002UkpfckpIbmhWZE9wbHBzMTZ6SWpYVVhkdmtiNWtRMm05bnRzMmg2S3l0elRvM1o3bm5xcExDdDN3SllERGhQZUk0anNaTXZrVTYwU1EyLUpFSG5JaXBlVzBBQmVEdk0xWk9xWFZZZUo3Y3dXNnRBWTFpWWk0eHhnUlNpNVlxZ0RHdXJJd1RNaGlnNUZS?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "César Sánchez admite que realizó tocamientos indebidos a Naldy Saldaña tras evitar la prisión preventiva: “Eso sí es verdad”",
+   "resumen": "César Sánchez admite que realizó tocamientos indebidos a Naldy Saldaña tras evitar la prisión preventiva: “Eso sí es verdad” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNzN5cHNzWXQyR29YMnBDYWNQTzZUVUVuUkpiREhCUGJZMmZpXzZEZXBxU0lHYlB2QmUweW9ISms0RWp3TTRsbEV2dGFDU084MEdEejl1TWFQS3RtZHg0a3UwWXYyU2tRWDA4cndVd1ljZlBFbUQ2R2lOZklLTF92eWJ0b2FnTHVtT3otbXM4TUM2UDhmekVONTNCSHZLTWd1ek1PelhnTVNhb0FqT3Z2RU5wbDVXLVlPNnRHRGpaUFB6V28yUGJHZjFMb19tRHEtLW5SSEJ4cFlSNlVhbm9YS213R2Z5bEZMM2FrQmRWTFFpTE96TC01ODBfZl80VWIwU0IwZlRRQdIBjAJBVV95cUxQVXRKam00S1lVXzhKZWpFQUxxZnJadFdTZ1ZhMTNCb3A0dm51Q1RuX2dYWVdjZDNqVHc1dk93UHl0c1BlMmpraDhjb191RmdLbUlFZjNTTlpfT3diaFFaNW1FZ2psOFJBMWtZZW0yd1pYa1dzakk5Nlg5SHJuY1Q5RVJycUtkSmVqcHhMYjltSjFqa1MySFRiRExWMzEtWnhDdlJjaXBWbFQyVDdNM0o5U0N5ODFmTUhNQUVmS1dQenBOUTdkaVQyVFlQTzBhRFhremEyS0pHdG55Tm9NVWl6U0FaQmd3dW5hdnZSWnA2eUY3MUhZTE8taXFhYW51Zkl6SXZoZG5YUmJyaFhZ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Plantas para dar vida y estilo a tu hogar",
+   "resumen": "Plantas para dar vida y estilo a tu hogar La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYlNNVEluM19zVTVFdjF4QVo3Q1c4bzd2MEk0dktCUmlVTkdSNHZFZEd0QWVObFZIemFTd2F1WmFkQnI4eUFzYnJPU3JhLVBTeWR3V1A0c2xtRlo5bW14aXFsQXgtTDZHLWJHVjJqNlBHaFBKTFE1NWdSN3hlSV9ZTDRkT2g3UzdkUGUtWkZYdzIxVzBDN1RfSUFzZFZxLUxKcUpPNUhaTWZVNXowYTlsVlV5M21JWHB6R3FpUXdn?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Puno: formalizan el mercado La Revolución tras 19 años y entregan 932 títulos de propiedad",
+   "resumen": "Puno: formalizan el mercado La Revolución tras 19 años y entregan 932 títulos de propiedad La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObFR0N3ZxRUJVYk1QMDJzNk1MYVRvZVVUc1dZWTdhYkZSaDdHVnlIOVVDaTJuTXBSQ1Nobm9NMUZaTXpyWTV6SlJmejh0c0V5emRKckRiZWdTWEp5bEI0LWUySVdodXNPUTB5TWJWRkZxdndWRVNGN25tRHl6ejZMbUxfTm9aNy1mRGVXOXRFdThET2NPZUJLZENoNnFxeUN1Q25IOWZJT0hxcUZrSWwyUm9IYlRTQXFKczIzd3I4NC1FTzNkZ3hoNjVJaldkcjFTYmVpQnYzZ0I0S0lpTWJYVERjR1VQM1Z2VWsxLXhSeE5OYlQ4ZEhuSFg2S1ZCTU1LUmg3eE5oTnhDZw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cómo decorar la casa reutilizando botellas?",
+   "resumen": "¿Cómo decorar la casa reutilizando botellas? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUdWLUJEU3ZsYXR2dUhBYmJ2WVNsemszVFFPMVJ6ZnBwWXlGR1dYd2l1ZER6X2lxd0w5THFScnJmM1hLdWIzZXY0X2xpOWlfT3dVeUJhSzBGM0N1VkV4XzlleDBpWU52bHk5NmNFR3ZLS0I5VjA5dzhHYlNtVDVVTnU2ekFaYTA3dmJWN3VHNmtFMjVSVVE1TVo0WXlYOElvUS01c1JWc3B3enpCaWUxaTlVcGJReGJjbHVFMXRNSkwwczlvUHJfMGRR?oc=5"
+    }
+   ]
+  }
+ ]
+}
