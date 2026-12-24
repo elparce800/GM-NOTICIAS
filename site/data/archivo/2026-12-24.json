@@ -1,0 +1,783 @@
+{
+ "actualizado": "2026-12-24T12:20-05:00",
+ "modo": "titulares",
+ "total_titulares": 291,
+ "medios": [
+  "BBC Mundo",
+  "Caretas",
+  "Correo",
+  "DW Español",
+  "El Comercio",
+  "El País",
+  "France 24",
+  "Gestión",
+  "Infobae América",
+  "Infobae Perú",
+  "La República",
+  "Ojo Público",
+  "Perú21",
+  "RPP"
+ ],
+ "noticias": [
+  {
+   "titulo": "Chile clausura la mina Los Bronces, de Anglo American, tras los vertidos en el río Mapocho",
+   "resumen": "El Gobierno de Chile clausuró la mina de cobre Los Bronces, propiedad del gigante británico Anglo American, después de conocer que no se habían realizado las tareas de mitigación impuestas por el Estado tras varios vertidos de materiales contaminantes en el río Mapocho, el principal cauce fluvial qu",
+   "seccion": "Mundo",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkhDbXBxTUEzUERPU0xQZ2ZuVmxCYml4VFNMTC1VZmxoLUlkTWsxZ0N0Wm9FVUNTdnpKWnNhVUdRRi1Nd1Q0eU9PbEVqTTc1UFNtaGJGc19VckFDTS1ZZThfQWNEdUVpQnVLT2xfejNvVHZGbVBodW1odHVBUWpWX0lBX3pNTm16RTlzMUszeTRJV2FLc3Z0VV9uemE3VXItRkJSWmVNNmVzQmdZQXc?oc=5"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/video/20261224-chile-clausura-la-mina-los-bronces-de-anglo-american-tras-los-vertidos-en-el-r%C3%ADo-mapocho"
+    },
+    {
+     "medio": "Infobae América",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/24/chile-extendio-el-cierre-de-la-mina-que-contamino-el-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor en Chile hoy 24 de diciembre: Epicentro del sismo según CSN",
+   "resumen": "¿Cuál fue el último Temblor en Chile hoy 24 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-en-vivo-profunddiad-intensidad-magnitud-y-epicentro-del-ultimo-sismo-reportado-el-23-y-24-de-diciembre-2026-segun-la-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-23-de-diciembre-epicentro-del-sismo-segun-csn-live-3771"
+    }
+   ]
+  },
+  {
+   "titulo": "Director de 'Avengers: Doomsday', Joe Russo, sorprende con respuesta tras críticas: \"Olvidan que estas son películas para niños\"",
+   "resumen": "Director de 'Avengers: Doomsday', Joe Russo, sorprende con respuesta tras críticas: \"Olvidan que estas son películas para niños\" La República",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLWg3TzllbDR6ZDMxYmVqSk8xSFBxVC1XRk95NTI1Zk9Eb2RUdFpPWlhCUGRKOGFZTWZJMDVYZU5oVWNIUndQTF91cmZYOTlvWGNlRTZoTU0xVm5nZGlHOUNZdm0zWFBqY0ZwSTA2UExVbDVNNzA1R0VNTkhjSmZETFB6enhPdXpXZDNBT0FDN0tvZFZ0dzE5QV96UEZuQWwwVkVIZTNIbVB5c2JKSE5GMEdyT1ZpTmJJTl9keDdac1R1a2IzLTZVcWxhYXk3Z1ZfYi16UzFYOHlnZXJSQkpuQzVPOGdFRW5mZmZKQ0RMdXJiRnh1bkhZaFF5dzN5ZWNyVjhQedIBigJBVV95cUxNVmJUSFNWT192b1V2SldmWHF0aS1jajFDUnh4ck9RRmZwQUVteXlrZ0ZuVjJoZjh3SWlUQTVUU3htaWFUUnE2OFRHcGhvNVJvdUMxR0oxOURWTjcxLWpTNzRCTEcwY1JpVEY3eXI1YU94R2VaYVgwV25YNzc3QndJUUhwUlp5MFcxZFYxOXNYdEdLNUdBWEh3NUdFNXQzWWxSR0Z3azIxZEh1RFpOcGRWTlNlYjhnNFlobzkxRXB4MUlFRUdSRzdPWi10Q3lyTlRFNEVKeHhRRmVkRHFpbzdlVG0xZ3ZFNjVxaHU0VklHZWF0RGZfUUU4X3ZSbG5PbmpZYWZRUWRuNy11dw?oc=5"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXUteXU2MkJPVGhwWHpqQTRTV1RKblRLd3BCS0xFZHoxaWVOLXl1ZFNQendBeWJld3BudEp4amMwSFRmOVdha0d4Y2xJZ3l3aFB2TFJZdWktdGtiYXRBVmRPN3dXMjhVU1NhX3ZGeTZRZ2FCRzBxUEZvOTFnZ3Y5N1Jxc2trMlV3UWFjbm83RTR1blM0MGZlWXIzZkJ0UDMzQjdscjJEUUlpUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Susana Villarán: Fiscalía pide más de 10 años de prisión para Jorge Nieto por presunto lavado de activos en caso OAS",
+   "resumen": "El Ministerio Público solicitó 10 años y cuatro meses de prisión efectiva para el excandidato presidencial y exministro Jorge Nieto Montesinos, por… The post Caso Susana Villarán: Fiscalía pide más de 10 años de prisión para Jorge Nieto por presunto lavado de activos en caso OAS appeared first on Ca",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR1BzQjhkT2xJbkk1ZW1jdVNJZEdWNnlQekZIb2wyaW4zRGxQV0dodV9wTWtnbm1GejdXc0d3dldkWWJISUkycTBRYThXZFNTV1ZwMGxNRV9SZ3pJU001dXd1Q1hEd3g1MllrZDFXa2R4UklETUI5WkxwMXg1LU5mLXNIRDdzNzFSejRFZWRqNjFDUm1QZDJ0M0Y5RFozVmp5LXBCTk8tUWNHWVA1d1dGM2pPZHZZQnlITVRtQW52OXdHbUp6blRyYzN6QkVJQWJoeTdOdFRhS202RDc4WmszNlFfM2U5bUFMdmI00gHwAUFVX3lxTE8yNm9UOHhra2NraWx4WmE1ZUxTYTRPUkdTSS1tbzY3RjRaZGhNRENpN1ZDX3loaG5FNjBPN3VoNUluYTdnMThvc1V2WXY3WXV5SGNSd0lGSEZoQjNJMHJMb2hZU1JWZ0JqaVBkYWd6VDFsdFhIY1VsZldXbkFKcnhGWS1laG1FTUphcXBEZTd5bUY3QW11ak85SnA1WVlPM3R4RzQ4cDBpN2R6aDJucWxudnZjWUtIS1BLT1N3Z0xFTmdBdmpQMTVPNmR0aUFGSlZJTmJRbk9kNEduVUhNVFgwUGxra0ZEb2pLYVZGaE9rNg?oc=5"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/caso-susana-villaran-fiscalia-pide-mas-de-10-anos-de-prision-para-jorge-nieto-por-presuento-lavado-de-activos-en-caso-oas/"
+    }
+   ]
+  },
+  {
+   "titulo": "Paraguay declara \"catástrofe climática\" por el impacto de El Niño",
+   "resumen": "Con más de 42.000 familias desplazadas en todo el país, al menos 26 personas fallecidas y caminos destruidos, el presidente Pedro Alliana declaró la situación de \"catástrofe climática\" en todo Paraguay por el impacto del fenómeno de El Niño. Nuestra corresponsal, Flavia Borja, nos amplía los detalle",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWnY5WFdqdFozaXJNaWNnaVMwVzFNZ0haRG9UQV9zaWMwZ2RRSmx6R2hSb2tncnE0bEp0MWR6dEUtc2UzWTRCQ20zY1YtUFdVd3VpZ3FsWUNOT24tWjc5c1RScjBmaDJENFRCdjBhT2NHZWVtMEJjMXFuRmN2UTFROS12R01uMkhpWkFUWDRTT0NIR2ZFSXo4V0R3QmJMVWZkVXdsdUoyRnE0ZkpnTmcwU3lIRW41SVpkQkw1SFdrdUZGUHJMbVFDbFBySVFSXzJJbFVzZDVTSU_SAd4BQVVfeXFMUGR6M2YtUmI4ZkV2VVJ1QW1JMUI3cnE4ZG9MblA1M3Bud3dxWHdDTGVUdTBIaURlazhEdGlnVEhpQzZGTnU0ZzFoUk1UcXZHVTZBSWQzb2l1T3JxTmdoY3ZsWVM4dmpHNHRaRkREamF6T0lBRF81alJ6Y1hfejYyM2kzT0l0RW1LdWdtZUI0cDZMeGx5cFlOMS1ESlU0UHZ1ZHl0ZUw0Zk4wUmJlMmxTZi12bkVhZHhEMHVIdHgzbWtLdmlxcTBMVmk0TXhxMzdvb2d5ckpTTHFjS1lZM0tR?oc=5"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/video/20261224-paraguay-declara-cat%C3%A1strofe-clim%C3%A1tica-por-el-impacto-de-el-ni%C3%B1o"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy jueves 24 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-jueves-24-de-diciembre-2026-noticia-1724195"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOekh3LWxMdnBqTzhoOGxSc3FfRTUxYzVNNThJcmxQR3JTZXB1ZjFVU3Q3bzdfR2Q1Zk5xQzJySU9vQlJmbk93b3A0dGprRVJXdk8wbFpjRzRydEpEYWFHYXZDaUpOX0ZaS0pSdG9lUWMxU1h4NFNTNjEtdTBwTGJVVnNQeHJobnU2M003RFVERjYwdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Natalia Málaga arremete contra la FPV y pide anular el fixture de la Liga Peruana de Vóley",
+   "resumen": "La segunda etapa de la Liga Peruana de Vóley 2026-27 comenzó con una controversia. Natalia Málaga, entrenadora de Géminis, cuestionó la programación… The post Natalia Málaga arremete contra la FPV y pide anular el fixture de la Liga Peruana de Vóley appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlJsa0laR3FyN1l0UmFCMXd3bmZBQ1d0MldJR21mYlI3T0dwTGxKRUFwZlNqc0pReFI4OXhpUTlNU3J3QmY5QVQwUVlBTlZDVXcxVl9NUDl0XzNYRFRMWHQ4bDlJaHp5eG04LUVwYlFoLUlhcEhoRWdXRV9zdWZ1YjBiN1d2MlNOUDYzbjBUbzZncFMtZlFLTV9zdDhHaXV1cUlza3VVd0o?oc=5"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/deportes/natalia-malaga-pide-anular-fixture-liga-peruana-voley/"
+    }
+   ]
+  },
+  {
+   "titulo": "¡De vuelta a casa! Wilder Cartagena regresa a Alianza Lima con una misión para el 2027",
+   "resumen": "Alianza Lima comienza a reforzarse para defender su título nacional y afrontar la Copa Libertadores 2027. El primer nombre confirmado tiene una… The post ¡De vuelta a casa! Wilder Cartagena regresa a Alianza Lima con una misión para el 2027 appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObTIzMDVvd3l0WWJXYm1XS3dqVm5ZVFp6elZ1RG1iMmx1UloxSGFfVmNrRkJKcmg5a1QzQkU3dEdDUkp5VkdEaEFweS1UVHJ3M2JYTGdGMDJ2N3hxVERVd0hUMFAyZFYycXlhdGNuQk9HQm12a2xhYi1xWXh2SkhxX3BDWE5HRGZRd0YyMGN1al9zTUxtQjRjVXNHN0Mtdw?oc=5"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/deportes/de-vuelta-a-casa-wilder-cartagena-regresa-a-alianza-lima-con-una-mision-para-el-2027/"
+    }
+   ]
+  },
+  {
+   "titulo": "Ataque suicida en funeral deja al menos 27 muertos en Pakistán",
+   "resumen": "Un hombre hizo estallar su chaleco con explosivos durante una oración fúnebre. El presidente paquistaní calificó lo ocurrido como “un acto de extrema cobardía”.",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-27-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar en Perú hoy, jueves 24 de diciembre: cuál es el tipo de cambio del día",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, jueves 24 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-peru-hoy-jueves-24-de-diciembre-tipo-de-cambio-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "“Avengers: Doomsday”: protagonistas celebran la Navidad con divertido intercambio de regalos",
+   "resumen": "Los actores de la nueva película de Marvel participaron en una actividad navideña que incluyó tarjetas, manualidades y entrega de obsequios.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/luces/cine/avengers-doomsday-protagonistas-celebran-la-navidad-con-divertido-intercambio-de-regalos-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Doodle celebra la Navidad 2026: Google estrenó una corona navideña en su buscador",
+   "resumen": "Google presentó su Doodle de Navidad 2026 con una ilustración de una corona decorada con motivos festivos. El diseño está disponible desde el 23 de diciembre en la página principal del buscador.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/navidad-2026-google-presenta-un-doodle-con-una-corona-navidena-para-celebrar-las-fiestas-de-fin-de-ano-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Coca- Cola Perú: “La categoría de aguas embotelladas viene creciendo a doble dígito”, ¿cómo responde la empresa?",
+   "resumen": "",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/dia-1/coca-cola-peru-la-categoria-de-aguas-embotelladas-viene-creciendo-a-doble-digito-como-responde-la-empresa-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Hamás acusa a Milei de “decadencia moral” por llamar “neonazis” a los palestinos",
+   "resumen": "Hamás respondió a las declaraciones de Javier Milei, quien calificó de “neonazis” a los palestinos y defendió las acciones de Israel como legítima defensa. El grupo islamista acusó al presidente argentino de promover un discurso de odio contra ese pueblo.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/oriente-medio/hamas-acusa-a-javier-milei-de-decadencia-moral-por-llamar-neonazis-a-los-palestinos-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Silicon Valley @ Perú, el “puente” que el peruano Enzo Cavalie busca tender para el talento ‘tech’ peruano: ¿De qué va el evento?",
+   "resumen": "Lima está ad portas de ser el epicentro de un encuentro ‘tech’ codiciado. Este sábado 26 de diciembre se celebrará Silicon Valley @ Perú, un evento que reunirá a ingenieros e investigadores peruanos que trabajan en grandes tecnológicas como Google, DeepMind, Perplexity y Nvidia, con jóvenes talentos",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/negocios/silicon-valley-peru-el-puente-que-el-peruano-enzo-cavalie-busca-tender-para-el-talento-tech-peruano-de-que-va-el-evento-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Samsung reporta acceso de un tercero no autorizado a datos personales de sus usuarios",
+   "resumen": "Samsung Electronics Perú S.A.C. informó a sus usuarios sobre un incidente de seguridad informática que permitió a un tercero no autorizado acceder a una plataforma de trabajo utilizada por la compañía y descargar archivos que contenían información personal de algunos clientes.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/samsung-reporta-acceso-de-un-tercero-no-autorizado-a-datos-personales-de-sus-usuarios-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuatro propuestas para avanzar en la formalización minera",
+   "resumen": "“Aspiremos a que 2027 marque el inicio de una nueva etapa en la que la formalización de nuestra economía se convierta en una verdadera política de Estado”, resalta Roque Benavides, Presidente del Directorio de Buenaventura.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/opinion/cuatro-propuestas-para-avanzar-en-la-formalizacion-minera-por-roque-benavides-opinion-buenaventura-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Pol Deportes se gradúa del colegio en Lima y recibe una emotiva sorpresa de sus padres",
+   "resumen": "Pol Deportes culminó sus estudios secundarios en el colegio Los Álamos de Lima y recibió la visita de sus padres y hermano, quienes viajaron desde Andahuaylas para acompañarlo. El influencer ahora busca continuar su formación académica y estudiar periodismo deportivo en la universidad.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/tvmas/famosos/pol-deportes-se-gradua-del-colegio-en-lima-y-recibe-una-emotiva-sorpresa-de-sus-padres-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "El Niño y el agua: un sector que ya está sumando",
+   "resumen": "“Nuestro compromiso no es prometer que nada faltará, sino hacer todo lo que está a nuestro alcance, junto con las autoridades, para que el agua llegue a quienes la necesitan”, escribe María Luisa Málaga, directora Ejecutiva de la Asociación de la Industria de Bebidas y Refrescos Sin Alcohol del Perú",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/economia/opinion/el-nino-y-el-agua-un-sector-que-ya-esta-sumando-por-maria-luisa-malaga-opinion-abresa-fen-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
+   "resumen": "Desde diminutas partículas hasta antiguos naufragios, este año nos ha brindado numerosos descubrimientos que celebrar.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/tecnologia/actualidad/6-de-los-mayores-descubrimientos-cientificos-de-2026-y-una-revelacion-exclusiva-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "“Motonoel” causa furor en Villa El Salvador: mototaxi fue transformada en trineo con Papá Noel y el Grinch",
+   "resumen": "Ingenio peruano. En el distrito de Villa El Salvador y a pocos días de celebrarse la navidad, un mototaxi viene causando furor al ser transformado por su propietario en un trineo, con regalos, luces, guirnaldas y Papá Noel y el Grinch a bordo. Debido a ello, ha sido bautizado como la “motonoel”.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/lima/sucesos/motonoel-de-navidad-causa-furor-en-villa-el-salvador-mototaxi-fue-transformada-en-trineo-con-papa-noel-y-el-grinch-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Dengue en Perú: Mincetur publica cartillas gratuitas con recomendaciones para turistas en seis idiomas",
+   "resumen": "Mincetur publicó tres cartillas gratuitas para prevenir el dengue durante los viajes por Perú. Conoce las recomendaciones y dónde descargarlas en seis idiomas.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/lima/dengue-mincetur-brindan-cartillas-gratuitas-con-recomendaciones-para-turistas-en-seis-idiomas-ultimas-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Navidad sobre ruedas: Chevrolet incorpora inteligencia artificial para hablar con Papá Noel en sus vehículos",
+   "resumen": "",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/ruedas-tuercas/automotriz/navidad-sobre-ruedas-chevrolet-incorpora-inteligencia-artificial-para-hablar-con-papa-noel-en-sus-vehiculos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Papá Noel toca el timbre: así llevan la ilusión navideña hasta los hogares limeños",
+   "resumen": "En Lima, familias pueden contratar la visita de un Santa Claus a domicilio antes de la Nochebuena. Pero no cualquiera puede ponerse el traje rojo: los hombres que encarnan al personaje practican la voz y la improvisación, y aprenden a acercarse a los niños sin romper la magia. En diciembre, su agend",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/videos/elcomercio/papa-noel-toca-el-timbre-asi-llevan-la-ilusion-navidena-hasta-los-hogares-limenos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Los comportamientos anómalos de la IA de Anthropic son cada vez más difíciles de detectar, según auditores",
+   "resumen": "Una auditoría de la firma METR con acceso a los modelos más avanzados de IA de Anthropic encontró que estos agentes “a veces daban informaciones incorrectas para satisfacer supuestos procesos de evaluación”",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/los-comportamientos-anomalos-de-la-ia-de-anthropic-son-cada-vez-mas-dificiles-de-detectar-segun-auditores-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "WUF: ¿Qué puede comer tu mascota este Diciembre? Guía rápida para evitar emergencias veterinarias",
+   "resumen": "La cena familiar también se celebra pensando en él: un pedazo de panetón, unas pasas o los huesos del pavo pueden convertir la Nochebuena en una urgencia médica de madrugada… justo cuando sabemos que cuesta encontrar una veterinaria abierta. Antes de pasarle un bocado por debajo de la mesa, descubre",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/wuf/wuf-que-puede-comer-tu-mascota-este-diciembre-guia-rapida-para-evitar-emergencias-veterinarias-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Gordo de Navidad 2026 de la Lotenal: hasta qué hora comprar cachitos y cómo funciona el sorteo",
+   "resumen": "Sorteo Gordo de Navidad 2026 EN VIVO: Revisa los resultados y lista ganadores del Sorteo Gordo 225 de la Lotería Nacional que tiene un premio mayor de 204 millones de pesos.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/cdmx/sorteo-gordo-de-navidad-en-vivo-loteria-nacional-de-hoy-jueves-24-de-diciembre-de-2026-resultados-y-numeros-del-premio-mayor-lotenal-mx-cdmx-loteria-de-mexico-lbposting-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Panetón no es la única opción: postres y dulces para disfrutar esta Navidad",
+   "resumen": "Aunque el panetón es uno de los clásicos infaltables de las fiestas, existen otras delicias que pueden conquistar la mesa navideña. Conoce algunos postres tradicionales de diferentes partes del mundo que ofrecen sabores y texturas ideales para sorprender a la familia en Nochebuena.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/cual/paneton-no-es-la-unica-opcion-postres-y-dulces-para-disfrutar-esta-navidad-tdpe-noticia-2/"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Te robaron el celular en plenas fiestas de Navidad? Esto es lo que debes hacer, según OSIPTEL",
+   "resumen": "Las aglomeraciones y celebraciones de fin de año pueden aumentar el riesgo de sufrir el robo de un teléfono móvil. Ante esta situación, OSIPTEL brinda una serie de recomendaciones para bloquear el equipo, proteger tus cuentas bancarias y evitar que los delincuentes utilicen tu información personal.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/que/te-robaron-el-celular-en-plenas-fiestas-de-navidad-estos-son-los-pasos-que-debes-seguir-de-inmediato-segun-osiptel-tdpe-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "El Estado llega tarde a una crisis eléctrica anunciada",
+   "resumen": "El Estado llega tarde a una crisis eléctrica anunciada La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDRtSEkyeHBteHFwNk8tNHpXZFc5T0hIcDR5bm02Yy1GYWNDLUsyb1RxWjBBVU14UVRuSWNwT091cEhmdVBMcXFoMlBBLU5rWXdQZzh2RHZwQTBWUnVKVDBuVkZqeDQ5TWlzT2ZOV1BZRC1kQW5CT1VaTWNyMHc4SlM3T3dnM3BwMFd5N2Zkb2hPcWl5S2E4d2pTX0RHdUM0c0VCSVk4TnNzR2ZmU1JVcGFoWVHSAboBQVVfeXFMTmFmMlc4OFJWNUJXc0NoUlViOVZTOFVwV0hsRHBGLWdVanJOWE1iOGZHWjR0QjhqMHpWcG1JOGtxOFNqTzNWbjhuaWlkSXlCUFdBZmROWHk0TTkwc0xHT1FCUGJjVjR4eE1BNjFkVFpLXzZRSWVGSy11WmlBS3VHZjVKczF6alh0NWxmU3oyamRfTTIxUVgxU3dydGJJZjhpc1RrR2V0YXFsVnNGQkgzSTVwalQ4MkpLd2VR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Piura: lluvias de diciembre superan casi tres veces el récord registrado durante El Niño de 1997",
+   "resumen": "Piura: lluvias de diciembre superan casi tres veces el récord registrado durante El Niño de 1997 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS0VQRWl3SDFhcEozVG16VW1IenB1NkpOOUpvdmZOQllJVUhNYWNqLXdnYkstMnNmYmpVcUp5U0RZeHg3SjZYWVVYZTJPZXJTUGNxN010Y29LRXNmYjB3elJUOXUycXhOeUYweEU0OGNINzU0el9ubXpsQVhMdy1PQjZZdEdJV1ZxSHAzNGhvVTc4a3BxU3hVYnJ2Q1RlWFRfWms2RXF0R0UzaG5MLXRNLVFaOEVZeWdGS2xFTmU3UURibGp4a2tFNTZKWkVMUjlBSTFPdWQ2dHY5VkJVZ2pR0gHkAUFVX3lxTE5kWVYzczRyMHE0bFppcUtLaVg1a2QtVFN3OWpxMHRaTmU3ODlEWW1ENGRSd3VRcVNsNDJHbjIzeE5tNzcxN19yQVJhSGJFTkU4eTBZOWQ1UlRBYzNIdE1xZU1WNERGSmwzVm5sQUg2ZmgwNGZqME11bEZhS0NCa1lHd0lUU2p4cDRDS0txRVRES2lPTE5wTS1UbHA0NUs5OUR6eXdJbUxNbGJjM2tMaUg2SzRVbnBSYm83SjlEeE9KbEpvNDhTN0UwSnQ2cFdNcGk2YWd1SFE1T1hNY3Y3ZjBVWXFSeQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Carlincatura del jueves 24 de diciembre de 2026",
+   "resumen": "Carlincatura del jueves 24 de diciembre de 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEtOekszUGhweVdBSXZ3T0FYYUx5QmFuSGV0NW9RX3psOWM2SWRibTFTOWI5eGF6UTFOd2VBRDZxNTVpTjJsUXpiaFRXdlhLZHVOTGRKdUFjQVYtbTVXWmVJRVNxTm1jMXYtbEhpWEZYdkpIbFU2a3hsbzJuVkQtZE1PWjRCSFV0TlFSV1RaVFY0MEZfUGlBZms5Z19aT1lEaUVuZA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno declarará emergencia eléctrica: ¿por qué las redes no dan abasto ante el aumento de la demanda?",
+   "resumen": "Gobierno declarará emergencia eléctrica: ¿por qué las redes no dan abasto ante el aumento de la demanda? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNazhITVQzZXlxTmlVSF9LTVhiSm9kODJPYWRHeUdPNWJFX19teTl6WVRPTUJTTHZwdDFsQUhOOWJEWFJfaHBjZzlGTnBqbzE0eUdHVUdwdTA3b3JndTNLNC1sbTYwd1lXenFDTHk0R3ZzMWZ2c1N1czI2bHVBUF85Z2ZpSHNOZXRJU2dHV2puajRxNDFiWHpsemhEWnY2YmItVXBlMGs2OVFvYl9fOG1WUGJmOFBJYW1Tb2JGbXlnZXdvYmZPVjJyMUlSbjFrOWFaaFdkbE05cVJ5U1NESlVPM3JkVFR6blhrZ0pSclFR0gHzAUFVX3lxTFBRTWxsSnNMeGprUjFKWlRXWUFiaXQwMWtyTFJ4bVBRY0FuV2l0MUJURERZLWZ4cVJpWnlMVWh2eEVhZ0xVTUlmWGFKY0k5U2RycVRDWGRYZXNLOFU3QTV4X2RJUXg5dGo5eV9IQThXdkJHV2lHQ1BYY2ZPNGZKb21GWE9QM2JEM0N0LXdpbV9ZcmNrZ050ZlRrRmlQLVR6OFQ3T3hiUU80bnIwSjd1MkdkQTJ1cVR3bUplRWNnVXNlNDlFcTF0d1ozdkhnUGlYSGVYWGFiejJJX055Wm1HRXBsVmxmVTdiVHdRMC1yNTNYUVVNRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Clint Eastwood falleció a los 96 años: las seis mejores películas de la estrella de Hollywood",
+   "resumen": "Clint Eastwood falleció a los 96 años: las seis mejores películas de la estrella de Hollywood La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVDQzQjBOVDRmbzBnRW1nTVdWc0xKLWdZQ3BoMnFoWEl4Y085WnUzMmtUQllWYm0tTzEtcWVfRUI3UWtoblN0aEgxOVhoWVU0b3R1emNQZXU5SFlPS2cyQnluSzVDX3paeEwySjQ4bi1lUnBEQUxqRU53cnVScEpBWnFOcDh5UG9hMm1iRnpLYzk5cnQ0Q3dUOTI2QmN5YVhRemtUeEFVMjNnRXZRSVJOUHR4b3Uxb3VNbVM5Ylpvc2wtUklJLTRuUG5wREJkNDVGZGctS3ZuQVZXLXJMSUHSAeMBQVVfeXFMTnR5UExKZWc5MmxBMDYxNTllUFBVWWJjRllxcHNwZE5IeXB4QUhNTVNNVXJaV29GRUEyUmxQOFcxTXZGSHJlcjNuWEJmckx6bnhmNmRKbGgxb3A1bHdCRXRFWGJ5aFVHd3NqemQ2VEJTR2ZMOGQ2aXpWWmJ5b2JYTnk4SDdYS0tYcHhTa3ZKUlZFSklVR3VnV1lvTXFoV0hrT2VnZE1RUTU4YVNaWXhfVVQ1LWdRVWsxb25ZaWhzSGZJODRpYW93YlAwTE81WDdqR2dnNjA3Mmg5cEZhNW9VUHU2RTA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "BCRP evalúa respuesta de Interbank tras ciberataque y determinará si corresponde sancionarlo",
+   "resumen": "BCRP evalúa respuesta de Interbank tras ciberataque y determinará si corresponde sancionarlo La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdTczZmpoMTYzdHp3eDR1d1p1LUc1TTAwR3JSTlVfMVZScXIzaVNMbldGdGMtb3c1WmNCejItZUtuUGI3Z1ZfYkRPcklKSE9wRUE1TVlHNTRMclhRdXVuazBUMExBTXhCR25BTHZ4X2V0NndIS3R6SDlXZVA4Z0QyNFNzZkFfcWs0eTdmQ2J0VEdqUDJSMjhzYUhCNUNhUkdiQ2xTbWRicDVHR0dobnhIUWljaS11ZW96V1h4Y1BJbkpEQlJOZnN0d1REdktBd3RBSXhXeXp6Yi00Y2d4QjlLTE05d9IB6AFBVV95cUxPb3pXTXctRWNsaVFvVE4wR1UtMzFrUUhZaGtUM2RYRlRqSmwzbzlEa0RmXzUtaXRpZWJYdHVEQnloVmRWUVQ5N3RZWWJkeENLenlQcVdXekNyLW5QYUtzLWtKZ0ZDTWxNdHEzbXVDRkZhUVZGVFpaTEJZdlYxczJhSnVmcG5XVGN2bzZOc0otU2VoVGUySl8xcUFDVWxnMW1iUi13ZkhaOW1aYXlPZGxIVEVVdHZqaTQ0cEFnS0tfNlBCMDczU0FFOUhyeXZuQS1zTnUtUEpUcmxuMGgtYU9oWDJlckt3TnVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cuántas alpacas peruanas pueden salir del país en 2027? Midagri establece cuota máxima según raza, color y finura de fibra",
+   "resumen": "¿Cuántas alpacas peruanas pueden salir del país en 2027? Midagri establece cuota máxima según raza, color y finura de fibra La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTGFlVUp3TWZUUk1XaEJxLS1jMmpKNnpRcHVLUE9yX1lqNk5KYnJfRXA2WFlabEdldWxEMkNzaFIydDU5SjhiQmcxSlNMZXNURDJhZUxNamdyYk9vUFoxS2RidzBwVzlWdURuZ3AydDE0VmRrT0xjRXJjQXF6eEZJVldPbDZNTUdmaTVfNXJFZGQwWWs1MUdxTDRQMjlxR3QwTkZpWWJvUHNjZ25JQjBFWk9uMUhQQ0wtbFFnMGFUS3kzQkhnZFJPRXhFVXpaSFR1dWlOb2hidll2SEFIb3ZDVEtEVnRfS29YTGRBYVdaUmR0ejlpZ0RrSUVpRlRZb0NK0gGGAkFVX3lxTE82YVRIZXVXQ2pUa2c4dWVieFNCWllVS3RzM0NiSHZKaUpGNEI2YkN2d0NCNkhyQ2RBZWxDTDBPNGVWQUVvRjFibS1LTnctaFJvaU1CWTdyOXZPRVVnQjBMVTFGSzVYSVlqQWhJc0dzdnMzZWRhd3J1UVBLcVIwZmRUTERkQm9ycUktY2w1b09vMUZKSlMwdG95UlBiZVo0cnctTFNLTzN3a0RwZXZ3em9HZFEwZnBNeFJfVjlDeFZEeC1Jb2tZbkpOWlpIb2lLSE92Mms0eWhaNlZCUG9TZEdNRjhCUE8wdGd0TnljaEtPcjJJbW5uUnoxQ3Joc2dZc0lZaHJhTHc?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Petroperú: TC rechaza demandas contra decreto que abre paso a la gestión privada de sus activos",
+   "resumen": "Petroperú: TC rechaza demandas contra decreto que abre paso a la gestión privada de sus activos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWGhGVkRYck00MG5kcWtXZWFxdFJRM3pGNVRoQW5sNy1GYWtQenl6YVFvb185SzFUM0JDblFQc084VTJNV2oxRjRIRzZUQzJhRjRTaDVCclYwUnA3TVlxOHkzcm5SYk54Mm1WN3NkbUkzUkJrUWRnSmRwV1N2YUNaQVFIeTEtcHdBYUZRUFZUMGVia0xHR05HbUpnQ2FMZXZUSmdOc2pxckkxRTFmc1hIMG54ZnNVWVl1MUxXMWpZVGtrT1B6c0NHdUlBZ1BMN1JLMDZ3Y1lFendwTnppT2FMNURkUFnSAeoBQVVfeXFMTk5MRzdIZ3FJV1BFWU9oNFFZd2s0UWVkaEd4djdEZloyeXlsOS1FSHVCczZ3SHAxTTV2TnF1X0xTcEVQM2ZORWtaQWppT2RFRmZMem5ac2FJMWp3aE5xektrYUdkMG5wQUY1SHpLMFhNX3FmbDl4bHdjY2NTVlJ2N2lncHFzYzZjQXJXSWVLbmwxX21PbVVzeEl4Nmg3YVIydVJUWGJlMjNWV0tVV0tfTFBBdHRBa0xOdXBtZVUxSWlVd2tNaWNmNGEtbDRqSTNySVdib0dtc3UyS01EVXVXUzZnS3lrT1RfMmtR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Adiós al anonimato en llamadas y SMS: Gobierno aprueba nuevas reglas de trazabilidad mediante el Decreto Supremo 023-2026-MTC, ¿cómo funciona?",
+   "resumen": "Adiós al anonimato en llamadas y SMS: Gobierno aprueba nuevas reglas de trazabilidad mediante el Decreto Supremo 023-2026-MTC, ¿cómo funciona? La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQkNKVHl6RVBqQnFwRWF3eFpoUWFhQnlISHBhcUUzWTJTNFJRQWZ5OVRUTXY2VWs0Y05SWUxJTG1QSXZCS2hJcUdzY2J4bXpPOG92QkUzT1hMeWdtNF9VZ3hUUnNVa04wZmh5Wmo1YjFLbzJiRDFNNGhpUVY2bmk5dnhIRHZJUHRNU0Z6MnRyTEpwSEZSS3V3elNMbjBaZE9sOXVsRGJnNnluM09Hc2FmcjBTZE05WlBoY3BXbzNxOWJrNVlNNzBjTnpQSnlOdzRyREtsSEhrRkludXVwYlplWUh4dlY1Y3NZNEcwcXlhdUNsLWtkUEl1MnZVY0hXZUQydHZ5cnZCX0dlS2xWTVJkOHh6WWd4Z9IBmwJBVV95cUxNNXc0d2pZRm45NGNuSktwaXNjR1Jpa2tQV3dPUzdVeFFIQldOd0ZKZlR3ZWxCdWFPd3ZDUjdlVHFpYVpaSGtabERsaEMwaHVGU0xFN05qSmFiRXJKdmxETTYzZ1lCMDF6OEFGTy1RY25OS2lqWUxEZTZ4MkUyTlQ4Z1Q5VnJMdnZZUnVZRTJPbXFpRF9DTWFVbkxFc09EckNfSWJsYmMzUHc4Mzdfc29NSjFZMWgxdmdneG5vZWRDZ0NhX1gwUThrMHdIczdmUDA4LWhIcHVhTEpYZ1FmcmhzQkhwUGZFRmdtYm43WTdDdlBITjZiVGJSSm1WdW02alhBeDFCcXJZSFNNb01GSk5HR2w4MGFrTllXU0hz?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Acantilado de la Bajada Armendáriz en riesgo de colapso: presenta gran socavón bajo tuberías expuestas",
+   "resumen": "Acantilado de la Bajada Armendáriz en riesgo de colapso: presenta gran socavón bajo tuberías expuestas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0FsNWNLTmFhZWdZQTY0U3M2c1IycDZfbnV4RmdLR0pHcWttOFFVQ3dYWmVLRnkyaE1UdHhCS2RKc2VSTXE0cm9KWFBfWXVCa1otNVNCQlRyeHBJLVI1YXllbGhFbjFkUTAtejhjTWllSkNhRjJHRDRCTEdrOHpZVWR2VGdhSFc2RGFINGZiMFNuTm9GZEFhWURrTmNsa0l0ejR2eEJZM1ZGMi1QUE5ULUkxcE8wQV85NkpEa01GSGt6YmVHRVNNVlpvZE5XaHd4RmQ2RGs4Q0l3cV9aUV9ic0o3czlKVzjSAewBQVVfeXFMTXp3V1RsNmt6V2dQLVhzOThzemo3TzNVTEVDcXpHYnlFLVd1VkxhVi1walMzbkt4V3M4QmlZZV9rOS14ZFE0WU9aRHNjLWEtYjRSdElUS2pGSFNuTnZ4VG5NTEpMVHhGblFWY0xjY0tYeWJUNEw4dTFHVjNaS081STBlRmNEdDdpaWUwaXl0Z2w3U2c3ZlBOQkd3cUNydkNOYWR4YmFXMDhzNkNNOU91Ukdpd0c3ZlNXSTdHTFR2M3Fra1J3U2lDQ1pZRUxKUWRuZW1fd0NVODR6RE5VUF9uOGg5SVg1UUFUeU5UQ3g?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Sergio Baigorria defiende a Alejandra tras perder ante Magaly Medina y lanza contundente mensaje: “En boca de un dolido”",
+   "resumen": "Sergio Baigorria defiende a Alejandra tras perder ante Magaly Medina y lanza contundente mensaje: “En boca de un dolido” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTjlJajRyMENBWVlIR1puVjZkUldmMl9tYTdYNTFOaXE0MldhX21OaGprVnU4V1JrdXBRQmxCWnExbVhoQ0Y4RDlRMmhDSWdiS3ZoZERiVnJTdk9EdnlENTZEMjg5MElZamIyNlA3TFdLMHFXajhHM2VZcEhZbktKNWViOElQUXc2a253dVNOcUhIckI0Q1dZN3FodS1HQjlCaWJhTXhTZTZLMzQwd1VLVHBMU2QxWVc1RUhYVXYxTndwYWo5RnlMTjJlV1dXdE8tMk5pcTJuN2VIWnplaGVBamw3eENlRWFTZ1owRkV0WmZMN3BtU3NhdXFZYkVfRTlZ0gGGAkFVX3lxTE9udUw2QmJ2XzVUdDUxWUZ5ZTZSWjlzcVdOYWFmVmg4OXRfcHJEd2ZxanBteXhVdmk1ZkxiX2EwdFotVEFpLWdMWGhwanBuUGZNU2xKMlRHemxUcGlHcnBsUk1GUWJYbWVYWGhZYzlVcG1TdjRjLV9KWXd5UlFuQU94X0ZDRlEzUGFJSDNJUm81OUUxX3dTUkVLLVpwTmxRV0szdjJLQVdIZW1RQ1FCMGZIb3FfMzlrSHp2aEZPWkg0S0dmaU0tMXdYeG1vOTlZWHZTTHZDb2twVzBXNWpta1FHWFAzZnUxY3I2TVVUSExub2xlNm1sWE1jMXdzdGtpTFV4QkRzWkE?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruth Shady señala que ministro Alberto Beingolea le pidió dejar la dirección de la Zona Arqueológica Caral",
+   "resumen": "Ruth Shady señala que ministro Alberto Beingolea le pidió dejar la dirección de la Zona Arqueológica Caral La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeVdsdXZiaUVRSmFlQXl1QTVDX2tLVXlKOGkwRGIwNTNkWER5QmRTYUk1RFBycHhmZlBYWXpIUTJIMzQ3TVp4a2Zfd3lEa0d5Nno0Wm0waWNKNllGRFVESWRzMFBSYzFBSG1xQnRoNjA2YlJ2ay0xdEJURERGRDFWSmx3UE1HU1hBdTdkbVRyakMwMmctYkh4YnRxaElYTU0yaUVZTjYya1oyT0pNMXZlYUJCbmlZWElyLThHSXVBUkVNZng4UWV2czcyaE5DX1ZBdUd1ajZYUF9wd1daemRjWHg5R0h4QkpJX01kTU9XQjM2bndFemfSAfsBQVVfeXFMT1BHNmZES0h3TjRHcXhQaERfSGRHZllhOW1RQl93SEdjRTEtMHJTUll4NFdWNk1BWmc4SkZBWXdYQmx5YVIyaVFpUS1tMXc3MW12Y3VpXzZGN3pBYlk4ZmFraF9UOXl2RG55Zk5PNk1zanpuTlNlamc1U1BJZVJQSFRMakxOeks0czZYbkRlNC05OTlaV20xa0YwMlFlOXZFWkJKbFoyUG81R1R4QVpzaXBrWkgtN0cyc1JCT2gyekdsdGFwc0t2NllXNHRpTjRvaGpscGV0aXp5aGktT2FITmE5SWRuZVc5cDRJQzF1Um9weEJVcWRMRndjbTg?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Clint Eastwood: confirman la causa de muerte de la histórica leyenda de Hollywood",
+   "resumen": "Clint Eastwood: confirman la causa de muerte de la histórica leyenda de Hollywood La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGJWbTl5ODVjNzc5UThJN2VLdWFJSmhGRnAtWGdwUGM2SXNnTU9zc1JLdXpzSFVPN1pmNjRwcGVFbjMzQ2d2VU9rQ1NIekxheVNvTWVVYkhjRHJUYTlrbkVNNmhjMHlSRm1nMFBNTno4SU5aUndfczA4cmUwWUhZTnk1UEpWNnM5V2JwOEVDVDlvS2NmSmpDSG1FRXY5TXRZRjBCVXBGUG5lVk15VkJ4cW9fbWhra0l1b01rVUNpbU9Kakt4RF9SRDU1Y1lfZ9IB0wFBVV95cUxONEc0eWNhTGFfbGYxeVFQaEpucFNYUzRzbnZiVWFKZkREZmtjZHJFNFJzU2lVVEg2cXNMVGNteFFEek9OZEp0YUJXc2JXSzJYbV9KNXkxNGpyQWh0QVhROUtiVHdaZ0NjV3Z4YjhYQlZvT1U1VHYtQzVYSC1qUmE2S1NaMExYTGNydnVVeVBHNERIakRRb3Z5N3RJSDBxREFic3NCNXlOb3ZpdnFBQXFoR1FPS212NjBBbWtQb2JFd0s3cjgtdmNoN0xPZllZaWlQd3kw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Verano en Lima: sensación térmica en Carabayllo y La Molina alcanza casi los 40 °C, alerta Senamhi",
+   "resumen": "Verano en Lima: sensación térmica en Carabayllo y La Molina alcanza casi los 40 °C, alerta Senamhi La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRGhyUEZOZk5aeGlDaFBkZ1ZERGFWT3BKWlYtVDFzaWpuMVhHUnJwVUhZbkNwX0hjdmlDeVRDU0ktTGRES0pTTzF2RVhMemtQeXk4eC12MGtDQnBlUkdsdFRHYV9oNFY4eWstSU5mc0ZsbDhoRXJaazdQT1BIMUIwMXU5TUtKRGtGMUxSMmZfcGNkeVcyeE00UVRMTUhCeWt1eUJKcURGUk9sZzB4Zktja3hDYWtWYVFWaHl3R2NTZVVLeVFFODRTREl2V0JZbU9jcmZZSzd5VjZORXJqNWfSAeMBQVVfeXFMUFoteXZ2b2RxOVBEamhZZk1rN2RRX3ZxNmVtUV8tUGQ3NDRaYmNsUkRwWVZyc2tEODJxOHg1NWRnS0FmZ3B5SEtQcjFQX2hwaXNVWWoxRjN3U19TMjNEdWQwMDF0Y21LbEdkQlZGWmlxVEwxcEVyazBvYnFyMDJlUkotVHZycmpDelFlN3phcUhuX0NLS0daNV85REk0LVRSR3hRZzlRb2ljMUJTTWgwUUZaUzRnTGU5NFVmd2tqU2w0VkI5cDVZR3ZtWXdyQmwwanpNVG5QbXNTYkdlMVNrN2xyVEU?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Dengue golpea con fuerza a Lambayeque: reportan 122 fallecidos y miles de personas contagiadas",
+   "resumen": "Dengue golpea con fuerza a Lambayeque: reportan 122 fallecidos y miles de personas contagiadas La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdVRTeDBMaXRDZFZjY3c2V1VVaHBuYl9mcWZkZGg5QmRhUk5DdXpJVVZRV015aWQ0d2I3Y2dJUGlyRFhFRy1wbWFhVHhOYWdmblF0TVh5eUs1VzRQZ0RQZnFhdjdVOWhYZHVJdEplWEFxRjlGWnh3ZDhBbWhaQ3g1NTk0Y1hGSWpmNTR1aU5uS0o3UWlhenp0emJvcEFsczBfTjZnS0V1NzFzellEVUc5Y2VtSmZkQy1HSGd5WFFsR3J6YjJKR2FBNklpYzQyY2R1ZVM1M05xOFpMNjTSAeABQVVfeXFMTzJPajVYTGZ5dUVwb3I3c3NiblhlSUY0R1g0elR6RWFkSVNIWGxXTldUcGpQNW5Ib3h0ejgyRklqQVZENDYtbmRRX1UzN1k5RHNJYnBaTmtpQ29mUi1xVzFmYWhrdFFqYWNCd2xuMGVGYzlyTTI0ZTBGXzU0TW9xRjQyemJXaUZxd0ljQ3poX1RXNzFWT1VwVkhPUVk1bklFTUg5NjRtUEtmRjFSWXlJVS0wS3d6NHMtNTc5X1A4dTBuel8wbzFNWXZsbDJFLXdtcWY4VVcxcHpZRFJoZFdWaHc?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Dengue y diabetes: especialistas advierten sobre riesgo de descompensaciones y deshidratación",
+   "resumen": "Dengue y diabetes: especialistas advierten sobre riesgo de descompensaciones y deshidratación La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNElxaVJiek5oNnFMczgwU0tSNXgxZ25RN0wwc25aaDZlM2sxbEZNYVZCM2lxbEVCS1pRN2JXUXFYNTlkY3lLOGhQN1k5M1lUSDdNNE1FT3FubnlabjZNZlg2SzRZN3lZLXNTbllLVEtrdGdybWFjSy1aalNzZWYzMkpLaXVwTF9XZkFSb0VxZm5sQnRXZVR4bDJVU3J3YnVIdmZuZDRUaDZ4enY1THZZVTlXeUFnb3p6N2dvMlh1UWFUN1E3TWtJWVJhRG5fSkR1UmNadGI4a2FhQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Exintegrante de reality peruano impacta al confesar que lleva casi un año de celibato: “Estaba con 3, 4 o 5 mujeres a la semana”",
+   "resumen": "Exintegrante de reality peruano impacta al confesar que lleva casi un año de celibato: “Estaba con 3, 4 o 5 mujeres a la semana” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcEtqSllXNUhORDh4aDFmamhGOUl1cUM3RjBEWlRJS0RyVXFUYjFIR2UzREIzcDB0Z182dkROSmNFcC1USXJpamEtVEhIN1ExZ2swRHpVQXNyNXNVWFVTRWNOVGdUNTdEeGlPSFpLSzBZYU8zalo5R1BnYXhOWWo2Sk9wZW1ZbHFtMEVHVDNQQ2EweGZ1Q21SMFJNRHgwTGh4MWk1SlNMYUZ4NndfVDhhRUZ0UXV5dnpTbjE5aF9PclNUcG9oTFNBVThCaHNkMkdSMFBGaEpuRWEyN01qa3hUTG42SXZXT21oY1JkYjdMS1VHRjNTWjFJMkNiY3Q1V2FVUjF0NGt3Unk3bTTSAZACQVVfeXFMTTIyMTdhU1UtWXhmZ094RVlUbE1wN1k0NlY1Z1pXZHQzV0poUEtLQWs5STNEbzE0YjRqMUtULWlYOHhRZHRORl9xNnBDdFpmX3VnNExJVlN5Tlo5b2V4enFCSTIxaXhSdWFpYXJlMDJmeGFlWWdDRDJmaHd2UFBidHFrMS02VjFuRFRVd05BWkRndUl2aTkxOGNDOXdJTFdXVXhXNjZzNHN0VEltSWZhYjBhNVhvU3gzQUUyYzU3bjFxNUtEY2pQYXk4NUlMVVlTWmlOaEZ2R0lQSHZuaElMSWRwbUdhUkdZUTNLOWlqTnBmWDFUalFubjRFTC1QSVRZOUI4MnZkdFR1NUZYeGMwUnA?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Noelia Márquez, pareja de Austin Palao en reality chileno, rompe en llanto tras sentirse humillada: “Persona sin sentimiento”",
+   "resumen": "Noelia Márquez, pareja de Austin Palao en reality chileno, rompe en llanto tras sentirse humillada: “Persona sin sentimiento” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNa3RCNDEzdXJWSE1XRHUyR18tNmJNSzBGVDFQZW9RMWhBemM4SXpoNkJkSHQzWGowOXBIMHJlR25mOGNRNERwTkFpY0JXN0luMEJIQTRWTFF2OGtBX2RRUktVWHFOMHRsdnc0X0Q3T2hkRU12WG56bUNaaDBHQldaZXNqTWlKdkcxMVNmc2cxclJiY0hJWVBfdEdaUkJPLUJSZ2FaTUJJcm84TFNheE1nTTNYNGowMW5taXUxWExzZ0FxMUJiMXB3aUJ1a0x5aHdzWnQzaGpfeUx3ZnNOZE1MY2M3SDZRSVJub2JzeVFjcXpubVNiWl83TEpCSjFCTnBWSUxGd3lYRGtKd9IBjwJBVV95cUxOcTM2NFVmRWtCZlhWanM4aTlGYzNxUlBVdzdwbmdJejZidGlZZVAzQzB1cExyUUxzcnU4Mkx6WGRhMWJTcEdzaGs4NlROenFfTThHdmljMGQzTl9SbzVhVWRwTlNhV3h6ZkNUWXBkQjB3bjRpOVZ2azFVX0YyY3pEbkJ3QmZHZFR4NDZQUFl1QkRHaDJ0Q0hWZzhHMW9lTFprRUlycnVwRjdyMDRsdkViX2RFY2NFaldtTUs2Q3BZTTlIaVhLbDFZX1lHdFV6OU13NjBZdUYyR1Y1NnlQOHZXWDJwUEU5VjdBeGlXeVpUQVg1SzdnVjByZEhxc1A5emU1dldVQklIcHFRT3htT2xB?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Metropolitano tendrá servicios especiales por Navidad: revisa qué rutas operarán el 24 y 25 de diciembre",
+   "resumen": "Metropolitano tendrá servicios especiales por Navidad: revisa qué rutas operarán el 24 y 25 de diciembre La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ2xkZzJSdm9mS1dHT1BSZHZ3bnFybXJMR2s3b2prUmJPRVNHTWFtNFk1YmpWSmNwa1BsbGJiNDUyTmx5NVMwdHhFLXg5cFpNLXVHaFI5LVktT2xVWmh0NlJkQ0lSS2xzclJGSnpudnRJeUpNYnN6MXVpZlhCQ1BTZnFwVjlueHJmekN4ZHpYbndhYTMxOEJLWGw0RmN0MlRzYWItSi1wWUdhSlBaVWdlZVMwc090b2hlV2g4Qk9nSmNtcHp4aTl5dG1TaFVEWnNOa2pjT2pMWFdLZHpTZG9sVDlCckRLSzlSeWfSAe8BQVVfeXFMT3Noc19FZ3Q2UmxmNVpId3BXS2RjcEY5dHZFcXVMMHpFbTZBOV8taFFxVWZnaTdoMW4xdlFtMmVQbTY5SmgxWVFiWVpGSG5PVENHeHNsdFBKUmRlT2RTWktMSTFYd091RTh4bTlSSjVMc1AteG52UVZLSnhId3RhX0FfWDhkU3JwU2lVYzRkWUJvd2JsU1NhaGxBMHFadVhUNGp3dEUzT2FMMFNCZFJ3X3JvcWVpd0cwZF9fSGRzelZ6RjRMcW01ei11S3VKVFdOM2JMclAxcWpCRjlxM0NsUDVKNEtMeTQ4YXVON25VdUk?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Provías Nacional del MTC adjudicó carretera en Puno por S/217 millones a empresa investigada del Club de la Construcción",
+   "resumen": "Provías Nacional del MTC adjudicó carretera en Puno por S/217 millones a empresa investigada del Club de la Construcción La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVUFNbW1xX0picF9ERGxtaDhXYXludDhCMHoyZzl0SFhKYmtpQkNoTnl0aFBwQVZ4SllFUDBmQ1dmNE92QzhFRlpQWVlwbVg0M2xfXzlHQ3YxWlN3VmRkN1BzSll0N3dpWTB1OHUtSVdkSmdXNDZ2N1BSQ21HTGk0WnVjdW12Z25NYmRNakpsc3pxRFV3eUVNV0V3eW9tcTZlSzBGQlRTUjNfb0Q4NWNtdmZyRmFjYzMyRG5tVm4tSm45ZHZNNVBucl9fZ0JOZ1RZZ2pOMmNjVEpXampybzF6Njloem9oZk5uNmVkZ1ZOcTFHdk0tcHFPcjBtbl8wdnYteXcycDdEWdIBjAJBVV95cUxNUFNlV3NZUEx6ZFJqazdmVXlEVjNoLWI1MU82dm02MzNmV3RQaTJLM0hBYTJMV3dFN3FZSFdweTVDazk4XzY4ZW02ZHZwNXRoZnBweTh0a2hFZl9fcmsxaUhDaXVMc3VWN2U3b0dMQXNxakdjbGFjMWlsR2NmNVdJX1ZoV0dxdk94RVhZRVNELUNpRFpDTnlWQnZtbGN2em0xM0paR18tYXFQV1JnY0Q2cVlXVkpHWTBNZFZkSC1RY1pDeVg3aTNMbGp6THc0R1k3YVZRa2FVbnluX3VBN2tVVUdNcmJ0Zks4cC1MQnQ1ZjJwa3FKaElVZnRteXlYNXIzcXE3NEhXMGVFcHBy?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Magistrado del TC advierte que Ley de Amnistía puede generar “una situación de impunidad”",
+   "resumen": "Magistrado del TC advierte que Ley de Amnistía puede generar “una situación de impunidad” La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONkhfV1BkQ3VnOGk5bEVZbmFtQV9Zc0hBN0NWSHg5eU1heGJQa1RWVGQ0cGUtQWdmU25mUmtsUVFfSDJpMzA2d0FLekkwa0hnZ05SZHd4enZRZnlhUGY3SXVOaXRxRG1sY0ZyUGFXNzJBX3dFS3BUbkpjdWc2UUgtYkZDOVk3VEY3bG9yMGM0RVlNeDZlWnFBc25xdHpYOURrS1FRTjB5VzNuX20zZGJsTW1nMW9YMzBPR0tXcmRIWjdRQVFRdXc2UXdPNGJwNElFMy04TkkwYkpJeHZOV2duOVZGY1NCbnNZQ1VjVWxIbzFSSmNSVDdDONIB_gFBVV95cUxQNkNDYkZEaGRXVlFMZEdIR2JtcFA1MXhtVTNaMFRaM3RlMnFRdmc2VW5FTTNzaE1pdFZLQWZIS3RqT21Na2NrWTJQQnlPd3RNY1JPX3h5dVZYOGZ1NndJWmhoLUJFMS1sUDVybVd0VzRvNEk2clBwOUJUYlA5NUQyU0lUMTRSeWx1Yk1yNnVWc3lFdklheTZ2M2NWWGw2ZmRULTRURnB5U1lPdnNxWDNyd2xmRVpkZkJmaTVVSDQwOUc1cmRPUzJfVlVwdTZxeGlvLUdRam5qdHJzQVYyWDFkVDlPTWhUWm5RVTR2QkVaYzlGVTVLcWotVHh1RG12dw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "La mayoría del TC concluye que la Ley de Amnistía trasgrede el derecho a la verdad y la justicia",
+   "resumen": "La mayoría del TC concluye que la Ley de Amnistía trasgrede el derecho a la verdad y la justicia La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPalNQZUZsLWRrYmJ6OEtqQ21UUURqWVUwRXFOSElWcmpJV05QZFJrckExVlMwRUNFcXJJS051SUZjdGdkQXJEemZ2WUQ3NTNKRE5LdGF4NHRpV3k5V3BlZTJMdDhsTVhkOU5Qa0JsbHU1QzB0MUFsQVhKRGJSV1BabWQ0Rkc5Rl9wUlNHc19QOHlEbncwdnRvUGtMYUdxeDJ4OUhZcmtSR1U4TzdWc3A0eUJUeXZNM3VjRDZqUGg4RTg5UUNTdE0yZWNZMGZ0RENhU0FYUFJQbVhHM2xsRkJ5VzFzaVjSAeoBQVVfeXFMT3RyLUJUVTZuSGlYaE5aXzdrNXNJLTBvbXNVWEpyVEt5UktWV1dhZDdsVGcyOVBoWGNjYlFNZUJEYm13Y3ozd2pMcFdzNnk2Y21NejN2YUhyQm9kNl9rYjJfcHM5NzRzZHVUaXRiTnNacklLYklGc21kcEgxanVzNUp5RFBwV1VrODczVWxjOUdHcUxQcTJ0RWx3dzFvLWJZN0ZkUUxLUFcxQ2dWaE1Wa01kTEtoSDFwbFU5YTl3djk2SDJFU1JKUXlZVlRsLUFhbmRTZDJDSXljd0pBM1U5TktjTWotMEFmdTVR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Cerca de 10 mil niños y adolescentes ya recibieron la primera dosis de la vacuna contra el dengue, dice ministro de Salud",
+   "resumen": "Desde Cieneguilla, Luis Dyer remarcó que se habilitaron 60 centros de vacunación y que los ciudadanos pueden acercarse al punto más cercano, independientemente del distrito donde reside.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/gobierno/cerca-de-10-mil-ninos-y-adolescentes-ya-recibieron-la-primera-dosis-de-la-vacuna-contra-el-dengue-dice-ministro-de-salud-noticia-1724262"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Donald Trump descartó una intervención militar en Cuba? Esto es lo que se sabe",
+   "resumen": "Donald Trump rebajó las expectativas ante una eventual intervención en Cuba porque, según indicó, \"no tiene petróleo\".",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/actualidad/donald-trump-descarto-una-intervencion-militar-en-cuba-esto-es-lo-que-se-sabe-noticia-1724264"
+    }
+   ]
+  },
+  {
+   "titulo": "CGBVP alerta que unidades de bomberos no se renuevan desde hace 40 años: \"Chile tiene 1 250 compañías y Perú solo 248\"",
+   "resumen": "El comandante Leonidas Telenta, director de Imagen y Prensa del CGBVP, brindó recomendaciones para evitar incendios en esta Navidad.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/cgbvp-alerta-que-unidades-de-bomberos-no-se-renuevan-desde-hace-40-anos-chile-tiene-1-250-companias-y-peru-solo-248-noticia-1724243"
+    }
+   ]
+  },
+  {
+   "titulo": "Estrenos de Películas hoy 24 de diciembre del 2026",
+   "resumen": "Estas son las películas que se estrenan hoy en Perú en las plataformas online de streaming. Revisa aquí la sinopsis, puntaje y trailer de los títulos de Netflix, Amazon Prime, Disney y Max.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/cine/cartelera/estrenos-de-peliculas-hoy-23-de-diciembre-del-2026-noticia-1724038"
+    }
+   ]
+  },
+  {
+   "titulo": "Calor y emergencia eléctrica: Empresas privadas también pueden cambiar sus horarios de trabajo, ¿qué deben cumplir?",
+   "resumen": "El Gobierno anunció que, desde el 1 de enero de 2027, los trabajadores del sector público tendrán un horario de 7:00 a. m. a 3:00 p. m. ¿Las empresas privadas también pueden adoptar esta medida? El abogado laboralista Jorge Tomaya lo explica.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/economia/economia/calor-y-emergencia-electrica-empresas-privadas-tambien-pueden-cambiar-sus-horarios-de-trabajo-que-deben-cumplir-noticia-1724249"
+    }
+   ]
+  },
+  {
+   "titulo": "Gino Vegas sobre el problema del aire acondicionado en el coliseo Lucha Fuentes: \"Hemos adquirido ventiladores industriales\"",
+   "resumen": "Gino Vegas, presidente de la Federación Peruana de Vóley, indicó que ningún coliseo de Lima tiene aire acondicionado.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/voley/mas-voley/liga-peruana-de-voley-gino-vegas-presidente-de-la-federacion-peruana-de-voley-sobre-el-problema-del-aire-acondicionado-en-el-coliseo-lucha-fuentes-hemos-adquirido-ventiladores-industriales-noticia-1724256"
+    }
+   ]
+  },
+  {
+   "titulo": "Breña: panaderías registran largas filas para hornear los pavos y lechones de la cena de Navidad",
+   "resumen": "El local La Liguria, ubicado en la cuadra 2 de la avenida Arica, atiende al público desde las 6:00 a.m. y recibe pavos hasta las 7:00 u 8:00 p. m.. El servicio de aderezo y horneado cuesta entre S/ 70 y S/ 80, según el peso o la cantidad.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/videos/encendidos/brena-panaderias-registran-largas-filas-para-hornear-los-pavos-y-lechones-de-la-cena-de-navidad-noticia-1724250"
+    }
+   ]
+  },
+  {
+   "titulo": "El peculiar anuncio navideño del Atlético de Madrid que apunta contra la inteligencia artificial [VIDEO]",
+   "resumen": "El club rojiblanco presentó un cortometraje protagonizado por un hombre mayor y un androide, con el que reivindica las emociones humanas frente al avance de la tecnología.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/futbol-mundial/atletico-de-madrid-y-su-anuncio-de-navidad-2026-la-historia-con-la-que-cuestiona-a-la-inteligencia-artificial-video-noticia-1724252"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cómo se puede utilizar la inteligencia artificial para prevenir inundaciones a causa del Fenómeno El Niño?",
+   "resumen": "Especialistas remarcaron la importancia de incorporar herramientas de IA en las labores de prevención ante el fenómeno climático y facilitar la comunicación entre autoridades y la población para atenuar riesgos.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/como-se-puede-utilizar-la-inteligencia-artificial-para-prevenir-inundaciones-a-causa-del-fenomeno-el-nino-noticia-1724236"
+    }
+   ]
+  }
+ ]
+}
