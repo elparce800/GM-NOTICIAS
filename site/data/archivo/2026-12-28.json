@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T09:40-05:00",
+ "actualizado": "2026-12-28T10:23-05:00",
  "modo": "titulares",
  "total_titulares": 256,
  "medios": [
@@ -18,15 +18,31 @@
  ],
  "noticias": [
   {
-   "titulo": "Cuba rompe relaciones diplomáticas con Estados Unidos tras el ataque militar en La Habana",
-   "resumen": "La decisión fue anunciada por el canciller de Cuba Bruno Rodríguez horas después del ataque militar de Estados Unidos contra instalaciones en el puerto de La Habana. El Gobierno cubano sostuvo que la ruptura diplomática no busca escalar el conflicto, sino evitar nuevas tensiones con Washington.",
+   "titulo": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 28 de diciembre de 2026",
+   "resumen": "El monitoreo tectónico continúa activo en todo el país debido a su ubicación en el Cinturón de Fuego del Pacífico. Revisa aquí los movimientos sísmicos más recientes confirmados por el IGP al inicio de este lunes 28 de diciembre",
    "seccion": "Perú",
    "importancia": 5,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/centroamerica/cuba-rompe-relaciones-diplomaticas-con-estados-unidos-tras-el-ataque-militar-en-la-habana-noticia/"
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-funvisis-cual-fue-la-magnitud-epicentro-y-hora-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
     },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-28-de-diciembre-epicentro-del-sismo-segun-csn-live-3777"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/28/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-28-de-diciembre-de-2026/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. tras ataque militar en La Habana",
+   "resumen": "El canciller cubano, Bruno Rodríguez, comunicó la decisión horas después del ataque militar de Estados Unidos contra instalaciones ubicadas en el puerto de La Habana.",
+   "seccion": "Perú",
+   "importancia": 5,
+   "enlaces": [
     {
      "medio": "RPP",
      "url": "https://rpp.pe/mundo/actualidad/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-militar-en-la-habana-noticia-1724666"
@@ -37,39 +53,7 @@
     },
     {
      "medio": "El País",
-     "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
-    }
-   ]
-  },
-  {
-   "titulo": "Temblor en EE.UU. EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el USGS",
-   "resumen": "Consulta los últimos temblores registrados hoy, lunes 28 de diciembre de 2026, en EE.UU., según el reporte oficial del Servicio Geológico de Estados Unidos (USGS), con información sobre California, Nueva York, Texas, Hawái, Georgia, Alaska y otros estados.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-27-y-28-de-diciembre-de-2028-y-reportes-de-los-ultimos-sismos-segun-el-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
-    },
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-28-de-diciembre-epicentro-del-sismo-segun-csn-live-3777"
-    }
-   ]
-  },
-  {
-   "titulo": "Temblor en Venezuela hoy, lunes 28 de diciembre: reporte de epicentro según la FUNVISIS",
-   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-ultimo-sismos-27-y-28-de-diciembre-2026-reporte-de-magnitud-epicentro-y-hora-segun-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/"
-    },
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-27-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3775"
+     "url": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html"
     }
    ]
   },
@@ -90,18 +74,18 @@
    ]
   },
   {
-   "titulo": "Papa León XIV sigue de cerca la situación en Cuba tras el ataque militar de EE. UU",
-   "resumen": "El papa León XIV sigue la situación en Cuba \"con atención\", según una breve declaración de este lunes del portavoz vaticano, Matteo Bruni, tras los ataques de Estados Unidos a instalaciones en el puerto de La Habana.",
+   "titulo": "Temblor en Perú, hoy 28 de diciembre: magnitud y epicentro del sismo según IGP",
+   "resumen": "Actualización EN VIVO del último sismo en Perú hoy, lunes 28 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/actualidad/el-papa-leon-xiv-sigue-con-atencion-la-situacion-en-cuba-estados-unidos-vaticano-donald-trump-ultimas-noticia/"
+     "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-en-vivo-27-al-28-de-diciembre-de-2026-y-reportes-de-los-ultimos-sismos-segun-el-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/"
     },
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/mundo/actualidad/papa-leon-xiv-sigue-de-cerca-la-situacion-en-cuba-tras-el-ataque-militar-de-ee-uu-noticia-1724663"
+     "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-27-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3775"
     }
    ]
   },
@@ -118,6 +102,22 @@
     {
      "medio": "Caretas",
      "url": "https://caretas.pe/politica/gobierno-de-keiko-fujimori-declara-en-emergencia-el-sistema-electrico-del-peru-hasta-mayo-de-2027-por-el-nino-que-medidas-regiran/"
+    }
+   ]
+  },
+  {
+   "titulo": "Papa León XIV sigue de cerca la situación en Cuba tras el ataque militar de EE. UU",
+   "resumen": "El papa León XIV sigue la situación en Cuba \"con atención\", según una breve declaración de este lunes del portavoz vaticano, Matteo Bruni, tras los ataques de Estados Unidos a instalaciones en el puerto de La Habana.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/actualidad/papa-leon-xiv-sigue-de-cerca-la-situacion-en-cuba-tras-el-ataque-militar-de-ee-uu-noticia-1724663"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/papa-leon-xiv-sigue-de-cerca-la-situacion-en-cuba-luego-del-ataque-militar-de-estados-unidos-noticia/"
     }
    ]
   },
@@ -170,24 +170,8 @@
    ]
   },
   {
-   "titulo": "Cuba confirmó un herido tras el ataque de Estados Unidos",
-   "resumen": "El mandatario de Cuba, Miguel Díaz-Canel, señaló que los aviones militares estadounidenses que atacaron esta madrugada La Habana, provocaron también daños a “la infraestructura” de “una instalación del sistema empresarial de las Fuerzas Armadas Revolucionarias”.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/mundo/norteamerica/cuba-confirma-un-herido-tras-el-ataque-de-eeuu-noticia-1724650"
-    },
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/cuba-confirmo-un-herido-tras-el-ataque-de-estados-unidos-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Díaz-Canel confirma un herido y \"daños\" por el ataque de EE. UU. contra Cuba y habla de \"golpe limitado\"",
-   "resumen": "MADRID, 28 Dic. (EUROPA PRESS) - El presidente de Cuba, Miguel Díaz-Canel, confirmó este lunes un herido y \"daños\" en una instalación… The post Díaz-Canel confirma un herido y \"daños\" por el ataque de EE. UU. contra Cuba y habla de \"golpe limitado\" appeared first on Caretas .",
+   "titulo": "Cuba: Díaz-Canel confirma un herido y \"daños\" por el ataque de EE. UU.",
+   "resumen": "MADRID, 28 Dic. (EUROPA PRESS) - El presidente de Cuba, Miguel Díaz-Canel, confirmó este lunes un herido y \"daños\" en una instalación… The post Cuba: Díaz-Canel confirma un herido y \"daños\" por el ataque de EE. UU. appeared first on Caretas .",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
@@ -218,6 +202,22 @@
    ]
   },
   {
+   "titulo": "Cuba confirmó un herido tras el ataque de Estados Unidos",
+   "resumen": "El mandatario de Cuba, Miguel Díaz-Canel, señaló que los aviones militares estadounidenses que atacaron esta madrugada La Habana, provocaron también daños a “la infraestructura” de “una instalación del sistema empresarial de las Fuerzas Armadas Revolucionarias”.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/cuba-confirmo-un-herido-tras-el-ataque-de-estados-unidos-noticia/"
+    },
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+    }
+   ]
+  },
+  {
    "titulo": "◉ Link oficial Bono FEN de S/200: Consulta aquí con DNI si eres beneficiario, cuándo pagan y cómo cobrar el subsidio del Midis",
    "resumen": "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla. Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
    "seccion": "Perú",
@@ -230,6 +230,38 @@
     {
      "medio": "Infobae Perú",
      "url": "https://www.infobae.com/peru/2026/12/24/bono-fen-de-s200-link-ya-se-puede-consultar-con-dni-para-saber-si-cobraras/"
+    }
+   ]
+  },
+  {
+   "titulo": "Bono FEN de S/200: consulta si estás en la lista de beneficiarios y cuándo podrás cobrar el subsidio",
+   "resumen": "La ayuda alcanza a adultos en pobreza o pobreza extrema de 344 distritos afectados por el fenómeno El Niño, según los criterios de riesgo establecidos en los decretos supremos que declararon la emergencia",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/mix/respuestas/bono-fen-de-s200-consulta-el-padron-y-verifica-si-te-corresponde-el-subsidio-y-en-que-fecha-cobrar-nnda-nnrt-noticia/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/28/bono-fen-de-s200-consulta-si-estas-en-la-lista-de-beneficiarios-y-cuando-podras-cobrar-el-subsidio/"
+    }
+   ]
+  },
+  {
+   "titulo": "China condena el ataque de EE. UU. contra Cuba: \"Amenaza la paz y la seguridad en Latinoamérica\"",
+   "resumen": "MADRID 28 Dic. (EUROPA PRESS) - Las autoridades de China condenaron este lunes el ataque perpetrado por Estados Unidos contra Cuba y… The post China condena el ataque de EE. UU. contra Cuba: \"Amenaza la paz y la seguridad en Latinoamérica\" appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/mundo/china-condena-el-ataque-de-ee-uu-contra-cuba/"
+    },
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2026-12-28/china-insta-a-ee-uu-a-detener-un-ataque-a-cuba-que-amenaza-la-paz-y-seguridad-en-america-latina.html"
     }
    ]
   },
@@ -250,194 +282,194 @@
    ]
   },
   {
-   "titulo": "Senadores de JP, PBG, Ahora Nación y RP piden convocar al ministro de Salud, Luis Dyer ante el Pleno",
-   "resumen": "Senadores de las bancadas de Juntos por el Perú (JP), Podemos Perú (PBG), Ahora Nación y Renovación Popular (RP) solicitaron al presidente del Congreso, Miguel Ángel Torres, ampliar la Primera Legislatura Ordinaria del periodo 2026-2027 para convocar al ministro de Salud, Luis Dyer Fernández, ante e",
+   "titulo": "John Leguizamo, sobre su papel en ‘La Odisea’: “Es la apoteosis de mi carrera”",
+   "resumen": "",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/congreso/senadores-de-juntos-por-el-peru-buen-gobierno-ahora-nacion-y-renovacion-popular-piden-convocar-al-ministro-de-salud-luis-dyer-ante-el-pleno-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mag/fama/celebs/john-leguizamo-sobre-su-papel-en-la-odisea-es-la-apoteosis-de-mi-carrera-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Colombia aplaude “la acción militar” de Estados Unidos contra “el régimen cubano”",
-   "resumen": "Tras los ataque contra las instalaciones militares de Cuba, Abelardo de la Espriella declaró “respañdar con firmeza la determinación de Donald Trump”",
+   "titulo": "Escenario político 2027: Estos son los casi 40 partidos perderían la inscripción y los 20 que mantienen vigencia",
+   "resumen": "Especialista José Tello advierte que podemos volver a escenas del pasado de ver a agrupaciones ofrecer productos a cambio de firmas, o que se podrán ver casos de compras de membretes legales vigentes.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/estados-unidos-ataca-cuba-colombia-aplaude-la-accion-militar-de-estados-unidos-contra-el-regimen-cubano-noticia/"
+     "url": "https://elcomercio.pe/politica/partidos/escenario-politico-2027-estos-son-los-casi-40-partidos-perderian-la-inscripcion-y-los-20-que-mantienen-vigencia-noticia/"
     }
    ]
   },
   {
-   "titulo": "Horóscopo de HOY, lunes 28 de diciembre 2026: predicciones por signo en el trabajo y el amor",
+   "titulo": "Trump dice que Marco Rubio habló con el liderazgo de Cuba la noche del ataque a La Habana",
+   "resumen": "Donald Trump informó que Marco Rubio mantuvo contactos con dirigentes de Cuba la misma noche de la ofensiva militar contra La Habana, aunque no precisó con quiénes habló ni si hubo acuerdos. Trump señaló que su secretario de Estado les presentó la propuesta de Washington para el futuro de la isla.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-ataca-cuba-trump-dice-que-marco-rubio-hablo-con-el-liderazgo-de-cuba-la-noche-del-ataque-a-la-habana-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Horóscopo hoy, lunes 28 de diciembre: predicciones de amor y trabajo según tu signo zodiacal",
    "resumen": "Horóscopo hoy, lunes 28 de diciembre del 2026: Conoce lo que te deparan las estrellas en el trabajo, negocio y amor, según los signos del zodiaco.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-en-vivo-y-predicciones-gratis-lunes-28-de-diciembre-2026-segun-tu-signo-zodiacal-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia/"
+     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-lunes-28-de-diciembre-lee-aqui-las-predicciones-para-tu-signo-zodiacal-noticia-2/"
     }
    ]
   },
   {
-   "titulo": "Lluvias intensas en Perú HOY: revisa qué regiones están en alerta roja según el Senamhi",
-   "resumen": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
+   "titulo": "Trump asegura que Cuba ha desarrollado un programa de armamento con drones y misiles",
+   "resumen": "Donald Trump sostuvo que el supuesto arsenal de Cuba representaba una amenaza para la seguridad de su país y afirmó que incluía drones, misiles y vehículos submarinos no tripulados de alta sofisticación. Washington utilizó ese argumento para justificar la operación militar contra instalaciones en el",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/"
+     "url": "https://elcomercio.pe/mundo/eeuu/trump-asegura-que-cuba-ha-desarrollado-un-programa-de-armamento-con-drones-y-misiles-noticia/"
     }
    ]
   },
   {
-   "titulo": "Filósofo, Platón: “La pobreza no viene por la disminución de las riquezas, sino por la multiplicación de los deseos”",
-   "resumen": "Filósofo, Platón: “La pobreza no viene por la disminución de las riquezas, sino por la multiplicación de los deseos”",
+   "titulo": "“Yes, Virginia, there is a Santa Claus”",
+   "resumen": "“La confianza debe convertirse en obras terminadas, empleo formal y precios estables”, opina Francine Lima, Head of Corporate Banking en Citi Perú.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/que/filosofo-platon-la-pobreza-no-viene-por-la-disminucion-de-las-riquezas-sino-por-la-multiplicacion-de-los-deseos-tdpe-noticia/"
+     "url": "https://elcomercio.pe/economia/dia-1/yes-virginia-there-is-a-santa-claus-por-francine-lima-citi-peru-opinion-noticia/"
     }
    ]
   },
   {
-   "titulo": "“Avengers: Doomsday” lidera la taquilla y se convierte en uno de los mayores éxitos del 2026",
-   "resumen": "La nueva película de Marvel acumula 1.545 millones de dólares en todo el mundo tras dos fines de semana en cartelera y consolida el liderazgo de Disney.",
+   "titulo": "El Niño azotará EE.UU. durante los primeros días de 2027: estas son las zonas que verán lluvias récord, inundaciones y nevadas",
+   "resumen": "Conoce el pronóstico del clima en Estados Unidos para enero de 2027. El Niño podría provocar lluvias intensas, inundaciones, tormentas y nevadas en Florida, el norte y el oeste del país.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/cine/avengers-doomsday-lidera-la-taquilla-y-se-convierte-en-uno-de-los-mayores-exitos-del-2026-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mag/usa/local-us/el-nino-azotara-eeuu-durante-los-primeros-dias-de-2027-las-zonas-que-veran-lluvias-record-inundaciones-y-nevadas-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "México condena el ataque militar de EE.UU. contra Cuba y exige respeto a su soberanía",
-   "resumen": "Claudia Sheinbaum exigió respeto a la soberanía cubana y defendió el levantamiento del embargo estadounidense ante la escalada militar en el Caribe.",
+   "titulo": "Estados Unidos ataca Cuba EN VIVO: todo lo que se sabe de las dos explosiones en La Habana y minuto a minuto",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el ataque destruyó instalaciones militares y un astillero naval en el puerto de La Habana, donde, según Washington, Cuba desarrollaba drones y misiles ofensivos",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/mexico/mexico-condena-el-ataque-militar-de-estados-unidos-contra-cuba-y-exige-respeto-a-su-soberania-claudia-sheinbaum-donald-trump-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-en-vivo-hoy-explosiones-en-la-habana-donald-trump-miguel-diaz-canel-y-mas-noticias-lbposting-noticia/"
     }
    ]
   },
   {
-   "titulo": "Núñez Feijóo pide contención y respeto al derecho internacional y transición pacífica en Cuba",
-   "resumen": "El ganador de las recientes elecciones españolas afirmó estar preocupado por la población civil cubana y abogó por una solución pacífica para la reciente escalada",
+   "titulo": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales",
+   "resumen": "Llegamos a un año marcado por la competencia de procesadores, la carrera espacial y el peligro de ciberataques. La medicina sería uno de los campos de la inteligencia artificial con “aportes claros y directos”. También se celebrarán 20 años del iPhone",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/actualidad/estados-unidos-ataca-cuba-nunez-feijoo-pide-contencion-y-respeto-al-derecho-internacional-y-transicion-pacifica-en-cuba-noticia/"
+     "url": "https://elcomercio.pe/tecnologia/actualidad/la-tecnologia-en-el-2027-y-un-reto-para-la-ia-el-proximo-ano-deberia-realmente-resolver-problemas-reales-inteligencia-artficiali-noticia/"
     }
    ]
   },
   {
-   "titulo": "Netflix arranca el 2027 con un thriller de seis episodios que te hará dudar de quién es quién: así es “El gemelo”",
-   "resumen": "Descubre de qué trata \"El gemelo\", cuándo llega a Netflix, cuántos episodios tiene y quiénes acompañan a Jamie Dornan en su doble papel. Toma nota antes de darle play.",
+   "titulo": "Los hitos de negocio del 2026: compra de Entel, inversiones en cartera y decisiones que marcaron la agenda económica",
+   "resumen": "Desde la adquisición de Entel y Cementos Pacasmayo hasta la emisión de bonos en dólares más alta en la historia del país, el año estuvo marcado por operaciones empresariales y anuncios de inversión de gran escala. En el frente internacional, los cambios en la política arancelaria de Estados Unidos y",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/fama/que-ver/el-gemelo-de-que-trata-y-fecha-de-estreno-guia-completa-de-la-serie-de-netflix-the-twin-nnda-nnlt-noticia/"
+     "url": "https://elcomercio.pe/economia/dia-1/los-hitos-de-negocio-del-2026-compras-inversiones-y-decisiones-que-marcaron-la-agenda-economica-hitos-empresariales-noticia/"
     }
    ]
   },
   {
-   "titulo": "Parece sacado de una película apocalíptica: así luce el estadio de Gremio donde Boca ganó su última Libertadores",
-   "resumen": "El Olímpico Monumental de Porto Alegre, escenario de la consagración xeneize ante Gremio en 2007, hoy luce irreconocible, cubierto de maleza y en ruinas.",
+   "titulo": "Veterinarios expertos en perros confirman 4 señales de ansiedad por separación en canes grandes",
+   "resumen": "La ausencia de los tutores puede generar pánico real en mascotas de gran porte. Estas son las señales de alerta más comunes y los cambios prácticos en su rutina para recuperar su bienestar.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-mundial/boca-juniors-asi-luce-el-estadio-de-gremio-donde-el-xeneize-gano-su-ultima-copa-libertadores-juan-roman-riquelme-noticia/"
+     "url": "https://elcomercio.pe/respuestas/que/veterinarios-expertos-en-perros-confirman-4-senales-de-ansiedad-por-separacion-en-canes-grandes-tdpe-noticia/"
     }
    ]
   },
   {
-   "titulo": "Sistema eléctrico en el Perú en emergencia: apagones por calor no se compensarán desde enero del 2027",
-   "resumen": "El Gobierno peruano publicó el decreto que declara en emergencia el sistema eléctrico nacional del 1 de enero al 31 de mayo de 2027. De acuerdo con la disposición, en las zonas más calientes, las distribuidoras no pagarán compensaciones por los cortes no programados que provoquen las altas temperatu",
+   "titulo": "Meta acelera la adopción de la encriptación postcuántica en sus sistemas críticos y productos como WhatsApp",
+   "resumen": "La compañía tecnológica espera completar el proceso a finales del 2027. Ya se viene aplicando a la protección del servicio contra ataques de almacenamiento y descifrado posterior",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/sistema-electrico-en-el-peru-en-emergencia-apagones-por-calor-no-se-compensaran-desde-enero-del-2027-l-ultimas-noticia/"
+     "url": "https://elcomercio.pe/tecnologia/ciberseguridad/meta-acelera-la-adopcion-de-la-encriptacion-postcuantica-en-sus-sistemas-criticos-y-productos-como-whatsapp-inteligencia-artificial-noticia/"
     }
    ]
   },
   {
-   "titulo": "Isabela Merced vuelve a Perú para realizar un viaje a Cusco junto a Odeya Rush",
-   "resumen": "Las artistas aparecen en una fotografía tomada en el mirador de Cuyo Chico, en Pisac, donde lucieron coloridos atuendos vinculados a la cultura peruana.",
+   "titulo": "Empieza el 2027 con terror: “Werwulf” es la película de hombres lobo del director de “Nosferatu” que llega a los cines",
+   "resumen": "Te contamos de qué trata \"Werwulf\", la película de hombres lobo de Robert Eggers, quiénes actúan, cuándo llega a los cines y qué debes saber antes de verla.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tvmas/famosos/isabela-merced-vuelve-a-peru-para-realizar-un-viaje-a-cusco-junto-a-odeya-rush-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mag/fama/que-ver/werwulf-de-que-trata-y-fecha-de-estreno-guia-completa-de-la-pelicula-de-terror-licantropo-nnda-nnlt-noticia/"
     }
    ]
   },
   {
-   "titulo": "¿El 31 de diciembre es feriado o día no laborable? Esto dice la norma en El Peruano",
-   "resumen": "Hay que diferenciar entre un feriado o un día no laborable, pero ha comenzado a circular información confusa entre los ciudadanos",
+   "titulo": "Cuba niega cualquier contacto con Estados Unidos “antes, durante o después” del ataque en La Habana",
+   "resumen": "El canciller de Cuba, Bruno Rodríguez, rechazó las declaraciones de Washington sobre supuestos contactos con La Habana y aseguró que no hubo conversaciones entre ambos gobiernos antes, durante ni después del ataque de Estados Unidos en La Habana",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/cuando/sera-feriado-o-dia-no-laborable-el-31-de-diciembre-del-2026-esto-dice-la-norma-en-el-peruano-tdpe-noticia/"
+     "url": "https://elcomercio.pe/mundo/centroamerica/cuba-niega-cualquier-contacto-con-estados-unidos-antes-durante-o-despues-del-ataque-en-la-habana-noticia/"
     }
    ]
   },
   {
-   "titulo": "La advertencia de SANIPES sobre los peces muertos que se están encontrando en las playas de Lima en los últimos días",
-   "resumen": "La advertencia de SANIPES sobre los peces muertos que se están encontrando en las playas de Lima en los últimos días",
+   "titulo": "Trump anuncia “ataque de precisión” contra Cuba y advierte de golpes “más severos”",
+   "resumen": "Donald Trump confirmó que las fuerzas de Estados Unidos atacaron instalaciones militares y un astillero naval en La Habana, donde, según Washington, Cuba desarrollaba drones y misiles ofensivos. El mandatario advirtió que responderá con una ofensiva mucho más contundente si el Gobierno de Díaz-Canel",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/que/la-advertencia-de-sanipes-sobre-los-peces-muertos-que-se-estan-encontrando-en-las-playas-de-lima-en-los-ultimos-dias-tdpe-noticia/"
+     "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-trump-anuncia-ataque-de-precision-contra-cuba-y-advierte-de-golpes-mas-severos-noticia/"
     }
    ]
   },
   {
-   "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
-   "resumen": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos.",
+   "titulo": "¿Qué capacidad militar tiene Cuba para enfrentar una posible invasión de Estados Unidos?",
+   "resumen": "Cuba apostaría por la doctrina de la “Guerra de Todo el Pueblo” para enfrentar una eventual invasión de Estados Unidos, pero los analistas advierten que no toda la población se sumaría a la resistencia y que el armamento obsoleto, la limitada capacidad operativa y el deterioro logístico dificultaría",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tecnologia/actualidad/la-rareza-evolutiva-del-hoacin-el-pajaro-apestoso-amazonico-que-come-como-una-vaca-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Lluvias en Piura, La Libertad y Cajamarca: Continúa la amenaza en el norte durante hoy lunes 28 hasta el miércoles 30",
-   "resumen": "Pronostican lluvias intensas en Piura, Lambayeque, La Libertad y Cajamarca hasta el 30 de diciembre. Conoce las zonas con mayores acumulados.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/peru/lluvias-en-piura-la-libertad-y-cajamarca-continua-la-amenaza-en-el-norte-desde-hoy-lunes-28-hasta-el-miercoles-30-fenomeno-el-nino-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mundo/centroamerica/cuba-ante-una-invasion-de-estados-unidos-que-capacidad-militar-tiene-para-resistir-donald-trump-miguel-diaz-canel-noticia/"
     }
    ]
   },
@@ -450,18 +482,6 @@
     {
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3JkRlF6WndtR1dSeXNUVTJOTTk2dy11WHdHeXBiN05aR0ZsOHE3M0dOVkstVlVYekRMY0pJWWd4ZWZNTGtONFZIR1NTVUE5QU9YQ3JNZ2Fuazd5MDJjOHJjNW9uN3dUREcxODFhSlVXWWpiV2JaYWRDVElZNG1COVdPZFdCcUZEZHVzUGpLYjdOWVnSAZgBQVVfeXFMT2VJajhJMWJXWHc2N0NhcFVONmwwQkRDaXRsUnlOblM1dFExQU5YVWxzMkhmUU9HS0lmSXliZHZ4eEJsVlZCOFVOamNHOENUU2REMl9JVkZ0b3lCUXZxcnNSOWZ1cy12R1ZZUlp3V2JJTUgxSnhWQmYxWlpNYTVYNldORjVDaWs3SFpraFRSM3oybWdVREtHRlE?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Santiago y Lima, por José de Echave",
-   "resumen": "Santiago y Lima, por José de Echave La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGRONVB0TnplTmhWQkdjRHVWREpEREk4dWRlbU5xR2Z5ZTJSWkZCancyUFViZW1tS0I2a0NsS2drYUlEUEN3b3UwY1lSRzNLa0dKMkVDUG9YT3FoSzVVcnNlUFJWdnZqc182cU96WEVGSWpBVlRKUk5kZ2VyODItRXZiZGhuWEdXYTRsZdIBkgFBVV95cUxNd3hHVmRzMlR3N1piSmZqaE1DZWZoZjQ1Qk1aWjVTd0lFb0Z2MXhXYXBoTmcyM1NZeGtXUFFrcHpydExNZWJlUHk3eVg2MkFXN2lMU252bjljVjBXLUxFYjJlR1NTeHlhY2N6OFNpM3lkTUlDQUI3ZVFtVjdZcUM4NExTdVFoVVBQU3UwMEdacWlJUQ?oc=5"
     }
    ]
   },
@@ -486,6 +506,18 @@
     {
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNG1QVV8tZ2VZRUJ2dDZPd2VXc1ItYnNTV0ZlZzR6ZHlFc2NlZkJ6SkJTOW5iU0FXNWYxYmNJaFZabURNSTVvRG42WTdEa1BNcEJibWk5UHVYOWRqVERmYU1jYm14bDFDdTVDejlUekpZMkpLMk1BMi16TFFyS3ZOSVE1cnVhVFhwNXJuUWdJVGRjTzZKbFpDOW5pS29PSFA1Rk1SSGRpMXoyZk9NMVFF0gG0AUFVX3lxTE9OOUc2QTdJNEsyUko0dDQ2THhVRmRsdUJWNk5QbU5SSElWeUREQzdaQXJ5SXpINTRWSW9MbnZ6SW05bEJhYkY5MjVocEFLRXpIWEUtakhsUC1NNWRCN0U2Y2VVdG5Vd2NkbTVTWVRMblh0VGRfVml1LVdWTHRveTdpaXhWS3NZYTZySzJxN0xGSEpiQUxkX0lRTVgxWnFna3VtLWZiQnBTS2IzWkJQUHVZVE4zXw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Los peruanos necesitan rutas preparadas para huaicos",
+   "resumen": "Los peruanos necesitan rutas preparadas para huaicos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcVA5Y0NzdkJINzdDTVpPWVhDdU5rUU5KdXZmRDVneEM4U0lvTVlvNHRmQ1R4TUVWUDI3cUdfclBQTXdDckI2YXVWY0VyZmlnS0FGV3Zvcmg0c2pEZ05LeXZrVFRLYlFjcVUzaUVkUzE0U3JaY1VmRkY1LVlEZ1hOeV9Td0NIMVVKc285SURTOEhQekR2bFY4RGdvSERNN0JOOG1vUFRrUmRZYUVRUmRkbtIBtgFBVV95cUxQZ0tyODBLUkpBczhCeko3NFBxZ2dSeVVUNEprTnA5eVp2Z1JzVnhXdXNrUTRFbi1rN1pPUm5qZ3c5TjZsemRpSjY1a1JWaVFBblBlVVFCdnh6amtENTAzekpNeG5uamhaWlFrRXlhajk4VXBDMkFOWTBhMUx4YmZrRlJoRnJNRkxoV054WE1Hc3BuZFpmSFZ1aDdKSVFvMkU0Y3V1X2NlWWI3VkEtZ2g5UnF5c2d6QQ?oc=5"
     }
    ]
   },
@@ -546,6 +578,18 @@
     {
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVNINGEzWHVRQ2wwLUYzcW8yLXByY1ZaY1lkTGNPTkdpMGU3bDlQR3B6Ni1RV0xNbUV0cnpaN3Q4aFU3WEY0Nk8zeHZmSVJOVjZPbGhiNV84M3pmS2x6YTBfdTZuSktVRVYzNGYzSFVSeUcyVE50T1BaQ0ItM3NXVlBsQkJFaWJqYjZ5bUFtLUU1UGtaa2xic1RBZ9IBoAFBVV95cUxNbmx2bVh0TmNYTzFSdzJWVWhTSDducllQZmw0Y0xpRVhuMkpFcXVRTUEwVms1UEtRZDhJUVJHRzRNM2NYdWthU202YVVOM3N5V0hrSEtWVDV6OGN6YU9qUEg4c0ZzSGxRaFkxUWFHVTVhUDBiZnFLUURHdHBYWXNIOUdQMW1BRlNCZ2hEVWpRSU1wSFFIcnViM3pEbHM4QUtj?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Santiago y Lima, por José de Echave",
+   "resumen": "Santiago y Lima, por José de Echave La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGRONVB0TnplTmhWQkdjRHVWREpEREk4dWRlbU5xR2Z5ZTJSWkZCancyUFViZW1tS0I2a0NsS2drYUlEUEN3b3UwY1lSRzNLa0dKMkVDUG9YT3FoSzVVcnNlUFJWdnZqc182cU96WEVGSWpBVlRKUk5kZ2VyODItRXZiZGhuWEdXYTRsZdIBkgFBVV95cUxNd3hHVmRzMlR3N1piSmZqaE1DZWZoZjQ1Qk1aWjVTd0lFb0Z2MXhXYXBoTmcyM1NZeGtXUFFrcHpydExNZWJlUHk3eVg2MkFXN2lMU252bjljVjBXLUxFYjJlR1NTeHlhY2N6OFNpM3lkTUlDQUI3ZVFtVjdZcUM4NExTdVFoVVBQU3UwMEdacWlJUQ?oc=5"
     }
    ]
   },
@@ -634,18 +678,6 @@
    ]
   },
   {
-   "titulo": "Presidente de Panamá se solidariza con Peru por el FEN y anuncia envío de ayuda",
-   "resumen": "Presidente de Panamá se solidariza con Peru por el FEN y anuncia envío de ayuda La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUEcyYUVoZ0lxeVJKc2Z1ekY3UFJsWC1LYUNlbDFRU0ZMMnNWc2N6cTBIS2ltblViN1ZLUUZ4aEcwTnhuYUZMdGFvajFzTE93XzM2dXNhajk5VDBxQ2dWWVZkZlJIZmpob2tMaFY3RktpalZyYTR3YnBiblZ3WThqMVN6VnFQbVZrVV82NWFfVWUwLWVvczdaV3k1UE5SNUM3M1BLeVA1d3FmT1JKSm1NS2xISU1peDNaRFkya1RLSWJvYnRWbk1XU3BpM3RlNUFLckHSAdcBQVVfeXFMTzdBb0lraG54cHQ0bDBDSDUtdENEdG1KZWhxaHhWZkc1R0dBaFpSbmRrYjNLVkQtSlc2VElyUTQwcGM5cjJ3b0ctczhfMkNUN2hRaWV1RWpaUVQzejQwbkpFYjRjRmdfYXpWZ3ZiekhaajU3WjZ5OHdIQXZJdUpCZXhwQWttUzRiWmxNYXFSbjRkWnl6ZFAzTmoxeExBRjBlb0VLMXRmNmFPX29QV3lVejBfZk1weXNRQjJka1RSaVl6dXpYTlFXaTdKd0YwM1NLM3NBVTVQck0?oc=5"
-    }
-   ]
-  },
-  {
    "titulo": "Lima alcanza por primera vez en el año una sensación térmica de 40 °C y Senamhi revela qué distritos soportan el mayor calor",
    "resumen": "Lima alcanza por primera vez en el año una sensación térmica de 40 °C y Senamhi revela qué distritos soportan el mayor calor La República",
    "seccion": "Perú",
@@ -666,6 +698,18 @@
     {
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVl1aWRqMlpaX1kzTzRRU1JwUXFGYnp4a2JDRllDODhnSnRVODREdTNITV96V3pFZ3Y1YlhLWXRqMkx6eVJoQmtSVmxXdHpXZy1NbDI0dVlBaHRQekxLaXdveTFvekdkZzVFeFd3R3VCUFVrN3NONDlubExaeWcyb3BsV1NkODJWLWhiUTBfODdJSkNvNExybW1ubnJsWWVDZ2NR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Presidente de Panamá se solidariza con Peru por el FEN y anuncia envío de ayuda",
+   "resumen": "Presidente de Panamá se solidariza con Peru por el FEN y anuncia envío de ayuda La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUEcyYUVoZ0lxeVJKc2Z1ekY3UFJsWC1LYUNlbDFRU0ZMMnNWc2N6cTBIS2ltblViN1ZLUUZ4aEcwTnhuYUZMdGFvajFzTE93XzM2dXNhajk5VDBxQ2dWWVZkZlJIZmpob2tMaFY3RktpalZyYTR3YnBiblZ3WThqMVN6VnFQbVZrVV82NWFfVWUwLWVvczdaV3k1UE5SNUM3M1BLeVA1d3FmT1JKSm1NS2xISU1peDNaRFkya1RLSWJvYnRWbk1XU3BpM3RlNUFLckHSAdcBQVVfeXFMTzdBb0lraG54cHQ0bDBDSDUtdENEdG1KZWhxaHhWZkc1R0dBaFpSbmRrYjNLVkQtSlc2VElyUTQwcGM5cjJ3b0ctczhfMkNUN2hRaWV1RWpaUVQzejQwbkpFYjRjRmdfYXpWZ3ZiekhaajU3WjZ5OHdIQXZJdUpCZXhwQWttUzRiWmxNYXFSbjRkWnl6ZFAzTmoxeExBRjBlb0VLMXRmNmFPX29QV3lVejBfZk1weXNRQjJka1RSaVl6dXpYTlFXaTdKd0YwM1NLM3NBVTVQck0?oc=5"
     }
    ]
   },
@@ -706,18 +750,6 @@
    ]
   },
   {
-   "titulo": "Comando Vermelho, la red criminal brasileña que se extiende por la Amazonía peruana",
-   "resumen": "Comando Vermelho, la red criminal brasileña que se extiende por la Amazonía peruana La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVVNnV3o2Tkh6cXd4S2pDa184bF80YVFqRGtqUUpLTVlIX2JsNEQzS2FOTWxFNFNKMWJDM0NLYVF6bGR3R182emtoSTJkYURjMjE0TjJBZVBkVW1MbjZsbFVsdkxycE81Tko0OVpwWXJWZ1lxY3BzcFljQUdPaFdMS2V2VUtXTGNqZ1E5QzMxT3hwN21vWnRNRzRFdVJXRXJjWkd5MXhWam4zLVRJcUI1ZWNWYzVZWHM0Nnp0cE9sYXVnMzFrREh3OWZoVkdSQ3Y4SzIzM1pyN0w1dXJqWGhmUTNiMGdfZzjSAewBQVVfeXFMTy0zRXV2OFFuNFlmNWpJNW1adm0weXVFNjlDQlNvUTZFVjRHS0YzR0Q2YWNYXzlGazFVdXRvZmZYVGY3ZWNnbjZKbEh5RjR2bVhOMHlIUXJRanVUak1STFpESnpNRUhYNl9GekdJNTZ2bS14S3pRX19ERXU5aFRxOEhwM0pnYjJfdFowQ2hQVzVTZEprelB3em5QVVNaZ3o5UHdodU5BcUVuNGZkSlJ0WXpsMTNzY3Z2SlhWRUdMT1lQSUlMZU5MYUJIaEpLa0FtSlNBR0V2cmMtblRLTEJUcHhJQUY4Rktrbi0ydzE?oc=5"
-    }
-   ]
-  },
-  {
    "titulo": "“Acá no hay Defensa Civil”: vecinos de Chosica y Chaclacayo cargan sacos de arena por su cuenta tras intensa lluvia",
    "resumen": "“Acá no hay Defensa Civil”: vecinos de Chosica y Chaclacayo cargan sacos de arena por su cuenta tras intensa lluvia La República",
    "seccion": "Perú",
@@ -726,18 +758,6 @@
     {
      "medio": "La República",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUUVHZEZEMUVhal9XMFhfRTAzZk0teUNEX2g4SkRyMUpQQ08zS2luVzUwZmZ1cklHc3hBUUZ2azZYRHVFQU0zSk42N2NoRGhyZ1lMV2gtT3R6VWtWZXFzSUJYWldmbkNJY19zeWhKNTZZYTN3LTltdnFKdnJxaXV6aFhiUVJpM0ZCeTVlWnpfb3NlVTQ5UnJXeGxERFBPdW1ucjU5WGsxamN6SUp5Y25KelNwZkplU2pLTkJzcXAxSVF6aFNzYS0tY2pBQ1JXZWRyX0RDYm5TYkkwLWc3VF9BQS1XWjVlUlJFWHFQUTEtWWNka2lCa0HSAfsBQVVfeXFMUHlUVk5TOGtGMVh6ZldCTktGQmg3ZTBJcHZjUEg0WVlyc2tFQ1NpeGttdXVkWUxIa0toeHVvR0ZJZ0tfbXM4MVc2UUhtX1RZWmh4cTZjaWRNTW1yeDRxSTNNQVZVaENVWW9kWTlSNWZxWWNOVVhsNm9tNmRxbmwwSzRvMG9BSm5iTUd3RVdQY0Z1S2FaSXAxa2VrcEduYTRzV1BTX2lPbXdDYkNfYVA5VFVfbDZuRUhacTJpVFV1Ny1LNjNXUlVrWnNfSGQzemZJeDFXZVVuVWpLX2lydFVKNGJtRlRpYVpieFlFVjRkYk12WVBndmMxUGFHRms?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Inició el pago del Bono Extraordinario FEN de S/200: ¿quiénes pueden cobrarlo y cómo saber si soy beneficiario?",
-   "resumen": "El subsidio que busca reducir el impacto del fenómeno El Niño alcanzará a más de 2,5 millones personas de 344 distritos priorizados en todo el país. El Midis habilitó una plataforma web para consultar quiénes son beneficiarios.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/economia/economia/inicio-el-pago-del-bono-fen-de-s-200-quienes-pueden-cobrarlo-y-como-saber-si-soy-beneficiario-noticia-1724665"
     }
    ]
   },
@@ -754,26 +774,14 @@
    ]
   },
   {
-   "titulo": "Mejores apps de apuestas deportivas en Perú: comparativa 2027",
-   "resumen": "",
+   "titulo": "Premier League: Everton quiere volver a ganar ante Manchester City",
+   "resumen": "En la previa de Everton vs Manchester City, todo lo que tienes que saber de la cita que está prevista para mañana desde las 15:15 horas en el Hill Dickinson Stadium. El árbitro designado será Chris Kavanagh.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/apuestas-deportivas/publirreportaje/analizamos-las-mejores-apps-de-apuestas-deportivas-en-peru-noticia-1505195"
-    }
-   ]
-  },
-  {
-   "titulo": "SJL: delincuentes detonan cajero automático y se roban el dinero en avenida Gran Chimu",
-   "resumen": "Los responsables se habrían situado al costado del centro bancario y activaron un explosivo que causó el estallido y destruyó el vidrio protector, para luego llevarse el botín.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/lima/policiales/sjl-delincuentes-detonan-cajero-automatico-y-se-roban-el-dinero-en-avenida-gran-chimu-noticia-1724662"
+     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-everton-quiere-volver-a-ganar-ante-manchester-city-noticia-1724678"
     }
    ]
   },
@@ -790,14 +798,14 @@
    ]
   },
   {
-   "titulo": "Corte de agua en Lima hoy 28 de diciembre: Distritos y horarios afectados",
-   "resumen": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy.",
+   "titulo": "Inició el pago del Bono FEN de S/200: ¿a quiénes les toca cobrar y cuál es el link de consulta de beneficiarios?",
+   "resumen": "El subsidio que busca reducir el impacto del fenómeno El Niño alcanzará a más de 2,5 millones personas de 344 distritos priorizados en todo el país. El Midis habilitó una plataforma web para consultar quiénes son beneficiarios.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-28-de-diciembre-distritos-y-horarios-afectados-noticia-1724641"
+     "url": "https://rpp.pe/economia/economia/inicio-el-pago-del-bono-fen-de-s-200-quienes-pueden-cobrarlo-y-como-saber-si-soy-beneficiario-noticia-1724665"
     }
    ]
   }
