@@ -10,12 +10,13 @@ mensaje en el grupo.
 
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -27,14 +28,33 @@ LIMA = timezone(timedelta(hours=-5))
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 
 
-def armar_mensaje(edicion, hoy):
-    def linea(n):
-        return f'• <a href="{escape(n["enlaces"][0]["url"])}">{escape(n["titulo"])}</a>'
+DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
+NUMEROS = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"]
+LIMITE = 4096  # caracteres por mensaje de Telegram
 
-    partes = [f"<b>GM Noticias · {hoy.day} de {MESES[hoy.month - 1]}</b>", ""]
-    partes += [linea(n) for n in edicion["noticias"][:TITULARES]]
-    partes += ["", f'<a href="{PORTAL}">Ver todas las noticias en el portal</a>']
-    return "\n".join(partes)
+
+def visible(html):
+    """Texto que cuenta para el límite de Telegram: sin etiquetas ni enlaces."""
+    return unescape(re.sub(r"<[^>]+>", "", html))
+
+
+def armar_mensaje(edicion, hoy):
+    fecha = f"{DIAS[hoy.weekday()].capitalize()} {hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}"
+    cabecera = ["🗞️ <b>GM NOTICIAS</b>", f"📅 {fecha}", "", "🔥 <b>Lo más importante de hoy</b>", ""]
+    pie = ["━━━━━━━━━━━━━━", f'👉 <a href="{PORTAL}">Ver todas las noticias en el portal</a>']
+
+    bloques = []
+    for numero, n in zip(NUMEROS, edicion["noticias"][:TITULARES]):
+        enlace = n["enlaces"][0]
+        medios = len(n["enlaces"])
+        fuente = escape(enlace["medio"]) + (f" y {medios - 1} medio{'s' if medios > 2 else ''} más" if medios > 1 else "")
+        bloques.append(
+            f'{numero} <b><a href="{escape(enlace["url"])}">{escape(n["titulo"])}</a></b>\n'
+            f"      📰 <i>{fuente}</i>\n"
+        )
+    while bloques and len(visible("\n".join(cabecera + bloques + pie))) > LIMITE:
+        bloques.pop()
+    return "\n".join(cabecera + bloques + pie)
 
 
 def enviar(token, chat_id, texto):
@@ -64,7 +84,8 @@ def main():
         return
 
     hoy = datetime.now(LIMA).date()
-    if MARCA.exists() and MARCA.read_text().strip() == hoy.isoformat():
+    forzar = os.environ.get("TELEGRAM_FORZAR") == "true"  # prueba manual desde Actions
+    if not forzar and MARCA.exists() and MARCA.read_text().strip() == hoy.isoformat():
         print("Los titulares de hoy ya se enviaron a Telegram.")
         return
     edicion = json.loads(NOTICIAS.read_text(encoding="utf-8"))
