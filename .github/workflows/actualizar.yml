@@ -57,12 +57,21 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/actualizar.py
 
+      # Una vez al día: si ya se envió hoy (.telegram-enviado), no hace nada.
+      - name: Enviar titulares al grupo de Telegram
+        if: github.event_name != 'push'
+        continue-on-error: true  # si Telegram falla, la edición igual se guarda y publica
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/telegram.py
+
       - name: Guardar la edición en el repositorio
-        if: github.event_name != 'push' && steps.hoy.outputs.hecha != 'true'
+        if: github.event_name != 'push'
         run: |
           git config user.name "gm-noticias-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A site/data
+          git add -A site/data .telegram-enviado
           git diff --cached --quiet || git commit -m "Edición $(TZ=America/Lima date +%F)"
           git push
 
