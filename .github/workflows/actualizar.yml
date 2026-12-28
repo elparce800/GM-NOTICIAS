@@ -8,6 +8,11 @@ on:
     # la web todavía no muestra la edición de hoy.
     - cron: "17 10-23 * * *"
   workflow_dispatch:
+    inputs:
+      reenviar_telegram:
+        description: "Reenviar los titulares a Telegram aunque ya se hayan enviado hoy"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["site/**"]
@@ -64,6 +69,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_FORZAR: ${{ inputs.reenviar_telegram }}
         run: python scripts/telegram.py
 
       - name: Guardar la edición en el repositorio

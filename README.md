@@ -13,7 +13,7 @@ Cada noticia enlaza a los artículos originales; el portal no copia textos compl
 
 ## Avisos por Telegram
 
-Tras publicar la edición, `scripts/telegram.py` envía los 10 titulares principales, con su enlace, a un grupo de Telegram. Lo hace una vez al día (anota la fecha en `.telegram-enviado`) y solo si existen los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` en *Settings → Secrets and variables → Actions*. Si Telegram falla, la edición se publica igual.
+Tras publicar la edición, `scripts/telegram.py` envía los 10 titulares principales, con su enlace, a un grupo de Telegram. Lo hace una vez al día (anota la fecha en `.telegram-enviado`) y solo si existen los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` en *Settings → Secrets and variables → Actions*. Si Telegram falla, la edición se publica igual. Para mandarlo de nuevo como prueba: *Actions → Actualizar noticias → Run workflow* y marca *Reenviar los titulares a Telegram*.
 
 ## Personalizar
 
