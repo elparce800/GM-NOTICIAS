@@ -24,7 +24,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "site" / "data"
 HORAS_VENTANA = 30
 MAX_POR_FUENTE = 25
-DIAS_ARCHIVO = 4  # ediciones que se conservan (la de hoy y las 3 anteriores)
+DIAS_ARCHIVO = 3  # ediciones que se conservan (la de hoy y las 2 anteriores)
 SECCIONES = ["Perú", "Política", "Economía", "Mundo", "Sociedad", "Tecnología y ciencia", "Deportes", "Cultura"]
 LIMA = timezone(timedelta(hours=-5))
 GOOGLE_NEWS = "https://news.google.com/rss/search?q=site:{dominio}+when:1d&hl=es-419&gl=PE&ceid=PE:es-419"
