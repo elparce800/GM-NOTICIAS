@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-28T10:23-05:00",
+ "actualizado": "2026-12-28T10:28-05:00",
  "modo": "titulares",
- "total_titulares": 256,
+ "total_titulares": 280,
  "medios": [
   "BBC Mundo",
   "Caretas",
@@ -9,6 +9,7 @@
   "DW Español",
   "El Comercio",
   "El País",
+  "France 24",
   "Gestión",
   "Infobae América",
   "Infobae Perú",
@@ -90,6 +91,22 @@
    ]
   },
   {
+   "titulo": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, informó que sus Fuerzas Armadas realizaron \"un ataque de precisión\" en territorio cubano contra un supuesto programa de \"drones y misiles ofensivos\". El Gobierno cubano confirmó la agresión militar y rechazó lo ocurrido, catalogándolo como una \"violació",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVGZvWjBzeVhTSjE3SmNvVS1MOTZWb2g2Y1BQanl0LUtLRjdvVGg2bWtBNEdQaFhSTllCdjBBV2xlUWVhekQyeUU5WHRoQ2xpQV9aY0VMR1p0dGt6dkZFZHoxN20zV3JIRzBiLXlsVGlBcDZmT0dxa240ZTRvcHVEM2xFS3lrQmlHYjRQX1pidjhJQUNEaktHdGZUeHd3WmREbTE2eWIwWWlQMUxUTEtLNndOTjNCYTVYRW9PamRoSjFid05k0gHKAUFVX3lxTE5vZ21mQ080emhJalpXeHZfNk94OFZFNzQ1QmhEdmlqRmFNU0JhcmU1a0dlU2QzTXFaX2x0dEIzTVZrY2xrSnpDbnVnNVJwSERSTHNMS1JfcWs3RG5ZelJweTVaazRHQzdyZktKSXU0c2stTUoydlZYcXZDUTRqVXNGTXVDNDBHMXpSa2NuZTROTjBFUDNTcGZRQVc4VnlZTUFCdkY1aU43eDRQMlNaa0NBWmItS1JCdUVYTnV3OUx1T18wdXVUN0h6Tmc?oc=5"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana"
+    }
+   ]
+  },
+  {
    "titulo": "Gobierno de Keiko Fujimori declara en emergencia el sistema eléctrico del Perú hasta mayo de 2027 por El Niño: ¿qué medidas regirán?",
    "resumen": "El Gobierno de Keiko Fujimori declaró en emergencia el Sistema Eléctrico Nacional por cinco meses, ante el riesgo de que las altas… The post Gobierno de Keiko Fujimori declara en emergencia el sistema eléctrico del Perú hasta mayo de 2027 por El Niño: ¿qué medidas regirán? appeared first on Caretas ",
    "seccion": "Perú",
@@ -102,6 +119,22 @@
     {
      "medio": "Caretas",
      "url": "https://caretas.pe/politica/gobierno-de-keiko-fujimori-declara-en-emergencia-el-sistema-electrico-del-peru-hasta-mayo-de-2027-por-el-nino-que-medidas-regiran/"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy lunes 28 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-28-de-diciembre-2026-noticia-1724638"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/28/prediccion-del-clima-estas-son-las-temperaturas-en-iquitos/"
     }
    ]
   },
@@ -234,22 +267,6 @@
    ]
   },
   {
-   "titulo": "Bono FEN de S/200: consulta si estás en la lista de beneficiarios y cuándo podrás cobrar el subsidio",
-   "resumen": "La ayuda alcanza a adultos en pobreza o pobreza extrema de 344 distritos afectados por el fenómeno El Niño, según los criterios de riesgo establecidos en los decretos supremos que declararon la emergencia",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Gestión",
-     "url": "https://gestion.pe/mix/respuestas/bono-fen-de-s200-consulta-el-padron-y-verifica-si-te-corresponde-el-subsidio-y-en-que-fecha-cobrar-nnda-nnrt-noticia/"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/28/bono-fen-de-s200-consulta-si-estas-en-la-lista-de-beneficiarios-y-cuando-podras-cobrar-el-subsidio/"
-    }
-   ]
-  },
-  {
    "titulo": "China condena el ataque de EE. UU. contra Cuba: \"Amenaza la paz y la seguridad en Latinoamérica\"",
    "resumen": "MADRID 28 Dic. (EUROPA PRESS) - Las autoridades de China condenaron este lunes el ataque perpetrado por Estados Unidos contra Cuba y… The post China condena el ataque de EE. UU. contra Cuba: \"Amenaza la paz y la seguridad en Latinoamérica\" appeared first on Caretas .",
    "seccion": "Perú",
@@ -278,6 +295,46 @@
     {
      "medio": "BBC Mundo",
      "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "titulo": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
+   "resumen": "Donald Trump anunció este lunes 28 de diciembre que el Ejército estadounidense lanzó un \"ataque de precisión\" contra Cuba para eliminar su \"programa de drones y misiles ofensivos\", en una operación que, según informó, destruyó instalaciones militares cubanas en el puerto de La Habana.",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "medio": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba"
+    }
+   ]
+  },
+  {
+   "titulo": "Trump advierte a Cuba sobre un ataque “devastador” si toma represalias por la ofensiva de Estados Unidos",
+   "resumen": "Cuba | Donald Trump lanzó la advertencia después de la ofensiva aérea contra instalaciones militares en La Habana y amenazó con una respuesta de fuerza abrumadora si el Gobierno de Miguel Díaz-Canel decide tomar represalias contra Estados Unidos",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/eeuu/trump-advierte-a-cuba-sobre-un-ataque-devastador-si-toma-represalias-por-la-ofensiva-de-estados-unidos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
+   "resumen": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, dijo que “no se ha considerado todavía” recortes de luz, porque desde el gobierno creen que con las medidas adoptadas por el sector público se conseguirá estabilidad en la distribución y consumo energético.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/"
     }
    ]
   },
@@ -450,30 +507,6 @@
    ]
   },
   {
-   "titulo": "Trump anuncia “ataque de precisión” contra Cuba y advierte de golpes “más severos”",
-   "resumen": "Donald Trump confirmó que las fuerzas de Estados Unidos atacaron instalaciones militares y un astillero naval en La Habana, donde, según Washington, Cuba desarrollaba drones y misiles ofensivos. El mandatario advirtió que responderá con una ofensiva mucho más contundente si el Gobierno de Díaz-Canel",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-trump-anuncia-ataque-de-precision-contra-cuba-y-advierte-de-golpes-mas-severos-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Qué capacidad militar tiene Cuba para enfrentar una posible invasión de Estados Unidos?",
-   "resumen": "Cuba apostaría por la doctrina de la “Guerra de Todo el Pueblo” para enfrentar una eventual invasión de Estados Unidos, pero los analistas advierten que no toda la población se sumaría a la resistencia y que el armamento obsoleto, la limitada capacidad operativa y el deterioro logístico dificultaría",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/centroamerica/cuba-ante-una-invasion-de-estados-unidos-que-capacidad-militar-tiene-para-resistir-donald-trump-miguel-diaz-canel-noticia/"
-    }
-   ]
-  },
-  {
    "titulo": "Libros peruanos del 2026, por Mirko Lauer",
    "resumen": "Libros peruanos del 2026, por Mirko Lauer La República",
    "seccion": "Perú",
@@ -630,18 +663,6 @@
    ]
   },
   {
-   "titulo": "Donald Trump confirma ataque de Estados Unidos contra Cuba y asegura que destruyó instalaciones militares",
-   "resumen": "Donald Trump confirma ataque de Estados Unidos contra Cuba y asegura que destruyó instalaciones militares La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVGZvWjBzeVhTSjE3SmNvVS1MOTZWb2g2Y1BQanl0LUtLRjdvVGg2bWtBNEdQaFhSTllCdjBBV2xlUWVhekQyeUU5WHRoQ2xpQV9aY0VMR1p0dGt6dkZFZHoxN20zV3JIRzBiLXlsVGlBcDZmT0dxa240ZTRvcHVEM2xFS3lrQmlHYjRQX1pidjhJQUNEaktHdGZUeHd3WmREbTE2eWIwWWlQMUxUTEtLNndOTjNCYTVYRW9PamRoSjFid05k0gHKAUFVX3lxTE5vZ21mQ080emhJalpXeHZfNk94OFZFNzQ1QmhEdmlqRmFNU0JhcmU1a0dlU2QzTXFaX2x0dEIzTVZrY2xrSnpDbnVnNVJwSERSTHNMS1JfcWs3RG5ZelJweTVaazRHQzdyZktKSXU0c2stTUoydlZYcXZDUTRqVXNGTXVDNDBHMXpSa2NuZTROTjBFUDNTcGZRQVc4VnlZTUFCdkY1aU43eDRQMlNaa0NBWmItS1JCdUVYTnV3OUx1T18wdXVUN0h6Tmc?oc=5"
-    }
-   ]
-  },
-  {
    "titulo": "Mirtha Vásquez condena ataque militar de Estados Unidos a Cuba: \"Que se respete la autodeterminación de los pueblos\"",
    "resumen": "Mirtha Vásquez condena ataque militar de Estados Unidos a Cuba: \"Que se respete la autodeterminación de los pueblos\" La República",
    "seccion": "Perú",
@@ -782,18 +803,6 @@
     {
      "medio": "RPP",
      "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-everton-quiere-volver-a-ganar-ante-manchester-city-noticia-1724678"
-    }
-   ]
-  },
-  {
-   "titulo": "SENAMHI: Pronóstico del clima hoy lunes 28 de diciembre 2026",
-   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-28-de-diciembre-2026-noticia-1724638"
     }
    ]
   },

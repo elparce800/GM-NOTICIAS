@@ -1,5 +1,21 @@
 [
  {
+  "titulo": "Trump advierte a Cuba sobre un ataque “devastador” si toma represalias por la ofensiva de Estados Unidos",
+  "extracto": "Cuba | Donald Trump lanzó la advertencia después de la ofensiva aérea contra instalaciones militares en La Habana y amenazó con una respuesta de fuerza abrumadora si el Gobierno de Miguel Díaz-Canel decide tomar represalias contra Estados Unidos",
+  "url": "https://elcomercio.pe/mundo/eeuu/trump-advierte-a-cuba-sobre-un-ataque-devastador-si-toma-represalias-por-la-ofensiva-de-estados-unidos-noticia/",
+  "fuente": "El Comercio",
+  "ambito": "peru",
+  "fecha": "2026-12-28T15:23:46+00:00"
+ },
+ {
+  "titulo": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
+  "extracto": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, dijo que “no se ha considerado todavía” recortes de luz, porque desde el gobierno creen que con las medidas adoptadas por el sector público se conseguirá estabilidad en la distribución y consumo energético.",
+  "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
+  "fuente": "El Comercio",
+  "ambito": "peru",
+  "fecha": "2026-12-28T15:21:00+00:00"
+ },
+ {
   "titulo": "John Leguizamo, sobre su papel en ‘La Odisea’: “Es la apoteosis de mi carrera”",
   "extracto": "",
   "url": "https://elcomercio.pe/mag/fama/celebs/john-leguizamo-sobre-su-papel-en-la-odisea-es-la-apoteosis-de-mi-carrera-nnda-nnrt-noticia/",
@@ -166,22 +182,6 @@
   "fuente": "El Comercio",
   "ambito": "peru",
   "fecha": "2026-12-28T14:57:33+00:00"
- },
- {
-  "titulo": "Trump anuncia “ataque de precisión” contra Cuba y advierte de golpes “más severos”",
-  "extracto": "Donald Trump confirmó que las fuerzas de Estados Unidos atacaron instalaciones militares y un astillero naval en La Habana, donde, según Washington, Cuba desarrollaba drones y misiles ofensivos. El mandatario advirtió que responderá con una ofensiva mucho más contundente si el Gobierno de Díaz-Canel",
-  "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-trump-anuncia-ataque-de-precision-contra-cuba-y-advierte-de-golpes-mas-severos-noticia/",
-  "fuente": "El Comercio",
-  "ambito": "peru",
-  "fecha": "2026-12-28T14:53:20+00:00"
- },
- {
-  "titulo": "¿Qué capacidad militar tiene Cuba para enfrentar una posible invasión de Estados Unidos?",
-  "extracto": "Cuba apostaría por la doctrina de la “Guerra de Todo el Pueblo” para enfrentar una eventual invasión de Estados Unidos, pero los analistas advierten que no toda la población se sumaría a la resistencia y que el armamento obsoleto, la limitada capacidad operativa y el deterioro logístico dificultaría",
-  "url": "https://elcomercio.pe/mundo/centroamerica/cuba-ante-una-invasion-de-estados-unidos-que-capacidad-militar-tiene-para-resistir-donald-trump-miguel-diaz-canel-noticia/",
-  "fuente": "El Comercio",
-  "ambito": "peru",
-  "fecha": "2026-12-28T14:52:59+00:00"
  },
  {
   "titulo": "Libros peruanos del 2026, por Mirko Lauer",
@@ -776,6 +776,14 @@
   "fecha": "2026-12-27T23:59:36+00:00"
  },
  {
+  "titulo": "Cuba convoca a una protesta frente a la embajada de EE.UU. luego del ataque militar en La Habana",
+  "extracto": "La convocatoria fijó la concentración para las 15:00 horas frente a la embajada de Estados Unidos en La Habana. En paralelo, el Partido Comunista instó a la población a expresar su respaldo al Gobierno de Miguel Díaz-Canel.",
+  "url": "https://diariocorreo.pe/mundo/cuba-convoca-a-una-protesta-frente-a-la-embajada-de-eeuu-luego-del-ataque-militar-en-la-habana-noticia/",
+  "fuente": "Correo",
+  "ambito": "peru",
+  "fecha": "2026-12-28T15:24:43+00:00"
+ },
+ {
   "titulo": "Esta es la ruta alterna de Arequipa a Lima y a las regiones de Moquegua y Tacna",
   "extracto": "El ministro Angello Tangherlini anunció un puente modular en el kilómetro 763 y trabajos de voladura en el cerro para recuperar la carretera",
   "url": "https://diariocorreo.pe/edicion/arequipa/esta-es-la-ruta-alterna-de-arequipa-a-lima-y-a-las-regiones-de-moquegua-y-tacna-noticia/",
@@ -952,14 +960,6 @@
   "fecha": "2026-12-28T13:01:53+00:00"
  },
  {
-  "titulo": "Chicama: El Niño golpea y deja 15 casas colapsadas",
-  "extracto": "",
-  "url": "https://diariocorreo.pe/edicion/la-libertad/el-nino-golpea-y-deja-15-casas-colapsadas-la-libertad-peru-noticia/",
-  "fuente": "Correo",
-  "ambito": "peru",
-  "fecha": "2026-12-28T13:00:00+00:00"
- },
- {
   "titulo": "Fuerte granizada causa emergencia en La Oroya",
   "extracto": "El fenómeno afectó viviendas, comercios y el coliseo deportivo de Chucchis que presenta serios daños estructurales",
   "url": "https://diariocorreo.pe/edicion/huancayo/fuerte-granizada-causa-emergencia-en-la-oroya-noticia/",
@@ -968,12 +968,68 @@
   "fecha": "2026-12-28T13:00:00+00:00"
  },
  {
-  "titulo": "Pisco: entregan expediente técnico para carretera que unirá distritos de Humay y Túpac Amaru Inca",
+  "titulo": "Chicama: El Niño golpea y deja 15 casas colapsadas",
   "extracto": "",
-  "url": "https://diariocorreo.pe/edicion/ica/pisco-entregan-expediente-tecnico-para-carretera-que-unira-distritos-de-humay-y-tupac-amaru-inca-noticia/",
+  "url": "https://diariocorreo.pe/edicion/la-libertad/el-nino-golpea-y-deja-15-casas-colapsadas-la-libertad-peru-noticia/",
   "fuente": "Correo",
   "ambito": "peru",
-  "fecha": "2026-12-28T12:56:00+00:00"
+  "fecha": "2026-12-28T13:00:00+00:00"
+ },
+ {
+  "titulo": "Recibamos el 2027 con burbujas: Opciones para celebrar la felicidad de un nuevo año",
+  "extracto": "Recibir el 2027 con burbujas es mucho más que descorchar una botella. Es celebrar la vida, agradecer lo vivido y abrazar aquello que todavía no conocemos. Es brindar por nuestros padres y abuelos, por quienes nos enseñaron que las cosas bien hechas necesitan tiempo, paciencia y amor.",
+  "url": "https://gestion.pe/g-de-gestion/columnistas/recibamos-el-2027-con-burbujas-opciones-para-celebrar-la-felicidad-de-un-nuevo-ano-noticia/",
+  "fuente": "Gestión",
+  "ambito": "peru",
+  "fecha": "2026-12-28T10:37:00+00:00"
+ },
+ {
+  "titulo": "Lluvias amenazan Lima, pero solo hay 246,000 viviendas aseguradas, ¿aún se pueden proteger?",
+  "extracto": "El Fenómeno de El Niño, en pleno desarrollo, tiene hasta ahora como principales manifestaciones lluvias e inundaciones, sobre todo en el norte del país, de intensidades inusitadas.",
+  "url": "https://gestion.pe/tu-dinero/fenomeno-el-nino-lluvias-amenazan-lima-pero-solo-hay-246000-viviendas-aseguradas-aun-se-pueden-proteger-noticia/",
+  "fuente": "Gestión",
+  "ambito": "peru",
+  "fecha": "2026-12-28T10:35:00+00:00"
+ },
+ {
+  "titulo": "EE.UU. lanza ataque en La Habana contra el programa cubano de drones",
+  "extracto": "",
+  "url": "https://gestion.pe/mundo/internacional/eeuu-lanza-ataque-en-la-habana-contra-el-programa-cubano-de-drones-noticia/",
+  "fuente": "Gestión",
+  "ambito": "peru",
+  "fecha": "2026-12-28T10:24:38+00:00"
+ },
+ {
+  "titulo": "Año Nuevo en Cusco: ¿cómo influiría el FEN en el turismo durante las fiestas de fin de año?",
+  "extracto": "Recibir el Año Nuevo en la Plaza de Armas de Cusco, entre la multitud que se reúne para despedir el año y el ambiente festivo que toma la ciudad, es una experiencia que cada temporada atrae a visitantes nacionales y extranjeros. Esta vez, sin embargo, la campaña podría tener un ingrediente adicional",
+  "url": "https://gestion.pe/economia/empresas/ano-nuevo-en-cusco-como-influiria-el-fen-el-nino-en-el-turismo-en-la-ciudad-imperial-durante-las-fiestas-de-fin-de-ano-noticia/",
+  "fuente": "Gestión",
+  "ambito": "peru",
+  "fecha": "2026-12-28T10:30:00+00:00"
+ },
+ {
+  "titulo": "Inmobiliaria chilena construye su futuro en Lima: cinco proyectos multifamily para crecer",
+  "extracto": "Comprar una vivienda y vivir cerca del trabajo se ha convertido en una combinación difícil para muchos limeños. Esa brecha es precisamente la oportunidad que Devisa, inmobiliaria chilena fundada en 2016, busca aprovechar en Perú. Su apuesta no será un proyecto aislado: apunta a desarrollar una carte",
+  "url": "https://gestion.pe/economia/empresas/inmobiliaria-chilena-devisa-construye-su-futuro-en-lima-cinco-proyectos-multifamily-el-primero-en-san-isidro-para-crecer-en-el-mercado-peruano-noticia/",
+  "fuente": "Gestión",
+  "ambito": "peru",
+  "fecha": "2026-12-28T10:30:00+00:00"
+ },
+ {
+  "titulo": "Mercados e indicadores – Hoy lunes 28 de diciembre",
+  "extracto": "Para tomar las decisiones más acertadas de inversión, manténgase diariamente bien informado sobre el desempeño de las acciones de la plaza bursátil, de la variación de las principales variables del mercado financiero, así como de la evolución de los precios de los commodities. La cotización en el me",
+  "url": "https://gestion.pe/economia/mercados/mercados-e-indicadores-lunes-28-de-diciembre-2026-noticia/",
+  "fuente": "Gestión",
+  "ambito": "peru",
+  "fecha": "2026-12-28T10:30:00+00:00"
+ },
+ {
+  "titulo": "Sin fines de lucro, pero con más obligaciones tributarias",
+  "extracto": "El artículo 19 de la Ley del Impuesto a la Renta, contiene un catálogo de rentas que se encuentran exoneradas del referido tributo, sujetas a un plazo determinado. Recientemente, a través de la Ley 32753, se extendió el plazo hasta el cual se mantendrán las referidas exoneraciones, señalando que dur",
+  "url": "https://gestion.pe/opinion/sin-fines-de-lucro-pero-con-mas-obligaciones-tributarias-noticia/",
+  "fuente": "Gestión",
+  "ambito": "peru",
+  "fecha": "2026-12-28T10:23:42+00:00"
  },
  {
   "titulo": "El Niño impulsa inversiones en tratamiento de agua: ¿cómo se preparan las empresas?",
@@ -1118,62 +1174,6 @@
   "fuente": "Gestión",
   "ambito": "peru",
   "fecha": "2026-12-28T03:33:21+00:00"
- },
- {
-  "titulo": "Minjus: El FBI ya aporta inteligencia contra grupos nacionales",
-  "extracto": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que “el Perú ya está en una guerra contra el crimen organizado” y sostuvo que esta situación exige replantear el papel de los establecimientos penitenciarios en la lucha contra la delincuencia. Bajo este enfoque, señaló que los pena",
-  "url": "https://gestion.pe/peru/politica/minjus-el-fbi-ya-aporta-inteligencia-contra-grupos-nacionales-noticia/",
-  "fuente": "Gestión",
-  "ambito": "peru",
-  "fecha": "2026-12-28T03:33:12+00:00"
- },
- {
-  "titulo": "Precio del diésel de uso vehicular e industrial se redujo, ¿podrá mantener tendencia?",
-  "extracto": "Además, el MEF dictó norma para que importadores de GLP, gasolinas y diésel puedan desembarcarlos aun si tienen deudas pendientes ante Sunat, como medida extraordinaria ante El Niño.",
-  "url": "https://gestion.pe/economia/precio-del-diesel-de-uso-vehicular-e-industrial-se-redujo-podra-mantener-tendencia-en-el-peru-noticia/",
-  "fuente": "Gestión",
-  "ambito": "peru",
-  "fecha": "2026-12-28T03:12:03+00:00"
- },
- {
-  "titulo": "Feriados 2027 en Perú: Lista de fechas festivas y no laborables para el próximo año",
-  "extracto": "Este 2027, Perú cuenta con 16 feriados nacionales que otorgan derecho a un descanso remunerado para trabajadores del sector público y privado; es decir, no se deben recuperar las horas no laboradas.",
-  "url": "https://gestion.pe/peru/feriados-2027-lista-de-fechas-festivas-y-no-laborables-para-este-ano-noticia/",
-  "fuente": "Gestión",
-  "ambito": "peru",
-  "fecha": "2026-12-28T03:10:29+00:00"
- },
- {
-  "titulo": "Caricom alerta del “grave impacto” de una acción militar de Estados Unidos en Cuba",
-  "extracto": "La Comunidad del Caribe (Caricom) denunció que podría producirse un “grave impacto” que tendría una acción militar estadounidense contra Cuba para el pueblo cubano y para la estabilidad de toda la región caribeña.",
-  "url": "https://gestion.pe/mundo/internacional/caribe-caricom-alerta-del-grave-impacto-de-una-accion-militar-de-estados-unidos-en-cuba-noticia/",
-  "fuente": "Gestión",
-  "ambito": "peru",
-  "fecha": "2026-12-28T03:00:00+00:00"
- },
- {
-  "titulo": "Vladimir Putin dice que quiere paz en Ucrania y confía en colaboración de EE.UU.",
-  "extracto": "El presidente de Rusia, Vladímir Putin, aseguró que quiere la paz en Ucrania “cuanto antes, mejor”. Esto lo mencionó en declaraciones a la televisión pública rusa.",
-  "url": "https://gestion.pe/mundo/internacional/rusia-vladimir-putin-dice-que-quiere-paz-en-ucrania-y-confia-en-colaboracion-de-eeuu-noticia/",
-  "fuente": "Gestión",
-  "ambito": "peru",
-  "fecha": "2026-12-28T02:06:00+00:00"
- },
- {
-  "titulo": "◉ ¿Cómo consultar el Bono FEN 2026 con DNI? Revisa si estás en el padrón de beneficiarios y cuándo cobrarás los S/200 o S/500",
-  "extracto": "Consulta el Bono FEN de S/200 con DNI en la plataforma oficial del Midis. Revisa si estás en el padrón de beneficiarios, los requisitos y cómo recibir el subsidio.",
-  "url": "https://gestion.pe/mix/respuestas/como-consultar-el-bono-fen-con-dni-revisa-si-estas-en-el-padron-de-beneficiarios-y-cuando-recibiras-el-subsidio-nnda-nnrt-noticia/",
-  "fuente": "Gestión",
-  "ambito": "peru",
-  "fecha": "2026-12-28T01:50:11+00:00"
- },
- {
-  "titulo": "◉ Bono FEN de S/200 - consulta el padrón de beneficiarios, verifica si te corresponde y cuándo puedes cobrar",
-  "extracto": "Revisa con tu número de DNI si eres beneficiario del Bono Preventivo Fenómeno El Niño de S/200. Conoce el link oficial de consulta, los requisitos exigidos por el Gobierno y el cronograma de pagos.",
-  "url": "https://gestion.pe/mix/respuestas/bono-fen-de-s200-consulta-el-padron-y-verifica-si-te-corresponde-el-subsidio-y-en-que-fecha-cobrar-nnda-nnrt-noticia/",
-  "fuente": "Gestión",
-  "ambito": "peru",
-  "fecha": "2026-12-28T01:50:01+00:00"
  },
  {
   "titulo": "Karen Dejo publica fotos navideñas y recibe críticas por presunto uso de IA",
@@ -1326,6 +1326,14 @@
   "fuente": "Caretas",
   "ambito": "peru",
   "fecha": "2026-12-27T12:45:57+00:00"
+ },
+ {
+  "titulo": "Clima en Iquitos hoy, lunes 28 de diciembre: temperaturas y pronóstico de lluvias",
+  "extracto": "La diversidad climatológica en Perú es tal que se tienen identificados 38 estados del tiempo a lo largo del país",
+  "url": "https://www.infobae.com/peru/2026/12/28/prediccion-del-clima-estas-son-las-temperaturas-en-iquitos/",
+  "fuente": "Infobae Perú",
+  "ambito": "peru",
+  "fecha": "2026-12-28T15:23:33+00:00"
  },
  {
   "titulo": "Perú advierte a sus ciudadanos en Cuba que eviten viajes no esenciales tras la operación militar de Estados Unidos",
@@ -1520,15 +1528,7 @@
   "fecha": "2026-12-28T13:15:30+00:00"
  },
  {
-  "titulo": "Bono FEN de S/200: Consulta con DNI en link oficial se activa esta semana",
-  "extracto": "La plataformas de consulta del subsidio preventivo de S/200 serán habilitadas por el Midis y Pensión 65",
-  "url": "https://www.infobae.com/peru/2026/12/05/bono-fen-de-s200-link-de-consulta-con-dni-se-activara-desde-la-tercera-semana-de-diciembre/",
-  "fuente": "Infobae Perú",
-  "ambito": "peru",
-  "fecha": "2026-12-28T13:09:59+00:00"
- },
- {
-  "titulo": "Trump dice que el ataque a Cuba fue \"un éxito\" y acusa a La Habana de un programa encubierto de armas \"increíblemente sofisticado\"",
+  "titulo": "Trump dice que el ataque a Cuba fue \"un éxito\" y acusa a La Habana de tener un programa encubierto de armas \"increíblemente sofisticado\"",
   "extracto": "Tras meses de tensión, Donald Trump atacó La Habana en la madrugada del lunes. Miguel Díaz-Canel lo catalogó como un \"golpe limitado\" e informó que dejó un herido. Gobiernos de la región y el mundo comienzan a reaccionar a la noticia, y hay celebraciones de la comunidad cubana en Miami.",
   "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
   "fuente": "BBC Mundo",
@@ -1649,11 +1649,11 @@
  },
  {
   "titulo": "Ataque de EE UU a Cuba, en vivo | Trump califica la operación en Cuba de “absoluto éxito” y no descarta nuevos ataques",
-  "extracto": "Trump amenaza a Cuba con “una fuerza como nunca han visto” si responden al ataque y advierte: “Nuestra paciencia no es ilimitada” | Cuba rompe relaciones diplomáticas con Estados Unidos | Díaz-Canel: “Ha sido un ataque limitado, pero totalmente injustificado”",
+  "extracto": "Trump amenaza a la isla con “una fuerza como nunca han visto” si responden al ataque y advierte: “Nuestra paciencia no es ilimitada” | Cuba rompe relaciones diplomáticas con Estados Unidos | Díaz-Canel: “Ha sido un ataque limitado, pero totalmente injustificado”",
   "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
   "fuente": "El País",
   "ambito": "mundo",
-  "fecha": "2026-12-28T15:18:46+00:00"
+  "fecha": "2026-12-28T15:23:55+00:00"
  },
  {
   "titulo": "Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba",
@@ -1848,6 +1848,222 @@
   "fecha": "2026-12-27T19:30:00+00:00"
  },
  {
+  "titulo": "Trump afirma que no cree que sean necesarias nuevas acciones militares contra Cuba",
+  "extracto": "",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T15:09:14+00:00"
+ },
+ {
+  "titulo": "El canciller cubano Bruno Rodríguez anuncia la ruptura de relaciones diplomáticas con EE. UU.",
+  "extracto": "El canciller cubano, Bruno Rodríguez, anunció la ruptura de relaciones diplomáticas con Estados Unidos tras el ataque en La Habana. Según denunció, la operación puso en peligro a unas 6.000 personas en una zona densamente poblada de la capital. Rodríguez recordó a Washington que proteger a la poblac",
+  "url": "https://www.france24.com/es/video/20261228-el-canciller-cubano-bruno-rodr%C3%ADguez-anuncia-la-ruptura-de-relaciones-diplom%C3%A1ticas-con-ee-uu",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T15:06:28+00:00"
+ },
+ {
+  "titulo": "Orlando J. Pérez: \"EE. UU. envió el mensaje a Cuba: puede atacar\"",
+  "extracto": "Aunque Donald Trump calificó de \"ataque de precisión\" la acción militar en territorio cubano y su alcance fue menor de lo que se especulaba en los últimos días, aún es difícil prever qué ocurrirá. Para Orlando J. Pérez, profesor de Ciencia Política de la Universidad del Norte de Texas, Trump ya tran",
+  "url": "https://www.france24.com/es/video/20261228-orlando-j-p%C3%A9rez-ee-uu-envi%C3%B3-el-mensaje-a-cuba-puede-atacar",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T15:05:49+00:00"
+ },
+ {
+  "titulo": "La Habana regresa a la calma tras las explosiones de la madrugada",
+  "extracto": "Residentes de las inmediaciones de una base militar que habría sido alcanzada por los bombardeos estadounidenses de este 28 de diciembre en La Habana salieron a las calles tras las explosiones registradas en la madrugada del lunes. Poco después, atendieron los llamados a la calma y regresaron a sus ",
+  "url": "https://www.france24.com/es/video/20261228-la-habana-regresa-a-la-calma-tras-las-explosiones-de-la-madrugada",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T15:04:44+00:00"
+ },
+ {
+  "titulo": "El canciller cubano Bruno Rodríguez anuncia la ruptura de relaciones diplomáticas con Estados Unidos",
+  "extracto": "",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T14:06:08+00:00"
+ },
+ {
+  "titulo": "\"Vulneración al derecho internacional\": primeras reacciones a la acción de EE. UU. sobre Cuba",
+  "extracto": "La acción militar de Estados Unidos contra Cuba provocó reacciones de gobiernos y dirigentes de distintos países. China, Sudáfrica y Rusia la condenaron y advirtieron sobre sus consecuencias para la seguridad internacional. El presidente francés, Emmanuel Macron, sostuvo que viola el derecho interna",
+  "url": "https://www.france24.com/es/video/20261228-vulneraci%C3%B3n-al-derecho-internacional-primeras-reacciones-a-la-acci%C3%B3n-de-ee-uu-sobre-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:28:29+00:00"
+ },
+ {
+  "titulo": "Raúl Antonio Capote: 'La reacción de la gente en Cuba ha sido de indignación'",
+  "extracto": "El escritor y periodista Raúl Antonio Capote vive en La Habana y, desde allí, le cuenta a France 24 cómo despertó el país en medio del \"ataque de precisión\" desarrollado por Estados Unidos en la madrugada de este 28 de diciembre. \"Indignación\": con esta palabra resume la reacción del pueblo cubano y",
+  "url": "https://www.france24.com/es/video/20261228-ra%C3%BAl-antonio-capote-la-reacci%C3%B3n-de-la-gente-en-cuba-ha-sido-de-indignaci%C3%B3n",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:26:52+00:00"
+ },
+ {
+  "titulo": "Arturo López-Levy: 'Nadie debería tomarse lo que está pasando en Cuba a la ligera'",
+  "extracto": "El presidente francés, Emmanuel Macron, condenó la operación militar estadounidense contra Cuba y sostuvo que se llevó a cabo en violación del derecho internacional. En un mensaje publicado en X, afirmó que la injerencia militar no puede producir los cambios que corresponden a los propios pueblos y ",
+  "url": "https://www.france24.com/es/video/20261228-arturo-l%C3%B3pez-levy-nadie-deber%C3%ADa-tomarse-lo-que-est%C3%A1-pasando-en-cuba-a-la-ligera",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:25:32+00:00"
+ },
+ {
+  "titulo": "¿Puede el Congreso de EE. UU. frenar las acciones de Trump sobre Cuba?",
+  "extracto": "El representante republicano Thomas Massie se sumó a las críticas de legisladores de ambos partidos contra la operación militar estadounidense en Cuba. En un mensaje publicado en redes sociales, afirmó que el Congreso no autorizó el ataque y sostuvo que no existía una amenaza inminente que lo justif",
+  "url": "https://www.france24.com/es/video/20261228-puede-el-congreso-de-ee-uu-frenar-las-acciones-de-trump-sobre-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:24:27+00:00"
+ },
+ {
+  "titulo": "\"El pueblo cubano ya está muy ocupado tratando de sobrevivir\": Juan Miguel Pérez",
+  "extracto": "\"El cubano ya tiene una cantidad extraordinaria de problemas. Incluir una guerra sería una acción criminal por parte de un estado externo\", afirma el analista sociopolítico Juan Miguel Pérez en entrevista con France 24 al referirse a una posible escalada militar de Estados Unidos contra Cuba.",
+  "url": "https://www.france24.com/es/video/20261228-el-pueblo-cubano-ya-est%C3%A1-muy-ocupado-tratando-de-sobrevivir-juan-miguel-p%C3%A9rez",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:22:58+00:00"
+ },
+ {
+  "titulo": "Marco Rubio respalda el ataque de EE. UU. contra Cuba",
+  "extracto": "El secretario de Estado estadounidense, Marco Rubio, respaldó rápidamente la operación militar contra Cuba y replicó en redes sociales el mensaje del presidente Donald Trump. \"El pueblo cubano merece libertad, prosperidad y paz, no el sistema fallido que le ha traído opresión y pobreza durante 68 añ",
+  "url": "https://www.france24.com/es/video/20261228-marco-rubio-respalda-el-ataque-de-ee-uu-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:11:33+00:00"
+ },
+ {
+  "titulo": "Cuba y Venezuela: décadas de cooperación política y económica",
+  "extracto": "Unidos por afinidades políticas, Cuba y Venezuela mantienen una estrecha relación desde hace décadas. Tras la caída del bloque soviético, Cuba atravesó una profunda crisis económica durante los años noventa. A partir de 1999, el apoyo del gobierno de Hugo Chávez contribuyó a aliviarla. La cooperació",
+  "url": "https://www.france24.com/es/video/20261228-cuba-y-venezuela-d%C3%A9cadas-de-cooperaci%C3%B3n-pol%C3%ADtica-y-econ%C3%B3mica",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:10:51+00:00"
+ },
+ {
+  "titulo": "Chema Gil: \"El ataque de EE. UU. contra Cuba supone una vulneración del derecho internacional\"",
+  "extracto": "El Ministerio de Relaciones Exteriores de Cuba condenó el ataque estadounidense contra la isla y lo definió como un acto de agresión injustificado y una violación flagrante del derecho internacional y de la Carta de Naciones Unidas. En un comunicado difundido este lunes, La Habana sostuvo que no rep",
+  "url": "https://www.france24.com/es/video/20261228-chema-gil-el-ataque-de-ee-uu-contra-cuba-supone-una-vulneraci%C3%B3n-del-derecho-internacional",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T13:09:29+00:00"
+ },
+ {
+  "titulo": "¿Es creíble presentar a Cuba como una amenaza militar para EE. UU.?",
+  "extracto": "La Administración de Donald Trump ofreció pocos elementos para respaldar su afirmación de que los drones de Cuba constituyen una amenaza específica para la seguridad estadounidense, tanto por vía terrestre como marítima. El ataque de este lunes, 28 de diciembre, constituye el choque más directo entr",
+  "url": "https://www.france24.com/es/video/20261228-es-cre%C3%ADble-presentar-a-cuba-como-una-amenaza-militar-para-ee-uu",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T12:27:54+00:00"
+ },
+ {
+  "titulo": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
+  "extracto": "El presidente de Estados Unidos, Donald Trump, informó que sus Fuerzas Armadas realizaron \"un ataque de precisión\" en territorio cubano contra un supuesto programa de \"drones y misiles ofensivos\". El Gobierno cubano confirmó la agresión militar y rechazó lo ocurrido, catalogándolo como una \"violació",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T12:25:03+00:00"
+ },
+ {
+  "titulo": "En vivo: Macron afirma que el ataque de EE. UU. contra Cuba violó el derecho internacional y pide moderación a Washington",
+  "extracto": "",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T11:51:39+00:00"
+ },
+ {
+  "titulo": "En vivo: Díaz-Canel afirma que el ataque estadounidense fue \"limitado\", dejó un herido y provocó un pequeño incendio en Cuba",
+  "extracto": "",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T11:27:05+00:00"
+ },
+ {
+  "titulo": "Así fue como Donald Trump anunció el \"ataque de precisión\" contra Cuba",
+  "extracto": "Donald Trump anunció en la madrugada de este lunes 28 de diciembre que, bajo su orden, las Fuerzas Armadas de Estados Unidos y el Comando Sur lanzaron un ataque de precisión contra Cuba \"para eliminar su programa ofensivo de drones y misiles, que es de gran envergadura\". El ataque tiene lugar despué",
+  "url": "https://www.france24.com/es/video/20261228-as%C3%AD-fue-como-donald-trump-anunci%C3%B3-el-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T10:52:42+00:00"
+ },
+ {
+  "titulo": "Las autoridades de La Habana piden alejarse de la zona atacada y descartan riesgos para la población",
+  "extracto": "",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T09:57:05+00:00"
+ },
+ {
+  "titulo": "Reportan explosiones en La Habana tras anuncio de \"ataque de precisión\" de EE. UU.",
+  "extracto": "🇨🇺🇺🇸 Donald Trump anunció en la madrugada de este lunes 28 de diciembre que, bajo su orden, las Fuerzas Armadas de Estados Unidos y el Comando Sur lanzaron un ataque de precisión contra Cuba \"para eliminar su programa ofensivo de drones y misiles, que es de gran envergadura\". Los cubanos han reporta",
+  "url": "https://www.france24.com/es/video/20261228-reportan-explosiones-en-la-habana-tras-anuncio-de-ataque-de-precisi%C3%B3n-de-ee-uu",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T09:16:31+00:00"
+ },
+ {
+  "titulo": "El Gobierno de Cuba condena la \"agresión\" de EE. UU. y afirma que viola el derecho internacional",
+  "extracto": "",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T09:12:58+00:00"
+ },
+ {
+  "titulo": "En vivo: Díaz-Canel rechaza las justificaciones de Washington y asegura que Cuba está preparada para defenderse",
+  "extracto": "El presidente cubano, Miguel Díaz-Canel, rechazó los argumentos de Estados Unidos para justificar el ataque militar contra la isla y negó que La Habana disponga de armas ofensivas destinadas a alcanzar territorio estadounidense. El mandatario afirmó que su Gobierno buscará evitar una escalada, aunqu",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T08:25:55+00:00"
+ },
+ {
+  "titulo": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
+  "extracto": "",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T08:14:00+00:00"
+ },
+ {
+  "titulo": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
+  "extracto": "Donald Trump anunció este lunes 28 de diciembre que el Ejército estadounidense lanzó un \"ataque de precisión\" contra Cuba para eliminar su \"programa de drones y misiles ofensivos\", en una operación que, según informó, destruyó instalaciones militares cubanas en el puerto de La Habana.",
+  "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba",
+  "fuente": "France 24",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T08:12:31+00:00"
+ },
+ {
+  "titulo": "Panamá supera los 331,000 contratos laborales en 2026, pero tres de cada cuatro son temporales",
+  "extracto": "Las contrataciones disminuyeron un 17,6% en noviembre respecto al mes anterior, mientras persisten las dificultades para acceder a empleos estables y adecuadamente remunerados.",
+  "url": "https://www.infobae.com/panama/2026/12/28/panama-supera-los-331000-contratos-laborales-en-2026-pero-tres-de-cada-cuatro-son-temporales/",
+  "fuente": "Infobae América",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T15:24:41+00:00"
+ },
+ {
+  "titulo": "Guatemala reporta 39 extradiciones concretadas: la cifra de detenidos con ese fin llega a 52",
+  "extracto": "El estadounidense Stefan Malik Yoner queda a disposición de los tribunales guatemaltecos tras su arresto en Panajachel. Los agentes de la División de Información Policial lo capturaron el 16 de diciembre por una orden de Costa Rica, donde es requerido por violación, y la resolución sobre su traslado",
+  "url": "https://www.infobae.com/guatemala/2026/12/28/guatemala-reporta-39-extradiciones-concretadas-la-cifra-de-detenidos-con-ese-fin-llega-a-52/",
+  "fuente": "Infobae América",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T15:23:33+00:00"
+ },
+ {
+  "titulo": "Panamá ofrece su territorio para un diálogo entre Estados Unidos y Cuba tras la operación en La Habana",
+  "extracto": "Durante la madrugada del 28 de diciembre, Washington señaló que buscaba destruir un programa cubano de drones y misiles, mientras las autoridades de la isla notificaron daños materiales y una persona lesionada",
+  "url": "https://www.infobae.com/cuba/2026/12/28/panama-ofrece-su-territorio-para-un-dialogo-entre-estados-unidos-y-cuba-tras-la-operacion-en-la-habana/",
+  "fuente": "Infobae América",
+  "ambito": "mundo",
+  "fecha": "2026-12-28T15:23:27+00:00"
+ },
+ {
   "titulo": "Bolivia afirma que respeta la libertad de prensa tras polémico fallo judicial contra tres medios de comunicación",
   "extracto": "El Gobierno se desmarcó de la denuncia presentada por un empresario y hermano del ministro de Producción Sostenible que obligó a tres medios a rectificar publicaciones",
   "url": "https://www.infobae.com/america/america-latina/2026/12/28/bolivia-afirma-que-respeta-la-libertad-de-prensa-tras-polemico-fallo-judicial-contra-tres-medios-de-comunicacion/",
@@ -1862,14 +2078,6 @@
   "fuente": "Infobae América",
   "ambito": "mundo",
   "fecha": "2026-12-28T15:18:28+00:00"
- },
- {
-  "titulo": "Panamá ofrece su territorio para un diálogo entre Estados Unidos y Cuba tras la operación en La Habana",
-  "extracto": "Durante la madrugada del 28 de diciembre, Washington señaló que buscaba destruir un programa cubano de drones y misiles, mientras las autoridades de la isla notificaron daños materiales y una persona lesionada",
-  "url": "https://www.infobae.com/cuba/2026/12/28/panama-ofrece-su-territorio-para-un-dialogo-entre-estados-unidos-y-cuba-tras-la-operacion-en-la-habana/",
-  "fuente": "Infobae América",
-  "ambito": "mundo",
-  "fecha": "2026-12-28T15:09:28+00:00"
  },
  {
   "titulo": "La Administración Tributaria en Guatemala presenta cuatro herramientas digitales para simplificar trámites tributarios y ampliar las opciones de pago",
@@ -2030,21 +2238,5 @@
   "fuente": "Infobae América",
   "ambito": "mundo",
   "fecha": "2026-12-28T04:31:12+00:00"
- },
- {
-  "titulo": "Tres explosiones sacudieron el sur de Beirut: Hezbollah atribuyó los estallidos a una reacción química en una fábrica de zapatos",
-  "extracto": "El diputado libanés Ibrahim al Moussawi, cercano al grupo terrorista, atribuyó las explosiones a una reacción química en una fábrica de calzado, mientras que Israel negó haber atacado la capital libanesa durante la noche del domingo y la madrugada del lunes",
-  "url": "https://www.infobae.com/america/mundo/2026/12/28/tres-explosiones-sacudieron-el-sur-de-beirut-hezbollah-atribuyo-los-estallidos-a-una-reaccion-quimica-en-una-fabrica-de-zapatos/",
-  "fuente": "Infobae América",
-  "ambito": "mundo",
-  "fecha": "2026-12-28T03:55:29+00:00"
- },
- {
-  "titulo": "El Greco oculto en el Vaticano, Rembrandt en un armario y la obra perdida de Leonora Carrington: los 10 hallazgos de arte que sacudieron 2026",
-  "extracto": "Durante décadas, obras maestras permanecieron guardadas, mal atribuidas o cubiertas bajo repintes sin que nadie lo supiera. Un repaso por los descubrimientos que reescribieron el catálogo de algunos de los artistas más influyentes de la historia",
-  "url": "https://www.infobae.com/cultura/2026/12/28/el-greco-oculto-en-el-vaticano-rembrandt-en-un-armario-y-la-obra-perdida-de-leonora-carrington-los-10-hallazgos-de-arte-que-sacudieron-2026/",
-  "fuente": "Infobae América",
-  "ambito": "mundo",
-  "fecha": "2026-12-28T03:50:00+00:00"
  }
 ]
