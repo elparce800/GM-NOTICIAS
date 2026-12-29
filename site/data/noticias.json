@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-28T10:28-05:00",
+ "actualizado": "2026-12-29T05:53-05:00",
  "modo": "titulares",
- "total_titulares": 280,
+ "total_titulares": 295,
  "medios": [
   "BBC Mundo",
   "Caretas",
@@ -19,38 +19,94 @@
  ],
  "noticias": [
   {
-   "titulo": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 28 de diciembre de 2026",
-   "resumen": "El monitoreo tectónico continúa activo en todo el país debido a su ubicación en el Cinturón de Fuego del Pacífico. Revisa aquí los movimientos sísmicos más recientes confirmados por el IGP al inicio de este lunes 28 de diciembre",
+   "titulo": "Temblor en Chile EN VIVO hoy, martes 29 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
+   "resumen": "Consulta el reporte oficial del CSN sobre los últimos temblores registrados en Chile este martes 29 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país.",
    "seccion": "Perú",
-   "importancia": 5,
+   "importancia": 4,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-funvisis-cual-fue-la-magnitud-epicentro-y-hora-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-29-y-30-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia/"
     },
     {
      "medio": "RPP",
      "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-28-de-diciembre-epicentro-del-sismo-segun-csn-live-3777"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/28/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-28-de-diciembre-de-2026/"
     }
    ]
   },
   {
-   "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. tras ataque militar en La Habana",
-   "resumen": "El canciller cubano, Bruno Rodríguez, comunicó la decisión horas después del ataque militar de Estados Unidos contra instalaciones ubicadas en el puerto de La Habana.",
+   "titulo": "Lluvias y huaicos por el fenómeno El Niño EN VIVO: precipitaciones afectan Chosica, Tacna, Tumbes, Piura y Lambayeque",
+   "resumen": "El Senamhi mantiene alertas por lluvias de moderada a extrema intensidad en la costa, sierra y selva. Chosica reportó huaicos y el río Rímac elevó su caudal, mientras el calor extremo golpea Lima y el alud de San Gabán deja 79 fallecidos en Puno",
    "seccion": "Perú",
-   "importancia": 5,
+   "importancia": 4,
    "enlaces": [
     {
-     "medio": "RPP",
-     "url": "https://rpp.pe/mundo/actualidad/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-militar-en-la-habana-noticia-1724666"
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/lluvias-en-vivo-peru-hoy-en-piura-tumbes-chosica-huaicos-inundaciones-por-fenomeno-el-nino-diciembre-2026-pronostico-senamhi-lluvia-lima-este-indeci-lbposting-noticia-2/"
     },
     {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-militar-en-la-habana-noticia/"
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/28/lluvias-y-huaicos-por-el-fenomeno-el-nino-en-vivo-chosica-tacna-tumbes-piura-y-lambayeque-soportaran-precipitaciones-este-lunes-28-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "titulo": "Corte de luz en Lima y Callao: horarios y zonas afectadas este 29 y 30 de diciembre",
+   "resumen": "A tener en cuenta, ciudadanos de Lima y la provincia del Callao. Pluz Energía compartió una serie de reportes con los horarios y zonas afectadas por el próximo corte de luz.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/respuestas/a-que-hora/corte-de-luz-en-lima-y-callao-horarios-y-zonas-afectadas-este-29-y-30-de-diciembre-pluz-energia-reportes-tdpe-noticia/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/29/anuncian-cortes-de-luz-en-lima-y-callao-del-28-al-30-de-diciembre-revisa-los-distritos-horarios-y-calles-afectadas/"
+    }
+   ]
+  },
+  {
+   "titulo": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del martes 29 de diciembre",
+   "resumen": "Consulta minuto a minuto la actividad sísmica en el país según el Censis, conoce las zonas donde tembló recientemente y repasa las medidas clave de prevención",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/peru/temblor-en-peru-hoy-sismos-en-vivo-reportes-del-igp-epicentro-y-magnitud-tdpe-noticia/"
+    },
+    {
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/29/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-martes-29-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "titulo": "Oposición peruana condena ataque de EE. UU. a Cuba y rechaza postura de Keiko Fujimori: \"América Latina no es el patio trasero de nadie\"",
+   "resumen": "La oposición peruana se pronunció por medio de redes sociales sobre el bombardeo realizado por Estados Unidos a instalaciones militares en Cuba… The post Oposición peruana condena ataque de EE. UU. a Cuba y rechaza postura de Keiko Fujimori: \"América Latina no es el patio trasero de nadie\" appeared ",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbi12YVVrUE52REJJMUNRWEoxcWtxMDlDNGRRT2Yyc0d4dTZ5TTBpQzhBeTloR1dNSTdNb2JOdjNxOUNmVkIwcFhrejgxYnNTQ1NVUmxZdDhzZEZUSWd0V0pHMFV3ZHh5dkdDY3VDakRWUXlhYTg5d2YwVEhlTy1fNDVVWk80QjNwV1A0ZmN3ZnlfMzFLak4yZ0k3ejMxSjhzcEtYTWg5REZhRlZUcWNReVVOSnVwVm5NQ0VLNk1yZDNUUHFoMmoyQWdhRmo2MkdFYlYyZ0dJNjFNRjR1LTNmUGE4a2Y3YXZ0bDI4NGoyRm5ZbHRfbk9fOUhPUzNSNTd0WndNRdIBigJBVV95cUxPVkRVakxBRFJ3X2l0REY0LXB3TVlwVUczanZ2a0hLWDREa2dEWDZicUZEbmdMXzhER1cxOW50aEd4cldMWVV1ZU53YU9KRVVseS1sTE1SRFU1UXU3ZjR0SEQ1QUtLRjNjZ0VVa1V5aFpxT2FaVy1jX1JHLWM3eV9GRDZkTTc3bTNNNGFQLXlpR0Jkd1RrckFJeFJSUGc0cGVEX01kdk53YnppOHJlYjFqMmU0OU0tak1HUXZEU3UwMEthZDNLakRKSnpnZXkwUmxfNXpDZXcxb1FyeVJvZTFabHVlcHgzUV9mMnFvaXBzQjVBOGZSUGZ6UUFVNk1uMkozNTY5S1NIR1JaZw?oc=5"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/oposicion-peruana-condena-ataque-de-ee-uu-a-cuba-y-rechaza-postura-de-keiko-fujimori-america-latina-no-es-el-patio-trasero-de-nadie/"
+    }
+   ]
+  },
+  {
+   "titulo": "Donald Trump asegura que Cuba quiere negociar con Estados Unidos tras ataque a instalación militar en La Habana",
+   "resumen": "Donald Trump asegura que Cuba quiere negociar con Estados Unidos tras ataque a instalación militar en La Habana La República",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWldMUTQ5YUtBaXRnLTJiN3pHMEt6c1BrZTNhNVJDR3dvRXdzVW5IczlKX2NfQW9LaU5vTkpyS3k1RVVBeF9fN1dET0ZvTEVIeXI1VVNoRk0tdFhabmVSemhpY1pSTGM2dzY1ZU9Cci1JVk1HYmJpZXc2b1VxS0xnRXZIV1YyZS1aRy13VEZFYmd6TGxpa2hzYkgwZzFPaGVXREVUZ0RmZGxqSzJweEw4c0wyQnVxNnVGdG9xTmRKeWVtQUhwalVfVUVrUjNTSVg5WG5MMm81OEcyQnBiM0NTNEphZ1BzNXp4MEwzb2ttNGRVbC13eXJz0gH8AUFVX3lxTFBEZHBTT196MmZEbHAyOEtxN3BtWkt3bWtEeVo1NkRtZ3FoVnBnUnNhbWlvRU5OMHA1Qy1vZTJjQ0ViUTJvazY1NmRyRmJmeDRmVG1ITXR3MW1GWUdMQm9sUEkyLW16WHpJcHpLUWwyODFhQ3I2R1p3MmRrRUlZRmwwc0JzYk9qWUNYcGQtdU12TUFmMTNJV2NrVGtpekdONkMwNkdpOG5DVWs0eGRFWnIyTktXRXVjbk9WMnNyX1ZHNEFSUldyeUlCVDhaTmMyWERhUExTaTRuaHh5WmNtanozZm5jMld0ZGl1N3pSN2VpUzFrNV9YR3NweTdqbQ?oc=5"
     },
     {
      "medio": "El País",
@@ -59,606 +115,370 @@
    ]
   },
   {
-   "titulo": "Precio del dólar en Perú hoy, lunes 28 de diciembre: cuál es el tipo de cambio del día",
-   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, lunes 28 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "titulo": "Carlos Loyola Escajadillo: perfil y trayectoria del nuevo jefe de la ONPE",
+   "resumen": "Carlos Loyola Escajadillo: perfil y trayectoria del nuevo jefe de la ONPE La República",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-lunes-28-de-diciembre-tipo-de-cambio-compra-y-venta-segun-bcrp-sbs-cotizacion-lbposting-noticia/"
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0oxVmVJTjBFeTdhaDZkeVo0Rnphc0lmNHdYRHRjVXhLTUtUMmtfbS1yd0hkOWlmY3c5Z0E1MTdsNHpKQ1dubXNWSWQ3ZmZNZGxCX1hFYVdadk40UnF4eTBRNndjLWppLWI1OGhURUpHajNLNjBJTXNZaXAzczlJck12cm5icHd5RV9ReFA1Y211LThPTFlWdmI0YjlmNUZqNW41TjZQZzFDQWJiVVZQdWFlTmxkc1BxTmlpcG5ZWGhnZFQyaENhY9IBzgFBVV95cUxPUktPWmIwakxlQWN0UTU1NUg4dEJKTWVfYU9tWHVnV01SY1g3YzdXWGliYWVORGJjSWhWU01TMTBtYVdycmNPNjR2c2tQY2Q4NzFodHJXaG52RTA0UHBqdkNnY2VjeUhkQjFXbmo0X0F4dXI4SDFsT1NXRTl0SmdyZTlUSmFLVWRDem04cTJXQldQTGcza1BwSDJzTVREUHdrRHFqR0xmbTJ1bERRejg2ell3SWtXaXJLODJIenk4UlR5UFhWcy1TQVlsQ0pIdw?oc=5"
     },
     {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/28/precio-del-dolar-hoy-en-peru-cotizacion-de-apertura-del-28-de-diciembre/"
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVnlaTVdpNnBKSXo0NjBOMWxDZVZYQU8zSHRqVnhBVlM4RWEyUjg1QV9tX1JhQ3YwdS1jNnlfdkVpR1hZVk5SdlhNWjZrLW5sZjVwbm5jVG1WN2VvanlJcW5xekRtUHVXalNEUGVjVDRQRjVRXzhpMG9ja3Vqems?oc=5"
     }
    ]
   },
   {
-   "titulo": "Temblor en Perú, hoy 28 de diciembre: magnitud y epicentro del sismo según IGP",
-   "resumen": "Actualización EN VIVO del último sismo en Perú hoy, lunes 28 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP",
+   "titulo": "Consejo de Seguridad de la ONU celebrará este martes una sesión sobre ataques de EE. UU. a Cuba",
+   "resumen": "El órgano de paz de Naciones Unidas se reunirá después de que Washington lanzara un ataque contra instalaciones militares en el puerto de La Habana.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-en-vivo-27-al-28-de-diciembre-de-2026-y-reportes-de-los-ultimos-sismos-segun-el-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/"
-    },
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-27-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3775"
+     "url": "https://rpp.pe/mundo/actualidad/consejo-de-seguridad-de-la-onu-celebrara-este-martes-una-sesion-sobre-ataques-de-ee-uu-a-cuba-noticia-1724763"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/consejo-de-seguridad-de-onu-celebrara-este-martes-una-sesion-sobre-ataques-de-eeuu-a-cuba-noticia/"
     }
    ]
   },
   {
-   "titulo": "Estados Unidos lanza un \"ataque de precisión\" en Cuba contra instalaciones militares en La Habana",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, informó que sus Fuerzas Armadas realizaron \"un ataque de precisión\" en territorio cubano contra un supuesto programa de \"drones y misiles ofensivos\". El Gobierno cubano confirmó la agresión militar y rechazó lo ocurrido, catalogándolo como una \"violació",
+   "titulo": "Manuel Cuesta Morúa: ¿quién es el opositor cubano detenido tras el ataque de EE. UU. a La Habana?",
+   "resumen": "Manuel Cuesta Morúa es uno de los opositores con mayor trayectoria dentro de Cuba. Historiador, ensayista y presidente del Consejo para la… The post Manuel Cuesta Morúa: ¿quién es el opositor cubano detenido tras el ataque de EE. UU. a La Habana? appeared first on Caretas .",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDByVkdUMGxjX3NxcEpMd2U3M2dNbURsTzJxSG8tWG1JeEpHVG8zOTRTbWIyc3VVbU9MdGlTd2VmV0FrRzl3VEtIbktfNW9rWlZjYW9talJFUHhUYUVfTXBPYkNIbUpMb2FocHpETTZuVWtqVDRORTRRbUlzYTdxbkhyM2puVU5rSHJ1U2tEckx6STBfY1ZQaGFn?oc=5"
+    },
+    {
+     "medio": "Caretas",
+     "url": "https://caretas.pe/mundo/manuel-cuesta-morua-quien-es-el-opositor-cubano-detenido-tras-el-ataque-de-eeuu-a-la-habana/"
+    }
+   ]
+  },
+  {
+   "titulo": "Así reacciona América Latina al ataque de Estados Unidos contra Cuba",
+   "resumen": "El mundo reacciona al ataque de Estados Unidos contra Cuba en la madrugada de este 28 de diciembre. En Latinoamérica, la presidenta de México, Claudia Sheinbaum, pidió respeto \"irrestricto\" a la soberanía de la isla, y el Gobierno de Brasil rechazó la \"injerencia en asuntos internos\" de Cuba. En Arg",
    "seccion": "Mundo",
    "importancia": 4,
    "enlaces": [
     {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVGZvWjBzeVhTSjE3SmNvVS1MOTZWb2g2Y1BQanl0LUtLRjdvVGg2bWtBNEdQaFhSTllCdjBBV2xlUWVhekQyeUU5WHRoQ2xpQV9aY0VMR1p0dGt6dkZFZHoxN20zV3JIRzBiLXlsVGlBcDZmT0dxa240ZTRvcHVEM2xFS3lrQmlHYjRQX1pidjhJQUNEaktHdGZUeHd3WmREbTE2eWIwWWlQMUxUTEtLNndOTjNCYTVYRW9PamRoSjFid05k0gHKAUFVX3lxTE5vZ21mQ080emhJalpXeHZfNk94OFZFNzQ1QmhEdmlqRmFNU0JhcmU1a0dlU2QzTXFaX2x0dEIzTVZrY2xrSnpDbnVnNVJwSERSTHNMS1JfcWs3RG5ZelJweTVaazRHQzdyZktKSXU0c2stTUoydlZYcXZDUTRqVXNGTXVDNDBHMXpSa2NuZTROTjBFUDNTcGZRQVc4VnlZTUFCdkY1aU43eDRQMlNaa0NBWmItS1JCdUVYTnV3OUx1T18wdXVUN0h6Tmc?oc=5"
+     "medio": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss"
     },
     {
      "medio": "France 24",
-     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-estados-unidos-lanza-un-ataque-de-precisi%C3%B3n-en-cuba-contra-instalaciones-militares-en-la-habana"
+     "url": "https://www.france24.com/es/video/20261228-as%C3%AD-reacciona-am%C3%A9rica-latina-al-ataque-de-estados-unidos-contra-cuba"
     }
    ]
   },
   {
-   "titulo": "Gobierno de Keiko Fujimori declara en emergencia el sistema eléctrico del Perú hasta mayo de 2027 por El Niño: ¿qué medidas regirán?",
-   "resumen": "El Gobierno de Keiko Fujimori declaró en emergencia el Sistema Eléctrico Nacional por cinco meses, ante el riesgo de que las altas… The post Gobierno de Keiko Fujimori declara en emergencia el sistema eléctrico del Perú hasta mayo de 2027 por El Niño: ¿qué medidas regirán? appeared first on Caretas ",
-   "seccion": "Perú",
+   "titulo": "Cubanos en Miami celebran el ataque de Estados Unidos contra Cuba",
+   "resumen": "En Miami, grupos de cubanos salieron a celebrar el ataque estadounidense contra La Habana y expresaron su apoyo con consignas como \"Cuba libre\". Los manifestantes piden libertad y consideran que esta operación podría ser un primer paso hacia la liberación del país. Desde el terreno, nuestra enviada ",
+   "seccion": "Mundo",
    "importancia": 4,
    "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXhndmlRblpvc05EdGQ0c3IwV1ZuRmZJcEtUcjBNSDZ1dVRoM0JPdWN5djJhTDgtcG1ZNHJydGFuQVFCbUpzQmQwVEh6Rkt1a05DeXZmNjQ1LUQ1YTkySko5Ty1VTDdTN21hbC1hZ0NROGhvUEdyaEVtemI0eGJvRl96VlM0aGtyUU9fYmUwM3dMandMaThodWRIU0VDUHNoeWtXVVptSVNjRThkNUtub3p5ZnQzN0FsclA0YXZ2M1hCVko4ajVINERON2lKaUFRR3JhQkdPXzl6YUxjWnFKWS1YbzMyTFlRajkxazhhS3Rkd0nSAfgBQVVfeXFMTldMN1FzZW10b3FqWWxPM25XdkpTTndTaGE4Ui1oT3VOcURTQzVYNUFIUzFPcnJtRTZCQl9HZEM0dmN3NFNyeVZJMGVFa3Z0SVd6Q3VjMzR5ODM0N2VNa2JUdnc4RzhhRFhPWWx2empFODhtWDFobktkUThndk56dHlSdUFZb2YxWXkwTmhxaUJQekxQVzVya1prVWpLWHAzMXRDNUh0aHR6ZXlnYXkxNzBEekhBN24wTm8tRVRoYjQ4aWEtYVh2QTg3VTRpVHgwRlJEYllDTU03ZDBkOHZaTS1kMDAyRktWT094UTNkRXAtZXk1NjY1Z3Y?oc=5"
-    },
-    {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/politica/gobierno-de-keiko-fujimori-declara-en-emergencia-el-sistema-electrico-del-peru-hasta-mayo-de-2027-por-el-nino-que-medidas-regiran/"
-    }
-   ]
-  },
-  {
-   "titulo": "SENAMHI: Pronóstico del clima hoy lunes 28 de diciembre 2026",
-   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-28-de-diciembre-2026-noticia-1724638"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/28/prediccion-del-clima-estas-son-las-temperaturas-en-iquitos/"
-    }
-   ]
-  },
-  {
-   "titulo": "Papa León XIV sigue de cerca la situación en Cuba tras el ataque militar de EE. UU",
-   "resumen": "El papa León XIV sigue la situación en Cuba \"con atención\", según una breve declaración de este lunes del portavoz vaticano, Matteo Bruni, tras los ataques de Estados Unidos a instalaciones en el puerto de La Habana.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/mundo/actualidad/papa-leon-xiv-sigue-de-cerca-la-situacion-en-cuba-tras-el-ataque-militar-de-ee-uu-noticia-1724663"
-    },
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/papa-leon-xiv-sigue-de-cerca-la-situacion-en-cuba-luego-del-ataque-militar-de-estados-unidos-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Quién manda en Cuba? De la familia Castro a Díaz-Canel y la cúpula militar",
-   "resumen": "A pesar de que el mando formal recae en el presidente del país, Miguel Díaz-Canel, y en las instituciones del Estado, el Partido Comunista, el único legal del país, y las Fuerzas Armadas Revolucionarias (FAR) son estructuras rectoras de la política nacional, ambas bajo la influencia clave del expres",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/mundo/actualidad/quien-manda-en-cuba-de-la-familia-castro-a-diaz-canel-y-la-cupula-militar-noticia-1724658"
-    },
-    {
-     "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMTEyTDNKTWJnellYTUVpZXZycnFta1k2ZHZYbWRTTHFGdHV0QUtqUVBqNkJ1MUhzUkNiT1dWMVhzOGtMQnhRV0FXcVRJR3RiSVV4cTNZbm1FSlRlTklxR0lHNUd6ejNmZ3I4b2pkUDQzLUlSSWhiQktsWmdfcHZSS0hicWI3YjFPdkFwNDFET1lTQzZJTWpsVncyTVk0Z3QwbWxRQmJHMTFkVUg1bEQxWjM1ZXJxUFF1LXRKWGpIUE9ZNEpzTXQ1OTBBNE56YVdmRjdVSlg4bkNJcFhrcFZiQlNzNWlzZmIwdmZtcHB6OUhvenk0Njh3WUlSQ2k?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Cuba detiene al opositor Manuel Cuesta Morúa horas después de los ataques de EEUU",
-   "resumen": "Manuel Cuesta Morúa, presidente del Consejo para la Transición Democrática en Cuba, fue arrestado en su domicilio en Alamar, según confirmó la organización a EFE. Hasta el momento no se han podido confirmar arrestos de otros opositores tras la operación estadounidense en La Habana, que dejó un herid",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/mundo/actualidad/cuba-detiene-al-opositor-cuesta-morua-horas-despues-de-los-ataques-de-eeuu-noticia-1724657"
-    },
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/cuba-detiene-al-opositor-manuel-cuesta-morua-horas-despues-del-ataque-de-estados-unidos-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Líderes mundiales rechazan bombardeo de EE.UU. contra Cuba y llaman a detener escalada ofensiva",
-   "resumen": "Los gobiernos de China, Rusia, Francia y Brasil, entre otros países, expresaron su rechazo a la ofensiva de Estados Unidos contra Cuba y exigieron respetar el derecho internacional, además de evitar una mayor escalada de las tensiones.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "RPP",
-     "url": "https://rpp.pe/mundo/actualidad/lideres-mundiales-rechazan-ataque-de-estados-unidos-a-cuba-y-exigen-detener-escalada-ofensiva-noticia-1724654"
-    },
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/lideres-mundiales-rechazan-bombardeo-de-eeuu-contra-cuba-y-llaman-a-detener-escalada-ofensiva-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Cuba: Díaz-Canel confirma un herido y \"daños\" por el ataque de EE. UU.",
-   "resumen": "MADRID, 28 Dic. (EUROPA PRESS) - El presidente de Cuba, Miguel Díaz-Canel, confirmó este lunes un herido y \"daños\" en una instalación… The post Cuba: Díaz-Canel confirma un herido y \"daños\" por el ataque de EE. UU. appeared first on Caretas .",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRnQ4WVZRSmZHaWk4R0NIT3QySzZMeWhFMWZERmJEYUN4TGM2N3hCZHJNSklXeW9TVlQtWXk4QllYYW5hUDZEUTZsMnp6dTNzcDZ1UmxuNm84UnJ1cl83a1VFTFdSdS14ai1Tc3dxU3d1MHpUdElfSW03RXMwUHRsS3cyT2IwcW80RmxHdjFWSzdxRmtyWndRNlRSazZITGFpaUUwTUFoT0NtZ0xVelNTT1FSODFYN0dLSXZPTnBXWmFTLWkxbUZUWHZNVXo?oc=5"
-    },
-    {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/mundo/diaz-canel-confirma-ataque-de-ee-uu-contra-cuba/"
-    }
-   ]
-  },
-  {
-   "titulo": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
-   "resumen": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir ministerios y recortar el gasto estatal",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVotdENqRVY2YURkeU8xcTJMVFh2aF81U0p3TEpZM1FneGRzRFdUVlRXb3hYOG50ZV9OeWp0MmR2R29TYnZHZ01uR1ZVdGlSOWNBcXBjR2tYYXA2UkpUc0VTWlhtdEptVFBpcEJuOEhWUmpMbXN3anZ1YkQ4Vl9pX2d6TUxVWGowTjU5MW52VHd2OTBpOWdZXzZNTDByc2lTTGhtRg?oc=5"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/"
-    }
-   ]
-  },
-  {
-   "titulo": "Cuba confirmó un herido tras el ataque de Estados Unidos",
-   "resumen": "El mandatario de Cuba, Miguel Díaz-Canel, señaló que los aviones militares estadounidenses que atacaron esta madrugada La Habana, provocaron también daños a “la infraestructura” de “una instalación del sistema empresarial de las Fuerzas Armadas Revolucionarias”.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Correo",
-     "url": "https://diariocorreo.pe/mundo/cuba-confirmo-un-herido-tras-el-ataque-de-estados-unidos-noticia/"
-    },
     {
      "medio": "El País",
      "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
-    }
-   ]
-  },
-  {
-   "titulo": "◉ Link oficial Bono FEN de S/200: Consulta aquí con DNI si eres beneficiario, cuándo pagan y cómo cobrar el subsidio del Midis",
-   "resumen": "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla. Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Gestión",
-     "url": "https://gestion.pe/mix/respuestas/link-oficial-bono-fen-de-s200-consulta-aqui-con-dni-si-eres-beneficiario-cuando-pagan-y-donde-cobrar-el-subsidio-del-midis-nnda-nnrt-noticia/"
-    },
-    {
-     "medio": "Infobae Perú",
-     "url": "https://www.infobae.com/peru/2026/12/24/bono-fen-de-s200-link-ya-se-puede-consultar-con-dni-para-saber-si-cobraras/"
-    }
-   ]
-  },
-  {
-   "titulo": "China condena el ataque de EE. UU. contra Cuba: \"Amenaza la paz y la seguridad en Latinoamérica\"",
-   "resumen": "MADRID 28 Dic. (EUROPA PRESS) - Las autoridades de China condenaron este lunes el ataque perpetrado por Estados Unidos contra Cuba y… The post China condena el ataque de EE. UU. contra Cuba: \"Amenaza la paz y la seguridad en Latinoamérica\" appeared first on Caretas .",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/mundo/china-condena-el-ataque-de-ee-uu-contra-cuba/"
-    },
-    {
-     "medio": "El País",
-     "url": "https://elpais.com/internacional/2026-12-28/china-insta-a-ee-uu-a-detener-un-ataque-a-cuba-que-amenaza-la-paz-y-seguridad-en-america-latina.html"
-    }
-   ]
-  },
-  {
-   "titulo": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
-   "resumen": "MADRID, 27 Dic. (EUROPA PRESS TELEVISIÓN) - Las Fuerzas Armadas israelíes informaron de la muerte del que definen como jefe militar del… The post Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut appeared first on Caretas .",
-   "seccion": "Perú",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/mundo/israel-mata-al-jefe-militar-de-hezbola/"
-    },
-    {
-     "medio": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "titulo": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
-   "resumen": "Donald Trump anunció este lunes 28 de diciembre que el Ejército estadounidense lanzó un \"ataque de precisión\" contra Cuba para eliminar su \"programa de drones y misiles ofensivos\", en una operación que, según informó, destruyó instalaciones militares cubanas en el puerto de La Habana.",
-   "seccion": "Mundo",
-   "importancia": 4,
-   "enlaces": [
-    {
-     "medio": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss"
     },
     {
      "medio": "France 24",
-     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba"
+     "url": "https://www.france24.com/es/video/20261229-cubanos-en-miami-celebran-el-ataque-de-estados-unidos-contra-cuba"
     }
    ]
   },
   {
-   "titulo": "Trump advierte a Cuba sobre un ataque “devastador” si toma represalias por la ofensiva de Estados Unidos",
-   "resumen": "Cuba | Donald Trump lanzó la advertencia después de la ofensiva aérea contra instalaciones militares en La Habana y amenazó con una respuesta de fuerza abrumadora si el Gobierno de Miguel Díaz-Canel decide tomar represalias contra Estados Unidos",
+   "titulo": "Bienvenido, 2027; adiós, aprendizaje",
+   "resumen": "Desde hace meses ya, Cuba se ha convertido en la última preocupación de China y Rusia. El ataque de Estados Unidos, avisado al gobierno de Díaz-Canel además de ser puntual, forma parte de los nuevos alineamientos y acuerdos de la política internacional donde la revolución cubana, una “monarquía repu",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/eeuu/trump-advierte-a-cuba-sobre-un-ataque-devastador-si-toma-represalias-por-la-ofensiva-de-estados-unidos-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/bienvenido-2027-adios-aprendizaje-por-ivan-arenas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
-   "resumen": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, dijo que “no se ha considerado todavía” recortes de luz, porque desde el gobierno creen que con las medidas adoptadas por el sector público se conseguirá estabilidad en la distribución y consumo energético.",
+   "titulo": "1.049 cosas buenas del 2026",
+   "resumen": "Las muertes globales debido al sarampión han caído a un nivel récord bajo, según la Organización Mundial de la Salud. Los mexicanos de clase media ahora son más numerosos que los que están en la pobreza, según el Banco Mundial. El 76% de la población mundial usa Internet comparado con el 44% en el 2",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/1049-cosas-buenas-del-2026-por-ian-vasquez-noticia/"
     }
    ]
   },
   {
-   "titulo": "John Leguizamo, sobre su papel en ‘La Odisea’: “Es la apoteosis de mi carrera”",
-   "resumen": "",
+   "titulo": "Columnas de opinión",
+   "resumen": "Esta es mi última columna en este Diario (al menos por el tiempo previsible), tras unos ocho años de colaboraciones semanales ininterrumpidas. Pero el hábito (o el compromiso) de escribir una columna política semanal en mi caso va mucho más allá, porque antes fui acogido por “La República”, por más ",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/fama/celebs/john-leguizamo-sobre-su-papel-en-la-odisea-es-la-apoteosis-de-mi-carrera-nnda-nnrt-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/columnas-de-opinion-por-martin-tanaka-noticia/"
     }
    ]
   },
   {
-   "titulo": "Escenario político 2027: Estos son los casi 40 partidos perderían la inscripción y los 20 que mantienen vigencia",
-   "resumen": "Especialista José Tello advierte que podemos volver a escenas del pasado de ver a agrupaciones ofrecer productos a cambio de firmas, o que se podrán ver casos de compras de membretes legales vigentes.",
+   "titulo": "Precio del dólar en República Dominicana hoy, martes 29 de diciembre: cuánto cuesta el USD a DOP, compra y venta",
+   "resumen": "Revisa el precio del dólar en República Dominicana hoy, martes 29 de diciembre de 2026. Conoce la tasa de cambio oficial del peso dominicano (USD a DOP) y los valores actualizados para operaciones de compra y venta.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/politica/partidos/escenario-politico-2027-estos-son-los-casi-40-partidos-perderian-la-inscripcion-y-los-20-que-mantienen-vigencia-noticia/"
+     "url": "https://elcomercio.pe/mag/respuestas/precio-del-dolar-en-republica-dominicana-hoy-martes-29-de-diciembre-cuanto-cuesta-el-usd-a-dop-compra-y-venta-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Trump dice que Marco Rubio habló con el liderazgo de Cuba la noche del ataque a La Habana",
-   "resumen": "Donald Trump informó que Marco Rubio mantuvo contactos con dirigentes de Cuba la misma noche de la ofensiva militar contra La Habana, aunque no precisó con quiénes habló ni si hubo acuerdos. Trump señaló que su secretario de Estado les presentó la propuesta de Washington para el futuro de la isla.",
+   "titulo": "Quién pone orden en el Congreso",
+   "resumen": "Mientras la presidenta Keiko Fujimori y varios de sus ministros se esfuerzan frente al desastre de El Niño y del dengue por demostrar, con todas sus limitaciones, que el gobierno ¡funciona!, en el otro poder del Estado, en el Congreso, algunas de sus bancadas y muchos de sus integrantes parecen hast",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-ataca-cuba-trump-dice-que-marco-rubio-hablo-con-el-liderazgo-de-cuba-la-noche-del-ataque-a-la-habana-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/quien-pone-orden-en-el-congreso-por-juan-paredes-castro-noticia/"
     }
    ]
   },
   {
-   "titulo": "Horóscopo hoy, lunes 28 de diciembre: predicciones de amor y trabajo según tu signo zodiacal",
-   "resumen": "Horóscopo hoy, lunes 28 de diciembre del 2026: Conoce lo que te deparan las estrellas en el trabajo, negocio y amor, según los signos del zodiaco.",
+   "titulo": "Los Premios DT 2026, la vacunación contra el dengue y las personas expuestas a inundaciones en Lambayeque y La Libertad",
+   "resumen": "En el Semáforo de este martes 29 de diciembre, conoce la postura de El Comercio sobre los siguientes temas. El primero: hasta el 31 de diciembre se puede votar en las 33 categorías de los Premios DT 2026. El segundo tema: el Ministerio de Salud informó sobre la ampliación del horario de vacunación g",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-lunes-28-de-diciembre-lee-aqui-las-predicciones-para-tu-signo-zodiacal-noticia-2/"
+     "url": "https://elcomercio.pe/opinion/columnistas/la-votacion-para-los-premios-dt-2026-hasta-el-31-de-diciembre-la-ampliacion-del-horario-de-vacunacion-contra-el-dengue-en-lima-metropolitana-y-el-callao-y-las-mas-de-dos-millones-de-personas-expuestas-a-inundaciones-en-lambayeque-y-la-libertad-noticia/"
     }
    ]
   },
   {
-   "titulo": "Trump asegura que Cuba ha desarrollado un programa de armamento con drones y misiles",
-   "resumen": "Donald Trump sostuvo que el supuesto arsenal de Cuba representaba una amenaza para la seguridad de su país y afirmó que incluía drones, misiles y vehículos submarinos no tripulados de alta sofisticación. Washington utilizó ese argumento para justificar la operación militar contra instalaciones en el",
+   "titulo": "1926: Un sueño de Julio Verne: el viaje a la Luna",
+   "resumen": "La ciencia, que poco a poco ha ido realizando los sueños fantásticos de Julio Verne, se prepara para uno de los más inverosímiles: el viaje a la Luna. El proyecto tuvo origen en Viena, en la Sociedad de Exploración del Universo y, como toda empresa de la humanidad, se ridiculizó como “un sueño de to",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/eeuu/trump-asegura-que-cuba-ha-desarrollado-un-programa-de-armamento-con-drones-y-misiles-noticia/"
+     "url": "https://elcomercio.pe/opinion/efemerides/1926-un-sueno-de-julio-verne-el-viaje-a-la-luna-noticia/"
     }
    ]
   },
   {
-   "titulo": "“Yes, Virginia, there is a Santa Claus”",
-   "resumen": "“La confianza debe convertirse en obras terminadas, empleo formal y precios estables”, opina Francine Lima, Head of Corporate Banking en Citi Perú.",
+   "titulo": "Temblor en Chile hoy, martes 29 de diciembre: sismos recientes reportados por el CSN",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/dia-1/yes-virginia-there-is-a-santa-claus-por-francine-lima-citi-peru-opinion-noticia/"
+     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-29-30-y-31-de-diciembre-hora-exacta-epicentro-y-magnitud-segun-el-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
     }
    ]
   },
   {
-   "titulo": "El Niño azotará EE.UU. durante los primeros días de 2027: estas son las zonas que verán lluvias récord, inundaciones y nevadas",
-   "resumen": "Conoce el pronóstico del clima en Estados Unidos para enero de 2027. El Niño podría provocar lluvias intensas, inundaciones, tormentas y nevadas en Florida, el norte y el oeste del país.",
+   "titulo": "Estados Unidos ataca Cuba: ¿Qué postura han sentado los distintos países? Entérate en este mapa interactivo",
+   "resumen": "Estados Unidos atacó Cuba y 58 países ya fijaron postura. Mira en este mapa interactivo quiénes condenan, respaldan o piden desescalada.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/usa/local-us/el-nino-azotara-eeuu-durante-los-primeros-dias-de-2027-las-zonas-que-veran-lluvias-record-inundaciones-y-nevadas-nnda-nnrt-noticia/"
+     "url": "https://elcomercio.pe/ecdata/estados-unidos-cuba-mapa-interactivo-que-paises-condenan-respaldan-o-piden-desescalada-tras-el-ataque-de-estados-unidos-a-cuba-y-cual-es-la-postura-del-peru-noticia/"
     }
    ]
   },
   {
-   "titulo": "Estados Unidos ataca Cuba EN VIVO: todo lo que se sabe de las dos explosiones en La Habana y minuto a minuto",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el ataque destruyó instalaciones militares y un astillero naval en el puerto de La Habana, donde, según Washington, Cuba desarrollaba drones y misiles ofensivos",
+   "titulo": "Courtois y sus inversiones, Del Piero como showman y el once ideal de Maldini con Messi y Cristiano: así fue el primer día del World Sports Summit en Dubái",
+   "resumen": "Courtois y sus inversiones, Del Piero como showman y el once ideal de Maldini con Messi y Cristiano: así fue el primer día del World Sports Summit en Dubái",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-en-vivo-hoy-explosiones-en-la-habana-donald-trump-miguel-diaz-canel-y-mas-noticias-lbposting-noticia/"
+     "url": "https://elcomercio.pe/deporte-total/futbol-mundial/thibaut-courtois-y-sus-inversiones-alessandro-del-piero-como-showman-y-el-once-ideal-de-paolo-maldini-con-lionel-messi-y-cristiano-ronaldo-asi-fue-el-primer-dia-del-world-sports-summit-dubai-2026-noticia/"
     }
    ]
   },
   {
-   "titulo": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales",
-   "resumen": "Llegamos a un año marcado por la competencia de procesadores, la carrera espacial y el peligro de ciberataques. La medicina sería uno de los campos de la inteligencia artificial con “aportes claros y directos”. También se celebrarán 20 años del iPhone",
+   "titulo": "100 frases de Feliz Año Nuevo 2027 en español e inglés: mensajes, saludos y felicitaciones para familiares y amigos en Estados Unidos",
+   "resumen": "Revisa 100 saludos de Año Nuevo 2027 en español con traducción al inglés para felicitar a familiares y amigos que viven en Estados Unidos.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tecnologia/actualidad/la-tecnologia-en-el-2027-y-un-reto-para-la-ia-el-proximo-ano-deberia-realmente-resolver-problemas-reales-inteligencia-artficiali-noticia/"
+     "url": "https://elcomercio.pe/mag/respuestas/100-frases-de-feliz-ano-nuevo-2027-en-espanol-e-ingles-mensajes-saludos-y-felicitaciones-para-familiares-y-amigos-en-estados-unidos-whatsapp-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Los hitos de negocio del 2026: compra de Entel, inversiones en cartera y decisiones que marcaron la agenda económica",
-   "resumen": "Desde la adquisición de Entel y Cementos Pacasmayo hasta la emisión de bonos en dólares más alta en la historia del país, el año estuvo marcado por operaciones empresariales y anuncios de inversión de gran escala. En el frente internacional, los cambios en la política arancelaria de Estados Unidos y",
+   "titulo": "Universitario: El millonario camino de vuelta de Ureña y cuál es el “último pasajero” extranjero que busca el Comité Deportivo",
+   "resumen": "Se vienen días claves para la ‘U’ y su intención de volver a contar con Rodrigo Ureña. Por ahora, la vía principal es pagar la totalidad de la cláusula de salida a Millonarios: 500 mil dólares",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/dia-1/los-hitos-de-negocio-del-2026-compras-inversiones-y-decisiones-que-marcaron-la-agenda-economica-hitos-empresariales-noticia/"
+     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-el-millonario-camino-de-vuelta-de-rodrigo-urena-y-cual-es-ultimo-pasajero-extranjero-que-busca-el-comite-deportivo-noticia/"
     }
    ]
   },
   {
-   "titulo": "Veterinarios expertos en perros confirman 4 señales de ansiedad por separación en canes grandes",
-   "resumen": "La ausencia de los tutores puede generar pánico real en mascotas de gran porte. Estas son las señales de alerta más comunes y los cambios prácticos en su rutina para recuperar su bienestar.",
+   "titulo": "150 frases graciosas de Año Nuevo 2027 para WhatsApp: mensajes divertidos, felicitaciones chistosas y saludos originales con humor",
+   "resumen": "Descubre 150 frases graciosas de Año Nuevo 2027 para compartir por WhatsApp con amigos y familiares. Envía saludos originales y divertidos.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/que/veterinarios-expertos-en-perros-confirman-4-senales-de-ansiedad-por-separacion-en-canes-grandes-tdpe-noticia/"
+     "url": "https://elcomercio.pe/mag/respuestas/150-frases-graciosas-de-ano-nuevo-2027-para-whatsapp-mensajes-divertidos-felicitaciones-chistosas-y-saludos-originales-con-humor-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Meta acelera la adopción de la encriptación postcuántica en sus sistemas críticos y productos como WhatsApp",
-   "resumen": "La compañía tecnológica espera completar el proceso a finales del 2027. Ya se viene aplicando a la protección del servicio contra ataques de almacenamiento y descifrado posterior",
+   "titulo": "¿En qué fecha del 2027 se pagaría a los beneficiarios del la Lista 23 de la devolución del FONAVI?",
+   "resumen": "El pago, que tenía como fecha tentativa diciembre de 2026, ahora se proyecta para el primer trimestre de 2027. El representante de Fenaf Perú detalló el periodo en que se concretaría la entrega de estos recursos y quiénes tendrían la posibilidad de integrar el nuevo registro de beneficiarios, sin im",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tecnologia/ciberseguridad/meta-acelera-la-adopcion-de-la-encriptacion-postcuantica-en-sus-sistemas-criticos-y-productos-como-whatsapp-inteligencia-artificial-noticia/"
+     "url": "https://elcomercio.pe/respuestas/cuando/en-que-fecha-del-2027-se-pagaria-a-los-beneficiarios-del-la-lista-23-de-la-devolucion-del-fonavi-tdpe-noticia/"
     }
    ]
   },
   {
-   "titulo": "Empieza el 2027 con terror: “Werwulf” es la película de hombres lobo del director de “Nosferatu” que llega a los cines",
-   "resumen": "Te contamos de qué trata \"Werwulf\", la película de hombres lobo de Robert Eggers, quiénes actúan, cuándo llega a los cines y qué debes saber antes de verla.",
+   "titulo": "Feriados 2027 en Perú: Este es el calendario completo y actualizado",
+   "resumen": "Estos son los feriados confirmados para el 2027 en Perú. ¿Ya tienes en la mira el próximo feriado nacional? Organiza tus próximas vacaciones según el calendario publicado.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/fama/que-ver/werwulf-de-que-trata-y-fecha-de-estreno-guia-completa-de-la-pelicula-de-terror-licantropo-nnda-nnlt-noticia/"
+     "url": "https://elcomercio.pe/respuestas/cuando/todos-los-feriados-2027-en-peru-calendario-con-feriados-y-dias-libres-feriados-de-enero-2027-tdpe-noticia/"
     }
    ]
   },
   {
-   "titulo": "Cuba niega cualquier contacto con Estados Unidos “antes, durante o después” del ataque en La Habana",
-   "resumen": "El canciller de Cuba, Bruno Rodríguez, rechazó las declaraciones de Washington sobre supuestos contactos con La Habana y aseguró que no hubo conversaciones entre ambos gobiernos antes, durante ni después del ataque de Estados Unidos en La Habana",
+   "titulo": "Cuba libre",
+   "resumen": "Tras días de rumores, el gobierno de Donald Trump ejecutó ayer por la madrugada un “ataque de precisión” contra Cuba para eliminar su “programa de drones y misiles ofensivos”. Luego, el presidente de Estados Unidos afirmó que la operación fue “completamente exitosa” y que su gobierno estaba dispuest",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/centroamerica/cuba-niega-cualquier-contacto-con-estados-unidos-antes-durante-o-despues-del-ataque-en-la-habana-noticia/"
+     "url": "https://elcomercio.pe/opinion/editorial/cuba-libre-es-urgente-que-se-acabe-la-dictadura-en-cuba-y-que-su-pueblo-pueda-vivir-y-decidir-en-libertad-noticia/"
     }
    ]
   },
   {
-   "titulo": "Libros peruanos del 2026, por Mirko Lauer",
-   "resumen": "Libros peruanos del 2026, por Mirko Lauer La República",
+   "titulo": "¿El público le dio la espalda al cine peruano en 2026? Dos críticos explican qué hay detrás de las cifras más bajas en cuatro años",
+   "resumen": "El 2026 cerró con 77 largometrajes nacionales estrenados, la cifra más baja de los últimos cuatro años. Ninguna película alcanzó el millón de espectadores y la comedia, durante años principal motor de la taquilla local, parece dar señales de agotamiento. Dos críticos analizan un año que obliga a mir",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/luces/cine/el-publico-le-dio-la-espalda-al-cine-peruano-en-2026-dos-criticos-explican-que-hay-detras-de-las-cifras-mas-bajas-en-cuatro-anos-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabriel Calvo habla de su soltería, del chip que se implantó y las decisiones que cambiaron su vida: “Mi paz no es negociable”",
+   "resumen": "El actor y conductor Gabriel Calvo hace un balance del 2026, habla de sus nuevos proyectos, sus aspiraciones políticas y su deseo de volver a enamorarse.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/tvmas/famosos/gabriel-calvo-habla-de-su-solteria-del-chip-que-se-implanto-y-las-decisiones-que-cambiaron-su-vida-mi-paz-no-es-negociable-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Puerto de Chancay a dos años: importaciones avanzan y exportaciones peruanas buscan dar el salto industrial",
+   "resumen": "Puerto de Chancay a dos años: importaciones avanzan y exportaciones peruanas buscan dar el salto industrial La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3JkRlF6WndtR1dSeXNUVTJOTTk2dy11WHdHeXBiN05aR0ZsOHE3M0dOVkstVlVYekRMY0pJWWd4ZWZNTGtONFZIR1NTVUE5QU9YQ3JNZ2Fuazd5MDJjOHJjNW9uN3dUREcxODFhSlVXWWpiV2JaYWRDVElZNG1COVdPZFdCcUZEZHVzUGpLYjdOWVnSAZgBQVVfeXFMT2VJajhJMWJXWHc2N0NhcFVONmwwQkRDaXRsUnlOblM1dFExQU5YVWxzMkhmUU9HS0lmSXliZHZ4eEJsVlZCOFVOamNHOENUU2REMl9JVkZ0b3lCUXZxcnNSOWZ1cy12R1ZZUlp3V2JJTUgxSnhWQmYxWlpNYTVYNldORjVDaWs3SFpraFRSM3oybWdVREtHRlE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR1YteDRRUUd5VnlQOHA3dG1nNWZKSUJOaGVOa0NVSE13QXZiQng1ay0zZFh6a0g0Um56Mk1rQk5pLUJranFGNFVqV2pnSHlSdFY5alYxczBuakFLYjNGSEh1UlVOUFhLUFE0UjhybHpSbjJnV0p6RUVEYnNYbDlGdXUyOW5QM3FrdDEzckxRMUxvZVFGcmRsc0RaVGNUaWItV0pCbVlwcW1BakpDUDlTYnAwb2ZSWHRqeXMyUk5mdVRWUDIyZEhINk5pTV84VWNOVk5NczN0VUxKNGx2eFpQVk5WYXk1N1hudEF2QlNIUk1mSUtIT2fSAfsBQVVfeXFMT2dvNkZBbmFBcm5PRHBnSWRtZEljaW9oVzVyWnRlTEJQaE4tTU8yM0syOEZDUlpkZll0WDRCZWk2OVpyWkw1M3pGUGhGNVkySEhhdDN0VFBOTjRiaG5ZMXVOdFJKY3hmMU01b0ZucUhjMUJ5bUhVNUNEZGs0VFRpWUVZemNQaEhERWM3ZUgxNk01cW5DVVJHZmVxWVY4UTZkem1FT1VOaUFyUk5kM2NpTTNHRkJtbkozRXhGYUxGamU0Q0NRTzFhWDdQNFpJMTNLSnhjbTlGcU9sc3g3UWNnc1dPazJQTmtkU2RDU0dlakZfaWNyWnR4QUN5dHc?oc=5"
     }
    ]
   },
   {
-   "titulo": "¿Disciplina para obedecer o para convivir en democracia?, por Misión Educación",
-   "resumen": "¿Disciplina para obedecer o para convivir en democracia?, por Misión Educación La República",
+   "titulo": "Pasajeros pagarán más por usar el aeropuerto Jorge Chávez desde enero de 2027: ¿cuáles serán las nuevas tarifas?",
+   "resumen": "Pasajeros pagarán más por usar el aeropuerto Jorge Chávez desde enero de 2027: ¿cuáles serán las nuevas tarifas? La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0Mxb2tXVEgtMzIwUmw3UzVxZUNsU24wQW50b3J3cElydkdQdGsxcjJUWG9SNTQta0owRVZyNjh6Qll5eTNOQ0I3UkVPR0FlQXVqNFJaaUJ5SWZaUVVRN0g5OE1ndl82ZDA3YlJLMnU4QUJReEZhRklRMGd0UlQxUG54VEFTeDdZOUxGeENnOGlNbG14S0s4N0ZKb1BHWnRhWFdoVmxYRFpXMVlaYVItM0syMF96ejZ4N1R0d3VvMGhmOEk?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa0JTYW5aWVdEc2RiR1pUMkpxMjVEU1llVmVZbHVjZ25EaGlOUkhDLUItbFEyOXNWQVpNeXRzX1FEWmxQYks4MW92R2VOSHcyUmRMX1AzR1J3V0NIek1NalZiZ0dVUmNZaHZaMmRjcHFvMlVzMjdIaWVEa1pRQzM5d0F0Nmt3WXRTbE1ROElVWFhGTFpKYWlZMXFoLVVTRzAwRk96ZzE1SFN0Wm5FS0FOeF9PN0JycGRqSDQ0T0RLWjlFYjhoOVloZkM5bXJFTmpZWnpkSlhKYnpWR0lhdFZrNTFIZlZxbGlTNFJRTmhuMEp3S3A3UmVBMUxR0gH_AUFVX3lxTE9MYTF4NUVNeUNWcGc4bnY0Rm9QMWIwZkpZdXNGeHllZ3NGOVF3V3ExaUdURUlNV3JZZ09KeHMyM3ZiNkVGa3JfVTRzOVZrWjRGNWpKcjdCU25aRWRfUTNXNWpzc2ZUekhDUkR1WkYtSlNwSExqR1lFb1pvdnZXQlZQOHhxYjJxbUlCZzFlZi1MNjNxNkVHaXItaUNsejVRbXJaYWpMaTFiOElITDJaOUJrMEUxNWkyVG5qT3U2aG8wTUtGQ1QxcHZaQTkwbXppWEU1djdDbVExNmJ0TDZNQmdiUnc3bUNCbm5WSXRwRzNQcExJdXh3eGk1dElpU3BYTQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "El pacto del 12 de abril: un punto final, por Juan De la Puente",
-   "resumen": "El pacto del 12 de abril: un punto final, por Juan De la Puente La República",
+   "titulo": "Medifarma pierde denuncia contra funcionarios del Indecopi que sancionaron a la empresa por suero defectuoso",
+   "resumen": "Medifarma pierde denuncia contra funcionarios del Indecopi que sancionaron a la empresa por suero defectuoso La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNG1QVV8tZ2VZRUJ2dDZPd2VXc1ItYnNTV0ZlZzR6ZHlFc2NlZkJ6SkJTOW5iU0FXNWYxYmNJaFZabURNSTVvRG42WTdEa1BNcEJibWk5UHVYOWRqVERmYU1jYm14bDFDdTVDejlUekpZMkpLMk1BMi16TFFyS3ZOSVE1cnVhVFhwNXJuUWdJVGRjTzZKbFpDOW5pS29PSFA1Rk1SSGRpMXoyZk9NMVFF0gG0AUFVX3lxTE9OOUc2QTdJNEsyUko0dDQ2THhVRmRsdUJWNk5QbU5SSElWeUREQzdaQXJ5SXpINTRWSW9MbnZ6SW05bEJhYkY5MjVocEFLRXpIWEUtakhsUC1NNWRCN0U2Y2VVdG5Vd2NkbTVTWVRMblh0VGRfVml1LVdWTHRveTdpaXhWS3NZYTZySzJxN0xGSEpiQUxkX0lRTVgxWnFna3VtLWZiQnBTS2IzWkJQUHVZVE4zXw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTkJOVGtnTk00NnhMRktnUzZ2cHJpSUR0RVpYNjNwbGNWbUhmZGgzbWkwbEhFemtlOEQxd05TWkR1TFlla0lNbV9pUUpwelByZ1pPRmxFLVVjOWhBVWgzYndzVEYyd2dHVFB6UElrUEhkWG9Ob0xrUjczWDFEcUp2LU1hejRWOURqMUYxVldsSGUwZXF4MW1JUXN2M1BQWGYwcWpLN2Z6anFYZmtpb3dYX0ZqdlRxcVZUSGEtX3Z3UjgyUjNBWnJFa29jSjF5OHh3ZlIzUlhjODhrR091ZU1lWlZLSHhFU1pBWkQ4ZUtiaGjSAfYBQVVfeXFMTThXUTdzeDM3bHNwVll6em84a1dnUG9GSzAwa0twNjRFdWFielFPOFZmcGVOeUNKWmhGaWh3U081b0RKSWc5VTF5SDNWanR0TmN6RUZNd1NTdnhZd0hJNDd5LUk5OXcyTzJkbnlGR0R0ZG1famE4dHJzODItdzl2dHNQLVhjb0hrWFpQTHRZcGFOV19makZIbXVzakVhN3ZlUjBraXEza2p4dEx2WVpqd25kWDk0cDc1Uy1PNXpGTGJadEduXzVDR1hKUGRfM0ZrZ0N4ejZ4ZXN1d2lZaWdOWFM4Qk5wQXJzV0RxSWNHNkV3SWVQVkZn?oc=5"
     }
    ]
   },
   {
-   "titulo": "Los peruanos necesitan rutas preparadas para huaicos",
-   "resumen": "Los peruanos necesitan rutas preparadas para huaicos La República",
+   "titulo": "Gobierno de Keiko Fujimori respalda a Estados Unidos tras ataque a Cuba: “El régimen debe iniciar una transición democrática”",
+   "resumen": "Gobierno de Keiko Fujimori respalda a Estados Unidos tras ataque a Cuba: “El régimen debe iniciar una transición democrática” La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcVA5Y0NzdkJINzdDTVpPWVhDdU5rUU5KdXZmRDVneEM4U0lvTVlvNHRmQ1R4TUVWUDI3cUdfclBQTXdDckI2YXVWY0VyZmlnS0FGV3Zvcmg0c2pEZ05LeXZrVFRLYlFjcVUzaUVkUzE0U3JaY1VmRkY1LVlEZ1hOeV9Td0NIMVVKc285SURTOEhQekR2bFY4RGdvSERNN0JOOG1vUFRrUmRZYUVRUmRkbtIBtgFBVV95cUxQZ0tyODBLUkpBczhCeko3NFBxZ2dSeVVUNEprTnA5eVp2Z1JzVnhXdXNrUTRFbi1rN1pPUm5qZ3c5TjZsemRpSjY1a1JWaVFBblBlVVFCdnh6amtENTAzekpNeG5uamhaWlFrRXlhajk4VXBDMkFOWTBhMUx4YmZrRlJoRnJNRkxoV054WE1Hc3BuZFpmSFZ1aDdKSVFvMkU0Y3V1X2NlWWI3VkEtZ2g5UnF5c2d6QQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUnpvTXdiSXI0dTNKVWp3MnJCekhvRWZmUGVXcFhXWkdDakNUTDZ2dDFYaFVyUVNTTUh4Z2E5TElTWnJWQ1plMlpfdFp0X0VUR24xSV93ZzdZcDBKMEt3bVF4TVh0elpVV2E5cE9HVndVVG1YWkRDMVFxNVhXVnU2cXA3dHY1WUU1cEt5VVo3bTBpdG5xSGZucTRYQTlaT1JQTmYzZ2czMXlYM3RWSDhqcEpXa0RDcXV5TzV1QVFNWHFsZmxoSjVndmx1RklIV21acnRFeklhckZEdE5RQ3MxWGVEdnBNQmE4ZHNTdkhfczFUbml3RzR0X1VLVmNrVWFTdE4zTkMxd05pd9IBjwJBVV95cUxQSk53WU9Zam40TXMwd2VQMjh4SXJaLVhrVmxiVi1kempHNVJQS2lId1o2bDY5UG1DTWtLdVdXdDBMeVc3WmFiYnZMNXJVRnBTVVJheUUwYWd4SnJpaHhRb2RvZGxLTkc2NVJ1dmdWWUFySlVzbkVlb0t4ZWhKRmtMLXMxQ1B4bmJhLTFRZzZycmFtaGJqOE5fVDd1SFlES3k5T0FhWS1teWFhX2tpLVFrVzNsYmtFeUtoVlk2TWtIM0RNSURrWW5PblNkQ3hQNFZkSFFISzhuTlhORE9jdDlOZjQ5c3NLNW1Ebm5oUWc0SDhxY0ZvMHdJVGkwengzc3NvU1NfNnRvY3g4Y2JIQWdj?oc=5"
     }
    ]
   },
   {
-   "titulo": "Escuchemos a las niñas, por Julissa Mantilla",
-   "resumen": "Escuchemos a las niñas, por Julissa Mantilla La República",
+   "titulo": "Gobierno de Keiko Fujimori autoriza que gastos de empresas eléctricas sean cubiertos por los usuarios ante el FEN",
+   "resumen": "Gobierno de Keiko Fujimori autoriza que gastos de empresas eléctricas sean cubiertos por los usuarios ante el FEN La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnN3X0ZMZF93U0FKUGFUVEdsS010bWUxd2txcHJTTzlkdkx2aGw2NUl3SXh1djhRQVN2SlhtTU5QWVRnX2EwZlBwN0NkOHRuSVZ3OXpaLXIzdkQ4T3VZMV9UZ0NLczN1Y2JGMGZCTy1rLXdwZjdqWFVhTXNmcDZaSmljNVpiMk9CU3ZJVW9odk5GRE9JZUlaU9IBngFBVV95cUxNeW1Da0RLX05WOURyZGFST3NsNVU1cGNLQThtWXJ5Nm1pQXFYWHptWGMxRGhVd3plZXZQWllrTHJLVTZhd1k0Qmw2eDROaC1NdkpoRm1adVZjb0xDcmtXN2ZLRVhoanFoeUljTENna0pXWDZsQ0pTc0g4NmV6a0QwRmpQbmo1QzF3bmtDOWJ6WFdQWVQ0SXlzcl9iWXc3UQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX0pHVElQM0JQOV9IWFhkYkJkSnRfc1JUUzFraHlIRlR1bzFjRFZtQk1LSDByZGFvbENXSjhkMG1Fbno5amdUSmdCLURvV05hVzFIYjNCRGMzd1JON2Z4ckVpYmVVMWs3Y1hTcHVoaWdSUFpaWGlWdmh5TDRFOTFuSlVzS3lqdU53UlZGbHpmem9PQ3dHbjRlMUgwZm9Wb21nUnZlVHFySTFWdFY0SWJVdXV1S0daeFR1aDZHNGFVS2lpOW9mR3AyYlI1WnlaM2hXWTZzQVdlNFU2X0UyVkxXblIxN2xaS0dLSXI0cUVuVUZhWHZtVzFtcE9OYldoNWdXTktoUk93QUUzYm1PMmROdEE0cFrSAZoCQVVfeXFMUEdpTTBWdG5ZNV9MaFluWFl0dm5rYzV6S3RXU0M0Zlo5NzVpSkV5ZXBMSmpxaDg1M0trLUxJbFBpMXh4UEd0UExSV2NFT0pfSW9qMFAxNzJSWE02ZUt0VFRZdGxNVHNGbi1wdVprVDFLZnVpWXJsc3NUMEp5SWZ3M0tDN0pLWGdhbUQ3NE56cDdoRDBGcFVrbS1nQnFJazJ4WmRPLWhHQUVqWlNkeS0yS2w3Qy1UTXMtdFNLcWlqQUFMVjNaNm9vanltTlVPcW1wcHJocGdGOGVZMEpOMUdpRVdFcHNwWWxwQlJlV1JfZXBYUy1yM3JPYzR1UXY5VFBkeTROZng2ZzZ4MndMUVcyWW1aOC1USHdFVUxR?oc=5"
     }
    ]
   },
   {
-   "titulo": "Cierre de año, por Rosa María Palacios",
-   "resumen": "Cierre de año, por Rosa María Palacios La República",
+   "titulo": "Préstamo para pagar deudas: Empieza el 2027 libre de preocupaciones",
+   "resumen": "Préstamo para pagar deudas: Empieza el 2027 libre de preocupaciones La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFd3emNrLXJNelNyc3NmblR0Z3o1RmZxbVo1b0lidThUZlNoTWlYNVBmdFdMRmNRWXBqc0E1UGpFcTR4d2hBa2cxVGdZRHp5T1BHeGp1V1Y5eWxwT3AwZFFSTjVsVUhMdmpVZk10Z0RWUFQ5bm5OS3pjUFhGYUdTQzJrNVpLd2FMTU5vU1FBN1LSAZYBQVVfeXFMTkZXZ2g5eXIzSWNPaUZQU29hVWYxS2V1bHlkM3dVNVdzN1drNGhNT1VGblhwTWpwdmg1N2JOTjkzaWc1aFRwTFhET3QzWTZ2STRBSmhBSkhDckppMzFCYlJBNFR6cFluU3hKNkIyU0lfQW5tbGdxWDh5N2JMSkVBbTV6SEZLZzlIQnVmUXZWYnJRZXNEMUdR?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "La realidad entre comillas, por Jorge Bruce",
-   "resumen": "La realidad entre comillas, por Jorge Bruce La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3Bxck5vV24tVVRCd0lFT1BtRW5ITGEzT1E3QmtZYjF0SDA3SnBzYmpybkF4ZWFJZlFlY2d2LVdCSXFTNXFJZk9NWWI2V2dQZ25OamxNWERwS19vYWd1UW1IdkM5b3JkTFI1bGZQZHJOX0RZaXBWNW5LVzdENG5qamdNaTBGQmU4cEJiNGhfcGNUanJIY1HSAZsBQVVfeXFMTjVwaUhqaVBaSUxDazRoQ1JqcTJpQW1VQWpyS1UtMWtodEJ0cWtoTm1pZmQ1SjE4RUJnb2JXVkJiLWNhazRhN25NYXA3OGphT2FGZEg3ZkU0YWdaMGNlUm5rcTktWkFJOFFZTEdrNFJhSUFraVRpX1hKM1VDVE9QbVkxNVdidlpNMldndG9SQVpUVTZXdWEyMkJrYUE?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Una temporada en el infierno, por Jorge Bruce",
-   "resumen": "Una temporada en el infierno, por Jorge Bruce La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmM3TXRrV1phY2twdVlFQUlSTW5VdmZIdF8tbFY1VElhV0hoWk84dFhEaVI4WG9KNXE0cEpLZDhhdklMbElBUDU5bmxxa1ZiSW1CY1VkSDVXdXdfNVJRaU9hM0lzcVlHYzNTVEplNU5CY2szLWVXeTZ5MkRoTHMxTi1pdXoxcWpLMGpiNmJ4YXVvd09QRXJoQzdR0gGfAUFVX3lxTE0yb19BcDNiSGs3MHhXMmNDLWhiLTQ4bVAyVDhGRlJWOHhSejUzSWNUbF9IeTRsX0ZubjFjMFlvel9hdk1xZVh4R3RNMFVaZHFPS2ZhMy00eFVBMGJ0b2hQbHB2YmplVUFNdTlyWk5FUXIyMFV4VGFLY1RmTjVtQjBaQ3lKaW9tVFBuSUhHcHBycHV4Nl8xb3MtOTZoSWNUVQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "El mito de la ultraderecha, por Harold Forsyth",
-   "resumen": "El mito de la ultraderecha, por Harold Forsyth La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVNINGEzWHVRQ2wwLUYzcW8yLXByY1ZaY1lkTGNPTkdpMGU3bDlQR3B6Ni1RV0xNbUV0cnpaN3Q4aFU3WEY0Nk8zeHZmSVJOVjZPbGhiNV84M3pmS2x6YTBfdTZuSktVRVYzNGYzSFVSeUcyVE50T1BaQ0ItM3NXVlBsQkJFaWJqYjZ5bUFtLUU1UGtaa2xic1RBZ9IBoAFBVV95cUxNbmx2bVh0TmNYTzFSdzJWVWhTSDducllQZmw0Y0xpRVhuMkpFcXVRTUEwVms1UEtRZDhJUVJHRzRNM2NYdWthU202YVVOM3N5V0hrSEtWVDV6OGN6YU9qUEg4c0ZzSGxRaFkxUWFHVTVhUDBiZnFLUURHdHBYWXNIOUdQMW1BRlNCZ2hEVWpRSU1wSFFIcnViM3pEbHM4QUtj?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Santiago y Lima, por José de Echave",
-   "resumen": "Santiago y Lima, por José de Echave La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGRONVB0TnplTmhWQkdjRHVWREpEREk4dWRlbU5xR2Z5ZTJSWkZCancyUFViZW1tS0I2a0NsS2drYUlEUEN3b3UwY1lSRzNLa0dKMkVDUG9YT3FoSzVVcnNlUFJWdnZqc182cU96WEVGSWpBVlRKUk5kZ2VyODItRXZiZGhuWEdXYTRsZdIBkgFBVV95cUxNd3hHVmRzMlR3N1piSmZqaE1DZWZoZjQ1Qk1aWjVTd0lFb0Z2MXhXYXBoTmcyM1NZeGtXUFFrcHpydExNZWJlUHk3eVg2MkFXN2lMU252bjljVjBXLUxFYjJlR1NTeHlhY2N6OFNpM3lkTUlDQUI3ZVFtVjdZcUM4NExTdVFoVVBQU3UwMEdacWlJUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "2026: los límites del unilateralismo, por Manuel Rodríguez Cuadros",
-   "resumen": "2026: los límites del unilateralismo, por Manuel Rodríguez Cuadros La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXFUdXd6NU1iR2lzWWI1SWVxSDJqcjRaVUpLV0FSOXJiNUktSFlTd19wMGhtbl9DbWJUVkd3TnlNM0lCNzNUdkpYVU9RYXI0ZzdIMEF4bjZZR3hyZUFCaWZyNFdhWXNmUktNTXRFSFZ6VWZza3NZX1ZrNUNlZ1laaUNhNG5VSFhna2E4NGdaUHZhdmkxdUxZWGpURlFuRFhKeEJ5LVVVaHBzdFJEOXhYX1piNk3SAboBQVVfeXFMTi15Yzh5bE16ZHNZWjFOcktvN05NUlNRYjlXeUxkdDFYMDZVQ0l4d0Q5TEZoUHJDMVJDZVFERkFVMExWMTRlcW5pUFZwTmd2VXM5RkRseFdqdFJQWWFYOURrNUxleGVNQ21UZU9QdEdpX09sdFV3UVZpR215dnVfUHo4LUJVMEZ1c09kX3M2Mm9sX3M1SVJFQ2R2V3ZhaGpNSnpNaHlCb1BXSVkyU1N4TEtEbHNuNF8wLVln?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Bahía Cochinos, ¿de todas maneras?, por Mirko Lauer",
-   "resumen": "Bahía Cochinos, ¿de todas maneras?, por Mirko Lauer La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHU0ZnBKS29vMjEwd1RiMU5oUG8zZUYxR25DdlZHbGFWMmNwTmVtMmw5Q1M2TWxMcEtVT2R5ekhZQ3JlY3NaMTJYZ20xd1pJd0dyRkRBdGVBVDJCX0FnM3VLaWtPdE5MeHB6bnpva1ZSd3NsWHM0dmRZUnVQQWhrbWRpd01Wa051RWdQejRiUFdFcHZTNWlVZDFNZE7SAaIBQVVfeXFMT2luNFFzWEV6MWs4UlJIbXJpN1hiVWhWUkhmemZranNuNDNIcXg3OGp1ZDExSnlNWFBVSmxnNER3QWJDRnNfdTNsYnJmY0dJXzJtZDU2M0VmVE1GdzhyRnZFdkpKNjlockZIcmhDeXlndmpGaVMxbzVfTTRXSFJlbVctLTR2cXp1dTNkNGZDZTJsMEVjNVhZa3plWDFZaVAyS2Rn?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Zunini exige a Fujimori condenar ataque de Estados Unidos a Cuba: “América Latina no es el patio trasero de nadie”",
-   "resumen": "Zunini exige a Fujimori condenar ataque de Estados Unidos a Cuba: “América Latina no es el patio trasero de nadie” La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbi12YVVrUE52REJJMUNRWEoxcWtxMDlDNGRRT2Yyc0d4dTZ5TTBpQzhBeTloR1dNSTdNb2JOdjNxOUNmVkIwcFhrejgxYnNTQ1NVUmxZdDhzZEZUSWd0V0pHMFV3ZHh5dkdDY3VDakRWUXlhYTg5d2YwVEhlTy1fNDVVWk80QjNwV1A0ZmN3ZnlfMzFLak4yZ0k3ejMxSjhzcEtYTWg5REZhRlZUcWNReVVOSnVwVm5NQ0VLNk1yZDNUUHFoMmoyQWdhRmo2MkdFYlYyZ0dJNjFNRjR1LTNmUGE4a2Y3YXZ0bDI4NGoyRm5ZbHRfbk9fOUhPUzNSNTd0WndNRdIBigJBVV95cUxPVkRVakxBRFJ3X2l0REY0LXB3TVlwVUczanZ2a0hLWDREa2dEWDZicUZEbmdMXzhER1cxOW50aEd4cldMWVV1ZU53YU9KRVVseS1sTE1SRFU1UXU3ZjR0SEQ1QUtLRjNjZ0VVa1V5aFpxT2FaVy1jX1JHLWM3eV9GRDZkTTc3bTNNNGFQLXlpR0Jkd1RrckFJeFJSUGc0cGVEX01kdk53YnppOHJlYjFqMmU0OU0tak1HUXZEU3UwMEthZDNLakRKSnpnZXkwUmxfNXpDZXcxb1FyeVJvZTFabHVlcHgzUV9mMnFvaXBzQjVBOGZSUGZ6UUFVNk1uMkozNTY5S1NIR1JaZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemRKVVd5Zm5TNHg2SnRDSl84cFpFeDVYdXl1OFFEY0Y3bWswSkNrS2xEdGlSVzlLcHp5dWJUNU9mb1MtUjFaTi1DYnV2SnlSZWJlcjhZYlh2T0ZiM3N0cUZoYUd6aU9QQlBuTFprV2pzdmlTcDV4N3V0eWlaMEdQb3hxUkJVcXB4NEMyZ2NrcUJoczN0RWZTUWxNVTFiQ1BZNVUtQUZISi1JX3MxVDVtX3Q3WUcyeDd1em1WLWRaelZ3VmPSAcgBQVVfeXFMTXc0NFpHcG5LYkZMRk1vM2xzYkVMMkdfUThYUVUtd3VCSnVKdU8wdlVLUGc1YndLZTBfRDRXM3ktMzlDaVBhRUpZR3VybWRCbmpXb0Yzc2syV1drMkdBdjhpc3FlaF9oWWctZkVIVEtGdXJuYlh5UnlRLW9vblI3alpFeEZRb2hYY0xiVEltUjZ2RlRJSDJKR1lnSEZtTmhtSHZ3eFd6UWtzTmZJcFZNcGFzS0hnRC1UcnpFSXVrU0lIaHdFWnFIeWc?oc=5"
     }
    ]
   },
@@ -670,121 +490,253 @@
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUzczTE5ZTTZPbFJ5MjFrMzktVVNyOVh6ZWZ4RVBpTjc0a3l1LW9Pb0sySHdpdnplMWFLZk1JaWxIcWpWM3dPWld2bElWY3hub0VtSFoza2ZOS211alBET0dYeTZnQjFhSkxfTmpXTzVnN1JVdGNWN0RiOTZuZGc2ME5EbnptTkYzS3FyV2diOTE1S0VELXU1NjlKQnRNRGhfR0lzSUpQNEdjd1dCalk3NlVoR0x4YkRyRjFuNldMN0p0UXIxSXBRS05DNkpydFVrTTY0ZHVyczRoR096MTZieHkxX3NwbjJkclYwdHYxVmRWMmRlWWVCOWJpYWJVdjQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUzczTE5ZTTZPbFJ5MjFrMzktVVNyOVh6ZWZ4RVBpTjc0a3l1LW9Pb0sySHdpdnplMWFLZk1JaWxIcWpWM3dPWld2bElWY3hub0VtSFoza2ZOS211alBET0dYeTZnQjFhSkxfTmpXTzVnN1JVdGNWN0RiOTZuZGc2ME5EbnptTkYzS3FyV2diOTE1S0VELXU1NjlKQnRNRGhfR0lzSUpQNEdjd1dCalk3NlVoR0x4YkRyRjFuNldMN0p0UXIxSXBRS05DNkpydFVrTTY0ZHVyczRoR096MTZieHkxX3NwbjJkclYwdHYxVmRWMmRlWWVCOWJpYWJVdjTSAYQCQVVfeXFMUDBWZ0VxWWRwaHl4ZmZKeld0UHhOYVUtVm5pT1FWV0xLV2xQbnczYjZCMWhMWEhSNFVNdEV6OWY4dVVOZE8xckllaWl0RDBPNDNhZngtakdvUFRvRWhMSkIweTVDR1RNSkxlT0ZjbkZKRHB6SlRaLUJBa1VrbE1feEswcXhjZDFqaUkwQVFiWktpcExXRV9EYlkwTmRMNHEyZ1N3ZVhzVzc2TDhTQWZDRzVNWFRNUFYxQjNyNklkeXBpSDVDaVc2blFuQjNtbDdRVWF6MFRkYmZlQm0yamRLcVY5TjJIQ2pCdGhMR1dsVU93SGUxakpEYVV2SEJnSDZCN1BES2I?oc=5"
     }
    ]
   },
   {
-   "titulo": "Perú termina el 2026 con la Amazonía bajo presión: minería ilegal, amenazas a indígenas y retrocesos en protección ambiental",
-   "resumen": "Perú termina el 2026 con la Amazonía bajo presión: minería ilegal, amenazas a indígenas y retrocesos en protección ambiental La República",
+   "titulo": "El peruano que a sus 21 años viajó becado a Francia y luego ideó una nave espacial 67 años antes de que la NASA llegara a la Luna",
+   "resumen": "El peruano que a sus 21 años viajó becado a Francia y luego ideó una nave espacial 67 años antes de que la NASA llegara a la Luna La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORFNXb1BjNUpTZV9YWkdNUmUzYVp6VTRuWTQxZDczNXBRbjlYcWFUSnBVQnVZNVc2VmMxUFBjWG1UTUc4ZUhaemdMU25RcnJNYW01M1JnTkd0cFVpbjc1YTB3cDcyaEZtaEFFeVhoRFpoMDdQallZNnVtbEpseGI3ajdVTXZlUXZpSlprVThibWNhc2ctQXRkWWx3MXlzbW9uVTVWQUNpRXNIa1JCRUFPOEJtZ05KU1kwVkU2RUgydWRvcUpFdng3RWNkcmllQzRfTzkxQTktNFFlM3BZN0hleGltNUZjaWs2M25yRy1FU0Y4V3VzVVRMb0dXMUEyY3BzcklN0gGIAkFVX3lxTE9CRVY4Y0RoQVlUWWRkSXZqLVVPU0V3WE81ZTgxb3ZGaEIyamhDT0YtNi1CckJib1RBNXcyeUFkelpYcE1nWFhjWnF2WjVQV2JRSXAxS3hKX1hYSEd0bC1BSkR0dVdUaS1nRGJxd2ZXZVAwVlpJeTJzak53dnJpQ3VVcE5XV094YUI0TXMwN2FwODdOb2hNb3gtam8zbExoVUhIU1J2eEY5aXcwLWRodDZFc1c3S2VkenRDRUNVeGo3NGpmU2NWaV80aUdsSjcwTFNUSnljdmRWX0x1ZkZ0WS1CZUtVQ28wNXJDOG9qSUwzTHctX1dVekpPLXZjWEJsMEFLTzVYMm5XMA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaXlBZWl0OC1ZcWJOUWhNWHdxaWEwSHlFZV9waEFSUlc3ZWhIQ0FSX1BWX05YSkh5aWlrR3dBM2hQdDBLYjJsemkzbV9oUXZJSVo2d3Flbk9TYnVpU0NwS3JBbWdubnpDNnBDMnBoTlFSeWs0MHE1XzdCWElydDE0TE5IN1JWdlVnTmVyWGhxaFNybHQ1YUhZVl9jSEpfSmZQbjV4YU1Jd3hpWDRDbGMzWVRqazlhc0FSdy1PTWlfejVjRHdJaFRwYXQ0V192OTN0X2hsUWNGOE1SOHZleElHQWo1eS1MSHBlZGwwbVc1bjB4aThCVjI3N0w1Rk5ON3dXRzUyTXJNMNIBjAJBVV95cUxNT3BqT3BUVWhNZ2JtN3R2OU92NGxWY21WUGFCYjlDN2tpcklrSUVna01faDJ0TkRKekpvRHljbkgzNEZ5Y2gzc1cza0NFVG1kdHpLb0Zkd0gyRWV6dWtlbkhoc0gwMmpVRVJ4UlBOQms0czg2dEljc1l4Z19CM2dJcWl2X1o1STlHTUQ3Uzd1dDFld2FKQVdrejI4WEZJOFoxWUpfNXc4cms0OEtnbE5JbHlhOGxKOTMzZDcyeElQUzN2SXJfSENhc0JPMlNlMmRCMXlFcU5zX3dUYTdPUHB4Zm8yOFBFQmJJdF8tS1NBRnhZM1VmRE9ZWU5jUERZRTkwdGtoVWlzMnNRbktx?oc=5"
     }
    ]
   },
   {
-   "titulo": "Fujimori adelantó que capacidad del río Piura era 4.000 m³, pero con 1.640 m³ hoy la ciudad está riesgo de inundación",
-   "resumen": "Fujimori adelantó que capacidad del río Piura era 4.000 m³, pero con 1.640 m³ hoy la ciudad está riesgo de inundación La República",
+   "titulo": "JNE enviará credenciales digitales a autoridades electas en las ERM 2026 que no las recogieron",
+   "resumen": "JNE enviará credenciales digitales a autoridades electas en las ERM 2026 que no las recogieron La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdHNGNVJGam0yUTV2Q2ZnZW5ETW1wNTBuS3RqenlWemtMTmIxcjM5QkJCdU1zSmNKWFRFY1cwYTFkdnBuWVBVVlRULVhnN2ZKQ25aSkNfdEJ2WDEwMk9KQ1J0YUtCeTh6bDg3TUxzTG1LanJXeG1kTGlYM1BHRnV2d3JqdFN4YUZkNmZvMVpNQkdKaTNvSEFjek9YdEUwX1JXOW0ta1R4Vl9Ea2R1UmliWXY5dlFEN0V6bVVlbXVTVjIycEktd1ZOamo2TC1nNVV1RFdKTnoyUUZsUV96MkxWWVB2WlkxSVg1UVU5NjBYT1hpMDZBRmlJUTZqY9IBgAJBVV95cUxOOFpHMjlmTndPXzBZVklHMW9IczMxV2FpcGVxend3eHRBaGRQbm5GTUxqeFZTMUhvLTVKbWw2aU1OSTVxN2dTQV91Zm96VTlxNFBUd3FKR0lmQVRYd2M3Rl9zN2c0MFhBdmtzaGpTWkFxeFdvZl9HR0l4ZUVkS25GOU1UNGp3U1hiUHhTRGUyUS16TUc5LUZKdDFBRGZKUjE4UlRISFdHaTd3YjJHZllJaGY1VkxfNXdxVmdPamtESlY1NGRMRDNMYXdRZEZsMHhqaFBVa05hUXNIQWhoOU1nY3F2cGFnRDJDX3hhUnI5MW5BSVRGb1dLM1E4blRUQkxw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTWVmX0psTF81am04bFBrZ1gzNE9OenFyTXoyTWFhVnRrQ3NCU2dtdDlabzJxbG8yYVZvMEoxWGVHd0Zab2tmRFdPSzBpOG9XYXFHdjVKejB6bkNkTzdIdzFncm85VmJQU1R5THRhZXkzeEJEM2N5RjZsbWJUVU81OE5yN2pIcFBmWjM4Z3llOTVFcUF4WnpCMXl6dGM4ckFLdUFNQUdpSXd0SlU5TFZQQ0l5MnlrYmZZLWVvOU42ZTdlODFyd2tia3FHUkp2eU5DSVlRZ3hoeUlzUDV6Ym0tZV9GbHVPd9IB6wFBVV95cUxOUGVjUE9tRGxuZzYwdFJVeHJEY1JkUXNSakZzN21VSHVNbGNlNURHcDJRUGo2dmw4RXhxeVZ4dHlTR0ozVEpnTFNaWkdtcVVYUE5XekZVVXp2WXdic0tndkx2cm1ObHNPTC10SHdqUEdocVNNdVRkQU5PZGoyYWExOEpfZnBtQlZLQWxnMnFJOE9VcTllWWhvOXhFeTNaN29NTkJCM21EZVVmbF9DMDNlNWRDTVc1U2tONVFydlE4ODZlc1dJc0tpeHB2ZlVkcGRvcnFfVHNiT3pMNUZhdnV0UkZ6UVFkQzdUTHhj?oc=5"
     }
    ]
   },
   {
-   "titulo": "Lima alcanza por primera vez en el año una sensación térmica de 40 °C y Senamhi revela qué distritos soportan el mayor calor",
-   "resumen": "Lima alcanza por primera vez en el año una sensación térmica de 40 °C y Senamhi revela qué distritos soportan el mayor calor La República",
+   "titulo": "Starlink obtiene contrato de S/752 millones en Perú: PCM lo adjudicó sin competencia y cuestionan requisitos técnicos",
+   "resumen": "Starlink obtiene contrato de S/752 millones en Perú: PCM lo adjudicó sin competencia y cuestionan requisitos técnicos La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdDFEN3FGVVgxUW5XVTFKRzFaZnRsaktSdTdZSkpfUW8zbVZSME5fUDBVQ1ZsTHE3T01BTXRmOGNnNUUwQXRJSUtNTmpkRm1WRTJTbUpSckk3Wk04d3JQSDBvdHFxSXhRN1NWUjRDN1Q5T19JWUdibDJOcWgzakRDLVp1dmJnUXRndEIxVUlYY3VzNEIyREtuYktDbVEwWUE4Zm5BdGFLajRqbkVaNzlBVlpnREQ5djY3Q3g4ZEc2QUV0MnF1dHBsc1lXelpDMW84S2lmc2cxMV95YWx6MFRvSWZZMGdCdFVKazdkMTc2dTNaQUNnTXJYT0RNb2tvendIYW5HWNIBigJBVV95cUxQekRMdnQtb0EwaE1HbWpQWUFPSUI2QlJDa08ybldmcXFwVkEwdVgxYjhOSTVYdHlWSlU5NmNXS0lITFZzZzNJRk1vZlFiN2VOZ2N6LWhSRGhFVVo2NS01TlpqTGE3QkwyZmRkYlFINWZwdGJmT3JBWXBmaWIxWUFSRnRmWGpKTkppS05qX3ZSMFZjSjl5aVpfQ04tbFZoMWp4NFNORG5aNlQ1TFBKaWhod00wTWJVenBQMkdVaTA5UktMNlRCOU9hQ3ZFTExKdTdBa3FPNlFoVU9ZMG1jcmJMSWRnOWhOWEdKSjR1YU1ZVnJWQzltZUlzajZhd2hNRzVzUUZUSU02eEhMZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONS1Mcm9JeFd3R1JYYlV4Ujl0SENIYXpBbmRmY0pfWnNHdnNrOEtDZS1LNTY1Vl9LNmw1c1BaLVQwSzZab0UxS0pDQ29zb3FfWVhBS1BoNWk5MmR1V2pFQ2tZZXV3a1E3amZTQU55SjRjREE1alhTT0RQWGMwVGVLQThfbnJsTGVfRUlSLXV3UnVsVkNUV0g0ektqY3FNVUFfcHIyYmpSTGxoUWF1aVdkTng2Q1J2RUdRLUZRN0ZBMW4tMy01Q1JyUVpiRDNLQlhzMFRuamNUeDNYUjNMdDkzTlZ4V2lPN29wMjNfR2l2R0NKTkdxRzMzOdIB_gFBVV95cUxQVWI0bkRTZDQ5TlJQZ25qUUY5bVY1bkQzN1FUU3BRY0xzaE9RN0tERDY0TUt0Q09vVmx6S0U5TjN3WWNyV0kwdlI0enF0NGVwLWlMOUNkaFhhOGFTcEdRTkZzc3RkWnFtUkY2eGdjc0pGbFN2bXp3c3ZlUk9URGJNdUJvc3ZGWDJ4ZUVjR3hNMC1NRnA4TnBUN2FUcmtLWjY2ZTE4UHBLQ2tRZ2pJaVRFRWR2aGlkb05DNzZLS3E5djFJOGUxUXhlWE9EUU41anJCVGZhVUF5QXFIajhxNzZhZXRiZ2hYVEI1Y2Z5U2RWNjd5THAxYnJVOUVvVE1pQQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Carlincatura del lunes 28 de diciembre de 2026",
-   "resumen": "Carlincatura del lunes 28 de diciembre de 2026 La República",
+   "titulo": "Atención Piura: el río alcanzaría su nivel máximo este martes 29 antes del mediodía y alertan riesgo de inundación",
+   "resumen": "Atención Piura: el río alcanzaría su nivel máximo este martes 29 antes del mediodía y alertan riesgo de inundación La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVl1aWRqMlpaX1kzTzRRU1JwUXFGYnp4a2JDRllDODhnSnRVODREdTNITV96V3pFZ3Y1YlhLWXRqMkx6eVJoQmtSVmxXdHpXZy1NbDI0dVlBaHRQekxLaXdveTFvekdkZzVFeFd3R3VCUFVrN3NONDlubExaeWcyb3BsV1NkODJWLWhiUTBfODdJSkNvNExybW1ubnJsWWVDZ2NR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbDNtV3F3eWtWNWhjRzFzeGlIVXhUSnZnR2tMTXlubXpuenJwb2ljTGRyUTRGbU13dG5mcGZOdnVpYjYwZWx3T2pRc0M5UXUwNHNuUUdVMTdyVDZwcm1uYkdOWjVPbVJLaURheU9BRE8wWG5TVWswRWZaTlJLYU40NUx4LW5fMDFsYUw1T0FVTUxZVnZQcHd4OG84WnNjVFVoelB0WnA1cE50V0pLdGJhT2s2czZXSFFyZDc1TkFxVk5yY2xMZkZpVF9JazlZUGJiUEY4UXZ5ZldsNUdQQ0tTYkZSbExGVDVsZGRMYWlNUFVTMXprbnfSAfsBQVVfeXFMUG9NNndfODVBbHZzQWozTDB0OTV3WUdUN2hzZVZuWThTNTNiNWFNVjZjSlVFaDdDbkZTR3FrdG1tbDJJVndiM0RxbjhuR0FzWDh3TmxGRk9RMzlkd2o1ajAzV1ZhYUd5eTZQMEE0a0E5WlJvcmlIWi1KT1BidmxJZ20yMGZWR0l1TGJnOVN1X2czUFBCekh3dnVJM0s5VDBwTzFFT0UwMGRzdTRmLWIwekp3eEt5NzBITm1SX0NMai1yd1RxYTNfUms0cDc3Y0h6V3pPajFpSnBGc0pnSm5nZVRsQkU2cnlVX3VfZ3JNaTZsTFNWeEZ3N0tJQXM?oc=5"
     }
    ]
   },
   {
-   "titulo": "Presidente de Panamá se solidariza con Peru por el FEN y anuncia envío de ayuda",
-   "resumen": "Presidente de Panamá se solidariza con Peru por el FEN y anuncia envío de ayuda La República",
+   "titulo": "‘Avengers: Doomsday’ lidera la taquilla mundial y recauda 1.500 millones de dólares en solo dos semanas",
+   "resumen": "‘Avengers: Doomsday’ lidera la taquilla mundial y recauda 1.500 millones de dólares en solo dos semanas La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUEcyYUVoZ0lxeVJKc2Z1ekY3UFJsWC1LYUNlbDFRU0ZMMnNWc2N6cTBIS2ltblViN1ZLUUZ4aEcwTnhuYUZMdGFvajFzTE93XzM2dXNhajk5VDBxQ2dWWVZkZlJIZmpob2tMaFY3RktpalZyYTR3YnBiblZ3WThqMVN6VnFQbVZrVV82NWFfVWUwLWVvczdaV3k1UE5SNUM3M1BLeVA1d3FmT1JKSm1NS2xISU1peDNaRFkya1RLSWJvYnRWbk1XU3BpM3RlNUFLckHSAdcBQVVfeXFMTzdBb0lraG54cHQ0bDBDSDUtdENEdG1KZWhxaHhWZkc1R0dBaFpSbmRrYjNLVkQtSlc2VElyUTQwcGM5cjJ3b0ctczhfMkNUN2hRaWV1RWpaUVQzejQwbkpFYjRjRmdfYXpWZ3ZiekhaajU3WjZ5OHdIQXZJdUpCZXhwQWttUzRiWmxNYXFSbjRkWnl6ZFAzTmoxeExBRjBlb0VLMXRmNmFPX29QV3lVejBfZk1weXNRQjJka1RSaVl6dXpYTlFXaTdKd0YwM1NLM3NBVTVQck0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdGdfQVFadGVoaTFzZGNDalFoNnoxcDRWamRYZmhNNDluRzdQRzM2WDV0NkNSWjY3WnRjZWpveWR0VlJPa0ZXdXpJRGVJWVRUVVk0VERjQjRRaFo3WVVDd1lCbUJNdzAyYzgxajI1N0NTZEExODZ2OFNsQmlBOHd1R0xsOEc5MXRlWFpuY1BEeExZa1JLeWhtWW1XQjZIbzRTY0VLdnF4R3FUTnhGRW1VOUhhQjBEanFmcEtvNk5aZkhnZkxsMTBmZTQwaGlzbkVPZkY1bmpoa3JldnJJMm5UT19xR0NBNWfSAewBQVVfeXFMTlZObXA1dndQSGswODM4S0tmQkxvUnBuWTBObGpwaHRGQ3JaTWVTT3JCcE9IWkRNVlhjYU9TU2VsX2NiaFMzMTl1blVrV0FraGg4Z2wxQ2daVkFEc1J5RmpUaHlpS0RWM19JZDY2VmFvQW12OHh2ZFhHV180Qmo2RDFjcHRabFNZdEppMFBhN3kxMG9QWm9RLVlMLWxiZ1BVWjRRY2pWcHB6X1BNOXZDZnlRZ1laekJ6UXVKci1sY0hBT0FEYmFXSXNFaWp4RnQtbnZFSEhZY2JXZ0dKZTN6ZmZrdFBxcW5nbFVuUGo?oc=5"
     }
    ]
   },
   {
-   "titulo": "Gobierno de Keiko Fujimori designa a exministra Maritza Canales como agregada de consulado en Italia",
-   "resumen": "Gobierno de Keiko Fujimori designa a exministra Maritza Canales como agregada de consulado en Italia La República",
+   "titulo": "Partido del Buen Gobierno rechaza intervención de EE. UU. en Cuba: “Exigimos al gobierno una postura exterior coherente”",
+   "resumen": "Partido del Buen Gobierno rechaza intervención de EE. UU. en Cuba: “Exigimos al gobierno una postura exterior coherente” La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDltc3JWRGlYQTdqcGU3NWtkb1BPaXBXd0xZd2NZX0xsSXh2TkhEelNTaVVGQkx1WXVZM2RNUVM0dG1DclpiSDNWUEJjUnNqWE1ubDhMRV9IZjF5NEFvTlZuM0w0b25jbW5UNS05QUh2NW1RUmF6NFBJang3SlNiRWZxMWJKMmljVmFBVXFfVnY4Vm55Q1RDenFjSDk1dlh2ZjVMVlRwREVqMURNOTJFeVJQMW9YUWpfRF8xbE01OFN1ZVIybHIyaXAzRllKQ0NXRTI0WTl5ZXd0bGpQZzZjM3VkWlpsSTg3YVFnQ9IB8gFBVV95cUxPM3o3Y3BiUmxnNHlPOUlJVk9TM2NyeDd5LXMza2dtLVY4TWUxaUhRTjNTNHY4TFhyVmlkeTh3XzFGTGhIcm5DcVd5NG16eWlpaEFicmxrakprcDQzWDJNTTJLbkZGT1hVRm1mcWlQY0xMSzZfdzBkcG5Ud1JKeVFWZloxNkVHRVlLbEZSLWZJZ1FiSEZBdm9uNEZwZTBRemM3RndvYW5rZDRLZXprZGZROUtHTDVBRV9KeXNjYjNTTGt1aC1xNGNFMWNzNmFwRmJJVWdEUlozS3RBMVNDQWlUc2VSb3UzRFBmN2pqdUhVQXVhUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeG54R2pxNENjMDJmSWVaY095U1VpRHBYTjdJenA2NVpFWHdmWFFDY1B6amN0cnRuWm9GRy1NYTM4YXZQTXdHOHQ4Um9tRV93Q2lBLTFzQ3NqREtib2cxUEtPclhseFhyRnpWbHM3bE05V21UZWN2WThhc1RpWDBTMHZVaXhMMnlfZHlMRTBTeF9Rcl9JeG43aUd4SkN2MWwwWWU1OUdlWHZrNXlzdnBVOWZvQVZTakQtUEd2RUM1aDN1QU5nZ0Zua3lrUEFTVXRFcDlGTjNUczR6VzRIUXpkMThUTXFGZDdiZGxlb2hvOW9KVW9yS1R3MlozZWNpbzJO0gGGAkFVX3lxTFBFTnVVZGh4TExIM3hGZGlhYjlzQ0xjVDl5eU5ud1dGSlpka0FSdDRVNl9sVHB5R2RlNU1mN0xJTklnNUliS0lrTk1hWDg2cG55RHBrbUw1VHdaM2Z1XzBXY1JsYWlsV0t5UldkMndjdGtac185cVBqbHhCb1pxODcyMEpWNnItN1BSdzZPOU5Ua3NOWEtLNE5RVDN0b3lOTWNWWVhyeWZoMjNQZjlWUG1BSHJ6WGZxdVpET3JTTFFWM29wTGc3REhzTFFXZ3J1Sm1SMmN0ZjhhTnI0XzgwSkptcGhSWTRxX21nUDhTYlVoZXRtYXhlOXlPeVJQeVp1T3N4TUVSOVE?oc=5"
     }
    ]
   },
   {
-   "titulo": "Piura: reabren puentes Sánchez Cerro y Cáceres, pero persiste el riesgo en el Bajo Piura",
-   "resumen": "Piura: reabren puentes Sánchez Cerro y Cáceres, pero persiste el riesgo en el Bajo Piura La República",
+   "titulo": "Magaly Medina hace inesperada revelación sobre el supuesto embarazo de Heydi Amado y Melcochita",
+   "resumen": "Magaly Medina hace inesperada revelación sobre el supuesto embarazo de Heydi Amado y Melcochita La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT2NrSGdFdGtUQXNscWF0Z1FMNW5PdGJxNG9QVnlEaF9DcVVCRVhvaXZJTGNUZnAyelRfZ0ViQWZ3aXJldzVQXzM0ZVBXVkFvbkQ0UVdZbHhRZ2otcUYwZTRuQ3d2Y1NwaVE2b3YxaHhHV0I4eDUtbEd1alBPRHVuUmo4aS1meW1Rc3dySW81d1NGdV9BNkVWTmdsQ3dvNzE2Uk5pZXBRU01DZUJhZXFnT1RmdHpZcVNfbVZ6aVFXbjF4R1ZvV0xtdFR2Z0pYbzV1SFJGYUMtbDJZWm_SAeABQVVfeXFMTTZGTWZqMVdUQy16MVhWLXBCc0FILVJJdGJlV3c1cGcxUzUwWElwVzZlLTl4YmtYTGY5LXFXMjRuVXBOalN0d0czYWQyOTJBZ0F5MUhKUjZoMUxjcUdkbFYxVmV4Wno1QmtudTAwYW9BamFWUjdyUUtKRmJId1JZcHZVc3ZlbmdaX2dtRGUzN1RGbGJGblZyZ0szNEpPUmFyODktMEVVa3BTOTk0XzVRZUg4TWtNVlgzX2FXODFDQzhsZDRUd3JlS1ZJdk9DZlA3RzZTS0QxRUlmdjcyRjRrN2o?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeEJXbkxJTjBuUUNkSUlPU04xWFNNYjVzWnpTR0dwVnBqNWtlLVNnMXh3WDNvU28zSVBnSkFPNV9lZnZWTy1LdXhjZ2VPd3lGN0R5LW9GR3E0OUJfTEoxYU5aV0l6ZUJmaXQyM2N6NlBjNy1ObDdMSjBuZnRXMS0xOEpqRDRaR0ZXUVpTRXpJZkRkSFhDZGNrc0NjQVJGWm5KU1ZDYW5zd3FmdjRsU3YySE1fOFJWODVlaXBJd1hZQzh6cEJtVEtoT1EwVHZNODVKa0hZMmRZT0lXVU5fVmMxME50d1Q3dG02R3Vn0gHwAUFVX3lxTE9vdVFaZXdyWUhZZWlIMFBrMzZQa29GZFNvOWRtY29EaXN4MXJFUG9KZFFMQk1PMzltWGJyYzVETFFaSkdJaURaTUxmdGgzanNFb29NZDVrb2ZkTm1iSF9MeGRnWXk2U1l0ZXIzMEZldW1ld0x1ZTQ1cVpHTUo0OWRiYWUteVJIMHkzdVhoZVBfT3lQSFpEVGNwSmRjYWJEamFuT0N2eGpJUTE5SERlcTRtUm9xZlo2N19NM1BGRkFSbUxFOFFuLTE3alctdEhQZWwyUWJSc3R4cUx2OU1QaEo0elZQM0NPVU1ONzk3WWkzUg?oc=5"
     }
    ]
   },
   {
-   "titulo": "Una empresa de EE. UU. compró tierras en la Patagonia para exportar madera a Japón: hoy un parque protege casi 300.000 hectáreas",
-   "resumen": "Una empresa de EE. UU. compró tierras en la Patagonia para exportar madera a Japón: hoy un parque protege casi 300.000 hectáreas La República",
+   "titulo": "Quebrada se activa en carretera que conecta Cajamarca y Lambayeque por intensas lluvias",
+   "resumen": "Quebrada se activa en carretera que conecta Cajamarca y Lambayeque por intensas lluvias La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZnZSVnAxTkFhMnYweWpaR1ZKVHNmVlM4ZWdta0dubmNEeFFjODRKWW9IMHJ6V1lJNGl4TS1zT1dyd01xaWktaENOMFhYVnFOZzVZeFhMa2dOZThzQ1RJTk5ua3A3c3RSS0R2R3BRbFFyZ3RqYjg3TzN1bmd1Y1A0cFZpMXctV21ZRF9MS05rRngtMmVSNTlPTm9Tb1ppbER2c2d5VTJ1X1JfZV9lbW50VGFvN0xBWmFWd2pWQzJNS1ZKX1dKSERJZ2Q3UmZfeDllY21DS0RXXzZkcWkycnJqNHZfdVVqS2JGbFB5LXlyeFpKc1J5REF0YjVoamNBQXBI0gGGAkFVX3lxTE5kSzdMcVBNdnV6NkZZVlgtS2JBdDlFNERqeF9XbVRCSTEtaWt5NFJnVnBqbWZ6aDd6c0Rfd0hMVGstajNxVlZpUjdUa3NENC0zRmJNWklqUE5GTGVFUHZhcVlHZkJlV081TXVZTjh0YmpPUkgyQ0N5NlJwY0o4ekpmOTlDLTE2dGZadEswZ2ozVGVpQmhCZlRnaUp2aF9OZkRDYkFSQnUxemVXLUZjV1IzZEFLUTA4d2xXenduTG5LQy1sR1hPcXV5VHM1UG5IY3ZwaDY2Z0N5c0tCX2EwMHNmbG1NbDhUOGxmSjJlTlJpSUl1VjM4dmphVkRFZXRaNHdIWW9DOXc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3MwTGRHTUlFUFlNYXhfb0djU1p2emdTVEphbGJJQjdPakJJb0hsUjVxTDA3dGs4NGMwQ3ExLUx2ODM5Sm0tVzc3blc5bDhyN2d5RzFGLXNRYUZ1blVMWHd6ekhMRkg2dXdjaFF0UUYtVVhRMExISkZCRXJoaUlmY0FmU3RFQTRoVXhneGxpeEVkR1RIS2EzUnUtWi1oaVI1UU92elJ6TkhSZ0VNTnM5b1JVTnpvbDVMTm1leGViYnF0X1hJQnBWQmQ2RFR0TGN4aTJRTdIB2gFBVV95cUxNTFFqWVdpTWtSMFhfbXpJNDJSZmNYS2ttZFVKVVVlQ3BoMm9scFVNSzB1R0N5ZzFKRE5QMmtHVG9ENkRrQWJESXdmRmtBbGhpeDdkeXZzb0lqdGRqWU1YNEFvYjBTU0JDNXZIV2I1aFBSeTh2Ql9RXzRYVHpiSTh3Y2JEM0ZPQ1otcFB3OWpUczY0ZjlIQmhZOFk5bUlnXzR1R3ZLb0IxcWpXR19pQ3JiUC1aUXVIYmF5YzJWMGdOMkVZWnByV0EycUhyY2pteVJCVzhGQWxXYm42dw?oc=5"
     }
    ]
   },
   {
-   "titulo": "“Acá no hay Defensa Civil”: vecinos de Chosica y Chaclacayo cargan sacos de arena por su cuenta tras intensa lluvia",
-   "resumen": "“Acá no hay Defensa Civil”: vecinos de Chosica y Chaclacayo cargan sacos de arena por su cuenta tras intensa lluvia La República",
+   "titulo": "Alcalde de Chosica denuncia que Gobierno de Keiko Fujimori no destinó ni un sol a municipios en emergencia por el FEN",
+   "resumen": "Alcalde de Chosica denuncia que Gobierno de Keiko Fujimori no destinó ni un sol a municipios en emergencia por el FEN La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUUVHZEZEMUVhal9XMFhfRTAzZk0teUNEX2g4SkRyMUpQQ08zS2luVzUwZmZ1cklHc3hBUUZ2azZYRHVFQU0zSk42N2NoRGhyZ1lMV2gtT3R6VWtWZXFzSUJYWldmbkNJY19zeWhKNTZZYTN3LTltdnFKdnJxaXV6aFhiUVJpM0ZCeTVlWnpfb3NlVTQ5UnJXeGxERFBPdW1ucjU5WGsxamN6SUp5Y25KelNwZkplU2pLTkJzcXAxSVF6aFNzYS0tY2pBQ1JXZWRyX0RDYm5TYkkwLWc3VF9BQS1XWjVlUlJFWHFQUTEtWWNka2lCa0HSAfsBQVVfeXFMUHlUVk5TOGtGMVh6ZldCTktGQmg3ZTBJcHZjUEg0WVlyc2tFQ1NpeGttdXVkWUxIa0toeHVvR0ZJZ0tfbXM4MVc2UUhtX1RZWmh4cTZjaWRNTW1yeDRxSTNNQVZVaENVWW9kWTlSNWZxWWNOVVhsNm9tNmRxbmwwSzRvMG9BSm5iTUd3RVdQY0Z1S2FaSXAxa2VrcEduYTRzV1BTX2lPbXdDYkNfYVA5VFVfbDZuRUhacTJpVFV1Ny1LNjNXUlVrWnNfSGQzemZJeDFXZVVuVWpLX2lydFVKNGJtRlRpYVpieFlFVjRkYk12WVBndmMxUGFHRms?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVUswYllCTjNBa3I4WkhwMWZzOE9iY1lpTXBDX3RESWxvUFlyLWltU2tKUVRxMDN1UzNJWktMNjFfTWtLZ3g5NE94RHFGRGlFX0ZsRWFhZXdzQ3hVaU1BaDNTTnBCR1ZmaTRMbXVibG5CaThUbmZRQVNOekJZb2VDc1laUk52eEJNclhYU2VCR2ZIS1o2TEFjMWNyV2N1NWVMRDFGWU9sME12RHQ1M1Zfb0g2cnpCU0plU19LMm94VS13ckN4SG5zbDd4bjlDbTBYLW50RGtGVzlWVkRiTjdvT3ZZcEVZX1BjVi1SclQ5TVpzWm9hTG5VRDlEQlc2Wmc5NWNnNdIBigJBVV95cUxQNXlPMlp4NU9kX2J0YkdIWkxvRDdXWC1DTlNEOTgtaC1GT2N2MVF3VWdMclVzUUpfbS1Ic1VwRlAxZFRuY2xVX2ZNMmRCdUx6b0U5bmlVUTg4bGpKN21MMGU3X0VoZG5ma1VfVkUxc3hfTmtmSTQ3Wi14MGpnZmV2VFdCQlhfNlk5TEJIcFJSVFBMZVlEZzY3Q09uVF9wZVJpUlM2ZDVCbjhqYVkwOFZ1TUdiOEoybzYyZ2lqaXBYbkE2VEJOd1IyUU9icUZiY3hxeENOcHhiUURuRGJfb0FRTUdFX0ZiOWhUb1pVMnRyMklmcGhSQ29TUWcxTVU1djBMTEZfejNhVGVtdw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Trump confirma ataque a Cuba contra instalaciones militares de la isla, mientras que el régimen denuncia \"atentado inaceptable\"",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, aseguró en una entrevista con el periódico New York Times que la decisión de atacar Cuba fue \"fácil\" y que la operación no implicó tropas terrestres.",
+   "titulo": "Tribunal Constitucional: Yonhy Lescano, Pedro Angulo y Marco Falconí figuran entre los 79 postulantes inscritos",
+   "resumen": "Tribunal Constitucional: Yonhy Lescano, Pedro Angulo y Marco Falconí figuran entre los 79 postulantes inscritos La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaGFHM3k4RUpOREhONkxQRUhQV1RLd243SnZQTk1UREpLakg1a1lZdGZOeFRGVEFOSzZWaFg3OEtJOTh1ZVE0ejVobjYwVlltRHV0Wm0tZm1CS1ZXS3RPWFpzZUxqVllyS0hQSEZOUFJtMkpZSWNfcjhnczczT0s1QmI0VlQ1RkI3bG8tSlpLYjA1M2N5VnRjT0UtZm1uY19HYWZJZjVqbElIcjZtNU9admNqdDVqYXo4SkNqdkpnZWw4eGJodzJUX2xpMnl6VlV3V21KajAzaFhDOUtfdlBmMmpjNFF6SW90eGtEOVVtX1ZBSDhSWFdNamFB0gH_AUFVX3lxTE40eGluS0NmUHRpcDVfX0RGLUUxZzRTUzNOdWhHcVdkS2FDRVNNRU95cnAybU5GaE5iQWxNZHlUOVYtSE1mc2xZLWlpM0NMT3VBRy02OUtMWFlxeDBrSG53QmpENWkwVXJpa1dieDdRcjlSUXp2c0QzMmJ3VEFlaDVoRW1qNHRGZTlSQkttRFM2ZjBGMUMtM0ktSDlYNVF2aWhWOS1mbHRwYk00ZThRbFRpU3FnRlI4dzNNU3ZuY0p4VnFZTi1paEYxNlcyQWl4VWhYb0FzZVZBWHFyU3loUVR6bGhYV01IaFR3N0l6bDBpMm1rcGhpUjZXa2MzOEZWSQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Escándalo en Cusco: serenos devuelven panetones tras descubrir que vencieron hace nueve meses",
+   "resumen": "Escándalo en Cusco: serenos devuelven panetones tras descubrir que vencieron hace nueve meses La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVGlMaEZ6RkxzWFYwdTR0OHFlLVF3WXkyUnlyRkZBaEpqdzRLMWpScFkxbFNHek81SnU1SklFQWlVLTN2ZGdvVE9qQWM0X25hSWJkS21wbkZXSS1DYWxfaGtMeldhNjJTQnM4d05HSVg0WXZ5YkRjWEEyZlFsNWhBc3d3d0VjRUcwaXhGZlpKV3hqTUxUak44S2dETmFyOGdiN01wLU9KYmZxRWpKT21Oemd3Ync0NDQtN1hQVDJ2QTNDZ0dWRGc3S3djZnM5YmtncERKem9UWHRIbTjSAeABQVVfeXFMUGQ4aFpIcjlXWEFaWkl6bHRyeFF6NlNKSHJYOUlHanU1bVNCYzh3QWVhdW9UT0M5djZpd2ZkYVFwYWNQSklEbm1wZFkwRm1TUDQwOU5RNWZyRUZJMF9PNGd3dGRjTWliOEtOTW8tVzFCdm9sWFpTQV9sLWZlMXRDU1BSa1Z4dUdXTG5NQnVLdV8wZ1dZZzN6SFBLa1lqMldZOUdROEVXSE5palpta1I3NnIwbUJzTElybTZRckttRk0xMERWNks0bDdleDV6WDNERVU0QmJXdkZGRFNsZWo2OEw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Indira Huilca rechaza ataque de Estados Unidos a Cuba: \"Se trata de una agresión injustificada e inaceptable\"",
+   "resumen": "Indira Huilca rechaza ataque de Estados Unidos a Cuba: \"Se trata de una agresión injustificada e inaceptable\" La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd2VjMlBDcm5mb01BZFJ3eTBJN1l3MVp0MFpKUkJudlhRc1lVbmk2Q24wOEtMSVlnMGdmRG1oNURoVnJmajRkQTZ3eWdvc2pNWmZFUnVLVk9sSmJPNllSbVhseWJwU01ZX1ZyMjVIUW85OE5ucl9YaGdXaGx1ZGhkLXI0dFQ4Nld2WFExb19QLW9WQUFfTDdOeW1kMnE4WmtGOEh1S0JJcXlOYTRLcUV4Tkt1dGtnb2ZTLW9uQXU3U3dmcFZJS2Jsc0t1Z3NmTk1oRjBOVTVVSThKNVBHTTNUM01OSVc1dWxKaUt2ell5enpOczJQT0HSAfsBQVVfeXFMTzZlRkg5b3F1Ym5PQlF4anVaUk1sSlFHc3dSQ0N3RmdDR0x6eTI5RFpKSGozZTZEQUFadWJ6RGhrbThLWUdEV3hDanlWUVAyUzN2b0NRQjdwaUtQN1g1azNzcGFTa1pyMFI4amR3R1Bxc3lzOW54R0U4WlQwRUE1cWJLZEViUllUY2lrejFJMDhVR0FxWFlOQmxmNVVDMThseWFmSk1iUlJiZTBZaEt6SUROWnpoQnZVZWhLOXJTb2o5YXlLN1ZWcjNYUlJMWkhrVjlPcXRiSkQ2cnAxUWd2S2xndGw0LVU1a1l1VEhLNk9OWXZKdXhIeGVKTVk?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados Admisión COAR 2027: Minedu publica la lista de clasificados a la segunda fase; revisa cómo consultar si pasaste",
+   "resumen": "Resultados Admisión COAR 2027: Minedu publica la lista de clasificados a la segunda fase; revisa cómo consultar si pasaste La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSWVHV25Iem1VcnFhQUdNeHF6N2traVhwdjA3dUJ2M0JUejZPM1YtZzk0STBtb0trT2hONHJEQjhIeTVWZ1JUN1hnYkpsSFE3Yjl6UnBfOVBJOHZjWWZ3bmZQRWQ2TTlpUjFROE1SYjJhOWJLQXUwN29hOXo2YkUycjcydEhVOElSSUY3a1o4eDE2VzlOcFdFZk1NUGhDaVBlYjB5S1Z3NlBGRXhVT20xemVUMTNEMjVnZ1hfZU9ZX0U1cG02a2ZtY0dXSDdwS1JLbjRjdE9pRnVvYWQyakQybktHZXBNLXJ1R3pWcVU4b2hIb2ljQ2JVZ2FLMldQcU3SAYQCQVVfeXFMUHd5ZzMzT24xaXRjUG5FdHBjbG8zczVPRFBoVTVERG5sSnhjNU1Ea0hNbkJNTTdxdC1RMFc4WDVSb09jOUdYdGhBVFhKTWdGbXdVbGs0YUFNWi1DeDUzMDRFX214V19NQ0wtRWQxNjBDR2g4TjBHdzZxYmJCUzEyMnRIZEJ3c0tpZzNyWlhRSFZRVFdGRWphSGJRMEdKUkI4WGdoUGZaU1V1aUFGT0VKWkV4cGw5d0JEang4enQ5aFpESndmRDNVT056T0I5NlZaUTRQZHpnZmxVZ2xONG4xSXZYczdRTnI1SThQdFJaWThfQVJiSzhSWjVTODF1WGlRQ01oOWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Fiestas y conciertos de Año Nuevo 2027 en Lima: horarios, lugares, precios y dónde comprar entradas para despedir el 2026",
+   "resumen": "Fiestas y conciertos de Año Nuevo 2027 en Lima: horarios, lugares, precios y dónde comprar entradas para despedir el 2026 La República",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc2NLaHNfYVNJeDVzZ1pSTkJ3bkMzN3hlUy1TQjJtMkVkNWEyUWVPT0pWMXdjYWtuaVd2STgxamxPX1dhV0J2WmIzUFliUF9PWFlwZ0VOa1J0bU5lZFM0MmFrZl9ocXAwZ3gydlRITXRSUGU2bU5adTlZQW9VZzdEdEpiV2tKZWVxRUxKVDE4eFVrNURPaDJMZjB4S3FKVHNHcGN4YUFXdXdSQUloZzRCZXNkRkpGYkxhN1lIcFNGYWktZTFZdU1tRzljUHVuX2o0dUFvV1VCMGU1UDdERWdrZFZSampIbUtUMzV4N1hMdlpid2dOZ1lWSGtXcGRIS1B0amR0YldB0gGLAkFVX3lxTE1YalRta3dJMWlRQkZNOE5jVFp2RXBZQ3NYelUxNkF5bm04RHJrMUE2bzNBa194d3hSUUtodGNxbXZfbkc5XzlIeXR3RlYwaVoyVjRPZDg5cWp2MnJGTk1sZTh0TEItb0p5Nk5YQkJMdVlOYi1URUxzV0ItREpXWmItbnI5MlpLTVlra0thUmtzU05yNWZodEpPSjg2ck5zcFBsVmtxbnJfYnU4XzlLRVVwbEhqTGtkYmNTOHVrWmxmQXNWaDF6MGlFS2x6SlNQNWVESEhUUWxWQ0dEazBjV0xpMDBzRVpKWHplXzlONm5vMkJBUlh5NTZoZGwzak5HMUhpal9lMGJaM0Vpdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Cercado de Lima: dos heridos en aparatoso choque entre miniván y cúster del ‘Chosicano’",
+   "resumen": "El violento impacto ocurrió en el cruce del jirón Huánuco con la avenida Miguel Grau, en circunstancias no establecidas.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/accidentes/cercado-de-lima-dos-heridos-en-aparatoso-choque-entre-minivan-y-custer-del-chosicano-noticia-1724779"
+    }
+   ]
+  },
+  {
+   "titulo": "Donald Trump no informó a Vladímir Putin sobre planes de EE. UU. de atacar Cuba, aseguró el Kremlin",
+   "resumen": "El portavoz de la Presidencia rusa, Dmitri Peskov, sostuvo que, de momento, Putin y Trump no tienen prevista una conversación telefónica para abordar el asunto, pero insistió en la necesidad de mantener el diálogo entre Moscú y Washington.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/actualidad/donald-trump-no-informo-a-vladimir-putin-sobre-planes-de-ee-uu-de-atacar-cuba-aseguro-el-kremlin-noticia-1724781"
+    }
+   ]
+  },
+  {
+   "titulo": "SENAMHI: Pronóstico del clima hoy martes 29 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-martes-29-de-diciembre-2026-noticia-1724777"
+    }
+   ]
+  },
+  {
+   "titulo": "Corte de agua en Lima hoy 29 de diciembre: Distritos y horarios afectados",
+   "resumen": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-29-de-diciembre-distritos-y-horarios-afectados-noticia-1724778"
+    }
+   ]
+  },
+  {
+   "titulo": "Machu Picchu: en menos de 15 días venden cerca de 240 000 boletos para visitar la ciudadela inca en 2027",
+   "resumen": "Según el Ministerio de Cultura, la plataforma TuBoleto registra también más de 23 000 entradas adquiridas para el camino inka y una recaudación conjunta superior a los S/40,5 millones.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/machu-picchu-en-menos-de-15-dias-venden-cerca-de-240-000-boletos-para-visitar-la-ciudadela-inca-en-2027-noticia-1724772"
+    }
+   ]
+  },
+  {
+   "titulo": "Ministro de Salud anuncia que desde la quincena de enero se vacunará contra el dengue a médicos, enfermeras y militares",
+   "resumen": "Luis Dyer confirmó en Prueba de Fuego de RPP la llegada de 800 000 dosis en la quincena de enero, defendió la prioridad en niños y adolescentes y planteó que la gestión de salud regrese al Gobierno Central.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/politica/gobierno/vacunacion-contra-el-dengue-en-peru-minsa-iniciara-dosis-para-medicos-y-militares-el-15-de-enero-noticia-1724764"
+    }
+   ]
+  },
+  {
+   "titulo": "Díaz-Canel tras ataque de EE. UU. en La Habana: \"No dialogamos bajo presión ni coacción\"",
+   "resumen": "El mandatario cubano rechazó que Cuba haya recurrido al diálogo con Estados Unidos tras el ataque anunciado por Donald Trump contra La Habana.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
@@ -795,26 +747,38 @@
    ]
   },
   {
-   "titulo": "Premier League: Everton quiere volver a ganar ante Manchester City",
-   "resumen": "En la previa de Everton vs Manchester City, todo lo que tienes que saber de la cita que está prevista para mañana desde las 15:15 horas en el Hill Dickinson Stadium. El árbitro designado será Chris Kavanagh.",
+   "titulo": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el \"meticuloso\" ataque de EEUU a Cuba",
+   "resumen": "La operación se enfocó en \"destruir la capacidad de armamento no tripulado de Cuba\", \"defender la base naval de Guantánamo\" y \"estar preparados para evacuar al personal de la embajada de los Estados Unidos\" en La Habana, dijo el jefe del Estado Mayor Conjunto estadounidense, Dan Caine.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-everton-quiere-volver-a-ganar-ante-manchester-city-noticia-1724678"
+     "url": "https://rpp.pe/mundo/actualidad/cuatro-cazas-bombas-pequenas-y-mal-tiempo-asi-fue-el-meticuloso-ataque-de-eeuu-a-cuba-noticia-1724769"
     }
    ]
   },
   {
-   "titulo": "Inició el pago del Bono FEN de S/200: ¿a quiénes les toca cobrar y cuál es el link de consulta de beneficiarios?",
-   "resumen": "El subsidio que busca reducir el impacto del fenómeno El Niño alcanzará a más de 2,5 millones personas de 344 distritos priorizados en todo el país. El Midis habilitó una plataforma web para consultar quiénes son beneficiarios.",
+   "titulo": "Alcalde de Lurigancho-Chosica advierte posibilidad de daños en tramo de la Carretera Central ante eventual crecida del río Rímac",
+   "resumen": "Oswaldo Vargas sostuvo que, si bien Provías realizó trabajos en la zona, estos son temporales y no se puede asegurar que el kilómetro 29.7 de la vía resista si el río duplica su caudal.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/economia/economia/inicio-el-pago-del-bono-fen-de-s-200-quienes-pueden-cobrarlo-y-como-saber-si-soy-beneficiario-noticia-1724665"
+     "url": "https://rpp.pe/lima/actualidad/alcalde-de-lurigancho-chosica-advierte-danos-en-tramo-de-la-carretera-central-ante-eventual-crecida-del-rio-rimac-noticia-1724770"
+    }
+   ]
+  },
+  {
+   "titulo": "Puente Piedra: detonan artefacto explosivo dentro de spa en la calle Manuel Garay",
+   "resumen": "Agentes de la Policía Nacional del Perú se trasladaron hasta el lugar y encontraron restos de un artefacto explosivo y un dedo pulgar sobre el piso del establecimiento.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/lima/actualidad/puente-piedra-detonan-artefacto-explosivo-dentro-de-spa-en-la-calle-manuel-garay-noticia-1724767"
     }
    ]
   }
