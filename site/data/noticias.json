@@ -1,7 +1,7 @@
 {
- "actualizado": "2027-01-01T05:53-05:00",
+ "actualizado": "2027-01-02T05:53-05:00",
  "modo": "titulares",
- "total_titulares": 278,
+ "total_titulares": 251,
  "medios": [
   "BBC Mundo",
   "Caretas",
@@ -9,7 +9,6 @@
   "DW Español",
   "El Comercio",
   "El País",
-  "France 24",
   "Gestión",
   "Infobae América",
   "Infobae Perú",
@@ -19,742 +18,786 @@
  ],
  "noticias": [
   {
-   "titulo": "Año Nuevo 2027 EN VIVO: así recibe el mundo el primer día del año | FOTOS",
-   "resumen": "Desde Oceanía hasta América, países de todo el planeta reciben el Año Nuevo 2027 con espectáculos de fuegos artificiales, fiestas y multitudinarias celebraciones. Sigue en esta galería en vivo las imágenes de la llegada del Año Nuevo alrededor del mundo",
+   "titulo": "SENAMHI: Pronóstico del clima hoy sábado 02 de enero 2027",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "seccion": "Perú",
+   "importancia": 5,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-en-vivo-y-predicciones-gratis-sabado-2-de-enero-2027-segun-tu-signo-zodiacal-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia/"
+    },
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXZTNFAtYUJyc1RaLTNBd2lKR2U2b1J4OXFwUFZNWTh1aXVRbWR2YXp5Rnk4d0w1TzVxdGYxemRWX3B4a2dGTTdhaGFNVHhGSThodl81d1l5d0hZcmNVd3JHaVg4bUJWemRRb2ZzaDJIeXJLdi1RSmFDckNNaDZOYXQ5N1Fwa2Iyalgzd3Vmc21WcmlIYWNiYWwtZw?oc=5"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-sabado-02-de-enero-2027-noticia-1725356"
+    }
+   ]
+  },
+  {
+   "titulo": "Estados Unidos e Israel atacan Irán EN VIVO: Última hora de los nuevos bombardeos a gran escala",
+   "resumen": "Las fuerzas armadas de Estados Unidos e Israel lanzaron este viernes ataques contra múltiples objetivos en Irán, que repondió disparando misiles y drones contra objetivos israelíes y estadounidenses en Medio Oriente",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/actualidad/ano-nuevo-2027-en-vivo-que-pais-recibe-primero-el-ano-nuevo-y-cual-es-el-ultimo-australia-nueva-zelanda-new-york-nueva-york-kiribati-nochevieja-feliz-ano-paises-peru-new-year-noticia/"
+     "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-e-israel-atacan-iran-en-vivo-donald-trump-ultima-hora-de-los-nuevos-bombardeos-a-gran-escala-gadi-eisenkort-lbposting-noticia/"
     },
     {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/mundo/primer-pais-celebrar-ano-nuevo-2027/"
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf"
     }
    ]
   },
   {
-   "titulo": "Raúl Castro se pronuncia por primera vez tras el ataque: \"Saldremos adelante y venceremos\"",
-   "resumen": "Mediante un comunicado difundido por la televisión estatal cubana, el expresidente de 95 de pronunció de cara a 2027 y enfatizó que Cuba vencerá todos los obstáculos.",
+   "titulo": "EE.UU. e Israel lanzan nuevos ataques a gran escala contra Irán, según Axios",
+   "resumen": "Ataques tuvieron lugar a menos de 48 horas de que tome posesión el nuevo Congreso de EE.UU., de mayoría demócrata, cuyos líderes han afirmado que impulsarán iniciativas para poner fin al conflicto con Irán",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/oriente-medio/iran-se-reportan-explosiones-en-teheran-y-mashhad-la-segunda-ciudad-mas-grande-del-pais-mojtaba-khamenei-noticia/"
+    },
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/eeuu-e-israel-lanzan-nuevos-ataques-a-gran-escala-contra-iran-segun-axios-donald-trump-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Estados Unidos lanzó la “madre de todas las bombas” contra un complejo subterráneo de Irán | VIDEO",
+   "resumen": "El Pentágono confirmó el uso de la bomba MOAB contra un complejo subterráneo de la Guardia Revolucionaria de Irán. El arma, considerada la más potente del arsenal convencional de Estados Unidos, no se utilizaba desde 2017, cuando fue lanzada en Afganistán",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-lanzo-moab-la-madre-de-todas-las-bombas-contra-un-complejo-subterraneo-de-iran-gbu-43-noticia/"
+    },
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html"
+    }
+   ]
+  },
+  {
+   "titulo": "Media Luna Roja dice que ataques de EE. UU. e Israel alcanzan 27 provincias iraníes y dejan 10 muertos",
+   "resumen": "Las autoridades sanitarias iraníes han puesto en estado de alerta a todos los hospitales y centros médicos del país, mientras que las de aviación civil han cerrado el espacio aéreo nacional.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/oriente-medio/iran-bombardeos-de-estados-unidos-e-israel-alcanzan-27-provincias-y-dejan-al-menos-10-muertos-segun-media-luna-roja-noticia/"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/actualidad/media-luna-roja-dice-que-ataques-de-ee-uu-e-israel-alcanzan-27-provincias-iranies-y-dejan-10-muertos-noticia-1725348"
+    }
+   ]
+  },
+  {
+   "titulo": "Jeanette Alonzo juró como alcaldesa de Lima y Rafael López Aliaga como primer regidor",
+   "resumen": "Jeanette Alonzo juró como alcaldesa de Lima y Rafael López Aliaga como primer regidor La República",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQmVpZW9QTDZqeVJWbFk5bk80d1F0R3NYZzFyNk5yV01yY2dabjBUWTVsYWRVcVdhaG16VmF1TFVGQWN4LUpPTVItX20yUnRCdVRwUzBHcXhSNkxSaDduazB4Z1IyWHZFdlVONFhaanIwT09ZaFpmdnhGYzFyMzQ4TGtVNEdZU2psN2UyVGlSY0t4YlpnUUdjeXFjVzVDRlNhUE9xZVo4UGZlOGdiTVR5eHNodkRBYi1wV0Y4LUplLW9lMmN2OGlzQ2FtNzhHUEt4V2JWeFR0WdIB3AFBVV95cUxOdjM0YUI3eW9jbktrSmxuT29Zb09Ka2JqSWllNzVMTUNWZlZDa3N1ZmNTaVpjV2xUMGI4N0Q4QWI3SlU2M2NfYkl0WTY0VTN2b2gzc0ZfOXJRbk5JcEtrVDhBN1hCT1V5NC00UWNGSHgxSWFRTnJwTFlFdUlTU2V0eGxXVkhPYVNjT256ZlpTNW12OC15Tnptek13MEJjTExZX0Jub2NKbS15c1lURl9qdEVxbnozMWlOMkk0eTd2YTRhS1NheUhZQUhQbU9SMEtDQWNLLTRRNmthX21u?oc=5"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeU9TNXk1LTdvZm54c3NndWJDUmJNQnBhZGN1SXJFeGJwdUJuRU9XV0pUSTBob1JuX0ViWnBBUS05RGJTV1pKQkl0UC1MTU5nQ3RtTlVDbC1FNUZOc2xBQVE3MHY5SEcza2EtTGwwUng4VF82WC1feDgxX0NUd3I3OXI2RWR3YTlRNko3Y0s0OWE3YXA4ZEpsdjJzc016bVpWNUtmOEpCSk1sRWtwQ1RJRTVR?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "Año Nuevo 2027: Puente Piedra, Ate y Carabayllo entre los distritos de Lima con mayor contaminación del aire por pirotecnia",
+   "resumen": "Año Nuevo 2027: Puente Piedra, Ate y Carabayllo entre los distritos de Lima con mayor contaminación del aire por pirotecnia La República",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZzRBV0h3U2szYWJYMWhiOVFZdS00THlDR0ZaSFR0SVNNbU5JeFN0Y3I3eVowZVBHLUZ4Nklab21BN2tMVWdOWGFRT3IzTm5tZEp0aHFfeC1FT28yZHByR2dMT3A4X0NhTEZkcmEyN3RiVnJWNmFqaERBdXlrOW1jTW1WMkZ0cGhBOVpscElkLVhUSnlyQ3hGWjZXd3BRNHZRNWlpMmFDbFM0UjVZTEJrcTZJQm12c1h3cEpMQTVHY3h1WXZIQWR2THFuNnBXRjJxUXZTVlFYSHQ4TkJUU3dyLXprSjJHdEIxd3pFUGt1NUZZS25XX281Q0ZMSjYxVFnSAYQCQVVfeXFMTWZVM2I5MUdwX2hfeW0ySVoybldJMHpJVjhXSGhLLW1URDZXaHRLSVYtcDNtc1NJT0VoanRIUG1lTTFpSjRRN2dVTmh1MDVFYWtDNTBWUkdRRjhfWTkwcmV1RlFOWmRwSDk5TnhaTHhYbW45akgxNk1IaUgzVThLbUwzdmhUSXlNWF8tekFoQ0I2R2t2eFU5YlBxLUFZV2V5dGZFZWZnbHItUzVfaEJWcmNUMXhwNUVPdUNhR3VaUDlEOFhfLThvdkxJVkV2dWtBc0dlSGNQRllWVUN3eHFSOE5hY3lkd0x3amxidjVQaHhDNWNTVzVlRlpTZEM2aHdBYzd4QlU?oc=5"
+    },
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHhkdlEwdk53ZzdVVThTcnpWeGo3Nzg1bXBsQWRZZGNOY1NQbXUxbFpEOUJFVkt6VXkydTU5OWw5Nm51ZUd5enNkTi1RTXp3ZHpZWVlyeFJSai1VVkh3OXNsd2NiWlo4WGh5cEtCcmNOcTdGZ18wMEJsN2ZwSTRrTEg3a1AyU1A3?oc=5"
+    }
+   ]
+  },
+  {
+   "titulo": "EE. UU. e Israel atacan de nuevo a Irán, que responde con represalias en Oriente Medio",
+   "resumen": "El ataque fue confirmado por Donald Trump, quien aseguró que si Irán atacaba instalaciones energéticas de la región, su propia infraestructura y economía serán “aniquiladas”.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "La República",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZll1SFB4ZzVEZ1VvbDl2bVg3TlhmOVNzR21FUWFPNHp0QmpCN3Z2TjVlQU9HV2NOdlZJYWY4ekNkc2cxNGdFXzR1WEt1VEZYR3N5WHdyRmVncWR0SlQxbzNGdVRhc3lFUlc0bnZvVUxvajFzemtqLW9venZaYzdmLXhJQWhqZ3dSeDlVVnp4NWtmaGFwdzdYeGRyYVBDTUJXMy04aXNn0gGrAUFVX3lxTE1ra21nZkMxeGo4ZWpqY2cxb1lVc0xUeVpCYXgzXzRPay03ZXNYNWw0TWpoU2NfdVN6cjItRW9yUjM4UzhuN29NdkNhU2YzSl9ZZEN3Nk9od2dwb1NRZHNEVENpZ04tT1pkYUVPZ3hGVzViLUxsWU1XU2NGTEZTMHhRUGtKX2JJc2tHNEdZSDUySFJ1c29xdWRkTW9heTBPa3lXNzhmdzVPYVNvMA?oc=5"
+    },
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/mundo/actualidad/ee-uu-e-israel-atacan-de-nuevo-a-iran-que-responde-con-represalias-en-oriente-medio-noticia-1725351"
+    }
+   ]
+  },
+  {
+   "titulo": "Irán anuncia el inicio de una respuesta “contundente y decisiva” a ataques de EEUU-Israel",
+   "resumen": "Las Fuerzas Armadas iraníes confirmaron el inicio de una respuesta militar tras los nuevos bombardeos conjuntos. Desde el Parlamento advirtieron que las represalias podrían extenderse más allá de sus fronteras.",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/mundo/latinoamerica/raul-castro-se-pronuncia-por-primera-vez-tras-el-ataque-saldremos-adelante-y-venceremos-noticia-1725225"
+     "url": "https://rpp.pe/mundo/actualidad/ee-uu-e-israel-lanzan-nuevo-ataque-contra-iran-que-anuncia-respuesta-contundente-y-decisiva-live-3787"
     },
     {
-     "medio": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss"
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/iran-anuncia-el-inicio-de-una-respuesta-contundente-y-decisiva-a-ataques-de-eeuu-israel-noticia/"
     }
    ]
   },
   {
-   "titulo": "Las figuras del espectáculo que nos dejaron en 2026",
-   "resumen": "El mundo del entretenimiento despidió en 2026 a figuras que trascendieron los escenarios y las pantallas. Actores que dieron vida a personajes… The post Las figuras del espectáculo que nos dejaron en 2026 appeared first on Caretas .",
+   "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+   "resumen": "Trump apunta sus bombardeos al líder supremo iraní, Mojtaba Jameneí y a otros altos cargos. Teherán responde disparando misiles contra Israel, que cierra su espacio aéreo",
+   "seccion": "Mundo",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Perú21",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQczcxZV80ZXVSUDRDem1IcTlPMFcyejRGR2xCaFlraGhVUlZiS2pxOWs0aS1QdWsweldiZ3ZaYlJnUjZreW5oVEY4a2ZSN2dIMXpiLVhQLTBBQmFJcTlRMy1KRDJvQm9PUFRqX2ZlSEszVTVxeGRWbW1PdElBc01Ib0p5eUJLQWRhUzlEUjF5Yw?oc=5"
+    },
+    {
+     "medio": "El País",
+     "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+    }
+   ]
+  },
+  {
+   "titulo": "Fallece alcaldesa electa a pocas horas de asumir el cargo: iba a dirigir el distrito de Sumbilca, en Huaral",
+   "resumen": "La exautoridad había ocupado la alcaldía en dos periodos anteriores y se preparaba para volver a conducir la municipalidad durante la gestión 2027-2030. Su fallecimiento se produjo luego de presentar complicaciones de salud el 31 de diciembre",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "Perú21",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUhRck5kaU1xdmNvc0N5NUdkTGtmbmcxbGtnTl9fenRPVjdOcndhUTZleE9vU052S3JZeGNFa19nX01QZDUzSnctc3hJTDI0Qk5qcmdGcjRTajdFS09MaDJMRFp0aE00U1VvdURUTzVWa3BaaEQ5SkZ6MHZoS2hsc1NWcHBMMkdrTFNnSnhSMG4zVWl4dDk0TXlmc2tUZEVaUFB3d3FqcEhVSEE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM0tqLWxDR0drb05rejY0VEU2cWF3b21uNUN3bGVja3NPRWtSbGFUVGxHY3dPSzhWS3FaMGh3ZUM4MTZVeURoYWJrNVNLWUN3TmVLQkgtLWpzTlNkX0ZYWGFZM3RsWWRQc0VrMjBYSXVJQlFIcVdpS21FbkZxMlZVMDZ5U3pMLVlLSmpB?oc=5"
     },
     {
-     "medio": "Caretas",
-     "url": "https://caretas.pe/entretenimiento/figuras-del-espectaculo-fallecieron-2026-artistas-peruanos-internacionales/"
+     "medio": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2027/01/01/fallece-alcaldesa-electa-a-pocas-horas-de-asumir-el-cargo-iba-a-dirigir-el-distrito-de-sumbilca-en-huaral/"
     }
    ]
   },
   {
-   "titulo": "Trump firma ley que prohíbe venta de autos chinos en EE.UU. hasta el 2042",
-   "resumen": "El presidente Donald Trump firmó una ley que prohíbe la venta de automóviles chinos en Estados Unidos al menos hasta 2042, lo que suscitó este jueves fuertes críticas de Pekín.",
+   "titulo": "Jeanette Alonzo anuncia S/100 millones para reforzar la seguridad ciudadana en Lima",
+   "resumen": "La nueva alcaldesa también planteó fortalecer el patrullaje conjunto con la Policía Nacional e implementar iluminación LED en las vías metropolitanas. Durante su juramentación, adelantó otras medidas frente al fenómeno El Niño.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/edicion/lima/jeanette-alonzo-anuncia-s100-millones-para-reforzar-la-seguridad-ciudadana-en-lima-noticia/"
+    },
+    {
+     "medio": "Gestión",
+     "url": "https://gestion.pe/peru/politica/jeanette-alonzo-jura-como-alcaldesa-de-lima-y-anuncia-s100-millones-para-combatir-el-crimen-noticia/"
+    }
+   ]
+  },
+  {
+   "titulo": "EE.UU. utilizó la MOAB, su mayor bomba convencional, en los nuevos ataques en Irán",
+   "resumen": "El Pentágono confirmó que la bomba GBU-43 fue lanzada contra un complejo subterráneo de la Guardia Revolucionaria en una isla cercana al estrecho de Ormuz. Donald Trump también señaló que evalúa nuevos ataques contra instalaciones nucleares iraníes.",
+   "seccion": "Perú",
+   "importancia": 4,
+   "enlaces": [
+    {
+     "medio": "Correo",
+     "url": "https://diariocorreo.pe/mundo/eeuu-utilizo-la-moab-su-mayor-bomba-convencional-en-los-nuevos-ataques-en-iran-noticia/"
+    },
+    {
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobiernos regionales y municipales: HOY 1 de enero comienza el periodo 2027-2030 de las nuevas autoridades",
+   "resumen": "Este viernes 1 de enero de 2027 comienza un nuevo periodo de gestión para las autoridades regionales y municipales elegidas en las… The post Gobiernos regionales y municipales: HOY 1 de enero comienza el periodo 2027-2030 de las nuevas autoridades appeared first on Caretas .",
    "seccion": "Perú",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "Gestión",
-     "url": "https://gestion.pe/mundo/eeuu/donald-trump-firma-ley-que-prohibe-venta-de-autos-chinos-en-eeuu-hasta-el-2042-noticia/"
+     "url": "https://gestion.pe/peru/politica/elecciones-2026-14-distritos-volveran-a-las-urnas-en-comicios-complementarios-noticia/"
     },
     {
-     "medio": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss"
+     "medio": "Caretas",
+     "url": "https://caretas.pe/politica/gobiernos-regionales-y-municipales-hoy-1-de-enero-comienza-el-periodo-2027-2030-de-las-nuevas-autoridades/"
     }
    ]
   },
   {
-   "titulo": "Trump asegura que no hay “nada inminente” contra Irán pero que se están ”portando mal\"",
-   "resumen": "“No nos amenacen. Estamos preparados para la guerra; más preparados que nunca”, afirma el ministro de Asuntos Exteriores iraní, Abbas Araqchi",
+   "titulo": "El presidente de Irán advierte de que la respuesta a los ataques de EE UU e Israel será “aplastante”",
+   "resumen": "Con cifras aún parciales de víctimas de los bombardeos, al menos 28 personas han muerto en Teherán, Mashhad y la provincia de Fars",
    "seccion": "Mundo",
    "importancia": 4,
    "enlaces": [
     {
      "medio": "El País",
-     "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html"
+     "url": "https://elpais.com/internacional/2027-01-02/el-presidente-de-iran-advierte-de-que-la-respuesta-a-los-ataques-de-ee-uu-e-israel-sera-aplastante.html"
     },
     {
-     "medio": "Infobae América",
-     "url": "https://www.infobae.com/america/mundo/2027/01/01/donald-trump-afirmo-que-no-hay-nada-inminente-sobre-ataques-contra-iran-pero-lo-acuso-de-portarse-mal/"
+     "medio": "DW Español",
+     "url": "https://www.dw.com/es/irán-promete-respuesta-devastadora-a-los-ataques-de-ee-uu-e-israel/live-80334339?maca=spa-rss-sp-all-1122-rdf"
     }
    ]
   },
   {
-   "titulo": "Lambayeque registró récord de temperatura nocturna este 31 de diciembre: 28.3 °C",
-   "resumen": "¡Récord histórico en Lambayeque! Este jueves 31 de diciembre la estación Reque, ubicada en la ciudad de Chiclayo, en el norte del Perú registró, en la última noche del año, una temperatura nocturna de 28.3 grados centígrados, en el contexto del Fenómeno El Niño extraordinario.",
+   "titulo": "Temblor en EE.UU. EN VIVO hoy, sábado 2 de enero 2027: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el USGS",
+   "resumen": "Consulta los últimos temblores registrados hoy, sábado 2 de enero de 2027, en EE.UU., según el reporte oficial del Servicio Geológico de Estados Unidos (USGS), con información sobre California, Nueva York, Texas, Hawái, Georgia, Alaska y otros estados.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/peru/lambayeque/lambayeque-registro-record-de-temperatura-nocturna-este-31-de-diciembre-283-grados-centigrados-fenomeno-el-nino-senamhi-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-sabado-2-de-enero-2027-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-usgs-california-nnda-nnrt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Reto matemático de hoy: resuelve (14 + 6) ÷ (2 + 3) + 9 x 2",
-   "resumen": "Activa tu cerebro realizando este problema matemático.",
+   "titulo": "Loto Plus del sorteo 3949 del sábado 2 de enero de 2027: a qué hora se juega y dónde ver hoy",
+   "resumen": "Loto Plus EN VIVO: mira los resultados y números del sorteo del sábado 2 de enero de 2027 que tiene un pozo estimado de $ 25.860.000.000.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/virales/reto-matematico-de-hoy-resuelve-14-6-2-3-9-x-2-nnda-nnrt-noticia/"
+     "url": "https://elcomercio.pe/respuestas/argentina/loto-plus-en-vivo-sorteo-3949-hoy-sabado-2-de-enero-de-2027-controlar-resultados-y-jugada-loteria-de-argentina-tradicional-match-desquite-sale-o-sale-lbposting-ar-noticia/"
     }
    ]
   },
   {
-   "titulo": "No basta con que tú lo decidas: así se nombra a quien administra tus beneficios del Seguro Social",
-   "resumen": "Si tú o un familiar necesitan ayuda para manejar el dinero del Seguro Social, existe una figura oficial que puede hacerlo. Conoce qué implica.",
+   "titulo": "¿Puedes obtener la green card si trabajaste sin autorización? Qué dice USCIS",
+   "resumen": "No todos los solicitantes enfrentan las mismas restricciones. USCIS contempla excepciones para familiares inmediatos de ciudadanos estadounidenses y ciertos solicitantes de residencia por empleo.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mag/usa/local-us/como-designar-a-una-persona-de-confianza-para-manejar-tus-beneficios-del-seguro-social-en-eeuu-nnda-nnlt-noticia/"
+     "url": "https://elcomercio.pe/mag/usa/local-us/puedes-obtener-la-green-card-si-trabajaste-sin-autorizacion-que-dice-uscis-estados-unidos-nnda-nnlt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Geray Motta, el último ‘Potrillo’ de exportación: Cómo inició la historia del llamado del PSG y qué ganaría Alianza Lima con su partida",
-   "resumen": "El delantero peruano de 17 años recibió una invitación para entrenar y pasar pruebas en el equipo más campeón de Francia. Conversamos con el entorno del jugador sobre todos los detalles de su viaje",
+   "titulo": "Año Nuevo chino 2027: qué significa la Cabra de Fuego y por qué no volverá hasta 2087",
+   "resumen": "La Cabra de Fuego vuelve después de seis décadas. Su llegada permite entender por qué compartir un animal del zodíaco chino no significa tener también el mismo elemento.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-geray-motta-el-ultimo-potrillo-de-exportacion-como-inicio-la-historia-del-llamado-del-psg-y-que-ganaria-alianza-lima-con-su-partida-noticia/"
+     "url": "https://elcomercio.pe/mag/respuestas/ano-nuevo-chino-2027-que-significa-la-cabra-de-fuego-y-por-que-no-volvera-hasta-2087-nnda-nnlt-noticia/"
     }
    ]
   },
   {
-   "titulo": "El futuro de Gallese el 2027: tres verdades sobre su posible llegada a Universitario y qué pasó entre el portero y Alianza Lima",
-   "resumen": "Las siguientes horas serán claves para conocer dónde jugará Gallese la próxima temporada. Mientras la ‘U’ avanza en las negociaciones, Alianza no renuncia a ficharlo para el 2027.",
+   "titulo": "Por amor a su esposa: Mamdani recibió inyecciones durante siete meses para poder tener gatos",
+   "resumen": "El deseo de ella encontró una respuesta en el compromiso de él: meses de tratamiento para poder compartir su hogar con los gatos que ahora viven en Gracie Mansion.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-el-futuro-de-pedro-gallese-el-2027-tres-verdades-sobre-su-posible-fichaje-con-universitario-noticia/"
+     "url": "https://elcomercio.pe/mag/usa/local-us/por-amor-a-su-esposa-zohran-mamdani-recibio-inyecciones-durante-siete-meses-para-poder-tener-gatos-nnda-nnlt-noticia/"
     }
    ]
   },
   {
-   "titulo": "Frases de Feliz Año Nuevo 2027: mensajes de esperanza, amor y prosperidad para compartir",
-   "resumen": "Comparte las mejores frases por Año Nuevo 2027: los mejores mensajes para enviar este 31 de diciembre y 1 de enero. ¡Bienvenido 2027!",
+   "titulo": "Luis Banchero Rossi: el crimen que estremeció al Perú el 1 de enero de 1972 | FOTOS",
+   "resumen": "La tarde del 1 de enero de 1972, Luis Banchero Rossi fue brutalmente asesinado en su mansión de Chaclacayo por Juan Vilca Carranza, hijo de su jardinero. Vilca golpeó repetidamente a Banchero con una estatuilla y, tras dejarlo inconsciente, lo apuñaló salvajemente. Las investigaciones policiales y f",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/respuestas/cuando/feliz-ano-nuevo-2027-los-mejores-mensajes-y-frases-para-compartir-y-darle-la-bienvenida-al-ano-facebook-tdpe-noticia/"
+     "url": "https://elcomercio.pe/archivo-elcomercio/luis-banchero-rossi-el-crimen-que-estremecio-al-peru-el-1-de-enero-de-1972-fotos-nnsp-noticia/"
     }
    ]
   },
   {
-   "titulo": "De Karol G a Foo Fighters: los debuts, regresos y conciertos que marcarán el Año Nuevo 2027 en el Perú",
-   "resumen": "Foo Fighters y Fuerza Regida debutarán en Lima, mientras Alejandro Sanz sumará una escala en Arequipa. Repasamos los regresos y las fechas reprogramadas que marcarán la cartelera musical del 2027.",
+   "titulo": "Lluvias en Perú EN VIVO: últimas noticias sobre el Fenómeno El Niño en Lima y otras regiones",
+   "resumen": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú y Lima Este.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/luces/musica/de-karol-g-a-foo-fighters-los-debuts-regresos-y-conciertos-que-marcaran-el-2027-en-el-peru-noticia/"
+     "url": "https://elcomercio.pe/peru/lluvias-en-vivo-peru-fenomeno-el-nino-causa-huaicos-e-inundaciones-en-el-norte-del-pais-y-lima-enero-2027-pronostico-senamhi-tumbes-y-piura-lbposting-noticia/"
     }
    ]
   },
   {
-   "titulo": "Trump evalúa atacar de nuevo a Irán: ¿por qué podría hundirse aún más en un callejón sin salida?",
-   "resumen": "Donald Trump sopesa nuevos bombardeos contra Irán para forzarlo a negociar, mientras Teherán utiliza el estrecho de Ormuz como instrumento de presión económica. Para el analista Francisco Belaunde, Washington subestimó la capacidad de resistencia iraní y ahora enfrenta una salida cada vez más difíci",
+   "titulo": "Temblor en Chile: magnitud y epicentro de los sismos del sábado 2 de enero",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/oriente-medio/trump-evalua-nuevos-ataques-contra-iran-por-que-bombardear-a-teheran-no-garantizaria-su-rendicion-estrecho-de-ormuz-estados-unidos-noticia/"
+     "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-ultimos-sismos-de-enero-2027-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-reporte-igp-instituto-geofisico-del-peru-lima-callao-junin-lbposting-noticia/"
     }
    ]
   },
   {
-   "titulo": "Indecopi alerta sobre el retiro de lotes de diazepam y otros medicamentos por fallas de calidad",
-   "resumen": "La Digemid ordenó la destrucción de estos fármacos que presentaron partículas no permitidas, alteraciones de color y defectos en su sistema de seguridad.",
+   "titulo": "Se perdió el desfile de Macy’s y ahora teme otra desilusión: la estudiante que espera cumplir su sueño en el Desfile de las Rosas",
+   "resumen": "Después de una dolorosa decepción en Nueva York, la estudiante viajó a California con una ilusión renovada. Una nueva amenaza del clima la hizo temer que la historia se repitiera.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/lima/sucesos/indecopi-alerta-sobre-el-retiro-de-lotes-de-diazepam-y-otros-medicamentos-por-fallas-de-calidad-ultimas-noticia/"
+     "url": "https://elcomercio.pe/mag/usa/local-us/se-perdio-el-desfile-de-macys-y-ahora-teme-otra-desilusion-la-estudiante-que-espera-cumplir-su-sueno-en-el-desfile-de-las-rosas-nnda-nnlt-noticia/"
     }
    ]
   },
   {
-   "titulo": "La Lucha llega al corazón de Lima y prepara su salto internacional: ¿qué planes tiene la cadena?",
-   "resumen": "La sanguchería abrirá su nuevo local en enero. La cadena ya suma 28 establecimientos en el Perú y apunta a alcanzar diez tiendas en Colombia. ¿A qué otros países apunta?",
+   "titulo": "Frasco vacío",
+   "resumen": "El 2027 ha empezado y vaya que nos hace falta una dosis de optimismo para enfrentarlo. Entre el mega Niño que nos azota y la criminalidad que no cede, el futuro inmediato luce gris para quienes habitamos este sufrido terruño. No basta ya el consuelo del potaje criollo de fama mundial o el sumo pontí",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/dia-1/la-lucha-llegara-al-corazon-de-lima-abrira-su-primer-local-en-el-jiron-de-la-union-y-alista-su-expansion-internacional-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/frasco-vacio-por-mario-ghibellini-noticia/"
     }
    ]
   },
   {
-   "titulo": "Johnny Rockets y ¿un adiós que demuestra que “sobrevivir 10 años no es lo mismo que afianzarse en el mercado peruano”?",
-   "resumen": "",
+   "titulo": "Ali Bagheri Kani: muere el exjefe negociador nuclear de Irán en bombardeos de Estados Unidos e Israel",
+   "resumen": "Ali Bagheri Kani encabezó las negociaciones de Irán para intentar recuperar el acuerdo nuclear del 2015 y fue viceministro de Exteriores durante el Gobierno de Ebrahim Raisí",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/johnny-rockets-y-un-adios-que-demuestra-que-sobrevivir-10-anos-no-es-lo-mismo-que-afianzarse-en-el-mercado-peruano-noticia/"
+     "url": "https://elcomercio.pe/mundo/oriente-medio/ali-bagheri-kani-muere-el-exjefe-negociador-nuclear-de-iran-en-bombardeos-de-estados-unidos-e-israel-noticia/"
     }
    ]
   },
   {
-   "titulo": "Wall Street cierra el 2026 en positivo en un año marcado por la guerra y la IA",
-   "resumen": "Wall Street cerró este jueves en rojo y su principal índice, el Dow Jones de Industriales bajó un 0,88%, hasta los 49.520 puntos, con lo que acumula ganancias de un 3%",
+   "titulo": "Si todo sale bien...",
+   "resumen": "En el 2027 habrá cambios importantes en el país. Será el inicio de una nueva era de crecimiento acelerado, reducción de la pobreza e integración social. Primero habrá que superar El Niño, que será catastrófico como no podemos imaginar. Pero acto seguido vendrá la reconstrucción, una suerte de Plan M",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-el-2026-en-positivo-en-un-ano-marcado-por-la-guerra-y-la-ia-l-mercados-l-wall-street-l-ultimas-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/si-todo-sale-bien-por-jaime-de-althaus-noticia/"
     }
    ]
   },
   {
-   "titulo": "BCR pone en circulación monedas de plata de la XIV serie Iberoamericana",
-   "resumen": "El Banco Central de Reserva (BCR), de conformidad con lo dispuesto en el artículo 44 de su Ley Orgánica, pondrá en circulación a partir del 29 de diciembre de 2026, monedas de plata de la XIV Serie Iberoamericana denominada “Patrimonio Iberoamericano”, que en esta oportunidad incluye imágenes de mon",
+   "titulo": "Cuba con el lente de Venezuela",
+   "resumen": "A propósito del ataque de Estados Unidos a Cuba esta semana, ha sido oportuno hablar de la atroz dictadura en la isla caribeña que por décadas priva a sus ciudadanos de democracia y de derechos humanos, esa que muchos todavía romantizan alegando que, muy a pesar de la represión y la tiranía, convert",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/bcr-pone-en-circulacion-monedas-de-plata-de-la-xiv-serie-iberoamericana-l-ultimas-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/cuba-con-el-lente-de-venezuela-por-augusto-townsend-noticia/"
     }
    ]
   },
   {
-   "titulo": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
-   "resumen": "Tras un año 2026 marcado por exámenes polémicos y restricciones de la IA, el sector educativo enfrenta un gran reto. Especialistas comentan la necesidad de atender las deficiencias en zonas rurales donde “los niños tienen menos oportunidad de aprender”",
+   "titulo": "Pepe el Vivo",
+   "resumen": "En 1973, para combatir la evasión, la Dirección General de Contribuciones, hoy la Sunat, creó un personaje llamado Pepe el Vivo. Representaba al contribuyente que no pagaba impuestos y se reía de los que sí lo hacían.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/educacion-e-inteligencia-artificial-hacia-el-2027-hay-que-evaluar-la-forma-como-evaluamos-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/pepe-el-vivo-por-cecilia-blume-noticia/"
     }
    ]
   },
   {
-   "titulo": "CCL: Perú debe acelerar 75 proyectos eléctricos por US$11.394 millones para fortalecer suministro de energía",
-   "resumen": "Fortalecer el suministro eléctrico del país y reducir su vulnerabilidad frente a los riesgos del Fenómeno de El Niño (FEN) requiere acelerar la ejecución de proyectos de generación y transmisión eléctrica.",
+   "titulo": "1927: Nadadoras peruanas",
+   "resumen": "Una demostración del progreso deportivo del Perú está en la notable difusión de los deportes femeninos. Los más cultivados son la natación y el ‘voley-ball’. En la natación, las performances que se han registrado el año que pasó son dignas de figurar muy lúcidamente entre las mejores del continente ",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/ccl-peru-debe-acelerar-75-proyectos-electricos-por-us11394-millones-para-fortalecer-suministro-de-energia-l-ultimas-noticia/"
+     "url": "https://elcomercio.pe/opinion/efemerides/1927-nadadoras-peruanas-noticia/"
     }
    ]
   },
   {
-   "titulo": "Turismo por fin de año cae 15% debido al fenómeno de El Niño: el golpe es más fuerte en el norte, ¿seguirá así y qué pasa con los otros destinos?",
-   "resumen": "Cancelaciones de paquetes de viajes llegan al 70% en el norte, empresas de transporte interprovincial cancelan rutas por bloqueos de carretera y el turismo receptivo se mantiene 22% por debajo prepandemia.",
+   "titulo": "Los primeros nacidos del 2027, declaración de emergencia en distritos del país y el proyecto para devolver el brevete a conductores que manejaron ebrios",
+   "resumen": "En el Semáforo de este sábado 2 de enero de 2027, conoce la postura de El Comercio sobre los siguientes temas. El primero: dos niñas y un niño fueron los primeros nacimientos registrados en el año que recién empieza. El segundo tema: el gobierno declaró en estado de emergencia 1.296 distritos de 22 ",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/turismo-por-fin-de-ano-cae-15-debido-al-fenomeno-de-el-nino-el-golpe-es-mas-fuerte-en-el-norte-que-otros-destinos-se-activan-norte-viajes-noticia/"
+     "url": "https://elcomercio.pe/opinion/columnistas/los-primeros-nacidos-del-2027-gobierno-declara-en-emergencia-1296-distritos-del-pais-y-el-proyecto-de-juntos-por-el-peru-para-devolver-el-brevete-a-conductores-con-licencias-canceladas-por-haber-manejado-en-estado-de-ebriedad-noticia/"
     }
    ]
   },
   {
-   "titulo": "El dólar cierra el 2026 en S/3,48 tras fuerte repunte del cobre y el mejor desempeño del sol en la región",
-   "resumen": "El precio del dólar cerró la última jornada del año en S/3,484 en el mercado cambiario peruano, registrando una caída de 0,29% frente a los S/3,494 del cierre anterior.",
+   "titulo": "Un nuevo inicio",
+   "resumen": "Este viernes, gobernadores y alcaldes asumieron sus cargos hasta finales del 2030. Hace cuatro años, ante un relevo similar, advertimos desde esta página que las gestiones entrantes despertaban más preocupaciones que expectativas. El balance no permite retirar la advertencia ni conceder a los recién",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/el-dolar-cierra-el-2026-en-s348-tras-fuerte-repunte-del-cobre-y-el-mejor-desempeno-del-sol-en-la-region-l-ultimas-noticia/"
+     "url": "https://elcomercio.pe/opinion/editorial/las-nuevas-autoridades-regionales-y-municipales-deben-gastar-con-honestidad-terminar-lo-pendiente-y-rendir-cuentas-por-resultados-noticia/"
     }
    ]
   },
   {
-   "titulo": "Grupo Gloria anuncia la compra del 55% de Cemix Ecuador por US$13.5 millones",
-   "resumen": "Grupo Gloria concretó la adquisición del 55,000002% de las acciones de Cemix Ecuador S.A.S, dedicada a la producción y comercialización de materiales para acabados de construcción.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/grupo-gloria-anuncia-la-compra-del-55-de-cemix-ecuador-por-us135-millones-l-ultimas-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Por qué terminaron Samahara Lobatón y Renato Rossini Jr.?",
-   "resumen": "Samahara Lobatón confirmó que está soltera y aclaró cuál es su actual vínculo con Renato Rossini Jr. La hija de Melissa Klug aseguró que el cariño permanece intacto, lo calificó como un caballero y explicó que ambos tienen metas diferentes, mientras que su prioridad son sus tres hijos.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/videos/entretenimiento/samahara-lobaton-confirma-fin-de-su-romance-con-renato-rossini-jr-nnav-amtv-video-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "CNT se reunirá el 8 de enero para evaluar medidas con el sector privado ante el mayor consumo eléctrico",
-   "resumen": "El CNT se reunirá el 8 de enero para evaluar medidas de ahorro eléctrico con el sector privado, anunció el ministro de Trabajo, Juan Sheput.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/cnt-se-reunira-el-8-de-enero-para-evaluar-medidas-con-el-sector-privado-ante-el-mayor-consumo-electrico-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Ministro Shinno descartó que cortes de luz en Lima se deban al uso excesivo de aire acondicionado",
-   "resumen": "Guillermo Shinno descartó que los cortes de luz en Lima se deban al uso excesivo de aire acondicionado y afirmó que no falta generación eléctrica.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/ministro-shinno-descarto-que-cortes-de-luz-en-lima-se-deban-al-uso-excesivo-de-aire-acondicionado-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Buenaventura proyecta invertir US$46.9 millones en mina de oro La Zanja",
-   "resumen": "Minera La Zanja, subsidiaría de la Compañía de Minas Buenaventura, proyecta invertir US$46.9 millones en modificaciones de su operación aurífera ubicada en Cajamarca, con un cronograma de explotación que se extendería hasta diciembre de 2031.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/buenaventura-proyecta-invertir-us469-millones-en-mina-de-oro-la-zanja-l-ultimas-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "“Los ordeñamos como a vacas”, la polémica frase sobre sus clientes más exclusivos que golpea a Gucci y su matriz Kering",
-   "resumen": "Los comentarios de Luca de Meo, CEO de Kering, sobre sus clientes más exclusivos se difundieron en redes sociales y provocaron una caída de las acciones del grupo. Días antes también se había filtrado un video en el que una directiva de Gucci hablaba sobre los márgenes de uno de sus bolsos.",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/mundo/de-una-reunion-interna-a-una-crisis-publica-la-filtracion-que-golpea-a-gucci-y-su-matriz-kering-luca-de-meo-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "Corte Federal de Estados Unidos autoriza distribuir US$150 millones a 1.387 peruanos que demandaron a Doe Run",
-   "resumen": "Una corte federal de Estados Unidos autorizó la distribución de US$150 millones entre 1,387 demandantes peruanos de La Oroya, quienes llevaron a juicio a Doe Run Resources, compañía minera y metalúrgica estadounidense por daños a la salud que atribuyeron a la exposición a plomo y otros metales pesad",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/corte-federal-de-estados-unidos-autoriza-distribuir-us150-millones-a-1387-peruanos-que-demandaron-a-doe-run-l-ultimas-noticia/"
-    }
-   ]
-  },
-  {
-   "titulo": "José María Arguedas polarizado, por Luis Andrade Ciudad",
-   "resumen": "José María Arguedas polarizado, por Luis Andrade Ciudad La República",
+   "titulo": "Por primera vez en 30 años, Academia Diplomática frena su ingreso alegando como excusa El Niño",
+   "resumen": "Por primera vez en 30 años, Academia Diplomática frena su ingreso alegando como excusa El Niño La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDFmR2pqcFJfY1U1OElmYS1hemRTRnlCa3RlQXBKVk5uUDh2Vl9jZGZiTGZFMjMzRWxUanZab0FiS1RKU3lqcDZIcXB4OHJYbFVLUXRzakc5clZTX2VnMHVpYk41NlFHNnlCb2RvN1l4aFBHaUFhTkFpeUdiTEM4empjNV9NaWk0WGdIdWlGSk8tdTFOLUVTcDVnYnBWWktyd3RhRC1yUVZITV8yS3hZRtIBtgFBVV95cUxQejFGYW9qdURTd3pRdU14SVpoMmwyeXMya3B4eVprTUlnOEs1MmVrOExKTDRxYlFFTEZjaDdDMXNuZ1c4eVZJbmphZTYySF9QZU9OZlhxMU12dEtOVWs3Vi1SQTkzZHZ1QnlNdHhrX29FN0Jrb3htTFk1NlM0OS1MV2IwcmlmRG5QNjFpTVRvVlBHcDJwU3lYb3dDLWFoa21lZzRyT1dqck5BQjUyejBqNHNTazI2QQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbm5fbERnMWJkME9IRVUtbGhieHFFVHgyN1NYempnT1d4ZDBoTFdwa0xzem5pcHBVLUJoMUdhNmdPUE5uWW1iYUFqR19ndk4taDBLa1FSRXYtOGgwZEJ5ejJmRjBiUzlCV0hNeGxtU0ExQ3lkclJOdVhOZFRmYVZmNjhSYzFvX2ZlVG9wZmdmTmxlUGQ3Vy0ta0V2aXcwVGNCUXVmV2UwTFVuU2FGZU5wWUNaUVgycWxGUnBLVC1kaHBrdGhQWUl2azln0gHPAUFVX3lxTE1DRGhsY01oUC1yMnRQLTZfRnJMdDlOdS1hZ1FyaWNlaGh4Y011OEhUMmZvcTM2UnFuRDlHb0lIUEtmb3A0UGlXVWdUUS1lX2J4YmRxRkdtU3JpcnhxM3h4T0F1ZWdlYUxFOE9GZkk5UXFVN0xKRElaVUpqVUFuaEVHekNub2JYZG9PUFBtQU5OX0EtWlJKU2VWbVRNQ0wwMjZ2UU90SnctblY2WXdJUm1pc1BjdE1YbjdzeHFJYTlXRlRTSDEtdmM0UFRNM25xcw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Congreso presentó 58 proyectos sobre inseguridad ciudadana y el fenómeno El Niño, pero solo uno terminó convertido en ley",
-   "resumen": "Congreso presentó 58 proyectos sobre inseguridad ciudadana y el fenómeno El Niño, pero solo uno terminó convertido en ley La República",
+   "titulo": "Perú tardaría hasta 2031 en recuperar la llegada de turistas extranjeros previa a la pandemia",
+   "resumen": "Perú tardaría hasta 2031 en recuperar la llegada de turistas extranjeros previa a la pandemia La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPNXVTNkJqVHNzNFBlRjYta0ppUm42dHBKWi05SFp1M3BMYnJuWWpYQ3c4dFk5N1ZFa2FYQVRoZE9Gb2Yta0dsYVpjOVdMQUdQWnFEM3Y5MU5FUXVjMUJkS1o4TjZwbjNUV213eVFKcVNadUg1UE1Jek9NSTNKMmpualIxZ0R0NmlieC16aVRoLXc0QTMtekJMa0dsdkF3Y3l2M3pGM250dUJwYmNNQ2J5dTlFcnNXVm9fQkFENkY4ay1XTUNHc0NIOVA3OVBnNUhoMzJQN3dyd2VMQmtWYlYyMkFmLXRDUkYxN0NZNC1jTTBFS2xlbGFYbVFBbG41R1lOUXlZTHE4X2bSAY4CQVVfeXFMUGc4ZE9lSnMyazRQQVU2NUFVc042dFpwN2NVYXd2S1BJWUFSSUk1WDJFU3FXX0JnMm8yeW5ibXBPd2dQeU9WYUNBUGR0RjBHZTcwakhNZG1wUzM5eHl0bGxLaWY5VVBiemZDLVpmLUJiU0xRTWl0Qy1xeHRoM1B2N2JybnNLdTg2UjdYdzdZbnpSSWR6WmF0RGlKanJuVnpZSzJZVEYtYnJ5UE5QeTd5UTdVb3FUUFAyY254UlR4QnBvUmJhTzdwamF3cEktbnVuSThzN182Zl9VamozMDhfN2pnaDNZMncyVWVkSHFURWFCOHlFdXFwa1JxdE55WjBlTFg1M2IxNl9FNXY4d2lR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcGl5TjA0d3YybGlIUHE1NE5DMjF4X2pzZ1JSakNBR1IzMzNGbE9tV0FTLUxfbFZ0cU1XQUtocVV1eTBYOTdPN0xPTFVTM3RYU2FZZHdoQW53b0JHd18wVHR3UE00UmlreUZMVnBJdmdLaWVYc3V3S091dURNdXNaWUlLYkMtNl9GRWNHbnoyY085OUFjaFhxbEMxSzJMU29EUnBxY3ozNlpHQ0h4dFRRb0xpeDAtQVJMUXMzdkE3VVZPSEhHVVFKWXFOLW9wX2VmNGxLYXpaSWFwQdIB3wFBVV95cUxQYk5iMTBuOGNIOVVPelpIQzROZlBHZE9hLU16VG9xQjJwTTVvSmVTX3FCQWR2Nl9JZmZPZDdodmdTNTRBN0JuTVdLZUVlWDdqRHVVT2N3aVVEZlV6dDk2d0dqZUY1WjIxV2IyMWtzSm4xQkVmZTYtYnRfUTJJTklGbVlnRXlrMFRGMF9sN1RwS2c5Z19FZzIwaHJkR2p4NVlLMTg5cFBvY0x5aU5kWWhJcVZGbGpkVkpKZkVvVzZVNXZwMVNLVmNhWG50WHNGenptNGdNV0JlTFNEWjhBTG5B?oc=5"
     }
    ]
   },
   {
-   "titulo": "Jeanette Alonzo jura como alcaldesa de Lima para el período municipal 2027-2030 este 1 de enero",
-   "resumen": "Jeanette Alonzo jura como alcaldesa de Lima para el período municipal 2027-2030 este 1 de enero La República",
+   "titulo": "Inflación en Perú cerró el 2026 en 7,46% y alimentos y transporte presionaron el bolsillo de los hogares",
+   "resumen": "Inflación en Perú cerró el 2026 en 7,46% y alimentos y transporte presionaron el bolsillo de los hogares La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM3Rsa2FFc3ZEaGtTQVdLb1FNeEVjMENFUkNLU0oxZ2RGZGxycFg1b29tbk1SYzh2UENOQmdUb0lldm81dmQ5QVQxZEF3RDN6SW1ZM08yd1FwMGdSdTVzNWxkdFM5Vml2SDJhZkhGaHBDcnB0RThpejFydmpPcWFSSnFQQ2RIV29odW1pYmw2MmJJRjBKbFRHc3BRY3FFVlk3Z01KbmZmOVgzMkpRXzBXQ3ZFbnJ5QzhodW9fcWVFTkNRLU1CWjdjWThOaGpCZXYxNXB2VmhqdF9YeVlsa1BEQmZ3V3fSAeoBQVVfeXFMTmNRMEVuMm1uWnAzR1dFdVlsN1JUMlJDbk9NN1JrQzJNZUxrMkVDMGpoMkFqZ1lmZjAtTVlZNVFaM1F5ajNObTl1ajV0Rm5vYXpoaGI1b203QzQwMWlwcXlxLTJXYkh3UVQ4cjB6bDdBYzhGRmJlTkZ4bUdQb1ZhMUdZT1h2bWI3UHZHYlNSQUo4R1pmNTBlNzRRbVlORWRNTlJmNHl1c2d4RlJDYVlvcXhOaWFhNlNoN0EzU3RvVTIxQkxRZWY2cmJJUEV1V19IQnowREhoWmJIRHpLUE9NRnljUGpXRVM1NFV3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR0ZNMmV3VlVpSkRsTmczUGxVYnN5RldCT29hNWJSdW95LUhnSXRRa2FLdlJkZHJjUEFmNVctemRwdlVkNGdJRXVSaXN3V2NBbS1ZeGR0b28wSkJGdThybkxhNlZWME9BTV9YblNKaFM3QWdsRlhsWGRWbmt3aWZKa0ZuTWFDa042X0F3ZERxazgzTXFOcHAxS001bG1mRUlneGYyZlZiTjY1aE04eXpfNTlrU1hrU3htMDZnaTNuODM1dzJKb2lxVDN4WVBuN2xUSXR3czQ0UEJraTNxSHNubHc0TzhvUm83SWlMdzFB0gHzAUFVX3lxTE9UN1E3aUpIcjlXSlBwM0ZmeC02ZU0yZFdLSkkydWpTWEU5blJOTDZqWEZ0Um9nczQ1YkdzUDRxa3JIc0lYeVoxckUyUVdUWUdfaU1DaGxtNzA5ME5ZblJjMXVjQm84M2EyNFZ6dTBJTy12VXRhTTJPOUgyaUJ4SXU5SXFnZmNIQ1E3YzZEdlNpZVJLR0wyXzFZdzk3bVpsb0dhTG52YXBuVzNyeWtVUkxHQVlaUDdpa0gxRnJMdk8xbEZUeE1CWmpTRnBSd210MElnUVFqamtZZElaZjZ1TDJjSDhqRlQ5S1BMbUViY3p0ckhLMA?oc=5"
     }
    ]
   },
   {
-   "titulo": "Carlincatura del jueves 31 de diciembre de 2026",
-   "resumen": "Carlincatura del jueves 31 de diciembre de 2026 La República",
+   "titulo": "Gobernadores inician sus funciones en medio de crisis por el FEN e inseguridad ciudadana",
+   "resumen": "Gobernadores inician sus funciones en medio de crisis por el FEN e inseguridad ciudadana La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3BaUmh6SWREc0k3bDhTeEMyU0k4cmtBV1R2aVB6Q2ZKWjZRVndKWTlUSnIwZENRLUxSYVBBWkgzOV90djhpMGQwTHFkc2dvWDNoT2xDbFhnYVpIOFQ2aDRKNVo2Yk9mQ1BkR28wN0ZwSWJsaGFpMHN5YlJyQmw3YUJQazNUcWFZYUpOakdrZmtFRTNuMTRPUEFOQXA1UHdOelM0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcVFrVE10VEZMU3Z1eFVWN0dIbndkcGFaWndCUnQ3V3pic1d5WVFXYzJUQkwzWGc1SFZfYkQwUlRMcmFvSUh0NFRra1NQRzZMamhxajlnTDJwbzlwb3ltMk55NUJHNDRIVGE5YVp3ZTRLSllSRXJxbTlMX2c4ZGotcWF2b3p4LXFRQmJPVHllQnBRSVlUcWQzcnJYcm40aDMyX2lrT0Z4MWQ2a3pydDRURjRSVFpibmdtYjlvVU5qVElaRFoxNmVwSUdwelVvb3F0M1RJWWFOeUhvN1F5MDgxR2Fpelc2MGxkdmfSAe8BQVVfeXFMT1duT0xER0lkLS1pSEVyWFVqWVVZcFRDdFJlUnFYcU85VVhZT2xjQUFHazN3WXJ4Y2lYMDFoUnZzVVYyRGdjYmIyLTN1RVJRYWUwN2xJQjJLU0NyRHJhVHFrem9hWGhVaUJUaFRSOEZ4eDAwLWppVEFxTG5ONmtQeVJxU0g4TnBvWnczOU1INnZZRzdyR0VocGhEQUd5QTc2YVpKeGUxTldIZVllMGVYRUU5T0NxZHpwTGZwS1BIcUxicHUxeW9Vclc0YjkyTVAtOGNPV1JRanhfb1Y5SGkyQmljOG91QXFZTkt3Y3lueEE?oc=5"
     }
    ]
   },
   {
-   "titulo": "Partido Morado se despide tras perder inscripción: “Concluye un ciclo de nuestra historia política”",
-   "resumen": "Partido Morado se despide tras perder inscripción: “Concluye un ciclo de nuestra historia política” La República",
+   "titulo": "ANP registró 411 ataques a la prensa: informe alerta sobre nuevas formas de silenciar al periodismo",
+   "resumen": "ANP registró 411 ataques a la prensa: informe alerta sobre nuevas formas de silenciar al periodismo La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLVlFQVhobk5IYjg4QUMxMUh2cWxndDJnN0RqbXd6MVRiRnh6c1J4UFp0VEowT1MwT3FMV0pTT1JkT2hPNzluZUFnTjdVUmxDQXA1bkhGbUJTX2M1LVJIWWdzZ05MVU03NFhlbmE2cGdPVXNHYjJHTzltNk5mdEtoVUIyXzRQVGZRU215M3Bvb2FDTjJLRUJscEtOa2VHazZIUUJmVUVCYTRTUTJJWldtWTNpS1lMd0V1QWh1bDUxRFQ5VVNJVTBubnlOZk5yWTcxTHU1U2xKMGtuaWVMUnlGWUJrYVBjd0gt0gHuAUFVX3lxTE05M0RVZzFiWHJhVVh2VTBHSnVKWmxyTEZDTnVsMXZmcEhZZU9FOUpsWGp4YmVKX2VKak96NmR2VlFQMGxfMFFMOVdLTlZIaFZ5R1ZyQTFIbl9fZ2JYbi1SQzJqcnJocWdJREFKb3JiVXNqd2JuOG9nM3BnS2lNWDVoSkVVUUEzOHg3eVlHU1l4ejh2SlJnVmxMa1N2YjRwQW1fTGtMZlhRYUo4SEw5WklQRVBUM2lIRDBPcWFMY0xtM0NXZXJKZmlnLWdqcDZKbzRiMjlWQklySEdZeEoweXdBMHhHeTQtYTBfM1Q5QkE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNb0hrbllQVnZPbmJadktwb1FuWFJDck5SMUt5XzVBRHBrUlU5TDNyY2xKeDhGSFZLb0M2TDlIcXVYazlmUmo2SWxSWFBqQ01mS21idTM5cVNGM2lmXzRLVjM0SGJnQmxRRlgxcXNDMVZLWEpWeGZRX3NrbzFIN3VzT1duSk91Y1NFSDAxTFFzNGZrWksySHJqbjAxSTM3TUExVENIWC00Y2FlMnJzUTZLWmx1MFlibmZvd0NvRFdvbk5RTDNDWENIMlBFZFJSbGM5TkI5TE9lcU5ONDU4c2NCakdjX1RYa0Z5NkE3ZEhnWVl6T1BXMUtGRVhqdmZUWmV4eUZZWkpVMG03S1JCQzI3Y1gtZnpaUjjSAZwCQVVfeXFMTzQ1MzJoQW1VSUs3Qi1kbjR4SVM5OTNNdWNiQ1haNVZkV2FBQ2Jpbl9mWFZQd281V1dPbGpNbzRicjdtZWxtSG56UmVFUHNCcndyU2lWRHY3VUs5WlZNLWdRQjRCbkFEY2FPNXNxRWU4U0VWeUxkeGxkbkhIQ2oxMUtXa1VENFJKSEdXTFlRMXVNQmJCdnc3ZlhtaDdlYXc3QTFhTkRnbmZyVW85WFlFeTY3NDIxWnJNZzVGY3Y1M21mNnFadGtZcmZpZlFfYlZITE5GSDBhSjEyM2FKMmc2OVdUN0x1OU1pTzhpZFVlZ1lTb1VsZ3dQbzUyR1YxcVRHN3VIMm40M1dvU0owNE9XRi1iTzVfbU03WEpsTnk?oc=5"
     }
    ]
   },
   {
-   "titulo": "Perú registra casi 900 sismos en 2026: cifra supera los últimos tres años y Lima acumula 280 años de silencio sísmico",
-   "resumen": "Perú registra casi 900 sismos en 2026: cifra supera los últimos tres años y Lima acumula 280 años de silencio sísmico La República",
+   "titulo": "Reynaldo Hilbck toma juramento como gobernador de Piura: en su primera gestión se salió el río",
+   "resumen": "Reynaldo Hilbck toma juramento como gobernador de Piura: en su primera gestión se salió el río La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOTNoUFVzc0RNNE1GMllhdzJhNGExYTNWMEdSX0hWRHJGQ1Q2dkhaLUxJZmJhT1F2MHVqQ3VzMVlnRmIzSnZWc0t5Sm9OUVFPdTh2TUpPQ2IzanhleDBlSGxqTnNYazRNQ2ZlS3lHbjBhNFdOVWx2U2lrejZzSnN5X25KSlFUMDRWYzdabXBjZDJWQlpBQkNuSmtqUmVuUHFNQnFzM3d1Ui1pMHVzT3ZBdUJRMlZsY0xmOFZRQzNVSW5qZWZoTXBPeWxuSHVuYXJ3dldwSkwyenN3MTRBRUM2QkpwNkZreFpubEVKMXRzWVNJRUhNN0lpa2RtWdIBgAJBVV95cUxORzlsNnVaV05RajBxREdjZGlUMkJ2cXpUSUxfUGw4M29DeUdEQkhmcjBaSnNoVlg2WGNBY3RsUE9iblVpY2hLM0NKeTUtb0hCUTlvYUp2dHktNGg5RmE0NTlUY3VJVGZXWTlZYzhqcmNsY2Y0THE3Qk14UXdmcU1tdF9DN1lnZ2lGcmgySFVLd3hndUZrUGIzV3ktaTFGYm9PVk43czZwQ0dURFBVdlNWZ19RWG9Jamc2dXlmbk9XdW1kcDlJZHJDTmM2RzV4T0pBQWczUkhRS1RhLUNOS0dnX3dGb3p4UzNHUUVNWTB5OEtWQVVZNlFhckN4d291N2d0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcFJuRVpDMU5JZmFJZzdtQjZTWmgxOXR0bnJLYWIwNWJrUTU2a2NiZEc4WGFXNzdRRk1BdHgxVHFENGhuNTFSdXlqWGxRMFltRVRiQzVEcXhKQ1hlUmpMR3U4bEIzOWJfN3JsVnRGQTFRZS1KYjdtaUJSWTBPREx1dTNxVE8yZDR0UTBEcXpxRkVTUThiOUloSFZtSHNxVTdLSS1Kb2h5cHEyb01vWUtrOXlZMEpxWGs0NVdkZkExYkhyU0lFcEl4LVhBcWlwYmw0STd6NWVKam9icVFIMHMxaXd30gHnAUFVX3lxTE9uRmxVSTdqMDk0c1hNMVF4dVBiWDRSY2Y1VzBzdFpHM1MwSnNtT29YTk5KX3VXOFBHcldCcEhuTlJtVU16eE8yTDhEaVg2WW9NR2k0OTNXT0d3c0lidXpuQTBSWEJTc1NJRC1RR0d4a20zY1JGRmdFT1BNYVVLdlk4S25NaEtXT3NJTnl0ZWZHZXFrc0RPcWlxU2ZnX0lpOVZtZ0VBbmNPZEg2WHQtV0xIYkppcE1tNk83RkdtaUtKNUxZRjBQampqNl9XOVVYY2Uwc2NjdjducWJ1SjdkWEdxT0p1andiSQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Carlos Arias Lazarte: Archivan investigación contra el electo presidente del PJ por presunto tráfico de influencias",
-   "resumen": "Carlos Arias Lazarte: Archivan investigación contra el electo presidente del PJ por presunto tráfico de influencias La República",
+   "titulo": "Los primeros bebés del 2027: conoce a los tres recién nacidos que llegaron al mundo en Año Nuevo",
+   "resumen": "Los primeros bebés del 2027: conoce a los tres recién nacidos que llegaron al mundo en Año Nuevo La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMlJmRnJ5OHBZNDJZTmUwU0NqRVU3RlpSeFZkY0tIWDQzTHpaZHRibHMtWUlVVFRtWExIN3hNS0VxVWh4clZMVU1QeC1xVmlCTWNWUG9XZkxIMjkzOElrTklSbHRQdzQ3RTU2YkQweU5FUzd4c3ZiMHR5RkJmUnhNdzMxcGhLdkRkR3JndEJoN3JCNHYzT3dtOThqRld6NkxvZmRQdHlKb2U5Z2N3UXZlVWJiRFlGb1k1cXNBQlhVUGMxTl9yOWVOYVJKNXUxN3dCb0haR2M2OG1PU295bHN2ZEJGVkRyakxubldydXRXdzBtOGpjTHhIcnZDbFJWeUZ20gGGAkFVX3lxTFA4OGlFLUZ3bzh6UC1BNXJoU2o4M2MtanhqemlseGpmQW1NdFMyWGZ3T2dPSWJwLVhGMWM1RjVPN3g0QVJnRmMzUWFNZkE4aXpRQ29MQWdRMS1nSjBhVzYxNjN2WUYycS1IeFpCLW5VVEgweDBHMTJQbzc5c1Y5NnVxWmtTWFYzcERPWkJsam9NQWJMS2xZa1ktX003Qnd1Q09JeUtHaDg5bi16TTdsTW1UV043ZGpPVzFpZWRhb2xBOENvLXVraWQwaE5YOEpzZFBCd1piNDM3ejVJajZPSmhJYl9GU1M0eC1MYVptSjVuQzZ0TFA4bDkxckJRbmpVTENqTGhmVWc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmlGQWtlVHZkcXFndmliZlRoLU5MM3NMXzZrQldONEdEdHl6b1dtSERRNEowZ1I0YUJqTHcwZzVUbXdFOV85QW1oZXM0TndLdUhRX1VEYnVhS253NGF3RDNXZDVfYW5YMWFHMEc3N2hpaXhaQzNETk9QRmw2RVdPZHJXcFVfUVV4WU84eXZSZElqUDVxT2dlZTJkNTRwTVlkUzNWZFl6OHY0NDgzcUQxQnIwaDRwXzgyYTZYelRWbFBPUnBhZ1cxTEo1WnUtMVd1Y0owbDdXa2dicTd10gHiAUFVX3lxTFBQNW05U2JXQ2JFbVgwQmYxNjM4STRoaXVSOWNRTDliU1J3REdHNnk3X0tUZG5LMDVVYW8zRW5ReEtIazlRVEptcEJIYm5fRmdBNGN0MkVRdXdNNDhXNHBMb3NMLWtHRTdlTmRnZjQtYWVrbEN5Y1IySk9aZ3FiUTJ5czNwNVNCalUyUUxfR2pHOXRsMjhCUHRvRENyNXhxTUJyVlZGX0FsRjQ2VS1EekVtd2VwMXRiZGhySkNKQjRuOF9Qa0tPUzdJRzZ0NDZtVTRwa2VTRncyVlNfa0RzSnFKM2c?oc=5"
     }
    ]
   },
   {
-   "titulo": "Minedu retira las Palmas Magisteriales a Vizcarra 12 días después de que se confirmara su condena por sobornos",
-   "resumen": "Minedu retira las Palmas Magisteriales a Vizcarra 12 días después de que se confirmara su condena por sobornos La República",
+   "titulo": "Renuncian tres funcionarios de la Autoridad Nacional de Infraestructura en medio de la emergencia del FEN",
+   "resumen": "Renuncian tres funcionarios de la Autoridad Nacional de Infraestructura en medio de la emergencia del FEN La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUHFwMmd2QkFDUEM0VW1OWEhxdS12YVRabXkxYjJ6RE9OYTNieGpsLXdUYU1uUVgwdm8tTUxmdmJwb0xsUlFwRXFUWUR3bXNXdDM3UW1nNWR3dEVhVlE3blJ1T09aRzhZSGctaVcwa2E0MzdHRVZ2cHpFcXhHUFZ0Tk5kUWtYVFpwSXpPWEloaDNoZ0JjcGxaZWZrZmpValAxRnBpUGlzWnl1Qy04R29hQXZBdmg3NFlLMnZHbnNZekJrbTFvZ0ZmdHpYRGNPT0oweS02bTBoeVA1N1RQNlh1YTVVZjdPUkdqeWV3YXBrSlQ0Xy1KdV82QkhB0gH_AUFVX3lxTFBiUlMwZVQtVjAwRWJvMEJXa3c5dWQyNDFkcVNuQzF4S0tFTnBaWENwOHdULUpONngxOU9ybXZwNDJZM1ZXWjZNaVVxbDVVUEtneFF3SVZiRFp0VUJMQjRvNnNrNExldXFFMUZtSU1fdDZfV2RsN1ZfT3BfS1hNMWRabzJDTEd1b3cyZHdGMDg1Rlc4UE1ybEctZEg0VDBDclJnOTEza05YUmV1VzMySGhkT0VQRkVxUjRYRjRFbUR5aEgwZFM5ejFDTnk2LWNzQkF0NUJtQ3hvM1hPVzA5RzlqTldYX2hxT3RTSGMwTXNpT05rUUdqajBIR3ZsM1JJUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcFpGUHA3YWF5Q2NPNW9VMmx0MXlQQUcwTlh1NFlDQjg2Yk5RVjBSTVV5NHdkd2ZKUXRMaFpWek5mNHk4TnFmN2ZjRWE4N3k0LTZXUXVfMHgyYzh2UzU5cnBQaDZfOENBVDJGclR3MnBUMVFDNnBLb2ttcXJpX1hlMzdKNjlaUzhzNlc3OWlkeERoZHZpeVQ2VlJKSXNpQUg2c1pfMm1wVE14YU10NWZBQWtraDc5akkyelhuT1BvRVpDWDM1QXh3M2pGaDFpZ0M1bnF2cmlUUnpKM29fZE5ROU5hLWRza1hTelc0YXFKMEI3Z9IB9wFBVV95cUxPNlZYYkVFaVE3OFcxSlg5bXRrTTQ3Z0t2emViWGh4T20yUU1ydm1seHktMXBnTTBhc2hBbjBJcW9YQW9Dc1ZEc2NYVmdqakMwejRNRElsbEpkZXU3R2lxOVNGcUVCZlQ5V1MybWxqbll6NHQ5NThDVmI1YkRvXzBuR01OQ2VvRENJQlMwaEpzS2EyREZkT3hXRlNXOUJjSm9WOWh1OVZzVjAtdS1aLXBQWjc3YVlBX05FMVl5TjE0cFFEYkRPeDdGWE9maWJGb1lPc2JOb29zV3AzYnlPWk9BUHgyVl9JWlVwTElLNDNZUXQxQ19INzFr?oc=5"
     }
    ]
   },
   {
-   "titulo": "Año Nuevo 2027 en Perú: piñatas de Keiko, cábalas y emotivos reencuentros marcaron las celebraciones en Lima",
-   "resumen": "Año Nuevo 2027 en Perú: piñatas de Keiko, cábalas y emotivos reencuentros marcaron las celebraciones en Lima La República",
+   "titulo": "Aldo Mariños tuvo un tropiezo antes de tomar juramento como nuevo gobernador de La Libertad",
+   "resumen": "Aldo Mariños tuvo un tropiezo antes de tomar juramento como nuevo gobernador de La Libertad La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdUo0V1lzMzdpOHFBSTEzMkZESThLd2lFZmt0cVFCNUEyekhuWnJQckF0Rlpha0xGQTRQU1Y1djFCRVk5WTJ2QkxNV19jbEZkSi04M04wOWpkX09rb3phaE5KRFk3LUFVemtJUHczdmF3dkxlTzVHZ1h4dW5IaFQwVEJTdGFnSVhlX3NRektGa3M4SjdIWkFQVHNvckVsTG96QmFjbWNQd0xrMW52dEIwLUI3YjN3LWVBMGZGRW55WUxoOFJ5SFZGbWg0NVp0d2hLME5ESG9NSWRHUVJhekpJWkFOSC1vUDFLSXV5SFBn0gHzAUFVX3lxTE5GSThkLUh5VmhmVHI3YkwzMi1OMTI1NXBPS250RzFqR2g0cDBEMkxlS3c0ckNOS3lKTnh4bmFYanltRUJ4b1RtUmVLeGdzbHo2YWx2RWxXRTFuMmwwV2RCZzliZDJMc1M4OHN2eU5yQjhpWjhlYXB0QVV2ektFbHgyYnRSTXpybE5ZQ2trS05VS1JaMHRzeTNCWWY0OEdlTkE0NmRYNW94WFJfcHVRelNqNW5TN0cxRVNUVWZaVm5FdkRYbVdiclhMeDdMaU9jdGhPeHdaNWtSbnUtNkJNMmlxbTJYODk5bHNqbFlRQWhOWDlkSQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOC12NmhJZ0ROOGFRSkxlNlRUZTFTY0VkZF9ESFpIN3ZBSjFxSHNuVUhCa1VPMHBZLUczSDg3ZlNITlg1RXdlbzNwRG5yWHBHbEdINlZYQUIzWTIwcWNsRDBFaEdvNm94cGhTc1NVdnI3a29TSVNXQ25ybmhzZy0wWlo1VlpPQVhScUNSTm5LYWlEaEE3Z1BxYUlZRzlRWVdJYXpDLWxsOTRsQjl6bWZwM1BSM3NHWTBqRjRGWDhtLUc4NVh4d0JBRV9ocWxXYVBFZXV3bXVERVc4cGYzSVVR0gHkAUFVX3lxTE1DRDhJX0o2VmhKYzRGbEVNUF9TNUtCZ2pPQmIyM1NkRGpvQlBCb050Y1B6cXJyaHhZbm1fWWZXSWF0NDF5WklNdEFrZ3FJdFlibjNTYVNTMkdOYnMyeWtNV0pDekl0QXJSMTEteXJOa01vanJ4YUVyZm5nbUl3WEs2aDJMdmpJOU9XZ1BHMjR0aWlISVgtMnZPQ2dvYWYwVWhLR1A3MXJWeUlscVNzM1BRcjJUMlVLNEhOWXYyX3Fibnp6NXNZWFhGd2dtZ19pdEx5WThxajZuZ0NUaEhHUk44OG5Ybg?oc=5"
     }
    ]
   },
   {
-   "titulo": "El mundo recibe el 2027 con fuegos artificiales tras un año marcado por guerras y desastres climáticos",
-   "resumen": "El mundo recibe el 2027 con fuegos artificiales tras un año marcado por guerras y desastres climáticos La República",
+   "titulo": "Senamhi activa alerta roja por lluvias extremas este 2 y 3 de enero: conoce las 17 regiones afectadas",
+   "resumen": "Senamhi activa alerta roja por lluvias extremas este 2 y 3 de enero: conoce las 17 regiones afectadas La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONlBrYV83UnRRV0Y1YWJnVkVLSXhpb0JBQWVOa0VTNFRIN3BpdWROd200VExLZ3BKV01yMWpNeHZvVVVwOGYtVVN1SVdsc0NQV0ZsWUVwZTRiR1hwRVdtX1JaVGU0cGs4dU9FTWFvZWVTaUl6SzdzTVBxUnpOaUVDbUlNMjE1QUZkcTZfMjZFUVZPU2llZ3pPcnRPMTFkdlM3VlJ4V2tyNnJNY2JMbkVCSm5GUjNEWGVfZWNyVmZ4VnZHSGwtVmNEdDBUQWdEMW1zTW9pU0NsV2RkdDJ4ZnRBOXEzQWrSAeoBQVVfeXFMTzkzSFhXd3pqUk5fWEsxN09QRS1sc2p6WUlzZ3RSTldIN2hjTmR1dFZidEJ4V1VNTkdDQVBfNzlqelF6R1ZtSFNkMk9DZmNpZlNDVHJHQW52WDZmRlhNc2JNZVJ4T3NTUUlteXlaaVdQZ0VjbjZtMm92T0ZtZzNIMVVIdDJQdlRDVTlNSElaZURwV2wwMnZ2YkFXM09jek9ENUxTOVdaY0dySG5mMC1pbDJLSXk5RHB5UTcwTjR5dndzWlJKWkhkNmQ2bEJhUV83Z290b2ZkZ1VJRjkyUHBBRHRoek1kWGFIbzJn?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFQtb1h1UExBb2lncmRvTUlRdENOeHlMMlRkbXNqS3ctTHdUdDlRd2cwX0FnYnhGeXNEUDhBQjNwREd0MkRVRV93RzRNMUpSTjNDNHEzSFpXVm1BVHhoYXFWeUlIek1PbGx4b2Q2bklhZ1dCbF82S1gya0NTbmQxb1dGc2kwaDRRUUFOUWV3a2dYR0FTajBleWxmMEVxWUNqM0o2WmVEQXZZaDB4MFFhRk5CRHItZ1lOSFRHWXdYb1UxUHhjUDZXNVJadDlvMnlPOEFnT1JqWHBjRXFmS2ROWUxwRdIB6AFBVV95cUxQNzNJRGlzWUR4ZFRucXprcXhtbjFaWmxHdkE4Z1RfU0NJTHRhOVhXeG9EbGE1ZzlUVlhaVFZrQkFvc2J0UlR6Qlk1MVYxclBHdmNKQXdBWkJwVEh6Tm80dDRjZmdfOU1JSUJJNUNNSWVJMVIzN3lheDFMeFpjRUFkT1RYZVUxSjVTWEZZbUZ4X1pXLVBpOVNjVFVxVDY1XzFzaTlmMVdMVGFZVzZFLUhQNzdqRGlzTzhJTTZlWHRoWVJwQWtRZ3pDVXI1VGdyMHZ4d0tpZXpMOU5tRDdXNmVWVWVtS0ZuUmlf?oc=5"
     }
    ]
   },
   {
-   "titulo": "SMP: incendio en almacén de reciclaje moviliza a varias unidades de bomberos durante celebración de Año Nuevo",
-   "resumen": "SMP: incendio en almacén de reciclaje moviliza a varias unidades de bomberos durante celebración de Año Nuevo La República",
+   "titulo": "Así amanecieron las playas de la Costa Verde tras recibir a cientos de bañistas por Año Nuevo",
+   "resumen": "Así amanecieron las playas de la Costa Verde tras recibir a cientos de bañistas por Año Nuevo La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMzZqaEpiQUsxanh2WnhpTzIxX2kxUmdlTDE5d2pWeENFalRRQ1d0ZWlDSzEyakxYaGtIR0l4TExZeTA2ZUJUamNLQ1dFOWREMXN1U2dGbWVXMkFPUlRvUUFMLVR4b2FfYklSLVZMMERyRkJHaE5Va0tzcTlFaHZXXzZQLVo5aGJLNG9HdmtRVVBtSGpLRUZlYTEtS2RCX3JVaGh3T0pQSzlUc3hkQmFOcE1nWFNOY05mc0NWTktEbGlFcFlLTVB1Szl6ZV9ObjJuUk45ZEI3a1lSRXdPZTVHdlF0TWU2cUx3Wi1xYkxndlN1VElH0gH6AUFVX3lxTE1ybmxtWFJVdlhpRzZHcE40eGhCOTVBYjRNRXJWS3pQSXBWLVl3TTF4cjl5UDNJNDBjN0FzcVI4RGJmb0pRMmpBR2hJVnRXWHlVWmhqMjJqSnRGSlk5RmtyWUlfOGNIWUJMdUlBamctR2xRbUhSTkZQdUxJNGs2QUtqT1ZIZ0JZUjhob05jT25hWXhXSnM1NnFzMFVuc2Q0WWpBcjMwVnQwMlU2cDlBb0dWbmY3OTBYdXh4VGF5SHhISjNLem9LWHk4M196Sm15b3RoTjVUYzM0dnVBOGZNVDhGNExYbFNuZVVsUm9nYnpxQWpRQWFoc2swSUE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTRua0Nkcy0wRm1QdElQcDhSS1hmbV84RFVwZ2hVbThsbDNXdW9KOXVzTlpadTN4WXF3MmtGcGV2X1F5b2RxV0V2U3k1QlYwRTUyNlozZmplNzUwRUItS2VCdE1BUzRwY19fel85YlpyRHFrVXpvM2paRUZ1am1OR3FQaUhBT2ktZy1NSXA2SURxS0dBY2REaThtZ1pvbW9jUkQxMGdZb3UxQTFnUTBsUURvVmxPTEdOeGhiMGlGNExVTk9iU21PN1B2Z29Ba2hHTk13bi1VY1hyQdIB3wFBVV95cUxNbnVUemtoM3MtY1RzY281TC1jSkVaVXFzLTZQMEpLVzdHNDQtVGVHWmQxR25tZ3VEd2ZVQ2JfZkZrQnVWWG9Ma2NtMXg1aGdGUHdLeHpFQk9uYmptX1VxaUJVSGdIRGxYcFZzV3hVQVd5SG5vS3F1OGFIWV9qWUtISnhyLXUyRkN1QVJ4U2d3WFFfSHg0Q3dJdTE5blEyOVRsbkZ2bmwzQmNJelhyRFdGRFJjbFZDaUV2bGJLVkxycUlQREJUdDNFR3I0WGg5VTJST0NjWjlzZUFUckpua1NR?oc=5"
     }
    ]
   },
   {
-   "titulo": "Denuncian saturación de Trauma Shock por pacientes con COVID-19 y muerte de una bebé en Lambayeque",
-   "resumen": "Denuncian saturación de Trauma Shock por pacientes con COVID-19 y muerte de una bebé en Lambayeque La República",
+   "titulo": "Gobierno declara emergencia en 22 regiones y el Callao por lluvias de El Niño: conoce qué zonas serán afectadas",
+   "resumen": "Gobierno declara emergencia en 22 regiones y el Callao por lluvias de El Niño: conoce qué zonas serán afectadas La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekNBM1gyTEFEeVlsZUhxZmJ1Z3M0dzVFWmlhakk0cDZMeXVlSS1GWWRwalhpTXU4S0EwTC1wV2x3UzVodHpuMENvLTF1bG44eVNSRUpzTk1CdjJBQm9CZHFoSDhkZVhIdUNyOF93V1A5clFCeWZ0RHoza0VNaWYtVnFYRmpBbEtRbW5sS1RXc01rLXNQbDVfZERrazRDaVVwOVB3cmJVUE5USnV1UURoekNjT203NUFLdGFfcGdpVU1Cd01wSnRlNWNsQ2VrS3I2MDJ1TXVhSFJnSGRyempTZDZB0gHnAUFVX3lxTE9WdHluS3lHZG9IazFUaTU0TXREcFRWZmtScDVDcVNJLVYydlZKeEFqNFFLS3hwRWcwNmczaVBnaERCUnBHVElNS2hZLU5mLVpMaTloNFhla1ZROHpNRlB0SGFTX0l0cUJIRFhwbmNxQ1QzLTNsZHB2UHBJSC13TS0xM181YnpfSnh5V2llTXNOZU1Jek5fM0dibUJhdE9oaXh6eEVtUlVkY0hpZWNWenVydkdxTzdRRnZUckJnOFJqczRUQ0huWFJHOGtCTThPd0ExbjVyaTlUem1oY0JTbjI0YjlrNVRhcw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxON3hvMUNST3VBRXY1bzF3c1JidnE3Y3FUSThXay1aNjk5QlB1dVFDT2Rrc0Q5STVWQ2pRLVFaTFJnbGxUM0xVZkdMTXhpXzRfWEt0UkpCMmItcU90alpPaDljc2NxczQ0TzJLeXEzRzNfLWh5MDE2elhDLTB4cFJUaktVSFk1R2FCdlkyN2FiN3ZZRm9UMjA3U1JRZFNFYkFzV2MxQXZkOXF2RXluVkV1R2N4U1RtcHl3S29oVFZ3WV8wUmRleG1LUmJ3MnVTNzNtcXlnb0NvMnNwakcyb1dPcGpSVzRyWXZkT0gzeVM2T1DSAfYBQVVfeXFMTkNGYjhNa05nMDdBd3VQb3d1VlF5aW4tVno0SVRTMWJXRDBKLUUxSXBrM0ZMTHhYMzZFUWFIbGkzcXFrLXh2UzBwQTNYTVhvcjdEcXg3R0dySDZvVWJVTS1hZEd5NlByYUVLejI2WXJ0THROY0k1dzlxdzN3cjlWR0drZm1vSktjT0tUX0hiMlB4VGlhaHhhZVdBWkp1VGkzVVVjV3kwbldWYnByc3A3Q1J2NXpWS0lIaGlsS1BlUXlGSHljNW9fOEE3Z3lXVmVpZUxmaXlCUXRLeWJiYkZwSnFKWWdHRE5TOG94dE9ZNzJ2NVEtZ2ln?oc=5"
     }
    ]
   },
   {
-   "titulo": "El país que recibirá primero el Año Nuevo 2027: sus habitantes celebran con danzas y esperan el amanecer frente al mar",
-   "resumen": "El país que recibirá primero el Año Nuevo 2027: sus habitantes celebran con danzas y esperan el amanecer frente al mar La República",
+   "titulo": "Falleció Arthur Sales, subcampeón de la Copa Intercontinental 2026, tras sufrir grave lesión en la cabeza",
+   "resumen": "Falleció Arthur Sales, subcampeón de la Copa Intercontinental 2026, tras sufrir grave lesión en la cabeza La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQU9fTGhwMUxkYkJhUUJnb0tyUWpoLWJjc2hwZlVDOW1JaXJQSEMxN1lNc2Zva0IyRWs1U254dlR5Q0hHOGZrcVV0YXJtV2lPRVhaOVdCVElxb2k2Wnl0aUtBeEtVWVJyRFh1TWpfdmU5N3dlWG9zUXQ4cE9VR1Y2bHV3RGFoWnJKSERPZWs4WTFCdGJTU1BRcTRpcXdSdVZxb2FaOGl1aGV0UVhhd2l5bVptYldOVzNNVnZndnRDdnJxSkVYOVhQUmFCOEJFTTJtSE5BcGU4dzdMbUNiTTJmVzBIQl9CcG4td3R3QnEwVllMMDhld3Nn0gH8AUFVX3lxTE1oeEh6NnI0Q3VndmlyWnc4UG5TU3lGN1E5WVljYUlqckkzWjJGMEV3VDFtS3ZTSURIdVpETTVqUVF1SldaYkw0OXV1aHNwQ19CMWk0NVM1RWhqRm5EZS0ycEoySlJ0VXI4UERBdEI5NHlSQm5oSnNlN3ZuUmx4cmRNUENFYmk5Ui03TmQzbDRSdWFzN1FQX21jQVJNbHg4WDEzU2xjV3Z3RC1HWDhqaUQyTlpCTVJsTlQtbWtBTVFhQmlaTnpjMk9Ib0ZZVklOd0gxREhxa3pxQXlBd0NmTjBlWUJpajVwQ3dSaWJiVmVpZnNnMk1SY0l3N0hNcA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNnVDSmRvZVNjS0R0a2lTVkhza2RHNzFrTl9LV2E0eHNNQTdST2pqQU5YR09xcFg0enZNV0dsSzJURGxaYlRaeTltWkJURkh5R0Y0dkZXYm14X0g4T2JWbDh5MXZtbXNmZmVwTnNFVm1QdFdoc0QxWnRPUDgwQmplZ1h3UzdvUFZodGo2RXd5S2E5bzV1Vmt1STNSbm0wckZwel9lZDk5NUpXRXJna1cwSTl2R1luZXZVTzIzOERYQmdzZktkMDY3TzltQ1FDZ3psSGNUYUFNSktJSnBVVzlLdEJDczlhYmPSAewBQVVfeXFMUG9XNDhXX0d5VGpoWlF5TFZYblBWSzktcmJnRW1XeTFvVlRET3lTSVNETlNJTnRsYWtCRHR0dzBpUHRDOWhIWVR1TWdEWGxsaEFlZW5KRnJKYWNYenZHTWhUR1cyeGl4Z2c3VHNEc29lNEFpdkhCOWlvaUlBZUhWeWNTeTJlYXNNVl9xUFNwNDFvZ2ZFdk1BdnNfbndIZFU5NzFrak01QlpPVG1kQTI3b2tUYmJxUWV1NXdiWVI3Y3NfZUJwdGhnZXFxakVxYWQwckhJTFR1b0I2cTZWQm5YUmFiRm9qX0g3TDNrXzA?oc=5"
     }
    ]
   },
   {
-   "titulo": "Lula reemplaza a Marina Silva como ministra de Ambiente en su nuevo Gobierno y desata críticas",
-   "resumen": "Lula reemplaza a Marina Silva como ministra de Ambiente en su nuevo Gobierno y desata críticas La República",
+   "titulo": "Verónika Mendoza jura como gobernadora regional de Cusco: “Estamos aquí para reconstruir la confianza”",
+   "resumen": "Verónika Mendoza jura como gobernadora regional de Cusco: “Estamos aquí para reconstruir la confianza” La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ2dNWjZRb0Nva1JfZGxXZDF2UVBNWEVmbUVDZ01tZGhtZC14cGFRZzZ0elljaFdpa1lzU1JtZGJzWks1V1dRYkVKN2tLdjJNRktCdHVyT21xYjBIZ0dQSVRzYzN3MTlYdnZSX1RFYzBlTTFSY2dLaUxrNl9tQm1KNmFJN0k4SVlNeENJVkdUd2U4RFAyQlkxRmR2cER2UWlIbWdHeHd2cS1naUxxYWFjSF9Rb3VNblJkOVVoYWJWQUpaQWhtU0JoVUdyWDFuRGpyUHpKZHlCR0jSAd4BQVVfeXFMTmZsbFBOeGxjWWpwYmd0dEhtZ2tOeldxQTZCczZOVXZ0U2hHOGhxTWNyLUhtblF0TTdLTFl6cjhob0g5NTVrVnlWWFpqODBkUW5CTWVxb3RXWXVucDRBanJwREFfaGFINVZtZTJoTlNJaE5jVG03bDJpZk13Rmk1S2xnZ0VUZG1ZblpmNU91YThBTVJGb182dHRrV2xRcTZLUzV0eWxKNm1FdThJU1ZmaFI1bDh6bDhZVGMwX0lYUUhJU3dJMTFqZS00QkVhU2QxX25fVGZXMHd0N1FYYnJB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZk1iOTZDWGRsNGtRRnNPWGtfSlZOUTcyazI4bjlYTmF0UWd4aVRNMnVOUGJTX3JGSHBPWkxuZWthNzJ4WjZYQVl0cHdLUnVMNzFUanNEQV9sdTlFc1RGWUdkbjlJVmttcmN0TzB6NU1pRzlGODFXaVV1X05KV3ctUkp0UXMwVjZyeVlvUWN5YjR0TWJnN0xHSHJFTlJ4eE9UbkJLSFdWeHh0dm9FMnVPR0ZLRTVsYVhrVHdYUFl4N0Y5bGp6Z204ZDZ2N3NuRTJNQkNnbm1fQXNUQS15Tm1EZFdEMDY5YXlXT2fSAe8BQVVfeXFMT3NYN2FjR2pDU1F3SWFucUZqUS1hRk9FcVp2Q21TWmNiUi01VFdaNXNXeWZ3UUpjX21pamlBWDJkZGtmRk1UQnRzR2JTZDg0TGJxS2pjeHplazJXMzVPdjluQ1EzTm5nN3l1Ym1BenVqNHFxU2lNRGh0Y1drZ3BlMHRjMWpkQ2V4RXpRa3pXMkNGRFNTNUZhVmJNT0RKQ2htal9pVmswRjlVTWUyMW9ReEZfSGlnQklZN2pfb2N0d2FiS1NVSm0yaHJQcUN5ckZEQUVtM2RibUpZeVZ4VEdRa3lWN2FTSzJXTS1NLXBScG8?oc=5"
     }
    ]
   },
   {
-   "titulo": "Fin de año será con lluvia: Senamhi confirma que estas regiones del Perú recibirán el 2027 con precipitaciones y neblina este 1 y 2 de enero",
-   "resumen": "Fin de año será con lluvia: Senamhi confirma que estas regiones del Perú recibirán el 2027 con precipitaciones y neblina este 1 y 2 de enero La República",
+   "titulo": "Año Nuevo deja más de 70 incendios en Lima y Callao: bomberos atendieron emergencias durante las primeras horas del 2027",
+   "resumen": "Año Nuevo deja más de 70 incendios en Lima y Callao: bomberos atendieron emergencias durante las primeras horas del 2027 La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ3dHT2RUUFVtR1hzd3FTMFNMVnpRbTlOMnZ5N0MxQ3hzZmFhZHF3ak1HLU1BRTJhNzNhT2RzSXczaVNtN0lZM21IeC03ZlkwQV9pMUpyMldQOVEzOEZsTFJKZmRlVEF5WGNEVG5JajN5b1hsSGl1Q1V3dUhVNjVqVDhMMXBlVUZPNThEdGlYWXdIbEdsWHotQnJ5Nkk5UVZLVUJOQ1pSWkxkYXRKd1hKSHprOVA0eEV1a1NsMWplMW8zOEMwY2l3akl6STVUWXpmWHNJd3JSSUtGYUh2eklXdjNjYjU4TTV0amQxU0dCd05GNEluUFNBVmp1eEV0M29YM0FGMkVsODJ4dGVqTGZnNlBPTXhDZUVjR0HSAZ8CQVVfeXFMTWZnOFNwVlpodDFfMXJjYWpFSTV3SDg0MTh0QWVrNG1nZksxUFJMVEFEd0ZNNEFEWXJRMHFHQ1JQZk9fMHZvTHBSLTVlVDZRLWpQUVdCX1hLMlI3bWhmQTN3TDZFQUM1QWtJRjJtTy1VVmRoOGVlZi1WYmtpUTU0NkcyVXRVNVd2SjhkZ1g0d09vOFNVaTAxRHpEekwwck90ZHhsZmd4Vm1QUTdnb2c5WjBkdHJMaW1zNzRldW05NWRWcDZMbFZYOHlsS1NQNWZsalNOSXNLSHBpbU1kYlVPTFo5N0pITmdzUWZtbHBvS3RkSGMxNXJLNmNESWItN1VvS1pVczZSWHdRNjRlS3FZN1NBMWRtenhzbkhObGJKRFk?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVHlTOHFWdFpxaFJQYUdoWkxoTDFOWkJGYzJyZVEyS1M4S2xfejByWGVsaFZ1eVhBNHhwcEZzNHMwZUtxNElHQ0V1N1FzOXlPSGJBZ2hpZC1xSDdidGVEU09FNDd3NDhmaDBhN01sSzQwUlZoRnBKMklpMXJkaWNfLVZBbmx5V2xISXh3ZDdVZzEwbmdNRW9jZVJoaUQyMjVGcWdHTWhweUhtVW51YzZtNkhsLVkzRjJja25lRTVXc1FTMnloaDhvdTBmZTBiU1FqeTRjbnJ4dEhoS3N4RkYtaGNtSVhZakxabVZEenRKejY4NFV6MXA0d3k0RFTSAYICQVVfeXFMT00ycVBmenJzQnJkVml3REJ1VVBXQU9GS3pPakRuRkxkcHZVc1lRcWRHRmxyZlAyMjlmN0Jka3RxX2hkZEwtdmpkc3VEMUM4enRCbEZxSHdUaXVCZ2QyRDNUUEh3cXFOYlNPWmJncHV3VEd2ZkJxdnp5UUF5ZlFPZkVrandrRGVIWTZ5dnlaR2E3bExhRWtMNFRXZTQ4cEVybzdBZ0RrTEVRQ0tGQ012ZUgtakt2aUlhWU1jSkFCV21Vdi1fcmNlSFlUSGxFQk5hSHFXYkZBMlBDMTZrTlphMUd0Y1NxMG45UnR5V2NZdF9LbUJHVjRMRTdJUUJ4RlFyTUpR?oc=5"
     }
    ]
   },
   {
-   "titulo": "Atención trabajadores públicos y practicantes: oficializan horario de 7 a. m. a 3 p. m. y nuevas reglas de vestimenta hasta marzo",
-   "resumen": "Atención trabajadores públicos y practicantes: oficializan horario de 7 a. m. a 3 p. m. y nuevas reglas de vestimenta hasta marzo La República",
+   "titulo": "Solo 46 de 130 playas de Lima son saludables para este verano 2027: revisa la lista oficial del Minsa",
+   "resumen": "Solo 46 de 130 playas de Lima son saludables para este verano 2027: revisa la lista oficial del Minsa La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUXBsZTh2b1dOZl9MMGFnS01TdjVpVUNYLWZuYy1GQWZCcGlZVmR6aVMwSm1yR19YTGVsMUFBeFNZQk1wZTJfT09EdTB0OGQ0SnpYcGZwWU5RZ1lYNFN0dWZvMjFKdDVlVWptTGI5SV9ScUJETGZadERTRjdMbE5LcFNCdjVMZUtIaG1JRkJOWGd6eElKTXNkNWRkclJWai1yM3hONnVxN1lQQWNBbjg2eVFDcUYtbmpNaGk4cGxGREhSYWFsNmZweXR0MGNaV2o1Q0RadHpmRlF0cDBPMW5KOUs4WTZzSFhiRjZnSUJOTl81c3pzUEc1VE9ieUUtUVFYU0pXS9IBigJBVV95cUxPSHFZcU0xbUZVUUtzMkpBSEhhSy1mekJ0NjhwaHdFbTZlbXJXQ0xHcldQWnB2S1pvcG1DNU5ndHFYaVR3aF84Q2ZoQ1lWbmoxWm13S25XUTZubTkwdFY4by1FQjd1ZFFkbEx6dkMyUE8xT2tkZEdtN3JDZDdVcEhPd0R6UEF5ZGdFQmNLeTZ6YUZ3NmxGeXBReUJiVmZrS3NxMGpfRnpjYlFISnh5dXR1MXNyV3pXQV9YVFVaT0U2WmdrU1JHaTVFX0twV0pmZF9ZNzJGcWFYc1VtVnh1ZUVkcFZqU3RlTFMxejNsTFhjcnIxbDZsd3czZ2g1eXVha2x0cDZQcHFGY2NaUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVjJPSE5VUmNSWUFzbzhhU1hCTW9xakZEX0JoemhJcFRpMGptbGxzQ0s3RUNLMFNZekVlUEFuVGR2RTIzQ0xqTU9IazlQX0hfNjdaNEk2XzZUcGF6N1ZYeVBhOUpzVlB4RE50MEdrZWo4WTIySUVjRzBJQlhjNmN0elh0YXd0M2NrYnpuQWJaMWhHaldqV0RBWjhwUF9tQTJzWTBCNThEY3ZYX2FTdW9iS1RLUV9kdXNXUUVCNmFFN1E5Q1g0c3VsTVcyVXlNRzhDRXdVa0NlYV9DR1hDOHVLWURFQdIB6AFBVV95cUxQMkc1YnZPaUZVOWVzNVhJekRjMmVBRGJ6TWFJRmRpak9rMWFRUnJFNm9yaGhiNXpVMFpmUmlzaG05alZLRHlMVVBDNmFYZ2RqdmdpMmg3ZUlwcDJ3N2UzLVY2X1luU0RiZ3dJQktxOEpxVDZ5Wk0tU1RrSlBpUTZVS3k3X0wxeU5KSUNqNzFyY1p4dkhxeTZ5VmlQeTVPUEhEZVBtMk91YTFoZDF1YzFSSzdRV0NVNzlaU0VFbVJEOVJzelFLUzk5X2Eyc3p5ODFlX09hV1ZRQVVNVzJxNzF1NHVqY2RKZnNS?oc=5"
     }
    ]
   },
   {
-   "titulo": "Irán advierte que una nueva agresión de Estados Unidos desataría una guerra regional a gran escala",
-   "resumen": "Irán advierte que una nueva agresión de Estados Unidos desataría una guerra regional a gran escala La República",
+   "titulo": "El Niño triplica los desbordes de lagunas glaciares en Perú: 58 en riesgo muy alto y miles de personas expuestas a aluviones",
+   "resumen": "El Niño triplica los desbordes de lagunas glaciares en Perú: 58 en riesgo muy alto y miles de personas expuestas a aluviones La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPemhISnQwTkFVaHBSSGxJei1jeFg4V1pEZDBZbDBBZ3QwMmljb3FqTjIxSGdzdHhhaEZqUUswVk5xXzhYN193REhNYW9jMy1JT3UxVHhGSkJVNnp2QkFGYUJydFhlc1VHcy1BMW52cWQzd3E0bUl4clk5NlN0bzVHc3llbElvdjJvck81bGFUZ05ldEM5QzcxZE14anFVNklGMVVzQnBJcUVVQnQwMXpkOGJCRWNmVHhiODB4a0t4b0hMTDE1MHg2Q2ZFOFFub3dLSG5WMWY1WUhZaG5vY2FV0gHkAUFVX3lxTE9fOE42U3lVYmoweFhaN3JuVHppaUpadnYzaklCNHdpeGNOOUxPc3hhMkJ6WExmdHRUNjllNEV1VGtaZFZXZGI1WFpCTnNzYklGWVppekQyRkVyYUFFN3Bac1dUcHdDZmxOMzNnUzBHN3hzWWx0VVNwanhXM2s2VDIyZVBhUGlrdlYzUHhodm1yazFIeWNyT0hWNVZJU2x0dTdibnEzS05KLWpIMUtPXzJHcmRxWmt0MDFzWFhqODJyQUdlQzJGZHMyb20xOUFjaVFULTVud0c3VEdkc0gwWWthRDRneA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWG5XazRDWHN4M2ZobDBGZ0pCYTZsRExPc3d5WWRaNnhlR1Fic1FMOHVLYVFScml6d0NPcHF4d3NXRHBoY3FnMFY0SUdWcVhFdWxGTjI3dVdhT1drb1AtdDNqVWEzN3NRTm9kMnhGS2U3NEhKa0otd0c2YWs0TldsVmNsYTZFaEtYTnlnQWF1bWhITjVPSUZXbG5odFZyQnZnMnZkV1o5cEdfcjJ2M3NhY3RrMmtsQS11UWUxUjlGNV9OY2NwdUd0YklTdkt0dG14WkRrZXVOLUhZT0hHYnZWMk01ZkZIYkhMV3pBMllsZndBbUV4ZWdDZ2dlbkZiZ2dEdVJtbNIBigJBVV95cUxOd0ZwOUNWeDRVT282Sm80R3l1VE00NTJlVGRvc3BKT1lxYXVHbzNGOFIyeGVJN2NpRXZzUmlFN2FiVjh2NDZKMXRiRmxtNTVXT05YaEs1VkJLOXBHZjBBZ0VienBzdmJLc2tFOVN2OU82eTlKN1NkR0dEREdlT1BZNm9OVUU3VThEOVAxX1Z5YkNlX051UWV6WnhKNjlhalhPV0xGWE9iRV9kLVo2LTQyTFJQbllZV05qSUxsRGYyQmY0d1A5UW9YdGNZdFBYbXVZYXF0a282UkZWRGJidDQzdGZLTXROSjRCMVdQVmczbTh4U0xScXpBUHMxX3RDR0tGSmRrNzB4SW4wdw?oc=5"
     }
    ]
   },
   {
-   "titulo": "Luque exige al Senado revisar 30 decretos del Gobierno sobre Fenómeno el Niño y seguridad ciudadana",
-   "resumen": "Luque exige al Senado revisar 30 decretos del Gobierno sobre Fenómeno el Niño y seguridad ciudadana La República",
+   "titulo": "Huaico destruye puente y carretera en Cajatambo: siete distritos quedan incomunicados tras desborde de río",
+   "resumen": "Huaico destruye puente y carretera en Cajatambo: siete distritos quedan incomunicados tras desborde de río La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZGY1Tkd4SnNid1dFSWVpbEswVDVBaVVNX3V5QlJhbGpvNDVtdEJCLV9NQUJfMENnV0FZTy1abWtTYm9hbFdXX1pyX19hbDRhMlRCaUp0WVdiRkFpanZUc0tLVmZERlltTV9DNkVoVzFlRUFPR0U0R3FsQ2hPdXFXM1NjM0EtSDBBeHdoYjk4b1lVa0xXQXE2d1V5Rzc4aUl1dFo0RWw1Q29fOS0tb0NIQThNUGlyRXMyQWZVcWdNNEVoQ0laaDNycDR4T1E5RFJLbklEQ2stUjRzdFJXSHJtS091Q3VVZnppSk9fckpjbTNwVUN5ejhvS3MyaC1mUdIBgwJBVV95cUxQUFhoWURhLVlycWNyUnMwMGlqbzQ4ZXVFZGQyWUFIbWMxZjJ4VkE4RUR2ZEVsV2dEeXdWenNmYlpsMnYwVjNfNHk1QzB5dlljaDQyOWg0SjA4WTlZZFBvdEdpR1otRWFwdEsya3JUNGZjMGRkdzJHVWJfOTRHd204RmNZU3dxaUhNbFlDTGZGZzJGbTFaSFF3SUVDbkdVSUhCZkxxdHRpckVpYTgxb0hwcjRGM1RjblZPZ0ZzdU1HSl93bXZzNG1SSVFSYjlBZ3Z3QUx5RDFiREcyUW82c1NxTHhEVmxydzQ1SXNiZEc3T0ljS3FHTy1WSk5hUlJsblZsclpj?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYzNiTDNLMC1XMDNiY2p3eW4zU0dWTmV4WVFnQmRsbHJ3RF9HQzZ5NlNjTmhsM0hBekljNXJEMUJicGpVY19yYkNSN3F1d3cwWDJHZWRCTEhBOTZLYUt3ZVhXTVoxQWtZbktqQ1VHUHJnZG5naWxEUHEzMU9Fd3hwWlN5eHh3Qk1ERDNLb0tIUFg5U0F3YUhGQjJHZlYzWHlwQ0U2LVJVZV9qeHRrWXBENm9iN1BuU1FmTWdLazk0NGxLOTQzLVJwZkZNZm5iYl8tZXZacmwyVGdNY1FCZ2xaSnB4NG4yVWVqM1HSAe8BQVVfeXFMTnhzazRuYTBNVG5JZEFTLWZUMy14aDlqT09RMUsxaFVTWm9SekFIVG9aUzA4M0E4bGRGaTVkZ1Q0UzVockwweFBrTk5RdG9paF93N2Q2M3hHZjlnMnNIX2Z3RGFRMzZ1MGdaUDJXaEwtSU04aVdHNmItV09jVzdfVmZxSkVyeHFxMXNBWlVSdnFMVE9BTWU3am5SV3J3eVNzdFpxcEhoaENUZlh1NTdmMTFqa3gzV3NTOGRxTHR2aTNfU0hfemVRaHM2RGcxam1oc01HNXpEeXFtZkdlRjhxajdROFNLUTRGZnVwUGFuUlU?oc=5"
     }
    ]
   },
   {
-   "titulo": "Magaly Medina impacta al reconocer gran fracaso de su programa y se compara con Gisela Valcárcel: \"No tengo su espíritu\"",
-   "resumen": "Magaly Medina impacta al reconocer gran fracaso de su programa y se compara con Gisela Valcárcel: \"No tengo su espíritu\" La República",
+   "titulo": "Tragedia en San Martín: bote se hunde en río Huayabamba y deja 3 muertos, 15 heridos y más de 20 desaparecidos",
+   "resumen": "Tragedia en San Martín: bote se hunde en río Huayabamba y deja 3 muertos, 15 heridos y más de 20 desaparecidos La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeG9WQ2pQbi12R2J0ZFBWYUVoeDViU2Nnd0JwZ0c4ZmhONzRFMF9TeXhyODJwSGltNFJvUXJoQUJwRTFxRHFiTUNsYXNOMkJnUk5TRHI5UlExZDhEMWp2Zmw5bXlaZjJKRldVNXNvb1dNOThQQndsNnpIMVdnWlNmbnhMaTcxZmctVkN4WlVvMWY4Q2RNbE9xcGlfLUJJYnRtOF9MNU5GZmVacHh1eVJtWlc0ZnhVbmpKNk1XNDFGc3BkNE1rSDAtYW90Y3U4X3ludkJQN1MxeUxTR2twZU5xZFdGWjh2ejFVZkhYalBjZnpPNkVUU2g4OGQzM2EyTG9xblHSAYcCQVVfeXFMUERoSVpLYzlPamRiZzg0TWgtMkRoSmJrM1RkNUUySmJxbkc3S1lER1h0UDQtTmU5U1Q2VzhJZmJ4Ymg4TnRNWndHc1BYSm1vellzOWIxQ2NzTi15WTZaQWQzMS1QTFV6aWhOcHhoMC1MQjRQdHpYSm9xT2drTk1vWElpMUFEbEppYXpQbnJYMzBwNmJWOFpmNElVb0J0eXlNTGZDa183MXdMSVVtdjZxbVlUSm9lLW9SR2ZKeTJicUFHazRWOGQ5d0Z5cnFSdm9rMEtzU3Y4ZFduMUZaZ0JIN1VadFZBNUpjUHR6MWptTDh1T2FZUkw4TzVBSHp4bDlxclNLQVZVWms?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWGNWcnlsRll2X3ZwZW1zMTRYS0I1SDRtNmRUazVXV2hReWNWZm05ekE3cDJkekxvMElPVlJXNmNOVWVnR1hCRTBlR1ZnSGhmV1BERFdCY1VDWGtQSElVVVpWTkl1TnpWcEl1eHlSd2pkR05VRHVYZlBZaFlQRU1RMjhSU3Nod0lCUVJmOW5wYVVHRlZ4TGxVbS1UeGJnME1LcFJWUWxxa3E2S3Z0REVYTmFYVWlyb09sVUpfeUlRNUlaV2x6bzFJUE5zakx3cDMtLUhfSDdaNVVHeERsWTYzaUtjRS1hMUlXcUMtd2lR0gHzAUFVX3lxTE55WVVJNkpVNFlkQUgyS3VpYjJPeHp3YXFJUmJ2Z1otYXlobVYtMjlSb291NjJOVVl4c1BzOGFqSDdZUlBfRnp2MUtuQm53dUFWX1ZoQjJuc1pXYmlFQWxnMWlvdXlFOXd2eVgtUEpyS1M1Y0VwUE1qV2pxeEU2WFM4bjkwUDRTNzBEbE45LWZiaFEycUZVWVlEY19MZklfSFhPeVlCemZ2bVBYTWluVGVHclhZRHFxUFM5VV9kemVlRVBlb21LeGk1TUJJamp1UWtiWlIzTk1CNXhTOHhTN3pjbk5mYVlHUG94MjJvaklfV3FvVQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Panamericana Sur colapsa por tráiler volcado en Lurín: accidente deja 3 heridos y tráfico rumbo a las playas a horas del Año Nuevo",
-   "resumen": "Panamericana Sur colapsa por tráiler volcado en Lurín: accidente deja 3 heridos y tráfico rumbo a las playas a horas del Año Nuevo La República",
+   "titulo": "Cantante Cecilia Bracamonte presentó por primera vez a su esposa y conmueve en redes sociales: “Gracias al amor que me rodea”",
+   "resumen": "Cantante Cecilia Bracamonte presentó por primera vez a su esposa y conmueve en redes sociales: “Gracias al amor que me rodea” La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORHBkZ1Faa1hpSElKd3VWY0trbWJ5R25CVHo2ejVIYWxPVlRPRGhPN200RHFpUU9nZTlKWW03MS1QdFdHTkxsOHBFZl9KQXdyRUJPbGQ4VURNcUVYQ1FxbG5pSHliWDAzTGxNeGF0clFyUlJjQnE1WFRWOHUyZUhhc3E3a2hHV3NJaUh5RjVURXhTcUxtaVd5N0FMUHNIMXRMam80OFBldVdUenl1ZXBNYTlwTXI2alhOWGFMaG9Rcl9PMzR4VmlfWk0yZlZFMDNIdzVtWHlucHExOGdlT055UE1jMmdtTDFIOTNYZEZYNGQtOFhDZGhwZC0wVmlxUmNoVy1HYUNEbjBkeXVI0gGSAkFVX3lxTE5JbTVuZDNqM0VKSnNfcjN1SFJzWElLNHJpVExRYm94TllqSDYwdnVLUGZ5OTYxbGYxZUs1dWUtQTJRZEZxMmEwbDVqNmJTc1FOcUotM2kxdkpMbllhTXFsZmFCZzNMWDRMNmpQX2Y5bG5NazZEalhRcE1TbjMzdTZNSjFtQ0cwU1FVOW5ESEdKUUhSRUZ1cmpZNkpWazNnRkFRQklyVkdjR1ViZVk3czBuSHc2M0ZMT3oxQWluVFBJYzdNS3hKeHRHUlk5dXc5bUY2SHBIbVJrWkxiTHUtOE5UVU45TWtyZVpSTFN4bGRNTnBfTTFkSE9VeEhLY1pUbnB0eEktQkhGbGRqS0t6N0JCU1E?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONDU4ajNpaGJRLVJEdmowWTJaMHBlOGZoc1FVNUo1QTd2QUkxbFlxS19BOTJqMXd0WGpUZ0xHWllDQzdITkc4NWNMM3JjanJhVnRMM3JPZVVqRG1ONFZUUFZDdTlSME84QWx3YkhtcVFOU3hmcVBKRVEydGs4cEd4QmFZWkV2M0xQbWgyN21JLUsyUUIzXzBJZkxidEQ4LXFnSzFOVkhLZmQ5OVEtVnkzX0E2UFdORml5WEl1V2RHMEM3d2VKelpHMWd2LVU3MlBZa2J6LVFHX3o3ajlwaDIwSWFEeUVNd2tDVXF6MDg4dnAyS3JQME9nMmt1cWtfM0RvTHpJelJ30gGLAkFVX3lxTFBkSVhFMzlPSUdTUXFKOUNWTDBnUjZfSl9rRjhEdVc4RURkdEtUbkx6YTFEa2lOX21JVndXU01FVFVMQ2RFMTBYaThDT1B5LXgzV29EVFREQ2VIUVBIcW1ORHdiSlc3YzdKYkpqdnZHNTJYNFVpa0RYQkNKb2RtaktrU29rQ1FvZXdpeUFlcVI3SzdIR3h3OEJTd25qNVlVTmNhdi1lNGNseHF5YzI2dTBRUDVMUVIwNmVRQ2N0UmFtVndhbHpXenVUVjg0LUFPZHBwenByb2lacFNKVjNUY0xTSFNVeTFBRmtYcENwTUhiTGtjYy0xbko3eXBMdS1VR0g3dlNDaXhGRzNLRQ?oc=5"
     }
    ]
   },
   {
-   "titulo": "Usuarios reportan fallas en Yape en pleno 31 de diciembre: problemas para enviar dinero y pagar en víspera de 2027",
-   "resumen": "Usuarios reportan fallas en Yape en pleno 31 de diciembre: problemas para enviar dinero y pagar en víspera de 2027 La República",
+   "titulo": "Crecida del río destruye 70 metros de la Carretera Central y obliga a restringir el tránsito en Huarochirí",
+   "resumen": "Crecida del río destruye 70 metros de la Carretera Central y obliga a restringir el tránsito en Huarochirí La República",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNEs4OHhrTWFvR0NEa0dsVG83NFgybURvYzRldVp3bmUzVVZnVUg4SzE1Q25PN093Tm1VUnBLQUFBazZsalZuNFVacHhJbzROUEhZWEFTWVF1Y3lDUktxLUs3UkloZGFMOFBndnM3VjN4RkJQQzVuSUZHaHFGRF9xWmpYVHN0QlR2TzUxREdETWU1aUJXV3FMUjhENVBNVzVXQTI5aHhtR0RaZ2pqelRBZEFoNDY2c1RCVzhReEktSFlfQURVc2ZyaXBsTU44d19NT0NvZGVBR29xSkVUYzBwelB0MkNydWZvLUpVRFAwTTTSAfYBQVVfeXFMTXhWZnBwT01hWmpnaWdLVDd0MWV6eTF2ZXBaTnlMZWhuUTRHZVVQcHRqbnBYN0JFWF9na2xCT3R6OFlUYzhXbXlyd0MtTFo1LXRDQi1pQmx2R3g1QnFzZFlxMXNleHUtRUFmZHJEcmtGR2xDQ2Q2OHRvcC1abFRkQlhEMklzN19VY2phQ2k5WjFzQm1oeFhnVm16dXI1NjZYZjVWWHJxUjFMWWpGNXVYVVM0RXdlYnJRLTA2clNNNWxVaUdpQUZOa1MwRnM3M1ZrSm9OZzZ0T2FmdmZyR005QjJfU2VnZXNuRks5QWZVWE5BckdHcVF3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVUs0QUdmR29fdU8tRUJlbjJ6c2M2OHdmLWNlbzlyeHJzN3k2R0UzUVBXN2hKYkozMjJXZU9GZGs5NEVJdU5fckxiaTFBaDQwdnVIdXUtcVdZNFNjYmF0Q2N2dVJGSmp6YWpCNmhEd0VnY00zaVJyMEs5WWJuX2VEWjl4d3ZweEFUM2VVTkpnbHJkRzI3bGVYRUllMG8xNWt0TUhCUDVjcmtDTExKTmY5LTVkZ1d5c3hyem9GdkNleVdfOGdwT0swRHh2YWtPeHhib0h2WTRhUHBWZjl3TXNlRFBGTWt5MVE4S1hV0gHwAUFVX3lxTE51MGcwRzhGQk5HY3pXVldZRy1TV0hrZGZ5RzluRHRpcEtUYzdSX2lvOHY3MWp3WThVa1g4cWc5US1zS1dJbVd2TmJNbWFvbFpDTXgyVHFXMHlUSmpGeDByNGt5dHNNMlMzWkpObjVSS0phMjQ4RjM0dlNEcVlFMDR5eVl6Zm80NkstZWlhTWthVFIzZENCNzJheVFpYVJLRjYzMGxyWlplajhqYWs4NE1XU3FNVl9VaW9raWhUZ3RjYlRfMHoxTDc5RFVLX0VWZWhKODhFdktzOU84MDVuZ0g2Tms3czJzTHdKMFE0Y2lLSA?oc=5"
     }
    ]
   },
   {
-   "titulo": "El secreto fitness de Hilary Duff: la rutina con la que apuesta por la fuerza y el bienestar lejos de las modas extremas",
-   "resumen": "El secreto fitness de Hilary Duff: la rutina con la que apuesta por la fuerza y el bienestar lejos de las modas extremas La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWng5TE5abXNjYXlia1ZRLWNSVzNJN3RuT3RoOHpZUDJvWkRsRlozWE1kOHBDY1A5LTRfNGw4eGFRc0tsY0RrNi1Yc2Zwb0U4UG1WYnNQY3J4c2JCWGZReGNlSHl0eE5WT3c4Mm1CSFNJMEVmRGh2MEptYXltOXpUaFlBMFBNWUFFc1FSTGYtRFFkT2lLRWFsSTlwWU5kRjZ3SlBXRzBCUWl2VFdidnY1NFVKUEtteGozclE5RDJ3X2gxbGZ4cDY2azVzbVJORkF5aXRLMC1vTS12SU96dERTNlZHSnI5ZG03VjNra29CMkxDWm9WUG15WXU0UGFfaFZRX0FzR0t5WWPSAY4CQVVfeXFMTXhyTXpDTFBfcGR1dUI5cm1KSjRtU0ZMdGNQS2FuT2xDWk42bmJCa1d6LV8tU25feXEteXd6VGdxcjl2VFhvaHZjX1IzcmtHaTUxbjJYZHFXZTdTYk1FWVdIY1c2SjNBUFJZZm9HclhPNGc5WVZycDBnVmR1TW9Pc1JDZ21oelRyYUd4WHQwbks0aE95RHlTRDVKSEpTejNfNHVvUmhLOTZQVzZLVkNKcEFwb2hWMmRyN2dUMGxoZnExY1k1dkg0MkRROFBjeEk0UlRhdWtFWWVRM1IzMk5YUUo4SUJCVGJ1OHFtc1lrVlpVNzQ1aFFDc2ZoTUU1WDhNR3Y3UUlkTVN3XzhBUjJn?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Ola de calor extremo deja 37 muertos en Argentina tras temperaturas de hasta 55 grados en Jujuy y Salta",
-   "resumen": "Ola de calor extremo deja 37 muertos en Argentina tras temperaturas de hasta 55 grados en Jujuy y Salta La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFBrZjk5NjFsckZUM2lFZGtJRWttWlJJZ2lKQ3AwUmN6NkQ5bFo0ZzMybXFLNmswQVJPOEZjVDFfMmYxZVNUWGxfXzJJZWpnZjJyVUg4TXVTNzN6dXhoRWdkSXJlakF2QjdRQzVCLXlMLTRhTVlUamJ1TzBYSXFZZnhoTnFpV0N0QURxSVRMcGwxTWlQWF9Ed3Z5QkkwQmhGOHBRZlpQVUxEMTNmVkdyWW5VOTRaMURyLVUyV01laE9La0lsMlFnT0Uxc1h0YmxwTVh6YUVkdktTcHpzS0RldkhtaErSAeoBQVVfeXFMUHNTbWc2bW5TUDBtSkdyTm93ai1oeWo2d2dXY3VlUTFUNExndWtLUWdYR2dvMlBPVmFJejdKNV9oYThJZGJSU3g2UDh4OHdiN0pLZC1KdzZ4M0E4c2U4TmxIc04tdDcta29ERENDSEVfWjdvWVBFckJ0T3prTmoxNWZkZ0ZBenhSSERmMG9NV2ZZWVBtRWl5ZHlnYWpGdnVBd2ozQWhBR1MzZ2ZBcDV4cEw3OF9BbDhma2NGdWRTeTdYRnJBNFFqME1TeHVNQmNEUlpzRTVvR3NiM09Kc19qQmFuWVk0WjR3aUdn?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Yahaira Plasencia responde a críticas por no independizarse de sus padres a los 30 años: \"¡Soy bendecida al tenerlos!\"",
-   "resumen": "Yahaira Plasencia responde a críticas por no independizarse de sus padres a los 30 años: \"¡Soy bendecida al tenerlos!\" La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTk04Z05kbEwwc1hjYTRRVHV6cnRoNzg1U0h6YnEzSTVJaW9wSldaWno0RlQ5ZnFRTkQ5Vk9ReEdoWDI2WlBRTmVCa2pNWFRtWl9qM2hfclpnM3ZteC1SS0xkM2dFbXZ4d0xaZVlJY1VvUjNQb3Q2QThTUTBHNFg3aklhYmNaUjIxR1dSLTdnSXZBTUU3NEpsQnJEZ3phcTBxLTJ3dWxPRk42b1hHeE9vRFlEME1VQUVOMmJGODViX0hybm41NXJ3bTgzQnNhdjJnMU8wbGh6RENZY1RyVzJJaV9nMVBOUXFLZ2pmaFZEU0ZWVFhKY3dzYl9pc1fSAYICQVVfeXFMTmFqTFJ6N25FcWI2OTdYbGhLdnc1WnBzYVhXWnNMLVJPNERhTFkzVWMwdDRYRkp3bDBHWm1VaHEycWRxdmw4S1ljamsyenRTNUU3dmVGQm91Nl9kMllCQzBzbXczYUdlUGlMY0VzYlpncGI3OGZBUjZiRnlqejNrT0lOdlB2cDB5RUk2ZnpyX1lPbjRhZXhNQ1J4bnM1bktRdGY0QU9pbnVzTnB5OXdraG1hSWR6Rm5FbGdfX1l5a2ZTVGNUbEh0TnBiX01DVUdDSFBVcGR3Y01rUjhYejNVNm1YeEFFcnZPSTVkY0VOSXVMM1RWYmhUTG1IQjIwSGtNWnR3?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "Actor de 'La casa de papel' muere a los 46 años tras caer desde un techo a 10 metros de altura mientras trabajaba",
-   "resumen": "Actor de 'La casa de papel' muere a los 46 años tras caer desde un techo a 10 metros de altura mientras trabajaba La República",
-   "seccion": "Perú",
-   "importancia": 3,
-   "enlaces": [
-    {
-     "medio": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSEVpdEhrY3hxQWd4OVc2dU1ELXNJQnh4UkFoRG5ZcGcyZ2pHMnhpYU0zRXNTcTJRc1BqbFhHRjJQb0ZkeTNyVThSc0hyMGJnZzBnWWZMVklieWFfd25xOGFjcDcwNTVOU1ZEbkFYRVNHTzlsRGdBUDMyNGxfSWhpQ3gzSHJoUldnY2swUnEtZEktQjFKT0pGWjBNV0stNjFEUnNxei1GZkEtRjN5OUg2RG5rd2tERTRoTTVva0FvdHpLakNMd1RFdFVYTVMxSHZsOXNsOGVZRmdYazUxcHhZSW5jM29DTnRiV0xhTGNTZE9ycXlpMllFanFR0gH_AUFVX3lxTE9jek9DejFNbmJuTHBSeFZLQjJmMzJjaTdHc1YtRG5CM3QzRVdzb3lqNjVsN2ItVUNxRWhDZ29NY0xDMG9oSndpYzBZRkR0MDVjWXFXTndKYlBaUzhPa0dLaDNwTlRFUjJtQmhtS1I0dnhfUjRhT0hoQ2hma3VfRHgzNEpZaFd2Q3hsUTZjLWxYSEViREx5MUtMT2pSdjhlMWt1T0tGazhPQUN6M0NFTS11aDZqZGpZeHFackZ3RFJOcWhPeHJSWmVHaHNKWHo5aGpoQ2tWVVhjdHhPcVdYY3NaeEczV25pZm9VM0IwSXBYU090My1nUnQtenhGMlJaaw?oc=5"
-    }
-   ]
-  },
-  {
-   "titulo": "LaLiga EA Sports: Levante recibirá a Valencia por la fecha 18",
-   "resumen": "Te contamos la previa del duelo Levante vs Valencia, que se enfrentarán en el estadio Ciutat de València mañana a las 10:15 horas.",
+   "titulo": "LaLiga EA Sports: Real Madrid y Getafe se miden por la fecha 18",
+   "resumen": "Palpitamos la previa del choque entre Real Madrid y Getafe. Cuándo, dónde y a qué hora juegan.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-levante-recibira-a-valencia-por-la-fecha-18-noticia-1725240"
+     "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-real-madrid-y-getafe-se-miden-por-la-fecha-18-noticia-1725361"
     }
    ]
   },
   {
-   "titulo": "Premier League: Ipswich Town enfrenta a Arsenal buscando salir del último puesto",
-   "resumen": "Todos los detalles de la previa del partido entre Arsenal y Ipswich Town, que se jugará mañana desde las 10:00 horas en el Emirates Stadium. Dirige Robert Jones.",
+   "titulo": "Temblor en Chile hoy 2 de enero: Epicentro del sismo según CSN",
+   "resumen": "¿Cuál fue el último Temblor en Chile hoy 2 de enero y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-ipswich-town-enfrenta-a-arsenal-buscando-salir-del-ultimo-puesto-noticia-1725239"
+     "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-1-de-enero-epicentro-del-sismo-segun-csn-live-3786"
     }
    ]
   },
   {
-   "titulo": "Premier League: Por la fecha 19, Liverpool recibirá a Coventry City",
-   "resumen": "Toda la previa del duelo entre Liverpool y Coventry City. El partido se jugará en el estadio Anfield mañana a las 10:00 horas. Será arbitrado por Tony Harrington.",
+   "titulo": "Premier League: Chelsea y Newcastle United se miden por la fecha 19",
+   "resumen": "Palpitamos la previa del choque entre Chelsea y Newcastle United. Cuándo, dónde y a qué hora juegan, con el arbitraje de Chris Kavanagh.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-por-la-fecha-19-liverpool-recibira-a-coventry-city-noticia-1725238"
+     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-chelsea-y-newcastle-united-se-miden-por-la-fecha-19-noticia-1725360"
     }
    ]
   },
   {
-   "titulo": "Premier League: Sunderland se enfrenta ante la visita Hull City por la fecha 19",
-   "resumen": "Sunderland y Hull City se enfrentan en el Stadium of Light, con el arbitraje de Samuel Barrott. El duelo se jugará mañana desde las 10:00 horas.",
+   "titulo": "Serie A: Atalanta visita a Udinese por la fecha 17",
+   "resumen": "La previa del choque de Udinese ante Atalanta, a disputarse en el estadio Stadio Friuli el domingo 3 de enero desde las 09:00 horas. El árbitro será Ermanno Feliciani.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-sunderland-se-enfrenta-ante-la-visita-hull-city-por-la-fecha-19-noticia-1725237"
+     "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-atalanta-visita-a-udinese-por-la-fecha-17-noticia-1725359"
     }
    ]
   },
   {
-   "titulo": "Premier League: Fulham espera frenar su racha negativa y vencer a Nottingham Forest",
-   "resumen": "Nottingham Forest y Fulham se miden en el estadio City Ground mañana a las 10:00 horas y Jarred Gillett es el elegido para dirigir el partido.",
+   "titulo": "Serie A: Como 1907 y Lecce se encuentran en la fecha 17",
+   "resumen": "Todo lo que tienes que saber en la previa de Como 1907 vs Lecce. El duelo, a disputarse en el estadio Giuseppe Sinigaglia el domingo 3 de enero, comenzará a las 09:00 horas y será dirigido por Daniele Doveri.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-fulham-espera-frenar-su-racha-negativa-y-vencer-a-nottingham-forest-noticia-1725236"
+     "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-como-1907-y-lecce-se-encuentran-en-la-fecha-17-noticia-1725358"
     }
    ]
   },
   {
-   "titulo": "Premier League: Crystal Palace visita a Brentford por la fecha 19",
-   "resumen": "La previa del choque de Brentford ante Crystal Palace, a disputarse en el Gtech Community Stadium mañana desde las 10:00 horas. El árbitro será Lewis Smith.",
+   "titulo": "Liga de Francia: Olympique Lyon visita a Le Mans por la fecha 15",
+   "resumen": "La previa del choque de Le Mans ante Olympique Lyon, a disputarse en el estadio Marie Marvingt el domingo 3 de enero desde las 09:00 horas. El árbitro será Ruddy Buquet.",
    "seccion": "Perú",
    "importancia": 3,
    "enlaces": [
     {
      "medio": "RPP",
-     "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-crystal-palace-visita-a-brentford-por-la-fecha-19-noticia-1725235"
+     "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-olympique-lyon-visita-a-le-mans-por-la-fecha-15-noticia-1725357"
+    }
+   ]
+  },
+  {
+   "titulo": "LaLiga EA Sports: Villarreal intentará seguir su racha positiva ante Sevilla",
+   "resumen": "Toda la previa del duelo entre Villarreal y Sevilla. El partido se jugará en el Estadio de la Cerámica el domingo 3 de enero a las 08:00 horas.",
+   "seccion": "Perú",
+   "importancia": 3,
+   "enlaces": [
+    {
+     "medio": "RPP",
+     "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-villarreal-intentara-seguir-su-racha-positiva-ante-sevilla-noticia-1725355"
     }
    ]
   }
